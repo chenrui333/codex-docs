@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-11-26T21:17:41+00:00",
-  "manifest_sha256": "bb2483b7189197e1222e88aee753ec7da5034c80fe48eb664d3166cf1cfec161",
+  "generated_at": "2026-11-30T06:48:11+00:00",
+  "manifest_sha256": "f113f16c47afdcd8ee80b3bbbd7c5a81bcc0e06423c5089aa95bae685f97d360",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,6 +17,6 @@
   },
   "total_files": 312,
   "updated": [
-    "learn.chatgpt.com/docs/enterprise/security-cookbook/index.md"
+    "learn.chatgpt.com/docs/app-server/index.md"
   ]
 }
