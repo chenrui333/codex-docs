@@ -59,11 +59,7 @@ const result = await thread.run(
 console.log(result.finalResponse);
 ```
 
-Call `run()` again to continue on the same thread, or resume a past thread by providing a thread ID.
-
-```typescript
-// running the same thread
-const result = await thread.run("Implement the plan");
+```python
 
 console.log(result.finalResponse);
 
@@ -78,13 +74,7 @@ const result2 = await thread2.run("Pick up where you left off");
 console.log(result2.finalResponse);
 ```
 
-To identify threads created by your integration, set `threadSource` when you create a thread.
-For example, `codex.startThread({ threadSource: "ci" })` labels the thread
-as `ci`. Resuming a thread preserves its original source.
-
-Set the model and sandbox when creating a thread:
-
-```typescript
+```python
 
 const codex = new Codex();
 const thread = codex.startThread({
@@ -126,38 +116,7 @@ await main();
 ```python
 ```
 
-Raw overrides take precedence over structured `config`. The SDK applies
-managed settings such as `baseUrl` and thread-specific options afterward, so
-they take precedence over both. These overrides don't change your Codex configuration
-files.
-
-For more details, check out the [TypeScript repo](https://github.com/openai/codex/tree/main/sdk/typescript).
-
-## Python library
-
-The Python SDK controls the local Codex app-server over JSON-RPC. It requires Python 3.10 or later. Published SDK builds include a pinned Codex CLI runtime dependency.
-
-### Installation
-
-To install the SDK run:
-
-```bash
-pip install openai-codex
-```
-
-Published SDK builds automatically use their pinned runtime. Pass `CodexConfig(codex_bin=...)` only when you intentionally want to run against a specific local Codex executable.
-
-The Python SDK is available as a stable release. `pip install openai-codex`
-installs the latest stable release. Use `pip install --pre openai-codex` to opt
-in to newer prerelease builds.
-
-### Usage
-
-Start Codex, create a thread, and run a prompt. The examples use GPT-6.1 Sol,
-which must be available to your signed-in account. Otherwise, omit `model` to
-use your configured default. See [model availability by plan](https://learn.chatgpt.com/docs/pricing#feature-availability).
-
-```typescript
+```python
 
 const codex = new Codex();
 const thread = codex.startThread({
@@ -194,6 +153,24 @@ async function main(): Promise<void> {
   console.log(result.finalResponse);
 }
 await main();
+```
+
+```python
+
+console.log(result.finalResponse);
+
+// resuming past thread
+
+const threadId = thread.id!;
+const thread2 = codex.resumeThread(threadId, {
+  sandboxMode: "workspace-write",
+});
+const result2 = await thread2.run("Pick up where you left off");
+
+console.log(result2.finalResponse);
+```
+
+```python
 ```
 
 ```python

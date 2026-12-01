@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-11-30T06:48:11+00:00",
-  "manifest_sha256": "f113f16c47afdcd8ee80b3bbbd7c5a81bcc0e06423c5089aa95bae685f97d360",
+  "generated_at": "2026-12-01T01:42:17+00:00",
+  "manifest_sha256": "5705e6af7f83f3e335cbe1c6967f4a27f38a76792e4dc241935de5f7e1554e8b",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,6 +17,7 @@
   },
   "total_files": 312,
   "updated": [
-    "learn.chatgpt.com/docs/app-server/index.md"
+    "learn.chatgpt.com/docs/app-server/index.md",
+    "learn.chatgpt.com/docs/codex-sdk/index.md"
   ]
 }

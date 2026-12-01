@@ -225,8 +225,7 @@ proc.on("exit", (code) => {
 });
 ```
 
-```go
-package main
+```python
 
 public final class CodexAppServerGettingStarted {
   private static void send(BufferedWriter input, Object message) throws Exception {

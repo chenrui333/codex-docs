@@ -1,0 +1,50 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/app-server/index.md": {
+            "after": "06fb4566eef4e7c0b2e218f63085a65e2abb9806ca7403d45b6270022773a101",
+            "before": "8cd754c538e96e077d64296258b5cecb0213c9e12d8f0fce47a7cf6ac6d4d01a"
+          },
+          "learn.chatgpt.com/docs/codex-sdk/index.md": {
+            "after": "098a436594ef4681f068cebdf3321a45f2543dc2219e7166458757c429b71232",
+            "before": "54646447d87352940c3c78c82154395402e68cba294552d0fdcbf0adc6bd026a"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.172.0",
+          "codex_cli_source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
+          "codex_cli_version": "0.172.0",
+          "codex_cli_version_raw": "codex-cli 0.172.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/app-server/index.md",
+          "learn.chatgpt.com/docs/codex-sdk/index.md"
+        ]
+      },
+      "id": "d4a6509ac35a51b130c2e1e72b6866318b73bd9045fcc779df1174c1c753c235",
+      "observed_at": "2026-12-01T01:42:17+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}
