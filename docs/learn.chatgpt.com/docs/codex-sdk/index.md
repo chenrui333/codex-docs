@@ -48,7 +48,7 @@ npm install @openai/codex-sdk
 
 Start a thread with Codex and run it with your prompt.
 
-```ts
+```typescript
 
 const codex = new Codex();
 const thread = codex.startThread();
@@ -59,71 +59,80 @@ const result = await thread.run(
 console.log(result.finalResponse);
 ```
 
-Call `run()` again to continue on the same thread, or resume a past thread by providing a thread ID.
-
-```ts
-// running the same thread
-const result = await thread.run("Implement the plan");
+```python
 
 console.log(result.finalResponse);
 
 // resuming past thread
 
-const threadId = "<thread-id>";
-const thread2 = codex.resumeThread(threadId);
+const threadId = thread.id!;
+const thread2 = codex.resumeThread(threadId, {
+  sandboxMode: "workspace-write",
+});
 const result2 = await thread2.run("Pick up where you left off");
 
 console.log(result2.finalResponse);
 ```
 
-### Configuration overrides
+```python
 
-Pass `config` to set structured Codex configuration. For keys that can't be
-expressed as dotted paths, use `configOverrides` to pass raw TOML strings as
-separate `--config` arguments:
-
-```ts
-const codex = new Codex({
-  config: { default_permissions: "audit" },
-  configOverrides: [
-    'permissions.audit.filesystem={":root"="read","/path/to/project/.env"="deny"}',
-  ],
+const codex = new Codex();
+const thread = codex.startThread({
+  model: "gpt-6.1-sol",
+  modelReasoningEffort: "low",
+  sandboxMode: "workspace-write",
 });
+const result = await thread.run(
+  "Make a plan to diagnose and fix the CI failures"
+);
+console.log(result.finalResponse);
 ```
-
-Raw overrides take precedence over structured `config`. The SDK applies
-managed settings such as `baseUrl` and thread-specific options afterward, so
-they take precedence over both. These overrides don't change your Codex configuration
-files.
-
-For more details, check out the [TypeScript repo](https://github.com/openai/codex/tree/main/sdk/typescript).
-
-## Python library
-
-The Python SDK controls the local Codex app-server over JSON-RPC. It requires Python 3.10 or later. Published SDK builds include a pinned Codex CLI runtime dependency.
-
-### Installation
-
-To install the SDK run:
-
-```bash
-pip install openai-codex
-```
-
-Published SDK builds automatically use their pinned runtime. Pass `CodexConfig(codex_bin=...)` only when you intentionally want to run against a specific local Codex executable.
-
-The Python SDK is available as a stable release. `pip install openai-codex`
-installs the latest stable release. Use `pip install --pre openai-codex` to opt
-in to newer prerelease builds.
-
-### Usage
-
-Start Codex, create a thread, and run a prompt. The examples use GPT-6.1 Sol,
-which must be available to your signed-in account. Otherwise, omit `model` to
-use your configured default. See [GPT-6.1 Sol availability by plan](https://learn.chatgpt.com/docs/models#gpt-6.1-sol).
 
 ```python
 from openai_codex import Codex, Sandbox
+
+with Codex() as codex:
+    thread = codex.thread_start(
+        model="gpt-6.1-sol",
+        sandbox=Sandbox.workspace_write,
+    )
+    result = thread.run("Make a plan to diagnose and fix the CI failures")
+    print(result.final_response)
+```
+
+The TypeScript SDK is asynchronous. Await the result inside your application's async function:
+
+```typescript
+
+async function main(): Promise<void> {
+  const codex = new Codex();
+  const thread = codex.startThread();
+  const result = await thread.run("Implement the plan");
+  console.log(result.finalResponse);
+}
+await main();
+```
+
+```python
+```
+
+```python
+
+const codex = new Codex();
+const thread = codex.startThread({
+  model: "gpt-6.1-sol",
+  modelReasoningEffort: "low",
+  sandboxMode: "workspace-write",
+});
+const result = await thread.run(
+  "Make a plan to diagnose and fix the CI failures"
+);
+console.log(result.finalResponse);
+```
+
+```python
+from openai_codex import Codex, Sandbox
+
 with Codex() as codex:
     thread = codex.thread_start(
         model="gpt-6.1-sol",
@@ -134,5 +143,34 @@ with Codex() as codex:
 ```
 
 Use `AsyncCodex` when your application is already asynchronous:
+
+```typescript
+
+async function main(): Promise<void> {
+  const codex = new Codex();
+  const thread = codex.startThread();
+  const result = await thread.run("Implement the plan");
+  console.log(result.finalResponse);
+}
+await main();
+```
+
+```python
+
+console.log(result.finalResponse);
+
+// resuming past thread
+
+const threadId = thread.id!;
+const thread2 = codex.resumeThread(threadId, {
+  sandboxMode: "workspace-write",
+});
+const result2 = await thread2.run("Pick up where you left off");
+
+console.log(result2.finalResponse);
+```
+
+```python
+```
 
 ```python

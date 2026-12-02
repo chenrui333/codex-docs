@@ -1,0 +1,705 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [
+            "cli_option:codex:agents:--no-daemon",
+            "feature_flag:apps_early_resource_discovery",
+            "feature_flag:code_mode_host_output_truncation",
+            "feature_flag:gcp_setup_wizard",
+            "feature_flag:incremental_exec_tools",
+            "feature_flag:interrupt_on_cancel",
+            "feature_flag:suppress_model_change_announcements",
+            "feature_flag:tui_extensions_statusline"
+          ],
+          "added_by_category": {
+            "cli_option": [
+              "cli_option:codex:agents:--no-daemon"
+            ],
+            "feature_flag": [
+              "feature_flag:apps_early_resource_discovery",
+              "feature_flag:code_mode_host_output_truncation",
+              "feature_flag:gcp_setup_wizard",
+              "feature_flag:incremental_exec_tools",
+              "feature_flag:interrupt_on_cancel",
+              "feature_flag:suppress_model_change_announcements",
+              "feature_flag:tui_extensions_statusline"
+            ]
+          },
+          "lifecycle_transitions": [
+            {
+              "from": "under development",
+              "id": "feature_flag:deferred_tool_world_state",
+              "to": "stable"
+            },
+            {
+              "from": "under development",
+              "id": "feature_flag:respect_system_proxy",
+              "to": "experimental"
+            }
+          ],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "cli-surface/linux-x86_64.json": {
+            "after": "bf63c5fbfa48409642205a32d29fca79b8cc4ef6c62c095ef875a5d4a69e29a5",
+            "before": "a34b95dc6d562f5131819809b58ed3944e2493ea1e58887016488acb2061d290"
+          },
+          "cli-surface/macos-arm64.json": {
+            "after": "a6c30b44f2d2ded8f32613667976e9c7df640eb3f65d3dd7042ac2665ddb5691",
+            "before": "848e62d05dab2c7cd569f6d1a8455c45f559be5e5a5add4c370127f398f46a55"
+          },
+          "codex_capabilities.json": {
+            "after": "e7f0625c40d2b54d14819d64c0a4ba47b106bdbda7929831cf73728f5288f72b",
+            "before": "cedacc36261e8c836d0678c04d893f81f9c3c9567228471fc22a37ab4c254ccd"
+          },
+          "codex_cli_surface.json": {
+            "after": "c5797964f8f7f7d41e752d2fd0bb775148b7db26c92a4ee3204d8dde2fe9e210",
+            "before": "b501a8f56557e3525a903cd04a9db9ec0386e589375a166ecedb36771365baea"
+          },
+          "codex_models.json": {
+            "after": "df1c9e6854e21babcaf7f028586b212495951f01060abfccc1c181da2a82a7bb",
+            "before": "206f848c54c7b1c17ed0d7653d427a85220e2e28483ab2924be044160dd326a1"
+          },
+          "dot_codex/skills/dot_system/dot_codex-system-skills.marker": {
+            "after": "f7ddaf721fc2fb663b1f7edfcc542a2a0fc473984938f9c9d05813d68eefabd6",
+            "before": "626d55b2d6105b5e8ad04dc5a654a2fb922c4f517d9df3239b68c157f01ec0b9"
+          },
+          "dot_codex/skills/dot_system/imagegen/SKILL.md": {
+            "after": "f493fb620f30fb9f8b275405c48b2821fd5ae95e57a599eda5b4306689578a5c",
+            "before": "24349b36945f6a11da9b80a1abc38ad9e12e7ec371ddfbc5d06b81580f50de91"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/cli.md": {
+            "after": "10766b6e7a5f6ad7e0616423bf5c010785f0c1f17d73ffcfb5e068dbfb717baf",
+            "before": "9e44a9bde0774ad1eaa0db1a711fddda362b4007dab6ca13717d0c59f5d86ff1"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/codex-network.md": {
+            "after": "bd15ddf3e899b920ce42f39b3a279ffb1f9fcb13369edf6839eba1a806894afb",
+            "before": "d5b45e247654395282eb56ed0e9e1c4ee834f85a329626e50dd94c69a729b3d8"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/image-api.md": {
+            "after": "0629a27e7c53e34bb3065041a6cec1831ca9aed2510d047101a01d28e99db87f",
+            "before": "a82ebcbdce945d5949a1f9483c3840d9211b872167b7ac99aee5c2b290a21837"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/prompting.md": {
+            "after": "377ed419e501a94928f00ca935f9c3b65949b9c853df2c199eeea43f1ee816a9",
+            "before": "18501166e82c5c43b338ca203857c745c86bffa1e419e9692e1ea9df1b9f6a9b"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/sample-prompts.md": {
+            "after": "a85502f32c2b7978af5f81fa347d7f743018eef558f1c233ed0259bf03d743b5",
+            "before": "1db48606253a05b9104eeef3ca754690f062468935f7f03fc9cc8532f85cfc07"
+          },
+          "dot_codex/skills/dot_system/openai-docs/SKILL.md": {
+            "after": "72733b9de051be6ba27d732f545b136c3def66cf08642ef3a747a44acf3d1db7",
+            "before": "bc3900f94145da6f2df724d414edfafdb98e49e5e4e23c9fdfefb18c32691f85"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/codex-self-knowledge.md": {
+            "after": "78abfef0212d1032260c8ea88307be541fc228c89650fa56316eb573cfcb1002",
+            "before": "af7e4a0276cf6a3d8059caf6cbffc89f9ccfbdca6e31871daa8ee8fc4d4575e8"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/latest-model.md": {
+            "after": "7006240db329514a68e310f8fb76c0a49c6c148d319073b25d3925437d61849b",
+            "before": "575955a8d6ed17937120c4dc9f724cc2512749af353ea1a28dd6da1a945da5ba"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/mcp-diagnostics.md": {
+            "after": "f47fd48ac344f5a37769850325eadc603fffad1781e47183c7c422134c46cdf8",
+            "before": "d7902f8908458dcfdddf36d4a069ac40935b65e60d209a41785fc691338df564"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/model-migration.md": {
+            "after": "6bfd775974bdbd1a48704a29d66404af3f59fe0f5eb53042e81bf3613e023930",
+            "before": "a371395d10775dbc7d1c00c1e633cd7125e1dd6b260867a5041bc6faac729ad3"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/model-selection.md": {
+            "after": "1515d8c9e0d21014b2292f42534464d3741592381067b0ff0894276bf7fe1259",
+            "before": "c0bdfb454a985bed7a2b07a4cf7b57735a595aebf3887096461dc982c342309f"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/official-docs.md": {
+            "after": "e72866e1f0362289d3f406dbc926e456fcb90c4e7152582e032bae59807e964f",
+            "before": "e032f189e3ecf39334d6182dd8fdcd6a77d61ca947b7e5e36b0956a19745a4cf"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/prompting-guide.md": {
+            "after": "59413b5032b63d81c07b3ba9c41d2b43b87d8b3a759bee8eb9a508deffc4c61d",
+            "before": "cabf91bca2486ecd4ce115add1a3bd6041208c9f6d9a5c3663b84f3e5a78e000"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/upgrade-guide.md": {
+            "after": "afb5cde15e59024ee34128bccbe416583700a7398d1a4a9f9b2e7e2344793889",
+            "before": "5bc64a8d02c9f08153e8731c8f9167bba4319128ba04ed86aaa2ed6b851e81b3"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md": {
+            "after": "71be7b3e47ce6b95962331d1756e3cd2d6d707450035bb584d875f515c38e127",
+            "before": "7b1e950e2b6162c9a85f39dab5292b59a35c6c56a55c3973299a34900e8c8c70"
+          },
+          "dot_codex/skills/dot_system/review-agent/SKILL.md": {
+            "after": "e92548a36d81dda9ca270d82c32ff42e4e729915459f3ab58adaa0944a3c2e82",
+            "before": "eabdb95a6d22af381259d7301a62025af2df96e997016bfa7ac43ce928b5fde1"
+          },
+          "dot_codex/skills/dot_system/skill-creator/SKILL.md": {
+            "after": "90137452c906ea40d4e55643e23b1d820b30aaa5a49829e482ca394b9c419a0a",
+            "before": "427ebb2b2b2d99d3b40e1cb43d1eb6ef0c59ae8f140d421b95c6a764cac760dd"
+          },
+          "dot_codex/skills/dot_system/skill-creator/references/openai_yaml.md": {
+            "after": "e903e47e7bf994abe1bacd0b64e4909b89025053e247eaeab6945427a21ee759",
+            "before": "3cbd17e9cd7728055f4a23d086d405afc54e4db9608e5a87dcb0421204a9b406"
+          },
+          "dot_codex/skills/dot_system/skill-installer/SKILL.md": {
+            "after": "59463993090d5e767d68edfce6fdff9c7452f9d551de870346ee54d75e7fba23",
+            "before": "a44eeffb82b7ffba56abdd13d5822e737d2e48c140a4e8ad32d6af9944ccc445"
+          },
+          "feature-flags/lifecycle.json": {
+            "after": "83a467a8ef3d644da9f4e44fd11c531bd6f3e7e022922e543d6a8c5a7e4b2bb4",
+            "before": "b213c6c2e92c1ac5a1fdcd7ba931537e3fb977de18f51b2593c05e41d07ed421"
+          },
+          "feature-flags/lifecycle.md": {
+            "after": "4951f41d5aab183491bb8e3802306e94e085daa450b7810facfc34316adecf2e",
+            "before": "4820cc934841400ac0acdbf9c02747ef445b4cfec69d4870c89c969b00406668"
+          },
+          "github.openai.com/openai/codex/CHANGELOG.md": {
+            "after": "bf57b4dbc15208a8995e805582162e2057aabb21268b195c25bfbe2babf783c5",
+            "before": "8f6f4b5cb3cf350d4e420757d801747c779454ef954acb062cc5a2c8de32e7f9"
+          },
+          "github.openai.com/openai/codex/README.md": {
+            "after": "446c3c650e4fb4d71e1382307e1a74e563d95efdbc8f03bbc5d99afbaafdc0df",
+            "before": "0e0813e410e3c589f82b66f2270496757119ee4d4804d1bb698a7b9a1ead4f8e"
+          },
+          "github.openai.com/openai/codex/SECURITY.md": {
+            "after": "3924fe5181f024661191cee870f847a6eaefbf2d66d0ac67bee88b374c519f80",
+            "before": "d90fed8e6f73220519890817be634f08040291d4e273f5026b1e6ae5d8f57cd6"
+          },
+          "github.openai.com/openai/codex/codex-cli/scripts/README.md": {
+            "after": "a829cafd83540c6c2575bc1c9c6728d6ff0da57ae914ca4082375b09c67c5873",
+            "before": "16fef3034c285b04c7e32b2e70a70df80b1a2533090fc387d8dd0acbab7e3e31"
+          },
+          "github.openai.com/openai/codex/codex-rs/README.md": {
+            "after": "90f72528919e6273d69ed1ca32c4e55cce6c373f6f1cd070dd72058744bc6899",
+            "before": "1c0665eeb2e6a60493e731ea9f8ff10a3544790b600c116e130a7d1696f43325"
+          },
+          "github.openai.com/openai/codex/codex-rs/config.md": {
+            "after": "7676df67d49ee699bd48f57be27edb475cdf77a4e1340770ffc8221c3ef8e21c",
+            "before": "755bcade94a56121ed03392c55036855ab6b290f8de4c590999da31cf212fa35"
+          },
+          "github.openai.com/openai/codex/codex-rs/docs/bazel.md": {
+            "after": "83094cabe8c053babe6e72533c63378ea372c5a40d992af09390dfdc7522c0b7",
+            "before": "f3262e5b68b4c2a12066fb8624a1490061482ff5f1d3f28944893b63193ac39d"
+          },
+          "github.openai.com/openai/codex/codex-rs/docs/protocol_v1.md": {
+            "after": "beb3760c79cb22d583ef8a4bbf2ecebbca7fa6e351e6b2d0cbedfbee6cba9ef3",
+            "before": "0c05c5d577fd761c5ad340928c8c24a0f50bf6d5d831d6733c6c2f6cb34be08b"
+          },
+          "github.openai.com/openai/codex/docs/CLA.md": {
+            "after": "3536b7d435785054a654731703e22c9ed253122bfcbea247b34030258af00d3d",
+            "before": "fcb6cdae117faf3f6f974647229e3f6bb222933501087e1c17df2e8cc7a321af"
+          },
+          "github.openai.com/openai/codex/docs/agents_md.md": {
+            "after": "014686144095b4804b8109ffc4952911eed1771a41f1087208477e868fa6924f",
+            "before": "308d7b00fa5aa0854e6dcca9c35f7131607cb236a2bfa086d39a37272ed5c0d5"
+          },
+          "github.openai.com/openai/codex/docs/authentication.md": {
+            "after": "670119bd0f853d2b51fb64fe32c122e91193d7d15af0554878776714ee1a0ace",
+            "before": "146a6dbbfbba80aa3ed198713a47effd67958f571dc9be111ad47012f876b388"
+          },
+          "github.openai.com/openai/codex/docs/config.md": {
+            "after": "f84d3518610dccd45b358d58678d4e94c8c7e08508174c3f1964fbce67f6ff71",
+            "before": "92dbd1407161a45d505168102fcb46914fe09158afe4755021d87cfcccb896ab"
+          },
+          "github.openai.com/openai/codex/docs/contributing.md": {
+            "after": "b544fce0ad2ef2447b97609d577d3b1c91430d3dbe0f2ffc98e3a1d0a7550ee8",
+            "before": "22296f0c21b1c2593e4190a9944aca25fe7f8c119c1e0026d12f3a042cbb7262"
+          },
+          "github.openai.com/openai/codex/docs/example-config.md": {
+            "after": "11a7c25868bdc944796e79887427548581e50aadcd27fc1dcb2878daec54b771",
+            "before": "c9dfae2f9e94adde68bf902d42a172324dd26c6c7f7781bbe32fcfeafda22ce4"
+          },
+          "github.openai.com/openai/codex/docs/exec.md": {
+            "after": "e5581ee0adff62bb30a5474196657519730205dd6bb5746fcdffb4330c149969",
+            "before": "f21a13c36b6ce65cfed6bb0764c116df2ba3188fcbeba9a6fb3cc02965efad07"
+          },
+          "github.openai.com/openai/codex/docs/execpolicy.md": {
+            "after": "ab8a7b877f6a84ca02d8a9c06445f793d6cc07e28767de0f17a39f6b843c026e",
+            "before": "eae78deadf3b95052eb23cb9f02326d46d9a09cb853fd7b0fde54bd0a23f5a53"
+          },
+          "github.openai.com/openai/codex/docs/getting-started.md": {
+            "after": "c641e2f59d9a00711bd535a4d684620975e523be883539b57de6ff2d6318c175",
+            "before": "47d78b50945e333fb2cf905a9bd0d11b937b20ed8c651f55c72e669f684ed169"
+          },
+          "github.openai.com/openai/codex/docs/install.md": {
+            "after": "dd8c9b0d035017348e1b8895a39556c6d5fefc7fbf84afbf4491b6008e6dec7a",
+            "before": "973804027dd0fb85843ea2ece352f3d5cb63de8c3099cfe56207227a1fe147e5"
+          },
+          "github.openai.com/openai/codex/docs/license.md": {
+            "after": "3ff5c44d153b546813eeffc935ba2464e72bd40ee3b7f635148d2cddf81dc398",
+            "before": "cb6af645fbc930d1b7637b1e9606122b95da6fc4a99eeb70ad1a1bd4118fd704"
+          },
+          "github.openai.com/openai/codex/docs/open-source-fund.md": {
+            "after": "11e71fb938561a2bf02ee0dd47a392f42ba4d202b7ed0e286c96efde2935c978",
+            "before": "b970cf09c3b60dc36e166c0f3972969bcc64aac40c0b002654d39d6f86ccc97a"
+          },
+          "github.openai.com/openai/codex/docs/sandbox.md": {
+            "after": "ce58fd7d72cc508cf111b090f892bf0964f8f5743020e6a92083a753b005ac0e",
+            "before": "250cd1881c7e23cd46ee81676ffe7429d7278a2a0df34249c416ecf01987f305"
+          },
+          "github.openai.com/openai/codex/docs/skills.md": {
+            "after": "116575f8b624cba75c2ab84d5dfcb58dd723fd78556d17d2ed50c3cc2422994c",
+            "before": "34a9d8982d874919a2a8b9fef91e95a436ae852d2963fe186e58b9a21ca658bf"
+          },
+          "github.openai.com/openai/codex/docs/slash_commands.md": {
+            "after": "095edac87cfcc75c58095649105bcf157b272b3944fe3a8c5b2e3b29dcee2ed3",
+            "before": "c005b53cfe28c4d1c3e75368d3c215f5a2b38d407f19991b7d6d7fa153048af5"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.167.0",
+          "codex_cli_source_commit": "086ccc833bc9cf01024ad2dd6af7dbd421b6bf9a",
+          "codex_cli_version": "0.167.0",
+          "codex_cli_version_raw": "codex-cli 0.167.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "release"
+        },
+        "updated": [
+          "cli-surface/linux-x86_64.json",
+          "cli-surface/macos-arm64.json",
+          "codex_capabilities.json",
+          "codex_cli_surface.json",
+          "codex_models.json",
+          "dot_codex/skills/dot_system/dot_codex-system-skills.marker",
+          "dot_codex/skills/dot_system/imagegen/SKILL.md",
+          "dot_codex/skills/dot_system/imagegen/references/cli.md",
+          "dot_codex/skills/dot_system/imagegen/references/codex-network.md",
+          "dot_codex/skills/dot_system/imagegen/references/image-api.md",
+          "dot_codex/skills/dot_system/imagegen/references/prompting.md",
+          "dot_codex/skills/dot_system/imagegen/references/sample-prompts.md",
+          "dot_codex/skills/dot_system/openai-docs/SKILL.md",
+          "dot_codex/skills/dot_system/openai-docs/references/codex-self-knowledge.md",
+          "dot_codex/skills/dot_system/openai-docs/references/latest-model.md",
+          "dot_codex/skills/dot_system/openai-docs/references/mcp-diagnostics.md",
+          "dot_codex/skills/dot_system/openai-docs/references/model-migration.md",
+          "dot_codex/skills/dot_system/openai-docs/references/model-selection.md",
+          "dot_codex/skills/dot_system/openai-docs/references/official-docs.md",
+          "dot_codex/skills/dot_system/openai-docs/references/prompting-guide.md",
+          "dot_codex/skills/dot_system/openai-docs/references/upgrade-guide.md",
+          "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md",
+          "dot_codex/skills/dot_system/review-agent/SKILL.md",
+          "dot_codex/skills/dot_system/skill-creator/SKILL.md",
+          "dot_codex/skills/dot_system/skill-creator/references/openai_yaml.md",
+          "dot_codex/skills/dot_system/skill-installer/SKILL.md",
+          "feature-flags/lifecycle.json",
+          "feature-flags/lifecycle.md",
+          "github.openai.com/openai/codex/CHANGELOG.md",
+          "github.openai.com/openai/codex/README.md",
+          "github.openai.com/openai/codex/SECURITY.md",
+          "github.openai.com/openai/codex/codex-cli/scripts/README.md",
+          "github.openai.com/openai/codex/codex-rs/README.md",
+          "github.openai.com/openai/codex/codex-rs/config.md",
+          "github.openai.com/openai/codex/codex-rs/docs/bazel.md",
+          "github.openai.com/openai/codex/codex-rs/docs/protocol_v1.md",
+          "github.openai.com/openai/codex/docs/CLA.md",
+          "github.openai.com/openai/codex/docs/agents_md.md",
+          "github.openai.com/openai/codex/docs/authentication.md",
+          "github.openai.com/openai/codex/docs/config.md",
+          "github.openai.com/openai/codex/docs/contributing.md",
+          "github.openai.com/openai/codex/docs/example-config.md",
+          "github.openai.com/openai/codex/docs/exec.md",
+          "github.openai.com/openai/codex/docs/execpolicy.md",
+          "github.openai.com/openai/codex/docs/getting-started.md",
+          "github.openai.com/openai/codex/docs/install.md",
+          "github.openai.com/openai/codex/docs/license.md",
+          "github.openai.com/openai/codex/docs/open-source-fund.md",
+          "github.openai.com/openai/codex/docs/sandbox.md",
+          "github.openai.com/openai/codex/docs/skills.md",
+          "github.openai.com/openai/codex/docs/slash_commands.md"
+        ]
+      },
+      "id": "5cb94203d51123effa8642e477c60bd6f5a1bada08ec4de5bf6d93997daa008d",
+      "observed_at": "2026-11-06T05:34:28+00:00",
+      "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [
+          "learn.chatgpt.com/docs/whats-new/november-2-6-2026/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/administration/index.md": {
+            "after": "e3265db0e1fe505d2d72591d82516306ae5f664f425637949a6bd3c08186967e",
+            "before": "08f64214c2c7e4c8bfd35342bcc7b869db79f51b1da0d2e4bdbd31b06c11e5d5"
+          },
+          "learn.chatgpt.com/docs/amazon-bedrock/index.md": {
+            "after": "8e185b47a9307e9f1177a07d7d4fd18ec88db822095f760d24cef22c500b399c",
+            "before": "29eb06a50464a5ad95506e05fa54e28338b41171bd37dac2891a49b205ecbf92"
+          },
+          "learn.chatgpt.com/docs/annotations-extensibility/index.md": {
+            "after": "e6a7ccbdf81b34211fb772483a7e32197723aee1330555b46102a5cb7dd8fbfc",
+            "before": "be1ade918c12662f88aeaa404c4a59698324150126f3a81aac3af3ce3ebb4ac3"
+          },
+          "learn.chatgpt.com/docs/app-server/index.md": {
+            "after": "310cfbb1b42bb55087c9826e642d0ef5574c99c038e527d52159f8f73f4de10a",
+            "before": "25c566f7a49fa8ffc984a6c54734c8069de8fa8df6261ba9384f85ea9581f549"
+          },
+          "learn.chatgpt.com/docs/codex-sdk/index.md": {
+            "after": "b844a417ccdd7d3c438d3a79c9b0ad8a90a10ca20f222d0ab86e9cb882a941a7",
+            "before": "36edc3da3781c0b18e357ae8432bf0ee4351995465e7de7973e9aafbcf94566c"
+          },
+          "learn.chatgpt.com/docs/developers/index.md": {
+            "after": "c0a86ae0063884cae28508b46cbd3839460a1e4d1230926c57d74fc0beedef73",
+            "before": "063405b2b399ee62133896d32ac5c3cc95ab6cd545df6f3d85d0ba86ed8a1d98"
+          },
+          "learn.chatgpt.com/docs/dots/channels/index.md": {
+            "after": "dc160d1540073ebaf317a3c3c908df6720836cf7658e170ec6447e2678dcadb8",
+            "before": "476bf48d2df7de37b8abac9ee8a242acc038fa999906fef381ce747fb647e19b"
+          },
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md": {
+            "after": "1451ba577f12b62368cc3668c5c38cec4551c831634ba4ad3cb954278a7094c4",
+            "before": "4956ce951b1c4a189fbbb6931aaa64070b85e3c0dc0fe9af6503d7f860c26428"
+          },
+          "learn.chatgpt.com/docs/dots/index.md": {
+            "after": "5666130b90e90959df7c43c3bf699b644743031e83b7e2fcbcee9ceea3fa9954",
+            "before": "fd6ab47e2ec89fd965e176d6ee2b2a27537efc0edeea06667cf5fba4f74b911e"
+          },
+          "learn.chatgpt.com/docs/enterprise/bedrock-through-litellm/index.md": {
+            "after": null,
+            "before": "c4504ce0e4ff97266f3826d55dffcbdc06da3b5fffa6073fc1d7b31dc16c4277"
+          },
+          "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md": {
+            "after": "21897ef186b7744b19180fa98fa828a65d2e297b0cadb1a9f24d4044bf92437f",
+            "before": "28f342da54bf4288c85cffa1898f072e4dd5dfd8af21e2d2debc24f9e300aaff"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md": {
+            "after": "7e3a43c6992ba79a07cd599be4b81442b55223b31ec01b8b55cd59dd0a14b3e2",
+            "before": "cc6c2c32d98c328af7aa9ebf0ead43b4851207122c8606775f8ce780ffdb638e"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md": {
+            "after": "704235de582af89b14007b792f4ff52607b11dd06f28e2311f9f92223c826bf1",
+            "before": "f171a700b93ea3161a4270bfd0237dfb2f210f2ee803fd299982a80b2b8e99bd"
+          },
+          "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md": {
+            "after": "f6ba25e7ba842c8824c189e8715fa3d75ca4ad89e6897e76f25ef7e709f5ddc8",
+            "before": "23d0b6f3f6470cacc9f06ccf03abffbafc7f6a489b58dbe770e1bbc22806f4b7"
+          },
+          "learn.chatgpt.com/docs/index.md": {
+            "after": "b89cdd7ec6836df50933b09e71acaecc9c6c1779046af047024bb5e9b695762d",
+            "before": "d1f475cba5efb0f83c8903453d14b6adaba0d301dd6008a60aaa9b23cce19b7d"
+          },
+          "learn.chatgpt.com/docs/model-catalogs/index.md": {
+            "after": null,
+            "before": "045d404bd1b54c2bbbc1ef36c3011f390be070f0a47985c31570c7a8a73894ff"
+          },
+          "learn.chatgpt.com/docs/security/sdk/index.md": {
+            "after": "d9a02c5038d0739c41a4511a028762344f41b0fb691c8e0b822eacb314579bff",
+            "before": "a6cbb6684ea9dac9bd4a2fd750d4df9cf867c33fbf74a7b8b500201f1e890761"
+          },
+          "learn.chatgpt.com/docs/whats-new/index.md": {
+            "after": "cb85a8dc0120cc843764237b49b6d9ad6f27f902bf90781c728fce1194ceface",
+            "before": "76bdcb3a6f06e39b2435b05fa24cf2d4679b8e85d155b8210484e029c99ab74b"
+          },
+          "learn.chatgpt.com/docs/whats-new/november-2-6-2026/index.md": {
+            "after": "d250204529584e2fc3dacda6854a507ca703ec6203d241a93db9f9d095dd6d5f",
+            "before": null
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [
+          "learn.chatgpt.com/docs/enterprise/bedrock-through-litellm/index.md",
+          "learn.chatgpt.com/docs/model-catalogs/index.md"
+        ],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.167.0",
+          "codex_cli_source_commit": "086ccc833bc9cf01024ad2dd6af7dbd421b6bf9a",
+          "codex_cli_version": "0.167.0",
+          "codex_cli_version_raw": "codex-cli 0.167.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/administration/index.md",
+          "learn.chatgpt.com/docs/amazon-bedrock/index.md",
+          "learn.chatgpt.com/docs/annotations-extensibility/index.md",
+          "learn.chatgpt.com/docs/app-server/index.md",
+          "learn.chatgpt.com/docs/codex-sdk/index.md",
+          "learn.chatgpt.com/docs/developers/index.md",
+          "learn.chatgpt.com/docs/dots/channels/index.md",
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
+          "learn.chatgpt.com/docs/dots/index.md",
+          "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md",
+          "learn.chatgpt.com/docs/index.md",
+          "learn.chatgpt.com/docs/security/sdk/index.md",
+          "learn.chatgpt.com/docs/whats-new/index.md"
+        ]
+      },
+      "id": "1d03a79d6f1a3b759088a0b94b22d90698e8c45256ad9d6f8178437d1edb21b7",
+      "observed_at": "2026-11-06T05:35:21+00:00",
+      "previous_id": "5cb94203d51123effa8642e477c60bd6f5a1bada08ec4de5bf6d93997daa008d"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "feature-flags/lifecycle.json": {
+            "after": "88505e454a93492aabf455ebe51786e01e6690bb878599eac94f7fa5538cd1a0",
+            "before": "83a467a8ef3d644da9f4e44fd11c531bd6f3e7e022922e543d6a8c5a7e4b2bb4"
+          },
+          "feature-flags/lifecycle.md": {
+            "after": "2675beafc5d1f614cd4662cbef87ee9fd042a3c9349643b255751fda2fe41369",
+            "before": "4951f41d5aab183491bb8e3802306e94e085daa450b7810facfc34316adecf2e"
+          },
+          "learn.chatgpt.com/docs/agent-approvals-security/index.md": {
+            "after": "8c78d8d20fb0c76e5a53072e2adad43f760d442753e259e23365a048575ff03b",
+            "before": "1112d3457927f1447a14d1c1c1e6bed1f65b4c3e6b813617d4f5390c22ef9292"
+          },
+          "learn.chatgpt.com/docs/config-file/config-advanced/index.md": {
+            "after": "93722fd5d11cf6adcd1f9e19e36b8e26decb117e8ef659525ed0f02bffc6d74b",
+            "before": "29edcc077a329c202a1dd22036d2d0a3a203de7e85f01880870a525142171328"
+          },
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md": {
+            "after": "8fb00bdda0286d85e5546036c300ce1698a8440ad8a078ad043f5d45029d8098",
+            "before": "1f13d20df49c796c9f31551157729bc2f319afdc2d7cb285f0e7efc8af5af022"
+          },
+          "learn.chatgpt.com/docs/cyber-safety/recommended-configuration/index.md": {
+            "after": "78a1003fe3abf36e1e1f7afd163eec608d2a5f01256a2659373f5f32b88abad7",
+            "before": "4119b26212615f2ef3e5d5d6c5952895623905c0b88253d2d458fef0efe7b256"
+          },
+          "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md": {
+            "after": "7d30ec75bde3fd91b3b2d10082fb845d83179649ec551c4660c549072b4faef5",
+            "before": "95c39db7495202feb1ae38d392a55fab1e078e3f21907432a37af710c7183468"
+          },
+          "learn.chatgpt.com/docs/sandboxing/auto-review/index.md": {
+            "after": "afa33c73f62de29161e227c8626b4ff65fbe334aa8efced089bc314a3d123ab2",
+            "before": "d38de7070039325380d301aaab238b66bbcad4506f3854c2ef9588c61eb8e296"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.167.0",
+          "codex_cli_source_commit": "086ccc833bc9cf01024ad2dd6af7dbd421b6bf9a",
+          "codex_cli_version": "0.167.0",
+          "codex_cli_version_raw": "codex-cli 0.167.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "feature-flags/lifecycle.json",
+          "feature-flags/lifecycle.md",
+          "learn.chatgpt.com/docs/agent-approvals-security/index.md",
+          "learn.chatgpt.com/docs/config-file/config-advanced/index.md",
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "learn.chatgpt.com/docs/cyber-safety/recommended-configuration/index.md",
+          "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md",
+          "learn.chatgpt.com/docs/sandboxing/auto-review/index.md"
+        ]
+      },
+      "id": "54d551aba1bb134e25d2b8b1732869a88382bb328690932002481bbffa92bd3a",
+      "observed_at": "2026-11-06T13:55:31+00:00",
+      "previous_id": "1d03a79d6f1a3b759088a0b94b22d90698e8c45256ad9d6f8178437d1edb21b7"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "cli-surface/macos-arm64.json": {
+            "after": "f1db9c3577345a9e1a849655a049fada27e802366a9356d1ed079e21c23b2431",
+            "before": "a6c30b44f2d2ded8f32613667976e9c7df640eb3f65d3dd7042ac2665ddb5691"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.167.0",
+          "codex_cli_source_commit": "086ccc833bc9cf01024ad2dd6af7dbd421b6bf9a",
+          "codex_cli_version": "0.167.0",
+          "codex_cli_version_raw": "codex-cli 0.167.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "release"
+        },
+        "updated": [
+          "cli-surface/macos-arm64.json"
+        ]
+      },
+      "id": "1522dd9bfcc2c20f6d39659a31d83752d8469d4e63ad3f6750c00076342ef24a",
+      "observed_at": "2026-11-06T23:08:57+00:00",
+      "previous_id": "54d551aba1bb134e25d2b8b1732869a88382bb328690932002481bbffa92bd3a"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/cloud/internet-access/index.md": {
+            "after": "a26af34076404b3834870a854293cf844251cb7173b48dbd9488cd4d8b258aa0",
+            "before": "3b91b8e7dffb5c492f535d776500e917ead10e59ea83e7139031945eddd26892"
+          },
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md": {
+            "after": "06ee33ca089830ab79d63ca3369c729ea38ba208c8b523845340b3dc0edb816b",
+            "before": "194eea83aded47e2036bac693e3535657f81e26188002df208f8fab174c9dea5"
+          },
+          "learn.chatgpt.com/docs/enterprise/agent-security/index.md": {
+            "after": "13fd13a2f703ad472a659359eaa95bad5f61c1e064de7e542f793da4011dd5cb",
+            "before": "2aadc6eba5820a38fc5eb80901830016ed5359bc4da6133eb625514031623b52"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security/index.md": {
+            "after": "19c6ca6219aba533f7345c99b4ec4faab1554872604cf93d456fa8a001f4e1c2",
+            "before": "7cb45883a867c95356558dd7062bd43031e88920e383eedf68e3b957ff535ae5"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security/index.md": {
+            "after": "c1a6d9fb93d4dc7bfd2bba14c70dbb5e1c91ff0ea74943a49ba11cd1756effca",
+            "before": "e5c37fc8527b4b50e54eabefe0eb91856d85d541c480d6aa3aa3f755f6947455"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-overview/index.md": {
+            "after": "dfeb7a30669510182b6d45a2c773614f3d2f3f5f6c352e52b340ecbca88d200a",
+            "before": "ba795719597ff0f8fc81828566d26fac6c2b919f78faeecf6df95a8186e6d763"
+          },
+          "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md": {
+            "after": "fa07c9ad96a0db5e5a71aa97c85fd94ab37ed93ee2e3bec4ed27ccda1c671bc1",
+            "before": "95d6e60a14acb99be63d7516711bca844e17d5d0a627de0514d083f8de97291a"
+          },
+          "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md": {
+            "after": "dc3349fea5fd9e385784a47ddd43aec6a8140001409a80c147f51dcb0091e52b",
+            "before": "7d30ec75bde3fd91b3b2d10082fb845d83179649ec551c4660c549072b4faef5"
+          },
+          "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md": {
+            "after": "1386b6f5b2b3d054ab0eacecdb3dfd4b1c4a999982d85b190a299892b19007bd",
+            "before": "0f327052dde7f69a9882d141eedbd3b55b6b78dce86e6a5fe9533adb2d0664de"
+          },
+          "learn.chatgpt.com/docs/enterprise/sites/index.md": {
+            "after": "911a2af848be652109a0049239e8d5f4d8e0456926e891c2a77aabd3f3ff230b",
+            "before": "6dd5ca10eec858bcdac8d5f41acba95a8f9b290ba0159d8b74419191bd5c9a46"
+          },
+          "learn.chatgpt.com/docs/enterprise/user-lifecycle/index.md": {
+            "after": "db6753afdac29dc2233601caaa36eed8ebd3acbbbe9072da0c183a4006a9eead",
+            "before": "e8fa49eb29153e53566721d38e0b41a399e3d695644f3bb4ba04c3a585bd00fe"
+          },
+          "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md": {
+            "after": "fa26cf899f778e84ee7b3a43c05e0d5a945bcf050cc170b0f8aeb9f0b42b1e0e",
+            "before": "438baaceb8aeacd45bb6c76b0cbb6ebe5d5746d72ecdb8c89ae5f5e270060761"
+          },
+          "learn.chatgpt.com/docs/environments/cloud-environment/index.md": {
+            "after": "db174b1172df37e6ac3cdaf75449ea56d93f490c3f4fec354f7c55fa340a367d",
+            "before": "32ee408a76701ac4b16c690f591550a1cb357a12eabdc291cb8696dda45f224a"
+          },
+          "learn.chatgpt.com/docs/get-started-with-work/index.md": {
+            "after": "4b772f1ebae10dd6721fe8ad83526443048452c963f4fc0db16bae5825beff11",
+            "before": "c937cab9336b4fa2c5276ddf630c18e9a10dc0461487537c78a532c2207dc72f"
+          },
+          "learn.chatgpt.com/docs/hooks/index.md": {
+            "after": "43e132772ca69ac43578bb58425af90ac9fb801c0892e3de709ae947254cd5d3",
+            "before": "b2a6d4323913f133ea705f080cfc7d1f65cdaa8b8bc45208b80f86b67b02cf0b"
+          },
+          "learn.chatgpt.com/docs/projects/index.md": {
+            "after": "c4c241f9f86dc2f9a406dba94a4c1c3a023b0af0a9a9f20edd7b0c844e5cd7c0",
+            "before": "813d16242e4491f3d58006ec088ebae4952d7ce61ae12b209e843ee229e3d761"
+          },
+          "learn.chatgpt.com/docs/reference/troubleshooting/index.md": {
+            "after": "6b148533fbc293cbf1efd1cf8d6c2fc60eb840c64d5b5c23a2b686860eb69b59",
+            "before": "e80c91d3760a127427b1522d5e01e83b7fea5edef6d2de599ff322e55a549b80"
+          },
+          "learn.chatgpt.com/docs/remote-connections/index.md": {
+            "after": "2117058a20a1e7a05cb953a5c8fdfb4f386536a50a1b224c4e5653910010d355",
+            "before": "efefbca7d2e5d6d92bf8e7fcacc2e72560393539d074858ee8ed866c4b38ff47"
+          },
+          "learn.chatgpt.com/docs/sites/publishing-and-sharing/index.md": {
+            "after": "62661c323530d331d5e7bc7e78bde966e42427fe0f180fd9df2765c8025b607c",
+            "before": "4f77b44bd380ae672469bc6bf92759a737d6435a4059657f8d0ec4a161216c02"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.167.0",
+          "codex_cli_source_commit": "086ccc833bc9cf01024ad2dd6af7dbd421b6bf9a",
+          "codex_cli_version": "0.167.0",
+          "codex_cli_version_raw": "codex-cli 0.167.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/cloud/internet-access/index.md",
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md",
+          "learn.chatgpt.com/docs/enterprise/agent-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-overview/index.md",
+          "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md",
+          "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md",
+          "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md",
+          "learn.chatgpt.com/docs/enterprise/sites/index.md",
+          "learn.chatgpt.com/docs/enterprise/user-lifecycle/index.md",
+          "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md",
+          "learn.chatgpt.com/docs/environments/cloud-environment/index.md",
+          "learn.chatgpt.com/docs/get-started-with-work/index.md",
+          "learn.chatgpt.com/docs/hooks/index.md",
+          "learn.chatgpt.com/docs/projects/index.md",
+          "learn.chatgpt.com/docs/reference/troubleshooting/index.md",
+          "learn.chatgpt.com/docs/remote-connections/index.md",
+          "learn.chatgpt.com/docs/sites/publishing-and-sharing/index.md"
+        ]
+      },
+      "id": "feea993c082a46f7588838c866820423f7967af0ac2ff2429193650928c1ee04",
+      "observed_at": "2026-11-06T23:10:08+00:00",
+      "previous_id": "1522dd9bfcc2c20f6d39659a31d83752d8469d4e63ad3f6750c00076342ef24a"
+    }
+  ],
+  "schema_version": 1
+}

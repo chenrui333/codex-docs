@@ -26,10 +26,10 @@ on a website, or review a page you're building.
 
 Browser is available in ChatGPT on the web and in the ChatGPT desktop app.
 
-[GPT-6 Astra](https://learn.chatgpt.com/docs/models#gpt-6-astra) improves visual judgment for tasks such
-as checking a page against a screenshot or completing a workflow across sites.
-Choose it when available in your model selector, and describe how to verify the
-finished result.
+For tasks that need visual judgment, choose [GPT-6.2 Astra](https://learn.chatgpt.com/docs/models#recommended-models)
+from the model picker.
+For example, ask ChatGPT to check a page against a screenshot and list any
+differences.
 
 For managed desktop environments, administrators can restrict browser origins,
 uploads, downloads, and developer access. See
@@ -38,7 +38,48 @@ uploads, downloads, and developer access. See
 Treat page content as untrusted context. Review the site and proposed action
 before sharing sensitive information or allowing ChatGPT to act.
 
+## Inspect a web app in Codex Cloud
+
+### Use the cloud browser or computer
+
+In a [Codex Cloud](https://learn.chatgpt.com/docs/cloud) task with Browser Use access, ask Codex to
+open a URL, interact with the page, and check the result in the cloud browser.
+If Computer Use is available to the task, you can ask Codex to interact with
+apps on the cloud computer. Both tools run in the cloud. You don't need to
+install Playwright to use either one.
+
+For example, ask Codex to start your app on port 3000, open
+`http://localhost:3000`, turn on email reminders, and reload the page to
+check that the setting persists. Here, `localhost` refers to the task's
+cloud computer.
+
+If **Desktop** appears in the task's side panel, open it to watch Codex
+work. Select **Take over** to use the mouse and keyboard yourself, then
+**Return control** when you're done. To open just the app in your own
+browser, use a [private HTTP preview](https://learn.chatgpt.com/docs/environments/cloud-environments#preview-an-app-or-connect-over-ssh).
+
+> Illustration: Desktop panel with email reminders enabled at localhost:3000. Below the browser, Codex has control appears beside Take over.
+
+In Enterprise workspaces, Browser Use and Computer Use in Codex Cloud inherit the applicable Global Agent Security requirements. Admins can customize supported execution requirements for Codex Cloud in the policy's `requirements.toml` under **Admin Console** > **Agent Security** > **Codex Cloud** without changing the Global baseline. See [Where Agent Security settings apply](https://learn.chatgpt.com/docs/enterprise/agent-security#where-settings-apply).
+
+### Run Playwright tests
+
+For repeatable browser tests, you can also ask Codex to run Playwright in
+headless mode. These tests run without opening an interactive browser window
+and don't use Browser Use or Computer Use.
+
+If you choose Playwright, install it in the cloud environment along with its
+browser binaries, system dependencies, and your app's dependencies. If the script needs an external
+service, [check the environment's network settings](https://learn.chatgpt.com/docs/environments/cloud-environments#connect-to-services)
+or use local test data.
+
+Give Codex the command to start the app, the port it listens on, and the test
+command or behavior to verify. For example, ask Codex to run a Playwright test
+that changes a setting, reloads the page, and checks that the change persists.
+
 <ContentModeSwitch group="codex-surface" ids="app,cli,ide">
+
+## Use the desktop browser
 
 The built-in browser in the ChatGPT desktop app gives you and ChatGPT a shared
 view of websites and local web apps inside a chat. Use it to preview a page,

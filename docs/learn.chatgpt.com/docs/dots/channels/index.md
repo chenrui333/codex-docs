@@ -11,7 +11,7 @@ Source: https://learn.chatgpt.com/docs/dots/channels
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-You reach the same dot through each connected contact method. Changing channels doesn’t reset its memory. Slack and Teams conversations show the messages exchanged there; they don’t mirror every message from other channels. Your dot can use relevant context across those conversations. Before sharing information from a private conversation with other people, it checks that you’ve allowed it. See [Context and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory#context-and-memory).
+You reach the same dot through each connected contact method. Changing channels doesn’t reset its memory. Slack conversations show the messages exchanged there; they don’t mirror every message from other channels. Your dot can use relevant context across those conversations. Before sharing information from a private conversation with other people, it checks that you’ve allowed it. See [Context and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory#context-and-memory).
 
 Open your dot's profile and select **Add** to see and connect the contact methods available to you. Connect apps and your computer separately to make them available for your dot’s work.
 
@@ -25,9 +25,9 @@ To call your dot, open its conversation and select the phone button. In the desk
 
 <a id="slack"></a>
 
-## Slack and Teams
+## Slack
 
-You can message your dot in Slack and Microsoft Teams. Connect the contact method in your dot’s profile. In Slack, you can send a direct message or add your dot to a channel and mention it in a thread.
+Connect Slack in your dot’s profile. You can then send your dot a direct message or add it to a channel and mention it in a thread.
 
 By default, your dot responds to you in Slack. You can instruct it to engage with others. Existing permissions and safeguards still apply to what it shares and does. Your dot can message you privately to ask what you're comfortable sharing before it replies in a channel.
 
@@ -36,6 +36,12 @@ Tell your dot where you want different updates. For example, keep routine progre
 For monitoring, specify which channels to check, what to watch for, and when to notify you. Ask your dot to confirm the recurring task. Adding it to a channel doesn't establish a monitoring schedule.
 
 > Illustration: An example Slack direct message and reply thread: Alex forwards a launch plan. The next morning, the dot flags a schedule risk, and Alex reviews a draft follow-up in a thread.
+
+## Reply and share on iOS
+
+To reply from a notification, touch and hold the notification from your dot, type your reply, and tap **Send**.
+
+To share a photo with your dot, open the photo, tap **Share**, and choose your dot. Review the photo in the composer, add a message if you want, and tap **Send**. You can also share content from other apps that use the iOS share sheet.
 
 ## iOS widgets and shortcuts
 
@@ -80,7 +86,7 @@ The action opens ChatGPT and requires authentication. If you switch accounts and
 
 ## Texting
 
-Reach your dot through iMessage or RCS on Android. Texting supports one-to-one conversations. It’s rolling out in beta to ChatGPT Pro users in the U.S.
+Reach your dot through iMessage or RCS on Android. Texting supports one-to-one conversations. It’s rolling out in beta to ChatGPT Pro users in the U.S., Canada, and Mexico.
 
 Your dot can use relevant context from your conversations in ChatGPT and other connected channels, along with the plugins you’ve connected.
 

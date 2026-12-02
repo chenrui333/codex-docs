@@ -16,10 +16,10 @@ Source: https://learn.chatgpt.com/docs/administration
 <CodexDocsOverviewLanding
   title="Administration"
   description="Set access and policy boundaries for ChatGPT, Codex developer tools, APIs, plugins, and connected systems."
-  intro="Start with workspace identity and access. Then configure local runtime policy for supported capabilities in the ChatGPT desktop app, Codex CLI, and IDE extension; Codex cloud eligibility; Platform API access; plugins and connectors; and permissions in connected systems."
+  intro="Start with the rollout guide, then set up identity and access. Use Configuration for app installation, updates, and workspace policies. Use Advanced deployment to connect through a cloud provider or an organization gateway. Browse the sections for feature controls, usage, and security."
   primaryCta={{
-    label: "Explore authentication",
-    href: "/codex/auth?surface=app",
+    label: "Start your rollout",
+    href: "/codex/enterprise/admin-setup",
   }}
   hero={{
     illustration: "administration",
@@ -159,15 +159,22 @@ Source: https://learn.chatgpt.com/docs/administration
       ],
     },
     {
-      title: "Deployment and configuration",
+      title: "Configuration",
       description:
-        "Deploy apps and configure updates, runtime settings, remote connections, and model access.",
+        "Manage app installation, updates, runtime settings, remote connections, and workspace model availability.",
       pages: [
         {
           title: "Windows app and CLI deployment",
           description:
             "Deploy the Windows app and Codex CLI on managed Windows devices.",
           href: "/codex/enterprise/windows-deployment",
+          icon: "settings",
+        },
+        {
+          title: "Run Codex with an NFS home directory",
+          description:
+            "Migrate a shared Linux home, verify cross-host resume, or keep independent jobs on local scratch.",
+          href: "/codex/environments/network-file-systems",
           icon: "settings",
         },
         {
@@ -183,6 +190,13 @@ Source: https://learn.chatgpt.com/docs/administration
             "Review the global baseline in Agent Security, policy precedence for this feature, and supported runtime requirements.",
           href: "/codex/enterprise/managed-configuration",
           icon: "dataControls",
+        },
+        {
+          title: "Desktop browser policies",
+          description:
+            "Deploy supported Chrome policies to the built-in desktop browser with device management tools.",
+          href: "/codex/enterprise/desktop-browser-policies",
+          icon: "settings",
         },
         {
           title: "Self-host Codex configuration for your team",
@@ -211,6 +225,13 @@ Source: https://learn.chatgpt.com/docs/administration
           href: "/codex/enterprise/workspace-model-availability",
           icon: "settings",
         },
+      ],
+    },
+    {
+      title: "Advanced deployment",
+      description:
+        "Configure a direct cloud connection or an organization gateway, then choose which models your users can access.",
+      pages: [
         {
           title: "Amazon Bedrock",
           description:
@@ -219,7 +240,14 @@ Source: https://learn.chatgpt.com/docs/administration
           icon: "storage",
         },
         {
-          title: "Bedrock GovCloud configuration",
+          title: "Google Cloud",
+          description:
+            "Configure Codex CLI for the Vertex AI preview using your Google Cloud project and credentials.",
+          href: "/codex/enterprise/connect-to-vertex-ai",
+          icon: "storage",
+        },
+        {
+          title: "GovCloud deployment",
           description:
             "Configure local Codex workflows with Amazon Bedrock in AWS GovCloud.",
           href: "/codex/enterprise/govcloud-configuration",
@@ -238,20 +266,6 @@ Source: https://learn.chatgpt.com/docs/administration
             "Configure model routes, issue credentials, and deploy Codex through your organization’s gateway.",
           href: "/codex/enterprise/roll-out-a-gateway",
           icon: "settings",
-        },
-        {
-          title: "Gateway compatibility",
-          description:
-            "Check the Responses API behavior required for model requests, streaming, and tool calls.",
-          href: "/codex/enterprise/gateway-compatibility",
-          icon: "code",
-        },
-        {
-          title: "Bedrock through LiteLLM",
-          description:
-            "Configure a LiteLLM gateway to route Codex model requests to Amazon Bedrock.",
-          href: "/codex/enterprise/bedrock-through-litellm",
-          icon: "storage",
         },
       ],
     },
@@ -411,6 +425,13 @@ Source: https://learn.chatgpt.com/docs/administration
             "Manage the Global policy baseline and supported Local and Codex Cloud environment settings.",
           href: "/codex/enterprise/agent-security",
           icon: "dataControls",
+        },
+        {
+          title: "Safety and security in dots",
+          description:
+            "Review dots security controls, data handling, and audit and offboarding considerations.",
+          href: "/codex/enterprise/dots-security",
+          icon: "shieldCheck",
         },
         {
           title: "Prisma AIRS",

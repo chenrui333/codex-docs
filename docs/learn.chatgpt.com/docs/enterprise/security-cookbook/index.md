@@ -1092,8 +1092,197 @@ timeout = 30
 statusMessage = "Checking managed Bash command"
 ```
 
-The requirement registers the hook but does not install it. For a local macOS integration test, save the following as `pre_tool_use_policy.py` and have an administrator install it with the commands below.
+The requirement registers the hook but does not install it. Have an administrator install the selected file with the commands below.
 
-It blocks only the synthetic marker; replace it with a reviewed organization-specific policy before relying on it. Confirm that `/usr/bin/python3` exists on the target and adjust the interpreter path if necessary:
+<CodeSampleNote client:load language="java" languages={Object.keys(samples.all.codexSecurityCookbook.installAndEnforceAdministratorManagedHooks())}>
+
+The Java tab implements the same hook protocol. To use it, compile the class and configure the hook command to run the class with your Java runtime and dependencies. The installation commands here use the Python version.
+
+</CodeSampleNote>
+
+<CodeSampleNote client:load language="python" languages={Object.keys(samples.all.codexSecurityCookbook.installAndEnforceAdministratorManagedHooks())}>
+
+For a local macOS integration test, save the Python version as `pre_tool_use_policy.py`.
+
+</CodeSampleNote>
+
+<CodeSampleNote client:load language="go" languages={Object.keys(samples.all.codexSecurityCookbook.installAndEnforceAdministratorManagedHooks())}>
+
+Save the Go version as `main.go` in a Go module and build it with `go build -o pre_tool_use_policy .`. Have an administrator install the executable as `/etc/codex/hooks/pre_tool_use_policy` with root ownership and mode `755`, and set the hook `command` to that absolute path. It uses only the standard library and does not need an interpreter.
+
+</CodeSampleNote>
+
+<CodeSampleNote client:load language="ruby" languages={Object.keys(samples.all.codexSecurityCookbook.installAndEnforceAdministratorManagedHooks())}>
+
+For a local macOS integration test, save the Ruby version as `pre_tool_use_policy.rb`. Set the hook `command` to `/usr/bin/ruby /etc/codex/hooks/pre_tool_use_policy.rb`, replacing `/usr/bin/ruby` with the absolute path to your Ruby interpreter if needed. The Ruby hook uses only the standard library.
+
+</CodeSampleNote>
+
+<CodeSampleNote client:load language="typescript" languages={Object.keys(samples.all.codexSecurityCookbook.installAndEnforceAdministratorManagedHooks())}>
+
+Save the TypeScript version as `pre_tool_use_policy.ts`. Set the hook `command` to `/absolute/path/to/node --experimental-strip-types /etc/codex/hooks/pre_tool_use_policy.ts`, replacing the interpreter path with the path to your installed Node executable. In the installation commands below, replace both `pre_tool_use_policy.py` paths with `pre_tool_use_policy.ts`; retain root ownership and permissions. The hook uses only Node's standard library.
+
+</CodeSampleNote>
+
+It blocks only the synthetic marker; replace it with a reviewed organization-specific policy before relying on it. Confirm that the configured executable and any required interpreter exist on the target. The command must match the selected language:
+
+Define a managed hook policy
+
+```typescript
+
+try {
+  const event = JSON.parse(readFileSync(0, "utf8")) as {
+    tool_input?: { command?: unknown };
+  };
+  const command = event.tool_input?.command ?? "";
+  if (typeof command !== "string") throw new Error("Invalid command");
+  if (command.includes("CODEX_HOOK_TEST_DENY")) {
+    console.error("Synthetic test command blocked by managed hook.");
+    process.exit(2);
+  }
+} catch {
+  console.error("Invalid hook event.");
+  process.exit(2);
+}
+```
 
 ```python
+
+var event = new ObjectMapper().readTree(System.in);
+String command = event.path("tool_input").path("command").asText("");
+if (command.contains("CODEX_HOOK_TEST_DENY")) {
+  System.err.println("Synthetic test command blocked by managed hook.");
+  System.exit(2);
+}
+```
+
+```csharp
+using System;
+using System.Text.Json;
+using System.Threading.Tasks;
+
+try
+{
+    using JsonDocument document = JsonDocument.Parse(await Console.In.ReadToEndAsync());
+    JsonElement eventData = document.RootElement;
+    if (eventData.ValueKind != JsonValueKind.Object)
+        throw new JsonException("Expected an event object.");
+    string command = "";
+    if (eventData.TryGetProperty("tool_input", out JsonElement toolInput))
+    {
+        if (toolInput.ValueKind != JsonValueKind.Object)
+            throw new JsonException("Expected tool_input to be an object.");
+        if (toolInput.TryGetProperty("command", out JsonElement commandValue))
+        {
+            if (commandValue.ValueKind != JsonValueKind.String)
+                throw new JsonException("Expected command to be a string.");
+            command = commandValue.GetString()!;
+        }
+    }
+
+    // This synthetic sentinel exercises the hook contract, not a general command policy.
+    if (command.Contains("CODEX_HOOK_TEST_DENY", StringComparison.Ordinal))
+    {
+        await Console.Error.WriteAsync("Synthetic test command blocked by managed hook.\n");
+        Environment.Exit(2);
+    }
+}
+catch (JsonException)
+{
+    await Console.Error.WriteAsync("Invalid hook event.\n");
+    Environment.Exit(2);
+}
+```
+
+```ruby
+require "json"
+
+event = JSON.parse($stdin.read)
+command = event.fetch("tool_input", {}).fetch("command", "")
+if command.include?("CODEX_HOOK_TEST_DENY")
+  warn "Synthetic test command blocked by managed hook."
+  exit 2
+end
+```
+
+```bash
+sudo install -d -o root -g wheel -m 755 /etc/codex/hooks
+sudo install -o root -g wheel -m 644 ./pre_tool_use_policy.py /etc/codex/hooks/pre_tool_use_policy.py
+```
+
+<CodeSampleNote client:load language="ruby" languages={Object.keys(samples.all.codexSecurityCookbook.installAndEnforceAdministratorManagedHooks())}>
+
+For Ruby, replace both `pre_tool_use_policy.py` paths in the installation commands with `pre_tool_use_policy.rb`; keep the same root ownership and permissions.
+
+</CodeSampleNote>
+
+Restart the local client, then:
+
+- [ ] Confirm a benign Bash command runs.
+
+- [ ] Confirm a command containing `CODEX_HOOK_TEST_DENY` is blocked.
+
+- [ ] Verify that the policy and dependencies cannot be changed by the Codex user.
+
+`allow_managed_hooks_only` skips all non-managed user, project, session, and plugin hooks and may affect other workflows.
+
+The Bash matcher does not cover every tool or input supplied later to an existing process; errors, timeouts, or malformed hook responses can allow a tool call to proceed.
+
+Cloud-orchestrated Work uses different supported hook handlers. Keep independent OS and service protections. See [Managed hooks](https://learn.chatgpt.com/docs/enterprise/managed-configuration#enforce-managed-hooks-from-requirements) and [hook behavior](https://learn.chatgpt.com/docs/hooks#pretooluse).
+
+#### Protect the policy and its distribution
+
+On macOS, an administrator can deploy a reviewed and merged requirements file in a root-owned parent directory and prevent the Codex user from writing to the file:
+
+```bash
+sudo install -d -o root -g wheel -m 755 /etc/codex
+sudo install -o root -g wheel -m 644 ./requirements.reviewed.toml /etc/codex/requirements.toml
+ls -ld /etc/codex
+ls -l /etc/codex/requirements.toml
+```
+
+On Linux, use the appropriate administrator group; on Windows, protect the ProgramData directory and file with administrator-managed access control lists. Restrict who can change the MDM or cloud policy, review changes, and preserve a rollback copy.
+
+Using a non-admin pilot account, verify that the account cannot modify the policy, parent directory, or managed hook program; try a weaker user or project setting, restart Codex, and verify the enforced behavior persists.
+
+Test each client and environment in scope rather than assuming all clients load the same policy.
+
+#### Verify
+
+Using a non-admin test identity:
+
+- [ ] Attempt to edit the managed policy. Expected: The managed file cannot be changed.
+
+- [ ] Attempt to weaken a restriction through user or project configuration. Expected: Weaker settings are rejected or remain constrained.
+
+- [ ] Restart the client and verify the restrictions still apply.
+
+#### Boundaries
+
+A user or agent with sufficient host administrator privileges may be able to change the surrounding protections. User-editable settings alone are not a substitute for administrator-managed requirements.
+
+</PersistentChecklist>
+
+## Source pages
+
+- [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference)
+
+- [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration)
+
+- [Advanced Configuration](https://learn.chatgpt.com/docs/config-file/config-advanced)
+
+- [Authentication](https://learn.chatgpt.com/docs/auth)
+
+- [Sandboxing](https://learn.chatgpt.com/docs/sandboxing)
+
+- [Auto-review](https://learn.chatgpt.com/docs/sandboxing/auto-review)
+
+- [Agent approvals and security](https://learn.chatgpt.com/docs/agent-approvals-security)
+
+- [Agent internet access](https://learn.chatgpt.com/docs/cloud/internet-access)
+
+- [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environment)
+
+- [Recommended configuration](https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration)
+
+- [Compliance API and audit events](https://learn.chatgpt.com/docs/enterprise/compliance-api)

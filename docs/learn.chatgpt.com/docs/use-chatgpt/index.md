@@ -13,8 +13,6 @@ Source: https://learn.chatgpt.com/docs/use-chatgpt
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-{/* vale alex.Condescending = NO */}
-
 ## Go from idea to useful result
 
 ChatGPT is an AI agent that you communicate with in natural language:
@@ -288,21 +286,14 @@ Legal, financial, medical, security, and other high-stakes decisions require
 
 ## Next steps
 
-a]:min-w-0 [&>a]:no-underline">
-  [Open the quickstart
+  [Open the quickstart](https://learn.chatgpt.com/docs/quickstart)
 
-        <OpenBook />
+Start using ChatGPT with a guided first task.
 
-      Start using ChatGPT with a guided first task.](https://learn.chatgpt.com/docs/quickstart)
+[Learn about prompting](https://learn.chatgpt.com/docs/prompting)
 
-[Learn about prompting
+Write useful prompts for questions, finished work, and coding tasks.
 
-      <Chat />
+  [Personalize ChatGPT](https://learn.chatgpt.com/docs/personalize)
 
-    Write useful prompts for questions, finished work, and coding tasks.](https://learn.chatgpt.com/docs/prompting)
-
-  [Personalize ChatGPT
-
-        <Settings />
-
-      Set preferences and carry useful context across chats.](https://learn.chatgpt.com/docs/personalize)
+Set preferences and carry useful context across chats.

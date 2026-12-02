@@ -3,8 +3,8 @@ source_type: 'learn'
 source_area: 'learn_docs'
 source_url: 'https://learn.chatgpt.com/docs'
 source_kind: 'learn_html_fallback'
-source_last_modified: '2026-10-28T22:16:56Z'
-source_etag: 'W/"eacd6ca6597bcd509bfa14b2e7dbac42"'
+source_last_modified: '2026-11-17T22:52:58Z'
+source_etag: 'W/"14f2df67f36351574c618732d3dae39b"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -69,16 +69,14 @@ CodeyI found a tiny loose thread in settings. Want me to tug it?
 
  [View all updates](/codex/whats-new)
 
-October 26–30, 2026
+November 17, 2026
 
-[### Text your dot
+[### GPT-6.2
 
-Reach your dot through iMessage or RCS on Android for one-to-one conversations with text, photos, and voice messages.](/codex/whats-new/dots-october-28-2026)  [### Use GPT-6.1 Terra for visual reasoning and computer use
+GPT-6.2 Astra and Sol launch in ChatGPT Work, Codex, and the API.](/codex/whats-new/gpt-62-astra-sol)
 
-GPT-6.1 Terra is now available in ChatGPT Work and Codex on Plus, Pro, Business, Enterprise, and Edu plans.](/codex/whats-new/october-26-30-2026#use-gpt-61-terra-for-visual-reasoning-and-computer-use)
+November 9–13, 2026
 
-October 12–16, 2026
+[### Set custom instructions for your dot
 
-[### Open your dot from iOS widgets and Shortcuts
-
-Add the Your dot Home Screen widget to open your conversation, with optional message and call buttons.](/codex/whats-new#open-your-dot-from-ios-widgets-and-shortcuts)
+Tell your dot how you’d like it to respond and work with you.](/codex/whats-new#set-custom-instructions-for-your-dot)

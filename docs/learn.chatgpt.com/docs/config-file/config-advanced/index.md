@@ -193,7 +193,7 @@ If your organization provides a model gateway, follow
 for client setup and verification. For organization-wide deployment, see
 [Roll out a gateway](https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway).
 
-A model provider defines how Codex connects to a model (base URL, wire API, authentication, and optional HTTP headers). Custom providers can't reuse the reserved built-in provider IDs: `openai`, `ollama`, and `lmstudio`.
+A model provider defines how Codex connects to a model (base URL, wire API, authentication, and optional HTTP headers). Choose a unique ID for custom providers. Codex reserves `openai`, `ollama`, `lmstudio`, `amazon-bedrock`, `amazon-bedrock-runtime`, and `gcp` for its built-in providers.
 
 Define more providers and point `model_provider` at them:
 
@@ -239,13 +239,11 @@ http_headers = { "X-Example-Header" = "example-value" }
 env_http_headers = { "X-Example-Features" = "EXAMPLE_FEATURES" }
 ```
 
-For browser sign-in through your organization's identity provider, use
-[native gateway OAuth](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#use-native-gateway-oauth).
+To sign in through your organization's identity provider, use
+[native gateway OAuth](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=oauth#use-native-gateway-oauth).
 Configure `[model_providers.<id>.gateway_oauth]` with the authorization and token
-URLs, public client ID, and token delivery settings. This works with
-`requires_openai_auth = false`; ChatGPT sign-in, PowerShell, the Azure CLI, and
-an external credential helper aren't required. The gateway must accept the OAuth
-token in the configured cookie or custom header.
+URLs and the public client ID. If the gateway supports device-code sign-in,
+set `device_authorization_url` so CLI users can sign in over SSH.
 
 Use command-backed authentication when a provider needs Codex to fetch bearer tokens from an external credential helper:
 
@@ -266,9 +264,9 @@ The auth command receives no `stdin` and must print the token to stdout. Codex t
 
 ### Amazon Bedrock provider
 
-Codex includes a built-in `amazon-bedrock` model provider. Set it directly as
-`model_provider`; unlike custom providers, this built-in provider supports only
-the nested AWS profile and region overrides.
+Set `model_provider` to `amazon-bedrock` for the Bedrock Mantle endpoint or
+`amazon-bedrock-runtime` for the Runtime endpoint. To select the AWS credentials
+and region for Mantle, configure its `aws` table.
 
 ```toml
 model_provider = "amazon-bedrock"
@@ -285,6 +283,34 @@ If you omit `profile`, Codex uses the standard AWS credential chain. Set
 For the full setup flow, authentication options, supported models, and feature
 availability, see [Use ChatGPT Work and Codex with Amazon
 Bedrock](https://learn.chatgpt.com/docs/amazon-bedrock).
+
+### Google Cloud Vertex AI provider
+
+To use a model your project can access on Vertex AI, set the built-in provider in `config.toml`.
+
+```toml
+model_provider = "gcp"
+
+[model_providers.gcp]
+project_id = "my-project"
+location = "global"
+```
+
+If you omit `project_id` or `location`, Codex reads `GOOGLE_CLOUD_PROJECT` or
+`GOOGLE_CLOUD_LOCATION`, respectively. The location defaults to `global`.
+
+To use default authentication, install the Google Cloud CLI on the machine
+running Codex. To sign in locally, run `gcloud auth application-default login`.
+Codex runs `gcloud auth application-default print-access-token` to obtain
+access tokens.
+
+To use a specific ADC file, set `credential_file` to its absolute path under
+`[model_providers.gcp]`. Codex sets `GOOGLE_APPLICATION_CREDENTIALS` to that
+path for the authentication command.
+
+If your deployment uses a different endpoint, token command, or static
+headers, configure `base_url`, `auth`, or `http_headers` under
+`[model_providers.gcp]`.
 
 ## OSS mode (local providers)
 
@@ -316,7 +342,7 @@ To change the base URL for the built-in OpenAI provider, use `openai_base_url`; 
 
 ## API organizations using data residency
 
-Projects created with [data residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) enabled can create a model provider to update the `base_url` with the [correct prefix](https://developers.openai.com/api/docs/guides/your-data#which-models-and-features-are-eligible-for-data-residency). For ChatGPT workspaces with data residency, a custom provider isn't required; Codex respects workspace residency settings when you sign in with ChatGPT.
+Projects created with [data residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) enabled can create a model provider to update the `base_url` with the [correct prefix](https://developers.openai.com/api/docs/guides/data-residency#which-models-and-features-are-eligible-for-data-residency). For ChatGPT workspaces with data residency, a custom provider isn't required; Codex respects workspace residency settings when you sign in with ChatGPT.
 
 ```toml
 model_provider = "openaidr"
@@ -328,10 +354,9 @@ base_url = "https://us.api.openai.com/v1" # Replace 'us' with domain prefix
 ## Model reasoning, verbosity, and limits
 
 ```toml
-model_reasoning_summary = "none"          # Disable summaries
-model_verbosity = "low"                   # Shorten responses
-model_supports_reasoning_summaries = true # Force reasoning
-model_context_window = 128000             # Context window size
+model_reasoning_summary = "none" # Disable summaries
+model_verbosity = "low"          # Shorten responses
+model_context_window = 128000    # Context window size
 ```
 
 `model_verbosity` applies only to providers using the Responses API. Chat Completions providers will ignore the setting.
@@ -351,15 +376,12 @@ For beta permission profiles that configure filesystem and network access togeth
 You can also use a granular approval policy (`approval_policy = { granular = { ... } }`) to allow or auto-reject individual prompt categories. This is useful when you want normal interactive approvals for some cases but want others, such as `request_permissions` or skill-script prompts, to fail closed automatically.
 
 Set `approvals_reviewer = "auto_review"` to route eligible interactive approval
-requests through automatic review. This changes the reviewer, not the sandbox
-boundary.
-
-Use `[auto_review].policy` for local reviewer policy instructions. Managed
-`guardian_policy_config` takes precedence.
+requests through Auto-review. To replace the reviewer policy, see
+[Auto-review configuration](https://learn.chatgpt.com/docs/sandboxing/auto-review#configuration).
 
 ```toml
 approval_policy = "on-request"  # Other options: never or { granular = { ... } }
-approvals_reviewer = "user"     # Or "auto_review" for automatic review
+approvals_reviewer = "user"     # Or "auto_review" for Auto-review
 sandbox_mode = "workspace-write"
 allow_login_shell = false       # Optional hardening: disallow login shells for shell tools
 
@@ -377,11 +399,6 @@ exclude_tmpdir_env_var = false  # Allow $TMPDIR
 exclude_slash_tmp = false       # Allow /tmp
 writable_roots = ["/Users/YOU/.pyenv/shims"]
 network_access = false          # Opt in to outbound network
-
-[auto_review]
-policy = """
-Use your organization's automatic review policy.
-"""
 ```
 
 ### Named permission profiles
@@ -459,6 +476,9 @@ exporter = "none"         # set to otlp-http or otlp-grpc to send events
 log_user_prompt = false   # redact user prompts unless explicitly enabled
 ```
 
+Administrators can enforce the exporters and individual logging settings in
+[`requirements.toml`](https://learn.chatgpt.com/docs/enterprise/managed-configuration#enforce-opentelemetry-settings).
+
 Choose an exporter:
 
 ```toml
@@ -480,6 +500,30 @@ exporter = { otlp-grpc = {
 
 If `exporter = "none"` Codex records events but sends nothing. Exporters batch asynchronously and flush on shutdown. Event metadata includes service name, CLI version, env tag, conversation id, model, sandbox/approval settings, and per-event fields (see [Config Reference](https://learn.chatgpt.com/docs/config-file/config-reference)).
 
+### Refresh collector credentials
+
+To refresh OTLP/HTTP collector credentials, configure a helper command in
+`~/.codex/config.toml`.
+
+```toml
+[otel]
+exporter = { otlp-http = { endpoint = "https://otel.example.com/v1/logs", protocol = "binary" } }
+headers_helper = "/opt/company/bin/otel-auth"
+```
+
+The helper must print a JSON object of string header names and values to standard
+output, such as `{"Authorization":"Bearer example-token"}`.
+
+Codex runs the helper at startup and every 29 minutes. To change the refresh
+interval, set `headers_helper_refresh_interval_ms` to a positive number of
+milliseconds. Helper headers override matching static headers. If a refresh fails or the helper returns invalid headers, affected exports
+pause until the helper succeeds.
+
+The helper supports OTLP/HTTP logs, traces, and metrics. It can't be set in
+project configuration or modify managed exporters. See
+[Managed collector credentials](https://learn.chatgpt.com/docs/enterprise/managed-configuration#managed-collector-credentials)
+for system and MDM deployment.
+
 ### What gets emitted
 
 Codex emits structured log events for runs and tool usage. Representative event types include:
@@ -489,6 +533,8 @@ Codex emits structured log events for runs and tool usage. Representative event 
 - `codex.sse_event` (stream event kind, success/failure, duration, plus token counts on `response.completed`)
 - `codex.websocket_request` and `codex.websocket_event` (request duration plus per-message kind/success/error)
 - `codex.user_prompt` (length; content redacted unless explicitly enabled)
+- `codex.agent_response` (final answers from the main agent and spawned subagents when `otel.log_agent_responses = true`)
+- `codex.guardian_assessment` (completed automatic approval reviews when `otel.log_guardian_assessments = true`)
 - `codex.tool_decision` (approved/denied and whether the decision came from config vs user)
 - `codex.tool_result` (duration, success, output snippet)
 
@@ -517,14 +563,14 @@ For more security and privacy guidance around telemetry, see [Security](https://
 
 By default, Codex periodically sends a small amount of anonymous usage and health data back to OpenAI. This helps detect when Codex isn't working correctly and shows what features and configuration options are being used, so the Codex team can focus on what matters most. These metrics don't contain any personally identifiable information (PII). Metrics collection is independent of OTel log/trace export.
 
-To disable analytics and metrics collection in Codex CLI, set the analytics flag in your config:
+To disable analytics and the built-in `statsig` metrics exporter, set the analytics flag in your config:
 
 ```toml
 [analytics]
 enabled = false
 ```
 
-This also disables custom OTLP metrics exporters in Codex CLI.
+To disable a custom OTLP metrics exporter as well, set `otel.metrics_exporter = "none"`.
 
 Each metric includes its own fields plus the default context fields below.
 
@@ -673,14 +719,14 @@ The elevated setup failure metrics include `code` and `message` when Windows set
 
 ### Feedback controls
 
-By default, local clients let users send feedback from `/feedback`. To disable feedback collection across the ChatGPT desktop app, Codex CLI, and IDE extension on a machine, update your config:
+By default, local clients let users send feedback from `/feedback`. To disable feedback uploads across the ChatGPT desktop app, Codex CLI, and IDE extension on a machine, update your config:
 
 ```toml
 [feedback]
 enabled = false
 ```
 
-When disabled, `/feedback` shows a disabled message and Codex rejects feedback submissions.
+If your local app server supports diagnostic archives, press <kbd>Ctrl</kbd>+<kbd>&nbsp;S&nbsp;</kbd> in the CLI `/feedback` editor to save a ZIP locally, even when uploads are off.
 
 ### Hide or surface reasoning events
 
@@ -702,11 +748,331 @@ Enable raw reasoning only if it's acceptable for your workflow. Some models/prov
 
 Use `notify` to trigger an external program whenever Codex emits supported events (currently only `agent-turn-complete`). This is handy for desktop toasts, chat webhooks, CI updates, or any side-channel alerting that the built-in TUI notifications don't cover.
 
+<CodeSampleNote client:load language="python" languages={Object.keys(samples.all.codexConfigAdvanced.notifications())}>
+
 ```toml
 notify = ["python3", "/path/to/notify.py"]
 ```
 
-Example `notify.py` (truncated) that reacts to `agent-turn-complete`:
+</CodeSampleNote>
+
+These programs react to `agent-turn-complete` on macOS. Install `terminal-notifier` first.
+
+<CodeSampleNote client:load language="typescript" languages={Object.keys(samples.all.codexConfigAdvanced.notifications())}>
+
+For TypeScript, save the source as `notify.ts` and configure `notify = ["node", "--experimental-strip-types", "/path/to/notify.ts"]`.
+
+</CodeSampleNote>
+
+```typescript
+
+const argument = process.argv[2];
+if (!argument)
+  throw new Error("Pass the Codex notification JSON as one argument");
+const notification = JSON.parse(argument);
+if (notification.type === "agent-turn-complete") {
+  execFileSync(
+    "terminal-notifier",
+    [
+      "-title",
+      `Codex: ${notification["last-assistant-message"] ?? "Turn Complete!"}`,
+      "-message",
+      (notification["input-messages"] ?? []).join(" "),
+      "-group",
+      `codex-${notification["thread-id"] ?? ""}`,
+      "-activate",
+      "com.googlecode.iterm2",
+    ],
+    { stdio: "inherit" }
+  );
+}
+```
 
 ```python
 #!/usr/bin/env python3
+
+if (args.length != 1) {
+  throw new IllegalArgumentException("Pass the Codex notification JSON as one argument");
+}
+JsonNode notification =
+    new ObjectMapper().enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS).readTree(args[0]);
+if (notification == null || !notification.isObject()) {
+  throw new IllegalArgumentException("Codex notification must be a JSON object");
+}
+if (notification.path("type").asText("").equals("agent-turn-complete")) {
+  StringJoiner message = new StringJoiner(" ");
+  JsonNode inputs = notification.path("input-messages");
+  if (!inputs.isMissingNode() && !inputs.isNull()) {
+    if (!inputs.isArray()) {
+      throw new IllegalArgumentException("input-messages must be an array");
+    }
+    for (JsonNode input : inputs) {
+      if (!input.isTextual() && !input.isNull()) {
+        throw new IllegalArgumentException("input-messages must contain strings or null");
+      }
+      message.add(input.asText(""));
+    }
+  }
+  Process process =
+      new ProcessBuilder(
+              "terminal-notifier",
+              "-title",
+              "Codex: " + notification.path("last-assistant-message").asText("Turn Complete!"),
+              "-message",
+              message.toString(),
+              "-group",
+              "codex-" + notification.path("thread-id").asText(""),
+              "-activate",
+              "com.googlecode.iterm2")
+          .inheritIO()
+          .start();
+  System.exit(process.waitFor());
+}
+```
+
+```csharp
+using System;
+using System.Diagnostics;
+using System.Linq;
+using System.Text.Json;
+using System.Threading.Tasks;
+
+string[] arguments = Environment.GetCommandLineArgs();
+if (arguments.Length < 2)
+{
+    throw new ArgumentException("Pass the Codex notification JSON as one argument");
+}
+
+using JsonDocument document = JsonDocument.Parse(arguments[^1]);
+JsonElement notification = document.RootElement;
+if (notification.TryGetProperty("type", out JsonElement type)
+    && type.GetString() == "agent-turn-complete")
+{
+    string lastMessage = notification.TryGetProperty("last-assistant-message", out JsonElement last)
+        ? last.GetString() ?? "Turn Complete!"
+        : "Turn Complete!";
+    string message = notification.TryGetProperty("input-messages", out JsonElement inputs)
+        && inputs.ValueKind != JsonValueKind.Null
+        ? string.Join(" ", inputs.EnumerateArray().Select(item => item.GetString() ?? ""))
+        : "";
+    string threadId = notification.TryGetProperty("thread-id", out JsonElement thread)
+        ? thread.GetString() ?? ""
+        : "";
+
+    ProcessStartInfo startInfo = new("terminal-notifier")
+    {
+        UseShellExecute = false,
+    };
+    foreach (string argument in new[]
+    {
+        "-title", $"Codex: {lastMessage}",
+        "-message", message,
+        "-group", $"codex-{threadId}",
+        "-activate", "com.googlecode.iterm2",
+    })
+    {
+        startInfo.ArgumentList.Add(argument);
+    }
+
+    using Process process = Process.Start(startInfo)
+        ?? throw new InvalidOperationException("Could not start terminal-notifier");
+    await process.WaitForExitAsync();
+    if (process.ExitCode != 0)
+    {
+        Environment.Exit(process.ExitCode);
+    }
+}
+```
+
+```ruby
+require "json"
+
+raise ArgumentError, "Pass the Codex notification JSON as one argument" unless ARGV.length == 1
+
+notification = JSON.parse(ARGV.fetch(0))
+raise ArgumentError, "Codex notification must be a JSON object" unless notification.is_a?(Hash)
+
+if notification["type"] == "agent-turn-complete"
+  inputs = notification["input-messages"]
+  inputs = [] if inputs.nil?
+  raise ArgumentError, "input-messages must be an array of strings or null" unless inputs.is_a?(Array)
+
+  unless inputs.all? { |input| input.nil? || input.is_a?(String) }
+    raise ArgumentError, "input-messages must be an array of strings or null"
+  end
+
+  pid = Process.spawn(
+    "terminal-notifier",
+    "-title", "Codex: #{notification["last-assistant-message"] || "Turn Complete!"}",
+    "-message", inputs.join(" "),
+    "-group", "codex-#{notification["thread-id"] || ""}",
+    "-activate", "com.googlecode.iterm2"
+  )
+  _, status = Process.wait2(pid)
+  raise "Notification child status unavailable" unless status
+
+  exit(status.exitstatus || 128 + status.termsig)
+end
+```
+
+The script receives a single JSON argument. Common fields include:
+
+- `type` (currently `agent-turn-complete`)
+- `thread-id` (session identifier)
+- `turn-id` (turn identifier)
+- `cwd` (working directory)
+- `input-messages` (user messages that led to the turn)
+- `last-assistant-message` (last assistant message text)
+
+Place the script somewhere on disk and point `notify` to it.
+
+#### `notify` vs `tui.notifications`
+
+- `notify` runs an external program (good for webhooks, desktop notifiers, CI hooks).
+- `tui.notifications` is built in to the TUI and can optionally filter by event type (for example, `agent-turn-complete` and `approval-requested`).
+- `tui.notification_method` controls how the TUI emits terminal notifications (`auto`, `osc9`, or `bel`).
+- `tui.notification_condition` controls whether TUI notifications fire only when
+  the terminal is `unfocused` or `always`.
+
+In `auto` mode, Codex prefers OSC 9 notifications (a terminal escape sequence some terminals interpret as a desktop notification) and falls back to BEL (`\x07`) otherwise.
+
+See [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the exact keys.
+
+## History persistence
+
+By default, Codex saves local session transcripts under `CODEX_HOME` (for example, `~/.codex/history.jsonl`). To disable local history persistence:
+
+```toml
+[history]
+persistence = "none"
+```
+
+To cap the history file size, set `history.max_bytes`. When the file exceeds the cap, Codex drops the oldest entries and compacts the file while keeping the newest records.
+
+```toml
+[history]
+max_bytes = 104857600 # 100 MiB
+```
+
+## Clickable citations
+
+If you use a terminal/editor integration that supports it, Codex can render file citations as clickable links. Configure `file_opener` to pick the URI scheme Codex uses:
+
+```toml
+file_opener = "vscode" # or cursor, windsurf, vscode-insiders, none
+```
+
+Example: a citation like `/home/user/project/main.py:42` can be rewritten into a clickable `vscode://file/...:42` link.
+
+## Project instructions discovery
+
+Codex reads `AGENTS.md` (and related files) and includes a limited amount of project guidance in the first turn of a session. Two knobs control how this works:
+
+- `project_doc_max_bytes`: how much to read from each `AGENTS.md` file
+- `project_doc_fallback_filenames`: additional filenames to try when `AGENTS.md` is missing at a directory level
+
+For a detailed walkthrough, see [Custom instructions with AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+
+## Desktop
+
+Options in this section apply only to the ChatGPT desktop app.
+
+### Add custom file handlers
+
+In your user-level `~/.codex/config.toml`, add entries under
+`desktop.custom_file_handlers` to open files in editors or internal launchers
+that the ChatGPT desktop app doesn't support by default. Each entry adds an
+editor target to the app's **Open in** menus. The app lists the target when
+`command` is an existing absolute path or resolves from the app's `PATH`.
+
+The following example shows three ways to pass a file to a handler:
+
+```toml
+# Append the opened path directly after the command.
+[desktop.custom_file_handlers.vscodium]
+label = "VSCodium"
+icon = "/Users/you/.codex/icons/vscodium.png"
+command = "codium"
+
+# Place fixed arguments before the opened path.
+[desktop.custom_file_handlers.textedit]
+label = "TextEdit"
+icon = "/Users/you/.codex/icons/textedit.png"
+command = "/usr/bin/open"
+args = ["-a", "TextEdit"]
+
+# Append one JSON argument with the path and editor context.
+[desktop.custom_file_handlers.company_editor]
+label = "Company Editor"
+icon = "/opt/company/editor/icon.png"
+command = "/opt/company/bin/editor"
+input = "json_argument"
+```
+
+Save `config.toml`, then restart the ChatGPT desktop app.
+
+The handler ID is the final segment of the TOML table header. It must contain
+1–64 characters, start with an ASCII letter or number, and otherwise contain
+only ASCII letters, numbers, periods, underscores, or hyphens. The app exposes
+the ID with a `custom:` prefix; for example, `company_editor` becomes
+`custom:company_editor`. Quote an ID that contains a period so TOML doesn't
+interpret it as a nested table. For example:
+
+```toml
+[desktop.custom_file_handlers."company.editor"]
+label = "Company Editor"
+icon = "/opt/company/editor/icon.png"
+command = "/opt/company/bin/editor"
+```
+
+Each handler supports these fields:
+
+| Field          | Required | Description                                                                                                                                                              |
+| -------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `label`        | Yes      | Display name in the app.                                                                                                                                                 |
+| `icon`         | Yes      | Bundled app icon such as `apps/vscode.png`, base64 `data:image/...` URL, `file:` URI, or absolute local image path. An unsupported source uses the default VS Code icon. |
+| `command`      | Yes      | Executable path or command name to detect and launch.                                                                                                                    |
+| `args`         | No       | String array inserted between `command` and the file input. Defaults to `[]`.                                                                                            |
+| `input`        | No       | How the app sends file input: `path`, `json_argument`, or `json_stdin`. Defaults to `path`.                                                                              |
+| `supports_ssh` | No       | Whether to offer the handler for files in SSH workspaces. Defaults to `false`. Use `json_stdin` when the handler needs remote host and path details.                     |
+
+The `input` value controls what follows `args`:
+
+- `path` appends the path as the final command argument.
+- `json_argument` appends a JSON object with `target`, `path`, `appPath`, and
+  `location`. The `location` value is an object with 1-based `line` and
+  `column` values, or `null`.
+- `json_stdin` writes the JSON object to standard input instead of adding an
+  argument. It also includes `hostConfig`, `remoteWorkspaceRoot`, and
+  `remotePath`; these fields are `null` when they don't apply.
+
+For example, `company_editor` can receive this argument when the user opens a
+specific source location:
+
+```json
+{
+  "target": "custom:company_editor",
+  "path": "/repo/src/index.ts",
+  "appPath": null,
+  "location": { "line": 12, "column": 3 }
+}
+```
+
+Selecting a custom handler as the preferred editor persists the choice the same
+way as selecting a built-in editor, including per-project preferences.
+
+## TUI options
+
+Running `codex` with no subcommand launches the interactive terminal UI (TUI). Codex exposes some TUI-specific configuration under `[tui]`, including:
+
+- `tui.notifications`: enable/disable notifications (or restrict to specific types)
+- `tui.notification_method`: choose `auto`, `osc9`, or `bel` for terminal notifications
+- `tui.notification_condition`: choose `unfocused` or `always` for when
+  notifications fire
+- `tui.animations`: enable/disable ASCII animations and shimmer effects
+- `tui.alternate_screen`: control alternate screen usage (set to `never` to keep terminal scrollback)
+- `tui.show_tooltips`: show or hide onboarding tooltips on the welcome screen
+
+`tui.notification_method` defaults to `auto`. In `auto` mode, Codex prefers OSC 9 notifications (a terminal escape sequence some terminals interpret as a desktop notification) when the terminal appears to support them, and falls back to BEL (`\x07`) otherwise.
+
+See [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the full key list.

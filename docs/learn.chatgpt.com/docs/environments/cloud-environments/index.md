@@ -15,10 +15,10 @@ Codex Cloud runs coding tasks in the cloud, so work can continue while your
 computer is asleep. Use it on the web, on mobile, or in the desktop app to edit
 code, run commands, and review results.
 
-A **cloud environment** is the reusable setup that tasks use: repositories,
-dependencies, tools, and access settings. Codex inspects your repositories,
-prepares the setup, and tests it with you. Each new task gets its own isolated
-workspace from the published environment.
+Each cloud task runs in its own workspace. If the default environment is
+available, you can start without choosing a repository. To reuse a setup across
+tasks, select [**Create environment**](#create-and-publish-an-environment), choose the repositories, dependencies,
+tools, and access settings your tasks need, then publish the environment.
 
 For an introduction, see the [Codex Cloud overview](https://learn.chatgpt.com/docs/cloud).
 
@@ -29,23 +29,54 @@ For an introduction, see the [Codex Cloud overview](https://learn.chatgpt.com/do
 
 ## Start a task in Codex Cloud
 
-On the web or in the [desktop app](https://learn.chatgpt.com/docs/app), choose **Work in** > **Cloud**
-and select a published environment. On mobile, open **Codex** and select a
-published environment. Describe what you want Codex to do and send the request.
-If you need a new setup, [create an environment](#create-and-publish-an-environment)
+On the web or in the [desktop app](https://learn.chatgpt.com/docs/app), choose **Work in** > **Cloud**.
+On mobile, open **Codex**. If **Default environment** appears in the picker,
+select it and describe your task.
+
+> Illustration: Desktop app Work in menu with Cloud open and Default environment highlighted
+
+- **Without a project**, you can start without a repository. For example, ask
+  Codex to write and test a script using sample data. If the task later needs
+  existing code, tell Codex which repository to clone.
+- **From a project in the desktop app**, the default environment can
+  automatically use repositories associated with that project when they are
+  hosted on GitHub.com and you have connected your GitHub account. This
+  automatic project setup doesn't include GitLab repositories.
+
+Adding a repository to a running task is separate from this automatic project
+setup. You can ask Codex to clone a repository the environment can access,
+including when you start the task on mobile. To check out a GitLab.com repository through
+the repository picker, [create a reusable environment](#create-and-publish-an-environment)
 on the web or in the desktop app.
 
-Enterprise admins can [review workspace access](https://learn.chatgpt.com/docs/enterprise/admin-setup#step-5-configure-codex-cloud)
-before rolling out Codex Cloud.
+To use a setup you've already prepared or one shared with you, select the
+published environment instead. In Enterprise workspaces, use a published
+environment you have access to. Admins can [review workspace access](https://learn.chatgpt.com/docs/enterprise/admin-setup#step-5-configure-codex-cloud).
+
+### Reuse settings from a running task
+
+If **Edit** appears next to **Cloud** under **Environment** in the desktop
+app, you can configure the task without leaving the chat.
+
+1. Select **Edit** and review the repositories, scripts, and access settings.
+2. Select **Apply to this chat** to use your changes in the current task.
+3. To reuse the settings from **Default environment**, select **Save for future
+   chats**, enter a name, and select **Save environment**.
+
+Choose the named environment when you start another task. Reopen the original
+chat to continue working with that task's files.
 
 ## Create and publish an environment
 
-Create new environments on the web or in the [desktop app](https://learn.chatgpt.com/docs/app).
+Create a reusable environment on the web or in the [desktop app](https://learn.chatgpt.com/docs/app)
+when you want to reuse repositories, tools, or access settings across tasks.
 Sign in with your ChatGPT account:
 
 1. In a new task, choose **Work in** > **Cloud**, open **Select environment**,
    and select **Create environment**.
-2. Select the GitHub repositories to check out. Connect GitHub if prompted.
+2. Select the repositories to check out. Connect GitHub if prompted. If
+   GitLab is available in the repository picker, select your GitLab.com
+   connection and search for the repository.
 3. Select **Get started**. Codex inspects the repositories, installs dependencies
    and tools, and tests the workflow.
 4. Supply missing access or information when asked. You can also request
@@ -79,13 +110,21 @@ Codex can record the tested setup in two fields:
 - **Install script:** commands to install dependencies and prepare development assets.
 - **Start skill:** instructions to start services and check that they're ready.
 
+When [Browser Use or Computer Use](https://learn.chatgpt.com/docs/browser#use-the-cloud-browser-or-computer)
+is available, ask Codex to interact with websites or apps on the cloud computer.
+Neither tool requires you to install Playwright.
+
+For repeatable browser tests, you can also [run Playwright tests](https://learn.chatgpt.com/docs/browser#run-playwright-tests).
+If you choose Playwright, install it along with its browser binaries, system
+dependencies, and your app's dependencies.
+
 > Illustration: Cloud environment setup conversation beside repository, script, network, secret, variable, privacy, and Advanced controls, with Save draft and Publish actions
 
 <a id="container-caching"></a>
 
 ## Reuse and update saved state
 
-- **New task:** starts from the published environment's prepared filesystem.
+- **New task in a published environment:** starts from the environment's prepared filesystem.
 - **Existing task:** continues with its own saved files, including uncommitted
   changes and installed tools.
 - **Repository refresh:** runs automatically in the background, preserving
@@ -368,8 +407,8 @@ applies to the operations and clients listed here.
 
 ## Run and return to a task
 
-Select a published environment and describe your goal. Codex uses its
-repositories and tools to edit files, run commands, and check its work.
+Describe your goal in the chat. Codex can edit files, run commands, and
+check its work.
 Review changes and test results before committing or opening a pull request.
 
 ### Continue on web or mobile
@@ -378,9 +417,28 @@ On the web, choose **Work in** > **Cloud** and select an environment. On mobile,
 open **Codex** and choose an available environment. Create new environments
 on the web or in the desktop app.
 
-Reopen the same task to continue its work across devices. A new task starts
-separate work from the published setup. Tasks in Codex Cloud can keep working while
+Reopen the same task to continue its work across devices. Each new task starts in its own workspace. Tasks in Codex Cloud can keep working while
 your computer is asleep.
+
+### Preview an app or connect over SSH
+
+The controls you see depend on your app version, workspace, and environment.
+To [watch Codex interact with an app](https://learn.chatgpt.com/docs/browser#use-the-cloud-browser-or-computer),
+open **Desktop**. To try the app in your own browser, use **HTTP Previews**
+if available:
+
+1. Ask Codex to start the server and tell you which port it uses.
+2. If the port isn't listed, edit the task's environment. Under **HTTP
+   Previews**, add the port, press Enter, select **Apply**, then select
+   **Apply to this chat**.
+3. Open the port under **HTTP Previews** in the task. Only you can access
+   the private HTTPS link. Remove the port to block new requests to the link.
+
+To connect from a local terminal or editor when **SSH access** is enabled,
+select **Set up SSH** next to **SSH** in the desktop app. Choose a profile
+name and select **Create and copy command**. Codex adds a profile to your
+local SSH configuration. Run the copied command in your terminal or select
+the profile in your editor. Turning off SSH access may leave existing connections active.
 
 <a id="start-work-from-a-team-conversation"></a>
 
@@ -423,11 +481,11 @@ OpenAI account team for available configurations and pricing.
 
 ## Current limitations
 
-The following capabilities aren't currently supported in cloud environments
-and are on our roadmap:
+[Browser Use and Computer Use](https://learn.chatgpt.com/docs/browser#use-the-cloud-browser-or-computer)
+aren't available in every cloud task. Access to the **Desktop** viewer can
+also vary by app version and workspace.
 
-- Computer and browser use
-- GitLab and self-hosted GitHub Enterprise Server
+Cloud environments don't support self-hosted GitHub Enterprise Server.
 
 Skills stored in your repository are available in cloud tasks. Personal skills
 from your local computer aren't synced to cloud environments.

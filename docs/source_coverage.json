@@ -1,25 +1,25 @@
 {
   "capability_inventory": {
     "counts": {
-      "active": 1084,
+      "active": 1174,
       "by_category": {
         "cli_command": 97,
-        "cli_option": 370,
-        "config_key": 463,
-        "feature_flag": 194,
+        "cli_option": 381,
+        "config_key": 533,
+        "feature_flag": 226,
         "linked_tool_guide": 2,
         "system_prompt_snapshot": 1,
-        "system_skill": 6
+        "system_skill": 7
       },
       "by_maturity": {
-        "deprecated": 3,
-        "experimental": 4,
-        "removed": 47,
-        "stable": 58,
-        "under development": 82
+        "deprecated": 4,
+        "experimental": 6,
+        "removed": 49,
+        "stable": 69,
+        "under development": 98
       },
-      "inactive": 49,
-      "total": 1133
+      "inactive": 73,
+      "total": 1247
     },
     "mirrored_paths": [
       "codex_capabilities.json"
@@ -36,22 +36,22 @@
       "cli_surface_paths": 1,
       "prompt_snapshot_paths": 1,
       "source_errors": 0,
-      "system_skill_paths": 49
+      "system_skill_paths": 53
     },
     "platform_observations": {
       "linux-x86_64": {
         "arch": "x86_64",
-        "codex_cli_version": "0.166.0",
+        "codex_cli_version": "0.172.0",
         "os": "linux",
-        "source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
-        "source_ref": "rust-v0.166.0"
+        "source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
+        "source_ref": "rust-v0.172.0"
       },
       "macos-arm64": {
         "arch": "arm64",
-        "codex_cli_version": "0.166.0",
+        "codex_cli_version": "0.172.0",
         "os": "darwin",
-        "source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
-        "source_ref": "rust-v0.166.0"
+        "source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
+        "source_ref": "rust-v0.172.0"
       }
     },
     "prompt_output_prefix": "system_prompts/codex-cli/",
@@ -63,6 +63,10 @@
     "source_kind": "installed_codex_cli",
     "system_skill_output_prefix": "dot_codex/skills/dot_system/",
     "system_skill_paths": [
+      "dot_codex/skills/dot_system/create-statusline/SKILL.md",
+      "dot_codex/skills/dot_system/create-statusline/agents/openai.yaml",
+      "dot_codex/skills/dot_system/create-statusline/assets/statusline.py",
+      "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts",
       "dot_codex/skills/dot_system/dot_codex-system-skills.marker",
       "dot_codex/skills/dot_system/imagegen/LICENSE.txt",
       "dot_codex/skills/dot_system/imagegen/SKILL.md",
@@ -113,19 +117,21 @@
       "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py",
       "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py"
     ],
-    "version": "0.166.0",
-    "version_raw": "codex-cli 0.166.0"
+    "version": "0.172.0",
+    "version_raw": "codex-cli 0.172.0"
   },
   "developers": {
     "codex_related_urls": [
       "https://developers.openai.com/api/docs/guides/promptfoo-codex",
       "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
       "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
+      "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
       "https://developers.openai.com/blog/codex-as-a-platform",
       "https://developers.openai.com/blog/codex-at-devday",
       "https://developers.openai.com/blog/codex-for-documentation-dagster",
       "https://developers.openai.com/blog/custom-code-review-rules-for-codex",
       "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+      "https://developers.openai.com/blog/production-monitoring-with-codex",
       "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
       "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
       "https://developers.openai.com/blog/topic/codex",
@@ -152,31 +158,30 @@
       "https://developers.openai.com/showcase/codex-modeling-studio",
       "https://developers.openai.com/showcase/codex-pet-arena",
       "https://developers.openai.com/showcase/phantasy-codex-adventure",
-      "https://developers.openai.com/siwc/token-sharing-open-source/codex-app-server",
-      "https://developers.openai.com/training/codex",
-      "https://developers.openai.com/training/codex-lab",
-      "https://developers.openai.com/training/hands-on/codex"
+      "https://developers.openai.com/siwc/token-sharing-open-source/codex-app-server"
     ],
     "counts": {
-      "classified_skipped_codex_related_urls": 13,
-      "codex_related_urls": 38,
-      "mirrored_urls": 22,
+      "classified_skipped_codex_related_urls": 10,
+      "codex_related_urls": 37,
+      "mirrored_urls": 24,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
       "sitemap_urls": 1,
-      "skipped_codex_related_urls": 16,
+      "skipped_codex_related_urls": 13,
       "tombstoned_urls": 0,
       "unclassified_skipped_codex_related_urls": 3
     },
     "mirrored_urls": [
       "https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex",
       "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma",
+      "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
       "https://developers.openai.com/blog/codex-as-a-platform",
       "https://developers.openai.com/blog/codex-at-devday",
       "https://developers.openai.com/blog/codex-for-documentation-dagster",
       "https://developers.openai.com/blog/custom-code-review-rules-for-codex",
       "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+      "https://developers.openai.com/blog/production-monitoring-with-codex",
       "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
       "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
       "https://developers.openai.com/cookbook/articles/codex_exec_plans",
@@ -210,8 +215,7 @@
       "chatgpt_plugin_page": 1,
       "community_page": 3,
       "learn_index": 1,
-      "showcase_page": 4,
-      "training_page": 3
+      "showcase_page": 4
     },
     "skipped_codex_related_url_details": [
       {
@@ -263,21 +267,6 @@
         "classification": "showcase_page",
         "reason": "Showcase pages are intentionally excluded from the docs mirror.",
         "url": "https://developers.openai.com/showcase/phantasy-codex-adventure"
-      },
-      {
-        "classification": "training_page",
-        "reason": "Interactive course landing pages are excluded from the versioned docs mirror.",
-        "url": "https://developers.openai.com/training/codex"
-      },
-      {
-        "classification": "training_page",
-        "reason": "Interactive course landing pages are excluded from the versioned docs mirror.",
-        "url": "https://developers.openai.com/training/codex-lab"
-      },
-      {
-        "classification": "training_page",
-        "reason": "Interactive course landing pages are excluded from the versioned docs mirror.",
-        "url": "https://developers.openai.com/training/hands-on/codex"
       }
     ],
     "skipped_codex_related_urls": [
@@ -293,10 +282,7 @@
       "https://developers.openai.com/showcase/codex-modeling-studio",
       "https://developers.openai.com/showcase/codex-pet-arena",
       "https://developers.openai.com/showcase/phantasy-codex-adventure",
-      "https://developers.openai.com/siwc/token-sharing-open-source/codex-app-server",
-      "https://developers.openai.com/training/codex",
-      "https://developers.openai.com/training/codex-lab",
-      "https://developers.openai.com/training/hands-on/codex"
+      "https://developers.openai.com/siwc/token-sharing-open-source/codex-app-server"
     ],
     "tombstoned_urls": [],
     "unclassified_skipped_codex_related_urls": [
@@ -306,7 +292,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-10-30T22:02:26+00:00",
+  "generated_at": "2026-11-25T07:29:09+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -342,17 +328,17 @@
     "mirrored_paths_count": 24,
     "page_fetch_errors": [],
     "repo": "openai/codex",
-    "source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
+    "source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
     "source_errors": [],
-    "source_ref": "rust-v0.166.0"
+    "source_ref": "rust-v0.172.0"
   },
   "learn": {
     "counts": {
-      "discovered_urls": 192,
+      "discovered_urls": 202,
       "html_fallback_pages": 2,
-      "markdown_pages": 189,
-      "mirrored_paths_count": 191,
-      "mirrored_urls": 191,
+      "markdown_pages": 199,
+      "mirrored_paths_count": 201,
+      "mirrored_urls": 201,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
@@ -401,6 +387,7 @@
       "https://learn.chatgpt.com/docs/customization/overview",
       "https://learn.chatgpt.com/docs/cyber-safety",
       "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration",
+      "https://learn.chatgpt.com/docs/developer-settings",
       "https://learn.chatgpt.com/docs/developers",
       "https://learn.chatgpt.com/docs/dots",
       "https://learn.chatgpt.com/docs/dots/channels",
@@ -414,7 +401,6 @@
       "https://learn.chatgpt.com/docs/enterprise/agent-security",
       "https://learn.chatgpt.com/docs/enterprise/analytics-api",
       "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
-      "https://learn.chatgpt.com/docs/enterprise/bedrock-through-litellm",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-space",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
@@ -425,7 +411,10 @@
       "https://learn.chatgpt.com/docs/enterprise/compliance-api",
       "https://learn.chatgpt.com/docs/enterprise/configuration-server",
       "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
+      "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai",
+      "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies",
       "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide",
+      "https://learn.chatgpt.com/docs/enterprise/dots-security",
       "https://learn.chatgpt.com/docs/enterprise/dynamic-groups",
       "https://learn.chatgpt.com/docs/enterprise/education-plans",
       "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
@@ -457,6 +446,7 @@
       "https://learn.chatgpt.com/docs/environments/git-worktrees",
       "https://learn.chatgpt.com/docs/environments/local-environment",
       "https://learn.chatgpt.com/docs/environments/modes",
+      "https://learn.chatgpt.com/docs/environments/network-file-systems",
       "https://learn.chatgpt.com/docs/extend/mcp",
       "https://learn.chatgpt.com/docs/extend/record-and-replay",
       "https://learn.chatgpt.com/docs/feature-maturity",
@@ -477,7 +467,6 @@
       "https://learn.chatgpt.com/docs/mcp-server",
       "https://learn.chatgpt.com/docs/migrate-custom-gpts",
       "https://learn.chatgpt.com/docs/mobile",
-      "https://learn.chatgpt.com/docs/model-catalogs",
       "https://learn.chatgpt.com/docs/model-selection",
       "https://learn.chatgpt.com/docs/models",
       "https://learn.chatgpt.com/docs/non-interactive-mode",
@@ -507,6 +496,8 @@
       "https://learn.chatgpt.com/docs/security/cli/faq",
       "https://learn.chatgpt.com/docs/security/cli/reference",
       "https://learn.chatgpt.com/docs/security/faq",
+      "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+      "https://learn.chatgpt.com/docs/security/notifications",
       "https://learn.chatgpt.com/docs/security/plugin",
       "https://learn.chatgpt.com/docs/security/plugin/changelog",
       "https://learn.chatgpt.com/docs/security/plugin/code-changes",
@@ -518,6 +509,7 @@
       "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
       "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports",
       "https://learn.chatgpt.com/docs/security/plugin/workbench",
+      "https://learn.chatgpt.com/docs/security/scanner-imports",
       "https://learn.chatgpt.com/docs/security/sdk",
       "https://learn.chatgpt.com/docs/security/security-review",
       "https://learn.chatgpt.com/docs/security/setup",
@@ -528,6 +520,7 @@
       "https://learn.chatgpt.com/docs/sites/data-and-connections",
       "https://learn.chatgpt.com/docs/sites/managing-a-site",
       "https://learn.chatgpt.com/docs/sites/publishing-and-sharing",
+      "https://learn.chatgpt.com/docs/sites/usage-and-cost",
       "https://learn.chatgpt.com/docs/skills-and-plugins",
       "https://learn.chatgpt.com/docs/space",
       "https://learn.chatgpt.com/docs/space/agents",
@@ -547,12 +540,15 @@
       "https://learn.chatgpt.com/docs/whats-new/devday-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
       "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
       "https://learn.chatgpt.com/docs/windows/windows-app",
       "https://learn.chatgpt.com/docs/windows/windows-sandbox",
-      "https://learn.chatgpt.com/docs/windows/wsl"
+      "https://learn.chatgpt.com/docs/windows/wsl",
+      "https://learn.chatgpt.com/docs/working-with-agents"
     ],
     "discovery_status": "complete",
     "html_fallback_urls": [
@@ -598,6 +594,7 @@
       "https://learn.chatgpt.com/docs/customization/overview",
       "https://learn.chatgpt.com/docs/cyber-safety",
       "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration",
+      "https://learn.chatgpt.com/docs/developer-settings",
       "https://learn.chatgpt.com/docs/developers",
       "https://learn.chatgpt.com/docs/dots",
       "https://learn.chatgpt.com/docs/dots/channels",
@@ -611,7 +608,6 @@
       "https://learn.chatgpt.com/docs/enterprise/agent-security",
       "https://learn.chatgpt.com/docs/enterprise/analytics-api",
       "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
-      "https://learn.chatgpt.com/docs/enterprise/bedrock-through-litellm",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-space",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
@@ -622,7 +618,10 @@
       "https://learn.chatgpt.com/docs/enterprise/compliance-api",
       "https://learn.chatgpt.com/docs/enterprise/configuration-server",
       "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
+      "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai",
+      "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies",
       "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide",
+      "https://learn.chatgpt.com/docs/enterprise/dots-security",
       "https://learn.chatgpt.com/docs/enterprise/dynamic-groups",
       "https://learn.chatgpt.com/docs/enterprise/education-plans",
       "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
@@ -654,6 +653,7 @@
       "https://learn.chatgpt.com/docs/environments/git-worktrees",
       "https://learn.chatgpt.com/docs/environments/local-environment",
       "https://learn.chatgpt.com/docs/environments/modes",
+      "https://learn.chatgpt.com/docs/environments/network-file-systems",
       "https://learn.chatgpt.com/docs/extend/mcp",
       "https://learn.chatgpt.com/docs/extend/record-and-replay",
       "https://learn.chatgpt.com/docs/feature-maturity",
@@ -674,7 +674,6 @@
       "https://learn.chatgpt.com/docs/mcp-server",
       "https://learn.chatgpt.com/docs/migrate-custom-gpts",
       "https://learn.chatgpt.com/docs/mobile",
-      "https://learn.chatgpt.com/docs/model-catalogs",
       "https://learn.chatgpt.com/docs/model-selection",
       "https://learn.chatgpt.com/docs/models",
       "https://learn.chatgpt.com/docs/non-interactive-mode",
@@ -703,6 +702,8 @@
       "https://learn.chatgpt.com/docs/security/cli/faq",
       "https://learn.chatgpt.com/docs/security/cli/reference",
       "https://learn.chatgpt.com/docs/security/faq",
+      "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+      "https://learn.chatgpt.com/docs/security/notifications",
       "https://learn.chatgpt.com/docs/security/plugin",
       "https://learn.chatgpt.com/docs/security/plugin/changelog",
       "https://learn.chatgpt.com/docs/security/plugin/code-changes",
@@ -714,6 +715,7 @@
       "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
       "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports",
       "https://learn.chatgpt.com/docs/security/plugin/workbench",
+      "https://learn.chatgpt.com/docs/security/scanner-imports",
       "https://learn.chatgpt.com/docs/security/sdk",
       "https://learn.chatgpt.com/docs/security/security-review",
       "https://learn.chatgpt.com/docs/security/setup",
@@ -724,6 +726,7 @@
       "https://learn.chatgpt.com/docs/sites/data-and-connections",
       "https://learn.chatgpt.com/docs/sites/managing-a-site",
       "https://learn.chatgpt.com/docs/sites/publishing-and-sharing",
+      "https://learn.chatgpt.com/docs/sites/usage-and-cost",
       "https://learn.chatgpt.com/docs/skills-and-plugins",
       "https://learn.chatgpt.com/docs/space",
       "https://learn.chatgpt.com/docs/space/agents",
@@ -743,12 +746,15 @@
       "https://learn.chatgpt.com/docs/whats-new/devday-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
       "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
       "https://learn.chatgpt.com/docs/windows/windows-app",
       "https://learn.chatgpt.com/docs/windows/windows-sandbox",
-      "https://learn.chatgpt.com/docs/windows/wsl"
+      "https://learn.chatgpt.com/docs/windows/wsl",
+      "https://learn.chatgpt.com/docs/working-with-agents"
     ],
     "mirrored_paths": [
       "learn.chatgpt.com/docs/administration/index.md",
@@ -790,6 +796,7 @@
       "learn.chatgpt.com/docs/customization/overview/index.md",
       "learn.chatgpt.com/docs/cyber-safety/index.md",
       "learn.chatgpt.com/docs/cyber-safety/recommended-configuration/index.md",
+      "learn.chatgpt.com/docs/developer-settings/index.md",
       "learn.chatgpt.com/docs/developers/index.md",
       "learn.chatgpt.com/docs/dots/channels/index.md",
       "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
@@ -803,7 +810,6 @@
       "learn.chatgpt.com/docs/enterprise/agent-security/index.md",
       "learn.chatgpt.com/docs/enterprise/analytics-api/index.md",
       "learn.chatgpt.com/docs/enterprise/apps-and-connectors/index.md",
-      "learn.chatgpt.com/docs/enterprise/bedrock-through-litellm/index.md",
       "learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams/index.md",
       "learn.chatgpt.com/docs/enterprise/chatgpt-space/index.md",
       "learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security/index.md",
@@ -814,7 +820,10 @@
       "learn.chatgpt.com/docs/enterprise/compliance-api/index.md",
       "learn.chatgpt.com/docs/enterprise/configuration-server/index.md",
       "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md",
+      "learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai/index.md",
+      "learn.chatgpt.com/docs/enterprise/desktop-browser-policies/index.md",
       "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md",
+      "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
       "learn.chatgpt.com/docs/enterprise/dynamic-groups/index.md",
       "learn.chatgpt.com/docs/enterprise/education-plans/index.md",
       "learn.chatgpt.com/docs/enterprise/gateway-compatibility/index.md",
@@ -846,6 +855,7 @@
       "learn.chatgpt.com/docs/environments/git-worktrees/index.md",
       "learn.chatgpt.com/docs/environments/local-environment/index.md",
       "learn.chatgpt.com/docs/environments/modes/index.md",
+      "learn.chatgpt.com/docs/environments/network-file-systems/index.md",
       "learn.chatgpt.com/docs/extend/mcp/index.md",
       "learn.chatgpt.com/docs/extend/record-and-replay/index.md",
       "learn.chatgpt.com/docs/feature-maturity/index.md",
@@ -867,7 +877,6 @@
       "learn.chatgpt.com/docs/mcp-server/index.md",
       "learn.chatgpt.com/docs/migrate-custom-gpts/index.md",
       "learn.chatgpt.com/docs/mobile/index.md",
-      "learn.chatgpt.com/docs/model-catalogs/index.md",
       "learn.chatgpt.com/docs/model-selection/index.md",
       "learn.chatgpt.com/docs/models/index.md",
       "learn.chatgpt.com/docs/non-interactive-mode/index.md",
@@ -895,7 +904,9 @@
       "learn.chatgpt.com/docs/security/cli/index.md",
       "learn.chatgpt.com/docs/security/cli/reference/index.md",
       "learn.chatgpt.com/docs/security/faq/index.md",
+      "learn.chatgpt.com/docs/security/findings-and-fixes/index.md",
       "learn.chatgpt.com/docs/security/index.md",
+      "learn.chatgpt.com/docs/security/notifications/index.md",
       "learn.chatgpt.com/docs/security/plugin/changelog/index.md",
       "learn.chatgpt.com/docs/security/plugin/code-changes/index.md",
       "learn.chatgpt.com/docs/security/plugin/deep-scans/index.md",
@@ -907,6 +918,7 @@
       "learn.chatgpt.com/docs/security/plugin/triage-backlog/index.md",
       "learn.chatgpt.com/docs/security/plugin/vulnerability-reports/index.md",
       "learn.chatgpt.com/docs/security/plugin/workbench/index.md",
+      "learn.chatgpt.com/docs/security/scanner-imports/index.md",
       "learn.chatgpt.com/docs/security/sdk/index.md",
       "learn.chatgpt.com/docs/security/security-review/index.md",
       "learn.chatgpt.com/docs/security/setup/index.md",
@@ -917,6 +929,7 @@
       "learn.chatgpt.com/docs/sites/index.md",
       "learn.chatgpt.com/docs/sites/managing-a-site/index.md",
       "learn.chatgpt.com/docs/sites/publishing-and-sharing/index.md",
+      "learn.chatgpt.com/docs/sites/usage-and-cost/index.md",
       "learn.chatgpt.com/docs/skills-and-plugins/index.md",
       "learn.chatgpt.com/docs/space/agents/index.md",
       "learn.chatgpt.com/docs/space/collaboration/index.md",
@@ -935,15 +948,18 @@
       "learn.chatgpt.com/docs/whats-new/devday-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/dots-october-28-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/dots-october-9-2026/index.md",
+      "learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol/index.md",
       "learn.chatgpt.com/docs/whats-new/index.md",
+      "learn.chatgpt.com/docs/whats-new/november-2-6-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/october-26-30-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/october-5-9-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/september-28-october-2-2026/index.md",
       "learn.chatgpt.com/docs/windows/windows-app/index.md",
       "learn.chatgpt.com/docs/windows/windows-sandbox/index.md",
-      "learn.chatgpt.com/docs/windows/wsl/index.md"
+      "learn.chatgpt.com/docs/windows/wsl/index.md",
+      "learn.chatgpt.com/docs/working-with-agents/index.md"
     ],
-    "mirrored_paths_count": 191,
+    "mirrored_paths_count": 201,
     "mirrored_urls": [
       "https://learn.chatgpt.com/docs",
       "https://learn.chatgpt.com/docs/administration",
@@ -985,6 +1001,7 @@
       "https://learn.chatgpt.com/docs/customization/overview",
       "https://learn.chatgpt.com/docs/cyber-safety",
       "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration",
+      "https://learn.chatgpt.com/docs/developer-settings",
       "https://learn.chatgpt.com/docs/developers",
       "https://learn.chatgpt.com/docs/dots",
       "https://learn.chatgpt.com/docs/dots/channels",
@@ -998,7 +1015,6 @@
       "https://learn.chatgpt.com/docs/enterprise/agent-security",
       "https://learn.chatgpt.com/docs/enterprise/analytics-api",
       "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
-      "https://learn.chatgpt.com/docs/enterprise/bedrock-through-litellm",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-space",
       "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
@@ -1009,7 +1025,10 @@
       "https://learn.chatgpt.com/docs/enterprise/compliance-api",
       "https://learn.chatgpt.com/docs/enterprise/configuration-server",
       "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
+      "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai",
+      "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies",
       "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide",
+      "https://learn.chatgpt.com/docs/enterprise/dots-security",
       "https://learn.chatgpt.com/docs/enterprise/dynamic-groups",
       "https://learn.chatgpt.com/docs/enterprise/education-plans",
       "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
@@ -1041,6 +1060,7 @@
       "https://learn.chatgpt.com/docs/environments/git-worktrees",
       "https://learn.chatgpt.com/docs/environments/local-environment",
       "https://learn.chatgpt.com/docs/environments/modes",
+      "https://learn.chatgpt.com/docs/environments/network-file-systems",
       "https://learn.chatgpt.com/docs/extend/mcp",
       "https://learn.chatgpt.com/docs/extend/record-and-replay",
       "https://learn.chatgpt.com/docs/feature-maturity",
@@ -1061,7 +1081,6 @@
       "https://learn.chatgpt.com/docs/mcp-server",
       "https://learn.chatgpt.com/docs/migrate-custom-gpts",
       "https://learn.chatgpt.com/docs/mobile",
-      "https://learn.chatgpt.com/docs/model-catalogs",
       "https://learn.chatgpt.com/docs/model-selection",
       "https://learn.chatgpt.com/docs/models",
       "https://learn.chatgpt.com/docs/non-interactive-mode",
@@ -1090,6 +1109,8 @@
       "https://learn.chatgpt.com/docs/security/cli/faq",
       "https://learn.chatgpt.com/docs/security/cli/reference",
       "https://learn.chatgpt.com/docs/security/faq",
+      "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+      "https://learn.chatgpt.com/docs/security/notifications",
       "https://learn.chatgpt.com/docs/security/plugin",
       "https://learn.chatgpt.com/docs/security/plugin/changelog",
       "https://learn.chatgpt.com/docs/security/plugin/code-changes",
@@ -1101,6 +1122,7 @@
       "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
       "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports",
       "https://learn.chatgpt.com/docs/security/plugin/workbench",
+      "https://learn.chatgpt.com/docs/security/scanner-imports",
       "https://learn.chatgpt.com/docs/security/sdk",
       "https://learn.chatgpt.com/docs/security/security-review",
       "https://learn.chatgpt.com/docs/security/setup",
@@ -1111,6 +1133,7 @@
       "https://learn.chatgpt.com/docs/sites/data-and-connections",
       "https://learn.chatgpt.com/docs/sites/managing-a-site",
       "https://learn.chatgpt.com/docs/sites/publishing-and-sharing",
+      "https://learn.chatgpt.com/docs/sites/usage-and-cost",
       "https://learn.chatgpt.com/docs/skills-and-plugins",
       "https://learn.chatgpt.com/docs/space",
       "https://learn.chatgpt.com/docs/space/agents",
@@ -1130,12 +1153,15 @@
       "https://learn.chatgpt.com/docs/whats-new/devday-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
       "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
       "https://learn.chatgpt.com/docs/windows/windows-app",
       "https://learn.chatgpt.com/docs/windows/windows-sandbox",
-      "https://learn.chatgpt.com/docs/windows/wsl"
+      "https://learn.chatgpt.com/docs/windows/wsl",
+      "https://learn.chatgpt.com/docs/working-with-agents"
     ],
     "new_discovered_urls_since_last_run": [],
     "page_fetch_errors": [],
@@ -1186,6 +1212,7 @@
           "https://learn.chatgpt.com/docs/customization/overview",
           "https://learn.chatgpt.com/docs/cyber-safety",
           "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration",
+          "https://learn.chatgpt.com/docs/developer-settings",
           "https://learn.chatgpt.com/docs/developers",
           "https://learn.chatgpt.com/docs/dots",
           "https://learn.chatgpt.com/docs/dots/channels",
@@ -1199,7 +1226,6 @@
           "https://learn.chatgpt.com/docs/enterprise/agent-security",
           "https://learn.chatgpt.com/docs/enterprise/analytics-api",
           "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
-          "https://learn.chatgpt.com/docs/enterprise/bedrock-through-litellm",
           "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
           "https://learn.chatgpt.com/docs/enterprise/chatgpt-space",
           "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
@@ -1210,7 +1236,10 @@
           "https://learn.chatgpt.com/docs/enterprise/compliance-api",
           "https://learn.chatgpt.com/docs/enterprise/configuration-server",
           "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
+          "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai",
+          "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies",
           "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide",
+          "https://learn.chatgpt.com/docs/enterprise/dots-security",
           "https://learn.chatgpt.com/docs/enterprise/dynamic-groups",
           "https://learn.chatgpt.com/docs/enterprise/education-plans",
           "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
@@ -1242,6 +1271,7 @@
           "https://learn.chatgpt.com/docs/environments/git-worktrees",
           "https://learn.chatgpt.com/docs/environments/local-environment",
           "https://learn.chatgpt.com/docs/environments/modes",
+          "https://learn.chatgpt.com/docs/environments/network-file-systems",
           "https://learn.chatgpt.com/docs/extend/mcp",
           "https://learn.chatgpt.com/docs/extend/record-and-replay",
           "https://learn.chatgpt.com/docs/feature-maturity",
@@ -1262,7 +1292,6 @@
           "https://learn.chatgpt.com/docs/mcp-server",
           "https://learn.chatgpt.com/docs/migrate-custom-gpts",
           "https://learn.chatgpt.com/docs/mobile",
-          "https://learn.chatgpt.com/docs/model-catalogs",
           "https://learn.chatgpt.com/docs/model-selection",
           "https://learn.chatgpt.com/docs/models",
           "https://learn.chatgpt.com/docs/non-interactive-mode",
@@ -1292,6 +1321,8 @@
           "https://learn.chatgpt.com/docs/security/cli/faq",
           "https://learn.chatgpt.com/docs/security/cli/reference",
           "https://learn.chatgpt.com/docs/security/faq",
+          "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+          "https://learn.chatgpt.com/docs/security/notifications",
           "https://learn.chatgpt.com/docs/security/plugin",
           "https://learn.chatgpt.com/docs/security/plugin/changelog",
           "https://learn.chatgpt.com/docs/security/plugin/code-changes",
@@ -1303,6 +1334,7 @@
           "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
           "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports",
           "https://learn.chatgpt.com/docs/security/plugin/workbench",
+          "https://learn.chatgpt.com/docs/security/scanner-imports",
           "https://learn.chatgpt.com/docs/security/sdk",
           "https://learn.chatgpt.com/docs/security/security-review",
           "https://learn.chatgpt.com/docs/security/setup",
@@ -1313,6 +1345,7 @@
           "https://learn.chatgpt.com/docs/sites/data-and-connections",
           "https://learn.chatgpt.com/docs/sites/managing-a-site",
           "https://learn.chatgpt.com/docs/sites/publishing-and-sharing",
+          "https://learn.chatgpt.com/docs/sites/usage-and-cost",
           "https://learn.chatgpt.com/docs/skills-and-plugins",
           "https://learn.chatgpt.com/docs/space",
           "https://learn.chatgpt.com/docs/space/agents",
@@ -1332,14 +1365,17 @@
           "https://learn.chatgpt.com/docs/whats-new/devday-2026",
           "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
           "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
+          "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+          "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
           "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
           "https://learn.chatgpt.com/docs/windows/windows-app",
           "https://learn.chatgpt.com/docs/windows/windows-sandbox",
-          "https://learn.chatgpt.com/docs/windows/wsl"
+          "https://learn.chatgpt.com/docs/windows/wsl",
+          "https://learn.chatgpt.com/docs/working-with-agents"
         ],
-        "discovered_urls_sha256": "00dc1b75ff461e61d1e5627f29e61a8c8115f1fe96bb5700e5a99cd15a32ae4e",
+        "discovered_urls_sha256": "675ada3e527d5a57bd5e89c4a1f6be694169de9f43da0cbd967b8481591e985c",
         "status": "complete",
         "unique_discovered_urls": [
           "https://learn.chatgpt.com/docs",
@@ -1382,6 +1418,7 @@
           "https://learn.chatgpt.com/docs/customization/overview",
           "https://learn.chatgpt.com/docs/cyber-safety",
           "https://learn.chatgpt.com/docs/cyber-safety/recommended-configuration",
+          "https://learn.chatgpt.com/docs/developer-settings",
           "https://learn.chatgpt.com/docs/developers",
           "https://learn.chatgpt.com/docs/dots",
           "https://learn.chatgpt.com/docs/dots/channels",
@@ -1395,7 +1432,6 @@
           "https://learn.chatgpt.com/docs/enterprise/agent-security",
           "https://learn.chatgpt.com/docs/enterprise/analytics-api",
           "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors",
-          "https://learn.chatgpt.com/docs/enterprise/bedrock-through-litellm",
           "https://learn.chatgpt.com/docs/enterprise/chatgpt-slack-and-teams",
           "https://learn.chatgpt.com/docs/enterprise/chatgpt-space",
           "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
@@ -1406,7 +1442,10 @@
           "https://learn.chatgpt.com/docs/enterprise/compliance-api",
           "https://learn.chatgpt.com/docs/enterprise/configuration-server",
           "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway",
+          "https://learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai",
+          "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies",
           "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide",
+          "https://learn.chatgpt.com/docs/enterprise/dots-security",
           "https://learn.chatgpt.com/docs/enterprise/dynamic-groups",
           "https://learn.chatgpt.com/docs/enterprise/education-plans",
           "https://learn.chatgpt.com/docs/enterprise/gateway-compatibility",
@@ -1438,6 +1477,7 @@
           "https://learn.chatgpt.com/docs/environments/git-worktrees",
           "https://learn.chatgpt.com/docs/environments/local-environment",
           "https://learn.chatgpt.com/docs/environments/modes",
+          "https://learn.chatgpt.com/docs/environments/network-file-systems",
           "https://learn.chatgpt.com/docs/extend/mcp",
           "https://learn.chatgpt.com/docs/extend/record-and-replay",
           "https://learn.chatgpt.com/docs/feature-maturity",
@@ -1458,7 +1498,6 @@
           "https://learn.chatgpt.com/docs/mcp-server",
           "https://learn.chatgpt.com/docs/migrate-custom-gpts",
           "https://learn.chatgpt.com/docs/mobile",
-          "https://learn.chatgpt.com/docs/model-catalogs",
           "https://learn.chatgpt.com/docs/model-selection",
           "https://learn.chatgpt.com/docs/models",
           "https://learn.chatgpt.com/docs/non-interactive-mode",
@@ -1488,6 +1527,8 @@
           "https://learn.chatgpt.com/docs/security/cli/faq",
           "https://learn.chatgpt.com/docs/security/cli/reference",
           "https://learn.chatgpt.com/docs/security/faq",
+          "https://learn.chatgpt.com/docs/security/findings-and-fixes",
+          "https://learn.chatgpt.com/docs/security/notifications",
           "https://learn.chatgpt.com/docs/security/plugin",
           "https://learn.chatgpt.com/docs/security/plugin/changelog",
           "https://learn.chatgpt.com/docs/security/plugin/code-changes",
@@ -1499,6 +1540,7 @@
           "https://learn.chatgpt.com/docs/security/plugin/triage-backlog",
           "https://learn.chatgpt.com/docs/security/plugin/vulnerability-reports",
           "https://learn.chatgpt.com/docs/security/plugin/workbench",
+          "https://learn.chatgpt.com/docs/security/scanner-imports",
           "https://learn.chatgpt.com/docs/security/sdk",
           "https://learn.chatgpt.com/docs/security/security-review",
           "https://learn.chatgpt.com/docs/security/setup",
@@ -1509,6 +1551,7 @@
           "https://learn.chatgpt.com/docs/sites/data-and-connections",
           "https://learn.chatgpt.com/docs/sites/managing-a-site",
           "https://learn.chatgpt.com/docs/sites/publishing-and-sharing",
+          "https://learn.chatgpt.com/docs/sites/usage-and-cost",
           "https://learn.chatgpt.com/docs/skills-and-plugins",
           "https://learn.chatgpt.com/docs/space",
           "https://learn.chatgpt.com/docs/space/agents",
@@ -1528,12 +1571,15 @@
           "https://learn.chatgpt.com/docs/whats-new/devday-2026",
           "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
           "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
+          "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+          "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
           "https://learn.chatgpt.com/docs/whats-new/september-28-october-2-2026",
           "https://learn.chatgpt.com/docs/windows/windows-app",
           "https://learn.chatgpt.com/docs/windows/windows-sandbox",
-          "https://learn.chatgpt.com/docs/windows/wsl"
+          "https://learn.chatgpt.com/docs/windows/wsl",
+          "https://learn.chatgpt.com/docs/working-with-agents"
         ]
       }
     },
@@ -1556,11 +1602,11 @@
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
   "model_catalog": {
-    "source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
+    "source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
     "source_path": "codex-rs/models-manager/models.json",
-    "source_ref": "rust-v0.166.0",
+    "source_ref": "rust-v0.172.0",
     "status": "complete",
-    "version": "0.166.0"
+    "version": "0.172.0"
   },
   "platform_tool_guides": {
     "candidate_urls": [
@@ -1666,10 +1712,14 @@
   },
   "system_skills": {
     "counts": {
-      "mirrored_paths_count": 49,
+      "mirrored_paths_count": 53,
       "page_fetch_errors": 0
     },
     "mirrored_paths": [
+      "dot_codex/skills/dot_system/create-statusline/SKILL.md",
+      "dot_codex/skills/dot_system/create-statusline/agents/openai.yaml",
+      "dot_codex/skills/dot_system/create-statusline/assets/statusline.py",
+      "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts",
       "dot_codex/skills/dot_system/dot_codex-system-skills.marker",
       "dot_codex/skills/dot_system/imagegen/LICENSE.txt",
       "dot_codex/skills/dot_system/imagegen/SKILL.md",
@@ -1720,13 +1770,13 @@
       "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py",
       "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py"
     ],
-    "mirrored_paths_count": 49,
+    "mirrored_paths_count": 53,
     "output_prefix": "dot_codex/skills/dot_system/",
     "page_fetch_errors": [],
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-10-30T22:02:26+00:00",
+    "last_successful_full_sync_at": "2026-11-25T07:29:09+00:00",
     "status": "complete"
   }
 }

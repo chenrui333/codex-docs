@@ -7,6 +7,11 @@
     },
     {
       "enabled": false,
+      "key": "agent_message_board_mcp",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "analytics_plan_history",
       "stage": "experimental"
     },
@@ -47,6 +52,11 @@
     },
     {
       "enabled": false,
+      "key": "apps_early_resource_discovery",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "apps_mcp_path_override",
       "stage": "removed"
     },
@@ -58,6 +68,11 @@
     {
       "enabled": false,
       "key": "async_compaction",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "async_compaction_root_only",
       "stage": "under development"
     },
     {
@@ -97,6 +112,11 @@
     },
     {
       "enabled": false,
+      "key": "catalog_apps_instructions",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "chronicle",
       "stage": "under development"
     },
@@ -104,6 +124,11 @@
       "enabled": true,
       "key": "cli_daybreak",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "cli_resume_account_check",
+      "stage": "under development"
     },
     {
       "enabled": false,
@@ -123,7 +148,12 @@
     {
       "enabled": false,
       "key": "code_mode_host_grpc",
-      "stage": "under development"
+      "stage": "removed"
+    },
+    {
+      "enabled": true,
+      "key": "code_mode_host_output_truncation",
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -171,6 +201,11 @@
       "stage": "removed"
     },
     {
+      "enabled": false,
+      "key": "command_sessions_world_state",
+      "stage": "under development"
+    },
+    {
       "enabled": true,
       "key": "compaction_image_budget",
       "stage": "stable"
@@ -183,6 +218,11 @@
     {
       "enabled": false,
       "key": "concurrent_reasoning_summaries",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "connector_tool_result_passthrough",
       "stage": "under development"
     },
     {
@@ -221,6 +261,16 @@
       "stage": "stable"
     },
     {
+      "enabled": true,
+      "key": "daemon_updates",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "daybreak_program_propagation",
+      "stage": "under development"
+    },
+    {
       "enabled": false,
       "key": "default_mode_request_user_input",
       "stage": "under development"
@@ -236,9 +286,9 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "deferred_tool_world_state",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -301,6 +351,21 @@
       "stage": "stable"
     },
     {
+      "enabled": false,
+      "key": "file_backed_tool_audio",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "gateway_setup_wizard",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "gcp_setup_wizard",
+      "stage": "stable"
+    },
+    {
       "enabled": true,
       "key": "goals",
       "stage": "stable"
@@ -317,6 +382,11 @@
     },
     {
       "enabled": false,
+      "key": "guardian_denial_reconsideration",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "guardian_enhanced_node_repl_transcripts",
       "stage": "under development"
     },
@@ -326,8 +396,18 @@
       "stage": "removed"
     },
     {
+      "enabled": true,
+      "key": "guardian_include_additional_context",
+      "stage": "stable"
+    },
+    {
       "enabled": false,
       "key": "guardian_native_multi_agent_history",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "guardian_nested_approval_context",
       "stage": "under development"
     },
     {
@@ -392,6 +472,11 @@
     },
     {
       "enabled": false,
+      "key": "image_generation_animation",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "image_resize_notice",
       "stage": "under development"
     },
@@ -426,13 +511,33 @@
       "stage": "stable"
     },
     {
+      "enabled": false,
+      "key": "incremental_exec_tools",
+      "stage": "under development"
+    },
+    {
       "enabled": true,
       "key": "incremental_tools",
       "stage": "stable"
     },
     {
       "enabled": true,
+      "key": "incremental_tools_legacy",
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
+      "key": "incremental_tools_legacy_gcp",
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
       "key": "instant_interrupt",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "interrupt_on_cancel",
       "stage": "under development"
     },
     {
@@ -471,14 +576,24 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "mcp_connection_sharing",
-      "stage": "under development"
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
+      "key": "mcp_lazy_stdio_startup",
+      "stage": "stable"
     },
     {
       "enabled": true,
       "key": "mcp_oauth_refresh_coordination",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "mcp_shared_repl_cwd",
+      "stage": "under development"
     },
     {
       "enabled": false,
@@ -503,7 +618,7 @@
     {
       "enabled": true,
       "key": "multi_agent",
-      "stage": "stable"
+      "stage": "deprecated"
     },
     {
       "enabled": false,
@@ -523,6 +638,11 @@
     {
       "enabled": false,
       "key": "multi_env_copy_file",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "multi_environment_mcp",
       "stage": "under development"
     },
     {
@@ -557,13 +677,18 @@
     },
     {
       "enabled": false,
+      "key": "per_environment_context",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "personality",
       "stage": "removed"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "key": "plugin_discovery_prefetch",
-      "stage": "stable"
+      "stage": "removed"
     },
     {
       "enabled": false,
@@ -609,6 +734,11 @@
       "enabled": true,
       "key": "realtime_conversation",
       "stage": "removed"
+    },
+    {
+      "enabled": false,
+      "key": "realtime_frames_local",
+      "stage": "under development"
     },
     {
       "enabled": true,
@@ -658,7 +788,7 @@
     {
       "enabled": false,
       "key": "respect_system_proxy",
-      "stage": "under development"
+      "stage": "experimental"
     },
     {
       "enabled": false,
@@ -672,13 +802,18 @@
     },
     {
       "enabled": false,
-      "key": "retain_client_developer_messages",
+      "key": "restored_history_prewarm",
       "stage": "under development"
     },
     {
       "enabled": false,
-      "key": "retain_client_tool_outputs",
+      "key": "retain_client_developer_messages",
       "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "retain_client_tool_outputs",
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -693,6 +828,11 @@
     {
       "enabled": false,
       "key": "runtime_metrics",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "safe_image_decoder",
       "stage": "under development"
     },
     {
@@ -806,6 +946,11 @@
       "stage": "under development"
     },
     {
+      "enabled": false,
+      "key": "suppress_model_change_announcements",
+      "stage": "stable"
+    },
+    {
       "enabled": true,
       "key": "system_proxy_fallback",
       "stage": "stable"
@@ -857,8 +1002,18 @@
     },
     {
       "enabled": false,
+      "key": "tui_extensions_statusline",
+      "stage": "experimental"
+    },
+    {
+      "enabled": false,
       "key": "tui_multi_backend",
       "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "tui_workspace",
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -896,14 +1051,14 @@
       "stage": "removed"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "unified_image_budget",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "untrusted_as_tool_output",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -923,6 +1078,11 @@
     {
       "enabled": false,
       "key": "use_xaa",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "utc_environment_date",
       "stage": "under development"
     },
     {
@@ -971,42 +1131,52 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.166.0",
+  "codex_cli_version": "codex-cli 0.173.0",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
-      "api_key_cyber_access_programs",
       "api_key_model_discovery",
       "auth_elicitation",
       "bedrock_setup_wizard",
-      "browser_annotation_api",
       "cli_daybreak",
       "code_mode_host",
+      "code_mode_host_output_truncation",
       "code_mode_interrupt",
       "compaction_image_budget",
       "content_item_kinds",
       "daemon_auto_start",
+      "daemon_updates",
+      "deferred_tool_world_state",
+      "gcp_setup_wizard",
+      "guardian_include_additional_context",
       "guardian_reuse_parent_compaction",
       "image_generation",
-      "in_app_voice",
       "incremental_tools",
+      "incremental_tools_legacy",
+      "incremental_tools_legacy_gcp",
       "login_shell_package_path",
+      "mcp_connection_sharing",
       "mcp_oauth_refresh_coordination",
       "mentions_v2",
       "multi_agent_v2",
-      "plugin_discovery_prefetch",
       "prediction_preserve_parent_tools",
       "reasoning_effort_override",
       "recommended_plugins",
+      "respect_system_proxy",
+      "retain_client_tool_outputs",
       "secret_auth_storage",
       "skill_search",
       "sleep_tool",
+      "suppress_model_change_announcements",
       "system_proxy_fallback",
       "tool_call_mcp_elicitation",
       "tool_suggest",
+      "tui_extensions_statusline",
+      "tui_workspace",
       "unbounded_connection_retries",
       "unified_exec_tty",
-      "view_image",
+      "unified_image_budget",
+      "untrusted_as_tool_output",
       "write_stdin_approval"
     ],
     "actionable_stages": [
@@ -1015,33 +1185,37 @@
     ],
     "documentation_stage_mismatches": [
       {
-        "cli_stage": "stable",
-        "documentation_stage": "experimental",
-        "key": "memories"
+        "cli_stage": "deprecated",
+        "documentation_stage": "stable",
+        "key": "multi_agent"
       }
     ],
     "missing_in_docs": [
       "agent_message_board",
+      "agent_message_board_mcp",
       "analytics_plan_history",
-      "api_key_cyber_access_programs",
       "api_key_model_discovery",
       "app_server_websocket_compression",
       "apply_patch_freeform",
       "apply_patch_preserve_line_endings",
       "apply_patch_streaming_events",
+      "apps_early_resource_discovery",
       "apps_mcp_path_override",
       "artifact",
       "async_compaction",
+      "async_compaction_root_only",
       "auth_elicitation",
       "background_paginated_rollout_migration",
       "bedrock_setup_wizard",
-      "browser_annotation_api",
+      "catalog_apps_instructions",
       "chronicle",
       "cli_daybreak",
+      "cli_resume_account_check",
       "code_mode",
       "code_mode_buffered_exec",
       "code_mode_host",
       "code_mode_host_grpc",
+      "code_mode_host_output_truncation",
       "code_mode_interrupt",
       "code_mode_only",
       "code_mode_only_strict_3p_tools",
@@ -1051,8 +1225,10 @@
       "codex_apps_mcp_2026_07_28",
       "codex_git_commit",
       "collaboration_modes",
+      "command_sessions_world_state",
       "compaction_image_budget",
       "concurrent_reasoning_summaries",
+      "connector_tool_result_passthrough",
       "content_item_kinds",
       "context_management",
       "credential_masking",
@@ -1060,6 +1236,8 @@
       "current_time_reminder",
       "cwd_relative_turn_diffs",
       "daemon_auto_start",
+      "daemon_updates",
+      "daybreak_program_propagation",
       "default_mode_request_user_input",
       "defer_mailbox_preemption",
       "deferred_executor",
@@ -1074,10 +1252,15 @@
       "experimental_windows_sandbox",
       "external_agent_memory_import",
       "external_migration",
+      "file_backed_tool_audio",
+      "gcp_setup_wizard",
       "guardian_conversation_history_tools",
+      "guardian_denial_reconsideration",
       "guardian_enhanced_node_repl_transcripts",
       "guardian_ext",
+      "guardian_include_additional_context",
       "guardian_native_multi_agent_history",
+      "guardian_nested_approval_context",
       "guardian_node_repl_transcript_images",
       "guardian_recorded_items",
       "guardian_reuse_parent_compaction",
@@ -1089,10 +1272,14 @@
       "guardianv3",
       "image_detail_original",
       "image_generation",
+      "image_generation_animation",
       "image_resize_notice",
-      "in_app_voice",
+      "incremental_exec_tools",
       "incremental_tools",
+      "incremental_tools_legacy",
+      "incremental_tools_legacy_gcp",
       "instant_interrupt",
+      "interrupt_on_cancel",
       "item_ids",
       "js_repl",
       "js_repl_tools_only",
@@ -1102,6 +1289,7 @@
       "mcp_2026_07_28",
       "mcp_connection_sharing",
       "mcp_oauth_refresh_coordination",
+      "mcp_shared_repl_cwd",
       "mcp_tool_list_changed",
       "mentions_v2",
       "model_catalog_in_context",
@@ -1109,16 +1297,19 @@
       "multi_agent_v2",
       "multi_agent_v2_dynamic_tools",
       "multi_env_copy_file",
+      "multi_environment_mcp",
       "non_prefixed_mcp_tool_names",
       "nonfatal_clock_read_errors",
       "omit_app_server_notification_media",
       "omit_skill_descriptions",
       "output_token_replay",
+      "per_environment_context",
       "plugin_discovery_prefetch",
       "plugin_hooks",
       "powershell_shell_version",
       "prediction_preserve_parent_tools",
       "psp",
+      "realtime_frames_local",
       "reasoning_effort_override",
       "recommended_plugins",
       "remote_compaction_v2",
@@ -1130,11 +1321,13 @@
       "respect_system_proxy",
       "responses_websockets",
       "responses_websockets_v2",
+      "restored_history_prewarm",
       "retain_client_developer_messages",
       "retain_client_tool_outputs",
       "rollout_budget",
       "runtime_agent_instances",
       "runtime_metrics",
+      "safe_image_decoder",
       "search_tool",
       "secret_auth_storage",
       "send_async_message",
@@ -1149,11 +1342,11 @@
       "sleep_tool",
       "sqlite",
       "stable_environment_tools",
-      "standalone_web_search",
       "steer",
       "step_model_switching",
       "subagent_default_context_limits",
       "subagent_thread_environments",
+      "suppress_model_change_announcements",
       "system_proxy_fallback",
       "terminal_resize_reflow",
       "terminal_visualization_instructions",
@@ -1164,7 +1357,9 @@
       "tool_suggest",
       "transcript_v2",
       "tui_app_server",
+      "tui_extensions_statusline",
       "tui_multi_backend",
+      "tui_workspace",
       "unavailable_dummy_tools",
       "unbounded_connection_retries",
       "undo",
@@ -1176,7 +1371,7 @@
       "use_legacy_landlock",
       "use_linux_sandbox_bwrap",
       "use_xaa",
-      "view_image",
+      "utc_environment_date",
       "wake_on_agent_messages",
       "windows_sandbox_service",
       "workspace_owner_usage_nudge",
@@ -1189,13 +1384,16 @@
       ],
       "experimental": [
         "analytics_plan_history",
-        "login_shell_package_path"
+        "login_shell_package_path",
+        "respect_system_proxy",
+        "tui_extensions_statusline"
       ],
       "removed": [
         "apply_patch_freeform",
         "apply_patch_preserve_line_endings",
         "apps_mcp_path_override",
         "code_mode_buffered_exec",
+        "code_mode_host_grpc",
         "code_mode_tool_description_first",
         "codex_git_commit",
         "collaboration_modes",
@@ -1211,6 +1409,7 @@
         "js_repl_tools_only",
         "local_thread_store_shared_compression",
         "multi_agent_mode",
+        "plugin_discovery_prefetch",
         "plugin_hooks",
         "remote_compaction_v2",
         "remote_control",
@@ -1239,73 +1438,90 @@
         "worktrees"
       ],
       "stable": [
-        "api_key_cyber_access_programs",
         "api_key_model_discovery",
         "auth_elicitation",
         "bedrock_setup_wizard",
-        "browser_annotation_api",
         "cli_daybreak",
         "code_mode_host",
+        "code_mode_host_output_truncation",
         "code_mode_interrupt",
         "compaction_image_budget",
         "content_item_kinds",
         "daemon_auto_start",
+        "daemon_updates",
+        "deferred_tool_world_state",
+        "gcp_setup_wizard",
+        "guardian_include_additional_context",
         "guardian_reuse_parent_compaction",
         "image_generation",
-        "in_app_voice",
         "incremental_tools",
+        "incremental_tools_legacy",
+        "incremental_tools_legacy_gcp",
+        "mcp_connection_sharing",
         "mcp_oauth_refresh_coordination",
         "mentions_v2",
         "multi_agent_v2",
-        "plugin_discovery_prefetch",
         "prediction_preserve_parent_tools",
         "reasoning_effort_override",
         "recommended_plugins",
+        "retain_client_tool_outputs",
         "secret_auth_storage",
         "skill_search",
         "sleep_tool",
+        "suppress_model_change_announcements",
         "system_proxy_fallback",
         "tool_call_mcp_elicitation",
         "tool_suggest",
+        "tui_workspace",
         "unbounded_connection_retries",
         "unified_exec_tty",
-        "view_image",
+        "unified_image_budget",
+        "untrusted_as_tool_output",
         "write_stdin_approval"
       ],
       "under development": [
         "agent_message_board",
+        "agent_message_board_mcp",
         "app_server_websocket_compression",
         "apply_patch_streaming_events",
+        "apps_early_resource_discovery",
         "artifact",
         "async_compaction",
+        "async_compaction_root_only",
         "background_paginated_rollout_migration",
+        "catalog_apps_instructions",
         "chronicle",
+        "cli_resume_account_check",
         "code_mode",
-        "code_mode_host_grpc",
         "code_mode_only",
         "code_mode_only_strict_3p_tools",
         "code_mode_prewarm",
         "code_mode_tool_search",
         "codex_apps_mcp_2026_07_28",
+        "command_sessions_world_state",
         "concurrent_reasoning_summaries",
+        "connector_tool_result_passthrough",
         "context_management",
         "credential_masking",
         "critical_path_timing",
         "current_time_reminder",
         "cwd_relative_turn_diffs",
+        "daybreak_program_propagation",
         "default_mode_request_user_input",
         "defer_mailbox_preemption",
         "deferred_executor",
-        "deferred_tool_world_state",
         "enable_mcp_apps",
         "exec_permission_approvals",
         "executed_tool_call_metadata",
         "executor_capability_discovery",
         "executor_capability_discovery_v2",
         "external_agent_memory_import",
+        "file_backed_tool_audio",
         "guardian_conversation_history_tools",
+        "guardian_denial_reconsideration",
         "guardian_enhanced_node_repl_transcripts",
         "guardian_native_multi_agent_history",
+        "guardian_nested_approval_context",
         "guardian_node_repl_transcript_images",
         "guardian_recorded_items",
         "guardian_root_handoff_context",
@@ -1313,45 +1529,49 @@
         "guardianv2",
         "guardianv2_decisions_comparison",
         "guardianv3",
+        "image_generation_animation",
         "image_resize_notice",
+        "incremental_exec_tools",
         "instant_interrupt",
+        "interrupt_on_cancel",
         "local_thread_store_compression",
         "mcp_2026_07_28",
-        "mcp_connection_sharing",
+        "mcp_shared_repl_cwd",
         "mcp_tool_list_changed",
         "model_catalog_in_context",
         "multi_agent_v2_dynamic_tools",
         "multi_env_copy_file",
+        "multi_environment_mcp",
         "non_prefixed_mcp_tool_names",
         "nonfatal_clock_read_errors",
         "omit_app_server_notification_media",
         "omit_skill_descriptions",
         "output_token_replay",
+        "per_environment_context",
         "powershell_shell_version",
         "psp",
+        "realtime_frames_local",
         "request_permissions_tool",
-        "respect_system_proxy",
+        "restored_history_prewarm",
         "retain_client_developer_messages",
-        "retain_client_tool_outputs",
         "rollout_budget",
         "runtime_agent_instances",
         "runtime_metrics",
+        "safe_image_decoder",
         "send_message_to_user_async",
         "shell_snapshot_v2",
         "simplified_selection_hints",
         "skill_catalog_deltas",
         "skip_host_skill_discovery",
-        "standalone_web_search",
         "step_model_switching",
         "subagent_default_context_limits",
         "subagent_thread_environments",
         "terminal_visualization_instructions",
         "token_budget",
         "tui_multi_backend",
-        "unified_image_budget",
-        "untrusted_as_tool_output",
         "use_agent_identity",
         "use_xaa",
+        "utc_environment_date",
         "wake_on_agent_messages",
         "windows_sandbox_service"
       ]
@@ -1361,13 +1581,16 @@
     ]
   },
   "docs_feature_keys": [
+    "api_key_cyber_access_programs",
     "apps",
+    "browser_annotation_api",
     "browser_use",
     "browser_use_external",
     "browser_use_full_cdp_access",
     "computer_use",
     "enable_request_compression",
     "fast_mode",
+    "gateway_setup_wizard",
     "goals",
     "guardian_approval",
     "hooks",
@@ -1376,6 +1599,8 @@
     "in_app_dictation",
     "in_app_local_automation",
     "in_app_updates",
+    "in_app_voice",
+    "mcp_lazy_stdio_startup",
     "memories",
     "multi_agent",
     "network_proxy",
@@ -1389,8 +1614,10 @@
     "shell_snapshot",
     "shell_tool",
     "skill_mcp_dependency_install",
+    "standalone_web_search",
     "ultrafast_mode",
     "unified_exec",
+    "view_image",
     "web_search",
     "web_search_cached",
     "web_search_request",
@@ -1400,12 +1627,12 @@
     "config_basic": {
       "parsed_feature_key_count": 13,
       "path": "docs/learn.chatgpt.com/docs/config-file/config-basic/index.md",
-      "sha256": "bc9a09ad1bfd15d5a98846f2ab5e38174a3935d6f13a452885a2064080698f4c"
+      "sha256": "ef66bf6ba4924aa96f3076c44dc989ffacbf4183688d0025058730bb34df2d1d"
     },
     "config_reference": {
-      "parsed_feature_key_count": 34,
+      "parsed_feature_key_count": 41,
       "path": "docs/learn.chatgpt.com/docs/config-file/config-reference/index.md",
-      "sha256": "91d71c400f6ae9da8542e6c632552eac8ce245c019428c81bcdc16be22613d16"
+      "sha256": "1bc17e9905259a0addcb8bf451f3280474c9e413ce5221433956b4b47f238651"
     }
   },
   "observation_environment": {
@@ -1413,9 +1640,17 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
+  "source_commit": "fcff6f6317b59220fa4a928b10c8f75cc706960d",
   "source_defaults": {
     "agent_message_board": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "agent_message_board_mcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -1489,6 +1724,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "apps_early_resource_discovery": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "apps_mcp_path_override": {
       "behavior_evidence": "Removed compatibility flag for the legacy Apps MCP path override.",
       "compatibility_flag": true,
@@ -1507,6 +1750,14 @@
       "stage_from_source": "under development"
     },
     "async_compaction": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "async_compaction_root_only": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -1570,6 +1821,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "catalog_apps_instructions": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "chronicle": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1585,6 +1844,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "cli_resume_account_check": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "code_mode": {
       "compatibility_flag": false,
@@ -1612,12 +1879,21 @@
       "stage_from_source": "stable"
     },
     "code_mode_host_grpc": {
-      "compatibility_flag": false,
-      "configurable": true,
+      "behavior_evidence": "Removed compatibility flag. The local code-mode host always uses gRPC over stdio.",
+      "compatibility_flag": true,
+      "configurable": false,
       "default_enabled": false,
       "default_enabled_expr": "false",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
+    },
+    "code_mode_host_output_truncation": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "code_mode_interrupt": {
       "compatibility_flag": false,
@@ -1694,6 +1970,14 @@
       "effective_behavior": "always_on",
       "stage_from_source": "removed"
     },
+    "command_sessions_world_state": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "compaction_image_budget": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1711,6 +1995,14 @@
       "stage_from_source": "stable"
     },
     "concurrent_reasoning_summaries": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "connector_tool_result_passthrough": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -1774,6 +2066,22 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "daemon_updates": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "daybreak_program_propagation": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "default_mode_request_user_input": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1801,10 +2109,10 @@
     "deferred_tool_world_state": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "elevated_windows_sandbox": {
       "behavior_evidence": "Use the elevated Windows sandbox pipeline (setup + runner).",
@@ -1906,6 +2214,30 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "file_backed_tool_audio": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "gateway_setup_wizard": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "gcp_setup_wizard": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
     "goals": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1930,6 +2262,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "guardian_denial_reconsideration": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "guardian_enhanced_node_repl_transcripts": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1947,7 +2287,23 @@
       "effective_behavior": "unknown",
       "stage_from_source": "removed"
     },
+    "guardian_include_additional_context": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
     "guardian_native_multi_agent_history": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "guardian_nested_approval_context": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2053,6 +2409,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "image_generation_animation": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "image_resize_notice": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2109,7 +2473,31 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "incremental_exec_tools": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "incremental_tools": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "incremental_tools_legacy": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "incremental_tools_legacy_gcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": true,
@@ -2122,6 +2510,14 @@
       "configurable": true,
       "default_enabled": true,
       "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "interrupt_on_cancel": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
@@ -2188,10 +2584,18 @@
     "mcp_connection_sharing": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
+    },
+    "mcp_lazy_stdio_startup": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "mcp_oauth_refresh_coordination": {
       "compatibility_flag": false,
@@ -2200,6 +2604,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "mcp_shared_repl_cwd": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "mcp_tool_list_changed": {
       "compatibility_flag": false,
@@ -2239,7 +2651,7 @@
       "default_enabled": true,
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "stable"
+      "stage_from_source": "deprecated"
     },
     "multi_agent_mode": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op.",
@@ -2267,6 +2679,14 @@
       "stage_from_source": "under development"
     },
     "multi_env_copy_file": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "multi_environment_mcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2322,6 +2742,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "per_environment_context": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "personality": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op.",
       "compatibility_flag": true,
@@ -2332,12 +2760,13 @@
       "stage_from_source": "removed"
     },
     "plugin_discovery_prefetch": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": true,
-      "default_enabled_expr": "true",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "stable"
+      "behavior_evidence": "Removed compatibility flag for plugin discovery prefetch.",
+      "compatibility_flag": true,
+      "configurable": false,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
     },
     "plugin_hooks": {
       "behavior_evidence": "Removed compatibility flag for plugin-bundled lifecycle hooks.",
@@ -2412,6 +2841,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "unknown",
       "stage_from_source": "removed"
+    },
+    "realtime_frames_local": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "reasoning_effort_override": {
       "compatibility_flag": false,
@@ -2496,7 +2933,7 @@
       "default_enabled": false,
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "experimental"
     },
     "responses_websockets": {
       "behavior_evidence": "Legacy rollout flag for Responses API WebSocket transport experiments.",
@@ -2516,6 +2953,14 @@
       "effective_behavior": "unknown",
       "stage_from_source": "removed"
     },
+    "restored_history_prewarm": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "retain_client_developer_messages": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2527,10 +2972,10 @@
     "retain_client_tool_outputs": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "rollout_budget": {
       "compatibility_flag": false,
@@ -2549,6 +2994,14 @@
       "stage_from_source": "under development"
     },
     "runtime_metrics": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "safe_image_decoder": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2739,6 +3192,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "suppress_model_change_announcements": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
     "system_proxy_fallback": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2824,6 +3285,14 @@
       "effective_behavior": "always_on",
       "stage_from_source": "removed"
     },
+    "tui_extensions_statusline": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "experimental"
+    },
     "tui_multi_backend": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2831,6 +3300,14 @@
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
+    },
+    "tui_workspace": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "ultrafast_mode": {
       "compatibility_flag": false,
@@ -2894,18 +3371,18 @@
     "unified_image_budget": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "untrusted_as_tool_output": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "use_agent_identity": {
       "compatibility_flag": false,
@@ -2933,6 +3410,14 @@
       "stage_from_source": "removed"
     },
     "use_xaa": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "utc_environment_date": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -3016,13 +3501,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "6a2e95e2b7014c480f5c543b95f112d79c23551c281050cffaad85d32a9847db",
-    "features_rs_sha256": "092fa6e9bd6b53d4a63aec2130fdfb90b74b28f222135ff34c499b58a53dc963"
+    "client_rs_sha256": "2d1888b4b1bf80856f1d93d5c7ee59c1a61fb5ea7fe8a334d13575780b174aef",
+    "features_rs_sha256": "83ae1489c3dbf604eb2e0d137174a3ff18062d92bbb98bf484283e2c5389133b"
   },
-  "source_ref": "rust-v0.166.0",
+  "source_ref": "rust-v0.173.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/6ff1e1ca3b30fc8b914720681fcf5fe62e95f856/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/6ff1e1ca3b30fc8b914720681fcf5fe62e95f856/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/fcff6f6317b59220fa4a928b10c8f75cc706960d/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/fcff6f6317b59220fa4a928b10c8f75cc706960d/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,

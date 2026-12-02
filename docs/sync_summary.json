@@ -2,23 +2,21 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-10-31T04:33:53+00:00",
-  "manifest_sha256": "2e2e6a64712e46a87700ee10e384bfedb911d3562385566b4accf303b322ea17",
+  "generated_at": "2026-12-02T01:31:04+00:00",
+  "manifest_sha256": "74204568d2b4750a0910b061c8defc8a6d8a93018a0e55ce1ec4209b8fe25ee4",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
-    "codex_cli_release_ref": "rust-v0.166.0",
-    "codex_cli_source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
-    "codex_cli_version": "0.166.0",
-    "codex_cli_version_raw": "codex-cli 0.166.0",
+    "codex_cli_release_ref": "rust-v0.172.0",
+    "codex_cli_source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
+    "codex_cli_version": "0.172.0",
+    "codex_cli_version_raw": "codex-cli 0.172.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
     "sync_scope": "full"
   },
-  "total_files": 296,
+  "total_files": 312,
   "updated": [
-    "learn.chatgpt.com/docs/whats-new/devday-2026/index.md",
-    "learn.chatgpt.com/docs/whats-new/index.md",
-    "learn.chatgpt.com/docs/whats-new/september-28-october-2-2026/index.md"
+    "learn.chatgpt.com/docs/security/notifications/index.md"
   ]
 }

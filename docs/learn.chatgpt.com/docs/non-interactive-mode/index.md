@@ -47,6 +47,8 @@ Use `--ephemeral` when you don't want to persist session rollout files to disk:
 codex exec --ephemeral "triage this repository and suggest next steps"
 ```
 
+For workers with network-mounted home directories, see how to [keep job state local and retain the session rollout](https://learn.chatgpt.com/docs/environments/network-file-systems#run-independent-batch-jobs).
+
 If stdin is piped and you also provide a prompt argument, Codex treats the prompt as the instruction and the piped content as additional context.
 
 This lets you generate input with one command and hand it directly to Codex:
@@ -71,6 +73,10 @@ Use `danger-full-access` only in a controlled environment (for example, an isola
 `--full-auto` is no longer supported. Update scripts to use
 `--sandbox workspace-write`, or use `--approve-for-me` to route approval
 requests through automatic review with the workspace-write sandbox.
+
+Local `codex exec` and `codex review` runs load project configuration and project-defined MCP servers only for trusted projects, even in a writable sandbox. Pass `--trust` to save trust for this and future chats. Project-defined MCP servers can run commands outside the sandbox.
+
+Trust persists with `--ephemeral`. If you marked the project untrusted, change that setting first. You can't combine `--trust` with `--ignore-user-config`.
 
 Use `--ignore-user-config` when you need a run that doesn't load `$CODEX_HOME/config.toml`, and `--ignore-rules` when you need to skip user and project execpolicy `.rules` files for a controlled automation environment.
 
@@ -193,6 +199,10 @@ codex exec resume --last "fix the race conditions you found"
 ```
 
 You can also target a specific session ID with `codex exec resume <SESSION_ID>`.
+Codex reuses the session's working directory, workspace roots, and sandbox
+permissions. To override the working directory or sandbox, pass `-C` or
+`--sandbox` before `resume`. Use `--add-dir` before `resume` to add a
+workspace root to the saved set.
 
 ## Git repository required
 

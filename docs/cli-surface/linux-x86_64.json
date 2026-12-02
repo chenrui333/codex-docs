@@ -1,10 +1,10 @@
 {
-  "codex_cli_version": "0.166.0",
-  "codex_cli_version_raw": "codex-cli 0.166.0",
+  "codex_cli_version": "0.172.0",
+  "codex_cli_version_raw": "codex-cli 0.172.0",
   "command": "codex --help; codex <command> --help",
   "commands": [
     {
-      "description": "Browse all agent sessions on the shared local app-server daemon",
+      "description": "Open the agent command center to browse and switch sessions",
       "name": "agents",
       "options": [
         {
@@ -15,6 +15,14 @@
           ],
           "primary_flag": "--config",
           "synopsis": "-c, --config <key=value>"
+        },
+        {
+          "description": "Run the agents overview with an embedded app server",
+          "flags": [
+            "--no-daemon"
+          ],
+          "primary_flag": "--no-daemon",
+          "synopsis": "--no-daemon"
         },
         {
           "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
@@ -108,6 +116,22 @@
           ],
           "primary_flag": "--disable",
           "synopsis": "--disable <FEATURE>"
+        },
+        {
+          "description": "Connect to an existing app server",
+          "flags": [
+            "--remote"
+          ],
+          "primary_flag": "--remote",
+          "synopsis": "--remote <ADDR>"
+        },
+        {
+          "description": "Environment variable containing the remote WebSocket bearer token",
+          "flags": [
+            "--remote-auth-token-env"
+          ],
+          "primary_flag": "--remote-auth-token-env",
+          "synopsis": "--remote-auth-token-env <ENV_VAR>"
         },
         {
           "description": "Error out when config.toml contains fields that are not recognized by this version of Codex",
@@ -243,6 +267,14 @@
           "synopsis": "--skip-git-repo-check"
         },
         {
+          "description": "Save trust for this project and future chats, including MCP commands outside the sandbox. Persists even with --ephemeral. Does not override an explicitly untrusted project",
+          "flags": [
+            "--trust"
+          ],
+          "primary_flag": "--trust",
+          "synopsis": "--trust"
+        },
+        {
           "description": "Run without persisting session files to disk",
           "flags": [
             "--ephemeral"
@@ -371,6 +403,22 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
+          "description": "Save trust for this project and future chats, including MCP commands outside the sandbox. Persists even with --ephemeral. Does not override an explicitly untrusted project",
+          "flags": [
+            "--trust"
+          ],
+          "primary_flag": "--trust",
+          "synopsis": "--trust"
+        },
+        {
+          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "flags": [
+            "--disable"
+          ],
+          "primary_flag": "--disable",
+          "synopsis": "--disable <FEATURE>"
+        },
+        {
           "description": "Review staged, unstaged, and untracked changes",
           "flags": [
             "--uncommitted"
@@ -385,14 +433,6 @@
           ],
           "primary_flag": "--base",
           "synopsis": "--base <BRANCH>"
-        },
-        {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
-          "flags": [
-            "--disable"
-          ],
-          "primary_flag": "--disable",
-          "synopsis": "--disable <FEATURE>"
         },
         {
           "description": "Review the changes introduced by a commit",
@@ -1124,12 +1164,12 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Opaque JSON value from `codex/sandbox-state` to apply directly",
+          "description": "Route outbound TCP through the managed SOCKS proxy",
           "flags": [
-            "--sandbox-state-json"
+            "--transparent-tcp"
           ],
-          "primary_flag": "--sandbox-state-json",
-          "synopsis": "--sandbox-state-json <JSON>"
+          "primary_flag": "--transparent-tcp",
+          "synopsis": "--transparent-tcp"
         },
         {
           "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
@@ -1140,12 +1180,12 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Add a readable root to the supplied sandbox state. Repeat for multiple roots",
+          "description": "Opaque JSON value from `codex/sandbox-state` to apply directly",
           "flags": [
-            "--sandbox-state-readable-root"
+            "--sandbox-state-json"
           ],
-          "primary_flag": "--sandbox-state-readable-root",
-          "synopsis": "--sandbox-state-readable-root <SANDBOX_STATE_READABLE_ROOT>"
+          "primary_flag": "--sandbox-state-json",
+          "synopsis": "--sandbox-state-json <JSON>"
         },
         {
           "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
@@ -1154,6 +1194,14 @@
           ],
           "primary_flag": "--disable",
           "synopsis": "--disable <FEATURE>"
+        },
+        {
+          "description": "Add a readable root to the supplied sandbox state. Repeat for multiple roots",
+          "flags": [
+            "--sandbox-state-readable-root"
+          ],
+          "primary_flag": "--sandbox-state-readable-root",
+          "synopsis": "--sandbox-state-readable-root <SANDBOX_STATE_READABLE_ROOT>"
         },
         {
           "description": "Disable direct network access in the supplied sandbox state",
@@ -2674,6 +2722,22 @@
           "synopsis": "--linux-sandbox-pid-namespace <MODE>"
         },
         {
+          "description": "Route managed Linux sandbox TCP through the SOCKS proxy",
+          "flags": [
+            "--linux-sandbox-transparent-tcp"
+          ],
+          "primary_flag": "--linux-sandbox-transparent-tcp",
+          "synopsis": "--linux-sandbox-transparent-tcp"
+        },
+        {
+          "description": "Require this HTTP CONNECT proxy for raw TCP from the managed SOCKS listener",
+          "flags": [
+            "--tcp-upstream-proxy"
+          ],
+          "primary_flag": "--tcp-upstream-proxy",
+          "synopsis": "--tcp-upstream-proxy <HOST:PORT>"
+        },
+        {
           "description": "Allow permitted private IP destinations to use the configured upstream proxy. If no valid upstream proxy applies to the request protocol, connect directly. Loopback stays local. This flag does not require upstream routing [env: CODEX_EXEC_SERVER_PROXY_PRIVATE_IPS_VIA_UPSTREAM=]",
           "flags": [
             "--proxy-private-ips-via-upstream"
@@ -2794,12 +2858,36 @@
           "synopsis": "--use-agent-identity-auth"
         },
         {
+          "description": "Read one registration bearer from stdin",
+          "flags": [
+            "--registration-bearer-stdin"
+          ],
+          "primary_flag": "--registration-bearer-stdin",
+          "synopsis": "--registration-bearer-stdin"
+        },
+        {
           "description": "Read rotating executor credentials from stdin; exit when the pipe closes",
           "flags": [
             "--executor-credential-stdin"
           ],
           "primary_flag": "--executor-credential-stdin",
           "synopsis": "--executor-credential-stdin"
+        },
+        {
+          "description": "Read a ChatGPT access token from stdin for HTTPS registration",
+          "flags": [
+            "--chatgpt-token-stdin"
+          ],
+          "primary_flag": "--chatgpt-token-stdin",
+          "synopsis": "--chatgpt-token-stdin"
+        },
+        {
+          "description": "ChatGPT account ID. Must match the token's account claim when present",
+          "flags": [
+            "--chatgpt-account-id"
+          ],
+          "primary_flag": "--chatgpt-account-id",
+          "synopsis": "--chatgpt-account-id <ID>"
         },
         {
           "description": "Sign Direct registration and WebSocket handshake requests with AWS SigV4",
@@ -3134,7 +3222,7 @@
       ],
       "subcommands": [
         {
-          "description": "Browse all agent sessions on the shared local app-server daemon",
+          "description": "Open the agent command center to browse and switch sessions",
           "name": "agents"
         },
         {
@@ -3456,9 +3544,9 @@
     "os": "linux"
   },
   "schema_version": 2,
-  "source_commit": "6ff1e1ca3b30fc8b914720681fcf5fe62e95f856",
+  "source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
   "source_kind": "installed_cli_help_observation",
-  "source_ref": "rust-v0.166.0",
+  "source_ref": "rust-v0.172.0",
   "usage": [
     "codex [OPTIONS] [PROMPT]",
     "codex [OPTIONS] <COMMAND> [ARGS]"
