@@ -261,6 +261,11 @@
       "stage": "stable"
     },
     {
+      "enabled": true,
+      "key": "daemon_updates",
+      "stage": "stable"
+    },
+    {
       "enabled": false,
       "key": "daybreak_program_propagation",
       "stage": "under development"
@@ -457,11 +462,6 @@
     },
     {
       "enabled": false,
-      "key": "hosted_search_policy",
-      "stage": "under development"
-    },
-    {
-      "enabled": false,
       "key": "image_detail_original",
       "stage": "removed"
     },
@@ -576,9 +576,9 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "mcp_connection_sharing",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -1131,7 +1131,7 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.172.0",
+  "codex_cli_version": "codex-cli 0.173.0",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
@@ -1145,6 +1145,7 @@
       "compaction_image_budget",
       "content_item_kinds",
       "daemon_auto_start",
+      "daemon_updates",
       "deferred_tool_world_state",
       "gcp_setup_wizard",
       "guardian_include_additional_context",
@@ -1154,6 +1155,7 @@
       "incremental_tools_legacy",
       "incremental_tools_legacy_gcp",
       "login_shell_package_path",
+      "mcp_connection_sharing",
       "mcp_oauth_refresh_coordination",
       "mentions_v2",
       "multi_agent_v2",
@@ -1234,6 +1236,7 @@
       "current_time_reminder",
       "cwd_relative_turn_diffs",
       "daemon_auto_start",
+      "daemon_updates",
       "daybreak_program_propagation",
       "default_mode_request_user_input",
       "defer_mailbox_preemption",
@@ -1267,7 +1270,6 @@
       "guardianv2.thread_context",
       "guardianv2_decisions_comparison",
       "guardianv3",
-      "hosted_search_policy",
       "image_detail_original",
       "image_generation",
       "image_generation_animation",
@@ -1446,6 +1448,7 @@
         "compaction_image_budget",
         "content_item_kinds",
         "daemon_auto_start",
+        "daemon_updates",
         "deferred_tool_world_state",
         "gcp_setup_wizard",
         "guardian_include_additional_context",
@@ -1454,6 +1457,7 @@
         "incremental_tools",
         "incremental_tools_legacy",
         "incremental_tools_legacy_gcp",
+        "mcp_connection_sharing",
         "mcp_oauth_refresh_coordination",
         "mentions_v2",
         "multi_agent_v2",
@@ -1525,7 +1529,6 @@
         "guardianv2",
         "guardianv2_decisions_comparison",
         "guardianv3",
-        "hosted_search_policy",
         "image_generation_animation",
         "image_resize_notice",
         "incremental_exec_tools",
@@ -1533,7 +1536,6 @@
         "interrupt_on_cancel",
         "local_thread_store_compression",
         "mcp_2026_07_28",
-        "mcp_connection_sharing",
         "mcp_shared_repl_cwd",
         "mcp_tool_list_changed",
         "model_catalog_in_context",
@@ -1638,7 +1640,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
+  "source_commit": "fcff6f6317b59220fa4a928b10c8f75cc706960d",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -2064,6 +2066,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "daemon_updates": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
     "daybreak_program_propagation": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2382,14 +2392,6 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
-    "hosted_search_policy": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
-    },
     "image_detail_original": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op so old wrappers can still pass `--enable image_detail_original`.",
       "compatibility_flag": true,
@@ -2582,10 +2584,10 @@
     "mcp_connection_sharing": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "mcp_lazy_stdio_startup": {
       "compatibility_flag": false,
@@ -3499,13 +3501,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "fb3f4c25c18b7b039484f13428b9dab047ee29a131887ffbcfc8fd3901ff237b",
-    "features_rs_sha256": "96124895b43ffb2eb2136c851d54f4696891de3a82cb69869beb17c23f7954f9"
+    "client_rs_sha256": "2d1888b4b1bf80856f1d93d5c7ee59c1a61fb5ea7fe8a334d13575780b174aef",
+    "features_rs_sha256": "83ae1489c3dbf604eb2e0d137174a3ff18062d92bbb98bf484283e2c5389133b"
   },
-  "source_ref": "rust-v0.172.0",
+  "source_ref": "rust-v0.173.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/3d86e43b075adeba2193ec5c22ac92f55afd82e6/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/3d86e43b075adeba2193ec5c22ac92f55afd82e6/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/fcff6f6317b59220fa4a928b10c8f75cc706960d/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/fcff6f6317b59220fa4a928b10c8f75cc706960d/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,
