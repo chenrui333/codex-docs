@@ -9613,7 +9613,7 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/getting-started"
     },
     "learn.chatgpt.com/docs/dots/index.md": {
-      "sha256": "d6e1191560953211541e52de35897918f89cce7c4685754cebfef8ffd9d2c45b",
+      "sha256": "97d8365600c7cc23ca21378e9bbc351576e983c5f5a7e62198903a18de551a09",
       "source_area": "learn_dots",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -12608,21 +12608,21 @@
       "source_url": "https://learn.chatgpt.com/docs/skills-and-plugins"
     },
     "learn.chatgpt.com/docs/space/agents/index.md": {
-      "sha256": "5bd268dd46953a35c8b396e7cea10157d29942097f19813754fdede140246244",
+      "sha256": "b211890f309fc740b34af58043d6b0fecf7270e2f868b93c5d8574ef4cd7b55d",
       "source_area": "learn_space",
       "source_kind": "learn_markdown",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/space/agents"
     },
     "learn.chatgpt.com/docs/space/collaboration/index.md": {
-      "sha256": "2757250640dd2b5728cab586a1d14ede93fcd9086f9159da9217327fc8355b53",
+      "sha256": "19618c926f40cb2368f0ce7e58d0dd3279bbb31e705042bf8b9fec56dc5599f2",
       "source_area": "learn_space",
       "source_kind": "learn_markdown",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/space/collaboration"
     },
     "learn.chatgpt.com/docs/space/getting-started/index.md": {
-      "sha256": "bb9ad1e483c34693a5d266783748551d2e887a06eceaa6151e710927c2141ef7",
+      "sha256": "4a07cccb38d1064a8ca87c9643381562a0a2dcef319c94713fb530f711e65614",
       "source_area": "learn_space",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -12636,7 +12636,7 @@
       "source_url": "https://learn.chatgpt.com/docs/space"
     },
     "learn.chatgpt.com/docs/space/pages/index.md": {
-      "sha256": "4c26261ee7b6634741f1f5f4240dfae76150f06a776995c61b131d2682910692",
+      "sha256": "3679e50dc5ccdab377f3701f2d7bd2ae28c6f314ff4b45ef2edc2d3b37d1b85c",
       "source_area": "learn_space",
       "source_kind": "learn_markdown",
       "source_type": "learn",

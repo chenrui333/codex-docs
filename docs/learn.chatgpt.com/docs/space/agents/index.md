@@ -31,8 +31,14 @@ or add a comment. The controls offered depend on your access.
 | Ask ChatGPT or a dot directly in the page.       | Type `@ChatGPT` or `@dot` followed by your prompt inline.                              | The reply and any changes to the page.         |
 | Keep a specific request in a comment discussion. | Mention `@ChatGPT` or `@dot` followed by your prompt.                                  | The reply and any changes to the page.         |
 
-Mentioning ChatGPT or a dot asks that agent to act on your request. A comment to
-another person leaves feedback for them. Check the recipient before sending.
+Some accounts show **Send to ChatGPT**, selected by default, when you add a
+comment to selected content in a text page or slide deck you can edit. This
+option is being tested and may not appear in your account. Leave it selected
+to request an edit. To leave feedback for people only, clear it and don't
+mention an agent. Review ChatGPT's reply and any changes before continuing.
+
+Mentioning ChatGPT or a dot also asks that agent to act on your request. Before
+sending a comment, check the recipient and any **Send to ChatGPT** option.
 
 > Illustration: A selected sentence in an offsite plan has a comment mentioning @ChatGPT to change its start date. The comment includes the author, timestamp, and an empty Reply composer.
 
@@ -71,20 +77,30 @@ check the source, then select the sentence and use **Ask for change**, when offe
 
 Review the proposed wording before accepting it.
 
-## Verify recurring work separately
+<a id="verify-recurring-work-separately"></a>
+<a id="keep-a-page-current"></a>
 
-Keep Updated isn’t available at launch.
+## Keep a page or deck current
 
-To set up recurring work, ask ChatGPT in chat and review the saved schedule.
-Writing a cadence in a page or its instructions doesn't by itself confirm that
-a task is scheduled.
+Automatic updates help keep a page or slide deck current, such as a project
+plan or a recurring status presentation. Describe which page or deck to update,
+which sources to use, what should change, and how often. Identify sections, decisions, or formatting to
+preserve.
 
-After setup, review the saved task, its timing, and whether it's enabled. Then
-check an actual run and the resulting page update. These controls depend on
-what's available in your account.
+Use the schedules panel in your page or deck to review the recurring work
+associated with that item. Check the saved instructions,
+timing, and enabled state. Writing a cadence in a page or its instructions
+doesn't by itself confirm that an update is scheduled.
+
+Check the first actual update against its sources. Make sure the page or deck
+reflects new information, preserves the content you wanted to keep, and flags
+missing information instead of filling in gaps. For slides, review the layout
+as well as the content. Revisit the update instructions when the purpose or
+sources change.
 
 For schedule management and execution requirements, see
-[Scheduled tasks](https://learn.chatgpt.com/docs/automations).
+[Scheduled tasks](https://learn.chatgpt.com/docs/automations). Check the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for current availability and limits.
 
 ## Work with others
 

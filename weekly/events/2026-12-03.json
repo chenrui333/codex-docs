@@ -322,6 +322,66 @@
       "id": "c5d0143dd4aedf579ab6849dd28c46f33924398e0ff3e14b911078aab140685f",
       "observed_at": "2026-12-03T06:31:51+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/dots/index.md": {
+            "after": "97d8365600c7cc23ca21378e9bbc351576e983c5f5a7e62198903a18de551a09",
+            "before": "d6e1191560953211541e52de35897918f89cce7c4685754cebfef8ffd9d2c45b"
+          },
+          "learn.chatgpt.com/docs/space/agents/index.md": {
+            "after": "b211890f309fc740b34af58043d6b0fecf7270e2f868b93c5d8574ef4cd7b55d",
+            "before": "5bd268dd46953a35c8b396e7cea10157d29942097f19813754fdede140246244"
+          },
+          "learn.chatgpt.com/docs/space/collaboration/index.md": {
+            "after": "19618c926f40cb2368f0ce7e58d0dd3279bbb31e705042bf8b9fec56dc5599f2",
+            "before": "2757250640dd2b5728cab586a1d14ede93fcd9086f9159da9217327fc8355b53"
+          },
+          "learn.chatgpt.com/docs/space/getting-started/index.md": {
+            "after": "4a07cccb38d1064a8ca87c9643381562a0a2dcef319c94713fb530f711e65614",
+            "before": "bb9ad1e483c34693a5d266783748551d2e887a06eceaa6151e710927c2141ef7"
+          },
+          "learn.chatgpt.com/docs/space/pages/index.md": {
+            "after": "3679e50dc5ccdab377f3701f2d7bd2ae28c6f314ff4b45ef2edc2d3b37d1b85c",
+            "before": "4c26261ee7b6634741f1f5f4240dfae76150f06a776995c61b131d2682910692"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.173.0",
+          "codex_cli_source_commit": "fcff6f6317b59220fa4a928b10c8f75cc706960d",
+          "codex_cli_version": "0.173.0",
+          "codex_cli_version_raw": "codex-cli 0.173.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/dots/index.md",
+          "learn.chatgpt.com/docs/space/agents/index.md",
+          "learn.chatgpt.com/docs/space/collaboration/index.md",
+          "learn.chatgpt.com/docs/space/getting-started/index.md",
+          "learn.chatgpt.com/docs/space/pages/index.md"
+        ]
+      },
+      "id": "e2fbe522c61fa4c5fb23d7f5b1b1feb5f1bab3486ab572e72992a5def3cc3b40",
+      "observed_at": "2026-12-03T06:32:50+00:00",
+      "previous_id": "c5d0143dd4aedf579ab6849dd28c46f33924398e0ff3e14b911078aab140685f"
     }
   ],
   "schema_version": 1

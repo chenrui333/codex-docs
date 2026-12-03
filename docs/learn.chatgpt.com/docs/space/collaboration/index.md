@@ -15,6 +15,14 @@ Share a page on its own or, where available, share a Space to give people access
 to a group of related pages. You can also share a slide deck to work on a
 presentation together.
 
+Before inviting someone, confirm that they have access to Space. For Plus
+accounts, public links and viewing with a Free account aren't supported. Copying
+a link doesn't grant access to someone who can't use Space.
+
+Check the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for current eligibility, and its [sharing, data, and controls guide](https://help.openai.com/en/articles/20001544-chatgpt-space-sharing-data-and-controls)
+for details about permissions and shared content.
+
 ## Choose an access level
 
 The sharing controls show the permissions available for the page or Space.
@@ -66,6 +74,11 @@ Use comments to discuss a question or request a change. Give edit access to
 collaborators who should update the content directly. When asking an agent to
 revise shared work, identify the section it should change and preserve the
 decisions your team has already made.
+
+Before posting feedback, check whether it will also request an agent edit.
+Some accounts offer **Send to ChatGPT** when commenting on content you can edit.
+See [Choose how to ask for help](https://learn.chatgpt.com/docs/space/agents#choose-how-to-ask-for-help)
+for this experimental option and other ways to ask an agent for changes.
 
 Check access to linked source material separately. A collaborator who can read
 your page may still lack permission to open a source linked from it.

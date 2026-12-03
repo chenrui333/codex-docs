@@ -12,13 +12,19 @@ Source: https://learn.chatgpt.com/docs/space/getting-started
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
 Create a page or slide deck from notes, files, or a conversation. You need an
-account with Space enabled.
+account with Space enabled. Check the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for availability, setup, and supported platforms.
 
 ## Open Space
 
 Open **Space** in ChatGPT. **All** brings together your saved work. Use
 **Your items** to find your own content, **Shared with you** for content others
 have shared, or search by name.
+
+On Space Home, choose a page or Slides template from **Get Started** that fits
+your task. Replace the example material with your own notes,
+files, and instructions. Use file previews to recognize saved work, then open
+the item to review its contents.
 
 > Illustration: The All view in Space, with Suggested, Favorites, Your items, and Shared with you tabs, a search field, and a New menu.
 
@@ -52,15 +58,32 @@ Organize the notes on this page into a clear draft. Use headings and bullet poin
 4. Edit the result
 
    Change the text directly or ask ChatGPT for a revision. Check the result on
-   the page before sharing it.
+   the page before sharing it: compare names, dates, and decisions with your
+   source material, and keep unresolved questions visible.
+
+   For a focused follow-up, ask: "Shorten the introduction, keep the decisions
+   unchanged, and put the open questions at the end."
 
 </WorkflowSteps>
+
+If you reach your agent message limit, you can continue editing the page or
+slides by hand. Message limits and storage limits are different; see the [Help Center's Space guide](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+for current limits and what to do when you reach one.
+
+Give the page a recognizable title so you can find it again. When you return,
+open **Space** and search for that title, or look in **Your items**. Use
+**Shared with you** to return to work someone else shared with you.
+
+Page editing may not be enabled on mobile even when you can open a page. If
+editing controls aren't shown, use the web or desktop app to edit it.
 
 ## Create and refine slides
 
 ChatGPT Slides lets you build a presentation with your team and ChatGPT in
 Space. On mobile, you can create slides through conversation and view decks.
 Use the web or desktop to edit slide elements directly.
+Check the [Help Center's Slides guide](https://help.openai.com/en/articles/20001605-creating-and-collaborating-on-slides-in-chatgpt)
+for availability and device requirements before starting on another device.
 
 <WorkflowSteps variant="headings">
 
@@ -125,7 +148,11 @@ use that page's sharing controls instead. See
 1. Open the page's sharing controls.
 2. Choose a person or an available team and set their permission. Use view
    access for readers or edit access to work on the page together.
-3. Share the link. Collaborators can open the page and, with edit access, make
-   changes alongside you and ChatGPT.
+3. Confirm that the intended person can open the page with the permission you
+   selected. With edit access, they can make changes alongside you and ChatGPT.
 
 </WorkflowSteps>
+
+Before sending a link, check the recipient's access to Space. Copying a link
+doesn't make the page public. See
+[Collaboration](https://learn.chatgpt.com/docs/space/collaboration) for sharing choices and access checks.

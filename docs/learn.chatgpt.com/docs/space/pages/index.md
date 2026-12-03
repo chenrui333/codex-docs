@@ -96,6 +96,13 @@ page. For example: “Create a mountain lake at dusk for a team retreat plan.”
 To use an existing image, choose **Attach** instead. See [Image generation](https://learn.chatgpt.com/docs/image-generation)
 for more ways to create and refine images.
 
+### Keep related images together
+
+Adjacent images are grouped into a gallery so you can move them as a unit.
+Use a gallery to keep related images together, such as reference photos or
+design options. After moving the gallery, check that it sits near the text
+it supports.
+
 ## Add interactive visualizations
 
 Visualizations let readers explore generated content inside the page.
