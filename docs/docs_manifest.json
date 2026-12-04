@@ -10716,7 +10716,7 @@
       "source_url": "https://learn.chatgpt.com/docs/environments/modes"
     },
     "learn.chatgpt.com/docs/environments/network-file-systems/index.md": {
-      "sha256": "a0c76b70bcbdb551622e3e962d0c4a491062f36e134c647aa5bb288289464a24",
+      "sha256": "05f64d3551651c979c02ce0f6388c08dfdc85fc9a98c41838f7e51d8fbeca7d6",
       "source_area": "learn_environments",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11286,7 +11286,7 @@
       "source_url": "https://learn.chatgpt.com/docs/mcp-server"
     },
     "learn.chatgpt.com/docs/migrate-custom-gpts/index.md": {
-      "sha256": "868edc59ec1996b42a9bb31d4dfab8cc2ec72029f9894a3e963d434b7a2d0e93",
+      "sha256": "9a1020c5e7c63154317aa2ca2bf02539cda525203134b4b1ea6ca3d1c0597b94",
       "source_area": "learn_migrate_custom_gpts",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -12646,7 +12646,7 @@
       "source_url": "https://learn.chatgpt.com/docs/sites"
     },
     "learn.chatgpt.com/docs/sites/managing-a-site/index.md": {
-      "sha256": "5a6d6aafdc443c07ddab27c27964c5386a942ab3abf1bcb4f7db19ae75789604",
+      "sha256": "8691de1b02d96222447ae2ee2a75ea39b34c1bf23f0d20c6f7092e78847f160a",
       "source_area": "learn_sites",
       "source_kind": "learn_markdown",
       "source_type": "learn",

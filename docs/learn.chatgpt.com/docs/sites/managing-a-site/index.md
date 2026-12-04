@@ -17,12 +17,18 @@ Return to your site in ChatGPT to review its traffic, change its settings, or ma
 
 Sites records traffic automatically, without an analytics SDK. The analytics view shows total unique visitors and page views, plus both metrics over time. Change the date range or granularity to compare periods.
 
+Only the site owner can open a site's **Analytics** view, including in
+Enterprise workspaces. If you're a site editor, workspace owner, or workspace
+admin, you still need to own the site.
+
 Open **sites** in the ChatGPT desktop app, or go to [sites in ChatGPT](https://chatgpt.com/sites) on the web. Find the site, then select **More actions** > **Analytics**.
 
 > Illustration: Interactive sites analytics dashboard showing unique visitors and page views over seven days.
 
-Analytics is currently available for sites that aren't owned by an Enterprise
-  workspace.
+If you own the site, you can [transfer
+  ownership](https://help.openai.com/en/articles/20001338-managing-chatgpt-sites-for-your-workspace)
+  to another active workspace member in site settings. Workspace owners and
+  admins can also transfer ownership. Only the new owner can open **Analytics**.
 
 ## Change a site URL
 
