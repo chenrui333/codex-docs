@@ -1,6 +1,6 @@
 {
-  "codex_cli_version": "0.173.0",
-  "codex_cli_version_raw": "codex-cli 0.173.0",
+  "codex_cli_version": "0.174.0",
+  "codex_cli_version_raw": "codex-cli 0.174.0",
   "command": "codex --help; codex <command> --help",
   "commands": [
     {
@@ -17,12 +17,12 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Run the agents overview with an embedded app server",
+          "description": "Open the session on Codex Cloud",
           "flags": [
-            "--no-daemon"
+            "--cloud"
           ],
-          "primary_flag": "--no-daemon",
-          "synopsis": "--no-daemon"
+          "primary_flag": "--cloud",
+          "synopsis": "--cloud"
         },
         {
           "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
@@ -33,12 +33,12 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Connect the TUI to a remote app server endpoint. Accepted forms: `ws://host:port`, `wss://host:port`, `unix://`, or `unix://PATH`.",
+          "description": "Use this saved Cloud environment when starting a thread with --cloud",
           "flags": [
-            "--remote"
+            "--env"
           ],
-          "primary_flag": "--remote",
-          "synopsis": "--remote <ADDR>"
+          "primary_flag": "--env",
+          "synopsis": "--env <ENV_ID>"
         },
         {
           "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
@@ -47,6 +47,22 @@
           ],
           "primary_flag": "--disable",
           "synopsis": "--disable <FEATURE>"
+        },
+        {
+          "description": "Run the agents overview with an embedded app server",
+          "flags": [
+            "--no-daemon"
+          ],
+          "primary_flag": "--no-daemon",
+          "synopsis": "--no-daemon"
+        },
+        {
+          "description": "Connect the TUI to a remote app server endpoint. Accepted forms: `ws://host:port`, `wss://host:port`, `unix://`, or `unix://PATH`.",
+          "flags": [
+            "--remote"
+          ],
+          "primary_flag": "--remote",
+          "synopsis": "--remote <ADDR>"
         },
         {
           "description": "Name of the environment variable containing the bearer token to send to a remote app server websocket",
@@ -118,7 +134,7 @@
           "synopsis": "--disable <FEATURE>"
         },
         {
-          "description": "Connect to an existing app server",
+          "description": "Connect to an existing app server. Explicit --model and -c model_reasoning_effort overrides update the remote thread for this turn and subsequent turns; omitted settings are inherited from the server",
           "flags": [
             "--remote"
           ],
@@ -730,12 +746,12 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Validate configuration and print requirements as JSON without starting the app server",
+          "description": "Serve startup requirements and configuration-server OAuth requests over standard input and output",
           "flags": [
-            "--print-startup-config"
+            "--startup-oauth"
           ],
-          "primary_flag": "--print-startup-config",
-          "synopsis": "--print-startup-config"
+          "primary_flag": "--startup-oauth",
+          "synopsis": "--startup-oauth"
         },
         {
           "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
@@ -744,6 +760,14 @@
           ],
           "primary_flag": "--disable",
           "synopsis": "--disable <FEATURE>"
+        },
+        {
+          "description": "Validate configuration and print requirements as JSON without starting the app server",
+          "flags": [
+            "--print-startup-config"
+          ],
+          "primary_flag": "--print-startup-config",
+          "synopsis": "--print-startup-config"
         },
         {
           "description": "ClientInfo JSON used for configuration/auth request identity",
@@ -1451,6 +1475,22 @@
           ],
           "primary_flag": "--strict-config",
           "synopsis": "--strict-config"
+        },
+        {
+          "description": "Open the session on Codex Cloud",
+          "flags": [
+            "--cloud"
+          ],
+          "primary_flag": "--cloud",
+          "synopsis": "--cloud"
+        },
+        {
+          "description": "Use this saved Cloud environment when starting a thread with --cloud",
+          "flags": [
+            "--env"
+          ],
+          "primary_flag": "--env",
+          "synopsis": "--env <ENV_ID>"
         },
         {
           "description": "Optional image(s) to attach to the initial prompt",
@@ -2441,6 +2481,22 @@
           "synopsis": "--strict-config"
         },
         {
+          "description": "Open the session on Codex Cloud",
+          "flags": [
+            "--cloud"
+          ],
+          "primary_flag": "--cloud",
+          "synopsis": "--cloud"
+        },
+        {
+          "description": "Use this saved Cloud environment when starting a thread with --cloud",
+          "flags": [
+            "--env"
+          ],
+          "primary_flag": "--env",
+          "synopsis": "--env <ENV_ID>"
+        },
+        {
           "description": "Optional image(s) to attach to the initial prompt",
           "flags": [
             "-i",
@@ -3068,6 +3124,22 @@
           "synopsis": "--strict-config"
         },
         {
+          "description": "Open the session on Codex Cloud",
+          "flags": [
+            "--cloud"
+          ],
+          "primary_flag": "--cloud",
+          "synopsis": "--cloud"
+        },
+        {
+          "description": "Use this saved Cloud environment when starting a thread with --cloud",
+          "flags": [
+            "--env"
+          ],
+          "primary_flag": "--env",
+          "synopsis": "--env <ENV_ID>"
+        },
+        {
           "description": "Optional image(s) to attach to the initial prompt",
           "flags": [
             "-i",
@@ -3387,6 +3459,22 @@
       "synopsis": "--strict-config"
     },
     {
+      "description": "Open the session on Codex Cloud",
+      "flags": [
+        "--cloud"
+      ],
+      "primary_flag": "--cloud",
+      "synopsis": "--cloud"
+    },
+    {
+      "description": "Use this saved Cloud environment when starting a thread with --cloud",
+      "flags": [
+        "--env"
+      ],
+      "primary_flag": "--env",
+      "synopsis": "--env <ENV_ID>"
+    },
+    {
       "description": "Optional image(s) to attach to the initial prompt",
       "flags": [
         "-i",
@@ -3544,9 +3632,9 @@
     "os": "linux"
   },
   "schema_version": 2,
-  "source_commit": "fcff6f6317b59220fa4a928b10c8f75cc706960d",
+  "source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
   "source_kind": "installed_cli_help_observation",
-  "source_ref": "rust-v0.173.0",
+  "source_ref": "rust-v0.174.0",
   "usage": [
     "codex [OPTIONS] [PROMPT]",
     "codex [OPTIONS] <COMMAND> [ARGS]"

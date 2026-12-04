@@ -1,0 +1,376 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [
+            "cli_option:codex:--cloud",
+            "cli_option:codex:--env",
+            "cli_option:codex:agents:--cloud",
+            "cli_option:codex:agents:--env",
+            "cli_option:codex:app-server:--startup-oauth",
+            "cli_option:codex:fork:--cloud",
+            "cli_option:codex:fork:--env",
+            "cli_option:codex:help:--cloud",
+            "cli_option:codex:help:--env",
+            "cli_option:codex:resume:--cloud",
+            "cli_option:codex:resume:--env",
+            "feature_flag:code_mode_all_tools_schema",
+            "feature_flag:code_mode_mcp_result_dedup",
+            "feature_flag:compact_filesystem_context",
+            "feature_flag:defer_image_generation",
+            "feature_flag:guardianv3.shadow_enabled",
+            "feature_flag:statsig_gates",
+            "feature_flag:web_search_indexed_default"
+          ],
+          "added_by_category": {
+            "cli_option": [
+              "cli_option:codex:--cloud",
+              "cli_option:codex:--env",
+              "cli_option:codex:agents:--cloud",
+              "cli_option:codex:agents:--env",
+              "cli_option:codex:app-server:--startup-oauth",
+              "cli_option:codex:fork:--cloud",
+              "cli_option:codex:fork:--env",
+              "cli_option:codex:help:--cloud",
+              "cli_option:codex:help:--env",
+              "cli_option:codex:resume:--cloud",
+              "cli_option:codex:resume:--env"
+            ],
+            "feature_flag": [
+              "feature_flag:code_mode_all_tools_schema",
+              "feature_flag:code_mode_mcp_result_dedup",
+              "feature_flag:compact_filesystem_context",
+              "feature_flag:defer_image_generation",
+              "feature_flag:guardianv3.shadow_enabled",
+              "feature_flag:statsig_gates",
+              "feature_flag:web_search_indexed_default"
+            ]
+          },
+          "lifecycle_transitions": [
+            {
+              "from": "under development",
+              "id": "feature_flag:concurrent_reasoning_summaries",
+              "to": "stable"
+            },
+            {
+              "from": "under development",
+              "id": "feature_flag:mcp_shared_repl_cwd",
+              "to": "stable"
+            }
+          ],
+          "removed": [
+            "feature_flag:command_sessions_world_state",
+            "feature_flag:skill_search"
+          ],
+          "removed_by_category": {
+            "feature_flag": [
+              "feature_flag:command_sessions_world_state",
+              "feature_flag:skill_search"
+            ]
+          }
+        },
+        "file_changes": {
+          "cli-surface/linux-x86_64.json": {
+            "after": "3c3c1c542f990f5331d0499d2c169128ce47fedf0d03409af496d555df123165",
+            "before": "19a6477a757447d0b0d8374bda7317d5930a44631e7b7f7e858a1c9ddeb3898c"
+          },
+          "cli-surface/macos-arm64.json": {
+            "after": "cb7a568021cb1eeb4f5150b360aaf54b514c46a427c0ad52b4baa0256429f283",
+            "before": "12da411a3bf91ba27920c9912a03ffd9c57a2bf4e141d8f8c9865809e9fe7b2d"
+          },
+          "codex_capabilities.json": {
+            "after": "d8a1d0e501197ae2d9226c5af4f2b15e6e6125c16bd6535e9cde7bea642cc4b4",
+            "before": "2abbfbbc195824de2209ecb8bd0ef756b018708be8b9d271ab6096668c3e1b22"
+          },
+          "codex_cli_surface.json": {
+            "after": "7656bd83ca4b62cb921f23ea4896f1ff342068b03ea587450ecd7ccc946dc90a",
+            "before": "7ff69bb710358327c6f8f38223804eefddc38ac08c109ce92e5228d9555b7169"
+          },
+          "codex_models.json": {
+            "after": "4637dc15f931434f06461ac6a5cb3684cfca92bb70da36b4f517a9e6f7d2d445",
+            "before": "6d2b9a8403871d8292c1efdf5b5ed392f3f2f6498341cf874a8a585572a242aa"
+          },
+          "dot_codex/skills/dot_system/create-statusline/SKILL.md": {
+            "after": "ddf703a5f4c00b026c262c8bdbf37843184d59a1afe2fdbc6dec99055598482f",
+            "before": "94e4d6da8be0600bebd520f47f5c8627ddbb699e21ee607ffff80dc49dfb6861"
+          },
+          "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts": {
+            "after": "9b0ab1898ab87625c8f698d1b26bb53866af41ecbe874e53b298ad20cb890188",
+            "before": "8e7ebb6ccabefc1827bf8728c07f7cfd4ff6dc71902cd4ef945bfbcfd827c10c"
+          },
+          "dot_codex/skills/dot_system/dot_codex-system-skills.marker": {
+            "after": "e9b445352f072ec5067b35792eabd1bcf38bd0c82c007d211ffa41e63630b4a1",
+            "before": "e027f962d42dc3ac91e46796ed7617c70da5c07406ec42a6715966d9470baf9a"
+          },
+          "dot_codex/skills/dot_system/imagegen/SKILL.md": {
+            "after": "c7982ba8e11e13f48ca1c6a62130e7ab517953b503642768607e41bdd2a0bf17",
+            "before": "10c87f7237d0a49898dacaabbf2c5683c36f9336242aafa158088c37ca84d847"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/cli.md": {
+            "after": "dee8bb3cca7dbef0b48bcb6e58b38fee3dc25d3a6b9fabba0d8633a59233f667",
+            "before": "2ce784f6c4cd68d8a6ba3341578f9fa1e32ac616e7b80008a7dbb34064d87f7a"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/codex-network.md": {
+            "after": "c88785bc5c2babb73b0a59508b68ddef86a9a16231a47ef5b2b39765bb418e33",
+            "before": "fba5918604eab2cadec7bb95eea9e0501192b993f1e1ae80575a0801dfb64977"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/image-api.md": {
+            "after": "ad77f4c41f490460f42f47c267c76dc14298d67b36d280e0ed8e6220dcb39309",
+            "before": "6371450f15aa5a9b6d409e50ac385512961a7b49ba84d638dded7bfeff692d58"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/prompting.md": {
+            "after": "2d6e04e808c299b59555a0951a49421e0c29d2ca545073205092471be268fb9d",
+            "before": "41fd6f4302f5e853c0507bcc1a9d3ec0d3eee8d7a55e87d73063c763ef5a423e"
+          },
+          "dot_codex/skills/dot_system/imagegen/references/sample-prompts.md": {
+            "after": "07bb2c02ce5c37487655db0ed07715be9bc4f62f45c91c054d56d695bd77a866",
+            "before": "915e9bad9f882d11906d2e3065e853e3326cee159d4b0575ac2ce0ec40ef402e"
+          },
+          "dot_codex/skills/dot_system/openai-docs/SKILL.md": {
+            "after": "7b1ea1fde1966ec27d404422e705d0cf9a4157cab48b9a11679fbd6939986489",
+            "before": "f355b77daee875a68c3696ec44b96a6b4577078cbcc76e88268fb30d51d52964"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/codex-self-knowledge.md": {
+            "after": "74abbf83aaae82965fafdda7c4d50c1f09ad3b6d3b3f3071a88b83411a3b2968",
+            "before": "c5433099655d6f9ac35b277f1007ca49c4352961a79af5fccea223c552970435"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/latest-model.md": {
+            "after": "b5f0c8564fadeacbb0663c73e996e324bca2aef7e41aed61cada6d74ea3a217a",
+            "before": "888e49224edfb53815677accda1c322866d1d1b8ee910f0a4ad89ebba469f1e3"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/mcp-diagnostics.md": {
+            "after": "b9a40dde256d1030c1f443b17ee9ec8ad29ef78d96d71bf413471e196c603244",
+            "before": "9ae8ca12ae1a5ada547287011bbe330b092dffa9d239e2e8482c75b567b78e36"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/model-migration.md": {
+            "after": "7b56a30d3a989c76c73f8888eeb09318971900e9dc83e912666852dfcc05ccfe",
+            "before": "ae33761b7e019913b0ee10a101805fe0c509f7580891d619170e47f146eb251c"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/model-selection.md": {
+            "after": "7f6162add8e0b41dd74532dcc0ca11711e0220ce57af0fabb69773cf7ac46696",
+            "before": "7e2ef3a4663c50ecfa346404bfb7410dab99461a7cb945bfbedcca6e4d8be237"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/official-docs.md": {
+            "after": "e2f1aa1a3ac2606c4efe07fd2dba6163296430fa9aae4e5436df052b5f110edf",
+            "before": "0d45916282c86f2f3fe5bf8f1e2b99fd23a6c75e9b7e236f1870c061697f7a9d"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/prompting-guide.md": {
+            "after": "ffe6bbec45857d147c09317028375ce9a81672b4c926a372396ecd9623a06430",
+            "before": "2413be677d7ef4ae5c36ae54931c2da7ee3c8120a97325da9b86dcb2f8cf4013"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/upgrade-guide.md": {
+            "after": "4471d2518fc7995545bf5daff22eafd4c2f6fb887407e7157fa881eb30b2cc51",
+            "before": "936ad44c918b6fdda0609d982019aaf181044db530fadf31a8f048b77d07b73a"
+          },
+          "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md": {
+            "after": "6d72b391299fbfa4ba2c53c36ad3188f76944d5da23c3ad1df8f06bbc1f4cddd",
+            "before": "8fcaf1719c68921c375da5b7c27f762ac491a7591ce895ac05f0b88acf0c6bcc"
+          },
+          "dot_codex/skills/dot_system/review-agent/SKILL.md": {
+            "after": "1d26523c61856bce796d013cb9ccb143e7c1ae33ad868230d980a6377b45b9c7",
+            "before": "ceeb5cdbb1df647afcaf6c37662006ab60bc915cac1abf4e7687d277dd4ff613"
+          },
+          "dot_codex/skills/dot_system/skill-creator/SKILL.md": {
+            "after": "44aa98fbdd5f7d1908155cb24b1e5369787f045d7216db35b9d14e13b707dcc9",
+            "before": "745512d8f81eb1e662491447ea8e52fb8fe1f1a469cecb807386e08698a1fb81"
+          },
+          "dot_codex/skills/dot_system/skill-creator/references/openai_yaml.md": {
+            "after": "30d1c5ab9ee7eb5cfdec8aab4b569a1686d2ff1305064ac293f91b63f6c49c36",
+            "before": "24f1e1497c171efbb18574cedf153cedb7ab599a520bbaabc8b5eec0d5b2e7f1"
+          },
+          "dot_codex/skills/dot_system/skill-creator/scripts/generate_openai_yaml.py": {
+            "after": "dfc6109dfbf788caa6414d773608ef579e40bcbc77b34ecd390b25856a25a56b",
+            "before": "816df12072d74faf924d802a6599a139997e1441e90bfe4869ec304f2e5e2851"
+          },
+          "dot_codex/skills/dot_system/skill-creator/scripts/quick_validate.py": {
+            "after": "c00bc75b31db6df63970d320a226bcc5467e71130d9e170826c33337a36e31e7",
+            "before": "ee6dba90f44d37171c5a6edb8095979c54919ff6822c1a907afca2e78c48738c"
+          },
+          "dot_codex/skills/dot_system/skill-installer/SKILL.md": {
+            "after": "46df6c6ef83a9fdf054b1f47a057c5f043b3c0cce4aa555e36916129faf58b80",
+            "before": "8d321fe9e241161319a368316ba8a7939074e7569ba47b9b06f7c2882d7cea49"
+          },
+          "feature-flags/lifecycle.json": {
+            "after": "adf752f9643f5c35976dd3cfb2e21008179d7034f00f8a3a00f834f09ca23c4c",
+            "before": "d2851a8d988f6109440175caac234d23fcd0a798675d04378f57b2ebc9965740"
+          },
+          "feature-flags/lifecycle.md": {
+            "after": "5b9a456a874687327a932adbbc3b31da57f78aed6c08bd0084cd50983eb7f93a",
+            "before": "0217a57c58693f1beae2c85f48edd86461919215084693e1f521aa1f101bf81e"
+          },
+          "github.openai.com/openai/codex/CHANGELOG.md": {
+            "after": "0225086a142ab7c824d08193e2d14a6372afe5aa8ad059c5a2784e5388080744",
+            "before": "da85b9763ebdce1f8d8bc250943dc33c45285a031ec672cfdee84ea018c1bfd0"
+          },
+          "github.openai.com/openai/codex/README.md": {
+            "after": "d531fe6b5c5e2167bb34cea5932b1ca72fe5d43e6f3e1d2f0c703d8a28488c4e",
+            "before": "f37c15c083ec5088baaa518e9c46e83e506e209b83a0631d1e74b6aedfa951aa"
+          },
+          "github.openai.com/openai/codex/SECURITY.md": {
+            "after": "e6535bfb4aefedc3a0c9e5a8c7131c0da73ace3e65ca34d565d3453b8c1a4e2c",
+            "before": "33f4d1edab005e4ad5e5127a2567fad23eaf4d39ee0c1367466bc4e1bf47e9ca"
+          },
+          "github.openai.com/openai/codex/codex-cli/scripts/README.md": {
+            "after": "5d4fe5161b23d080137bc3e2de54132f7465acaafcc23136dd96b25fec288078",
+            "before": "826e78fd7ae9903086fcf115f304fe4e95893098f07e2ea573445d6a0c51ca75"
+          },
+          "github.openai.com/openai/codex/codex-rs/README.md": {
+            "after": "255bd2316fd45e584fdfc57c6b2a243e32ffff18818303524175c239ab0d1bf1",
+            "before": "b4e6ad1b96c2a8c8760a7b42aec68867928278c9c7cdfc93ce26521ffbcc09c6"
+          },
+          "github.openai.com/openai/codex/codex-rs/config.md": {
+            "after": "f5608999037a79455415c826069148f0c698aac7309ef9129d8719f9dc9982ba",
+            "before": "284e3ad1234dd50cb3245530eaba8d74ddabf798e69d578b1f8b6a1f2267dd7a"
+          },
+          "github.openai.com/openai/codex/codex-rs/docs/bazel.md": {
+            "after": "3ae7bccc9e8a52f1a867c9cbbacaddd722d785c50457ed0372cd96466dff9a4e",
+            "before": "2ca921741d2ea9be757d1ee68408e5395c73410fa240b1e3ddb400a589802d1f"
+          },
+          "github.openai.com/openai/codex/codex-rs/docs/protocol_v1.md": {
+            "after": "08ed13418901784e26150e56660c5e95e5a293876f9e56f5f4f9c0654bcb45e7",
+            "before": "a12989f88af8203322bea4655aec43c2608e4a04f91f4dc972558791d0311786"
+          },
+          "github.openai.com/openai/codex/docs/CLA.md": {
+            "after": "9d22d8a57f663615448ab3c23d995f90423cf4ef895351894de168c7136b2c30",
+            "before": "c98fcae4657a0a3f92a59ce6a991e26bd2786bed55a91b54f14abd7663d1aab0"
+          },
+          "github.openai.com/openai/codex/docs/agents_md.md": {
+            "after": "4b8e8959304b2079875ebae8bfb9abc56db35ddbf6448ebd6ad9aa06ab71f55f",
+            "before": "8a22a8416634f3120a8e9bb2cdd9707269da61d06dd21317333831f8328215aa"
+          },
+          "github.openai.com/openai/codex/docs/authentication.md": {
+            "after": "2cad3b85f4a81a0b47ba78b76c1ba78da9cd9d47fae48ca80fad49dce737f16b",
+            "before": "0a5e27b59edcd022620bcf33f19e70fa66a46ee3a2a044b6b64d04e89afcb5ab"
+          },
+          "github.openai.com/openai/codex/docs/config.md": {
+            "after": "3f3d668ae1dfab6fe45725f9983f33169125150cefd8456ad91681679ef80fe6",
+            "before": "4cce688f5457d84318bfb558770da52ad7037a3bb6223acc46985c24d95d151d"
+          },
+          "github.openai.com/openai/codex/docs/contributing.md": {
+            "after": "72fdf722e5cba12c746ad97952a25c7e09793683ad98083366c44c68426a8d29",
+            "before": "58dae81907df2162c870f7472c92dd1aa00b265e0d1fd2ba0c5d73c226105940"
+          },
+          "github.openai.com/openai/codex/docs/example-config.md": {
+            "after": "047a885fa536ff487238c1aa107b9b393d6e71453a955bc559fb6183c447a5f6",
+            "before": "6f34f6d7f9218363186bf9977db4f792b44faad43aa1b8b8d570230b77c4dc0a"
+          },
+          "github.openai.com/openai/codex/docs/exec.md": {
+            "after": "d768253a6b2228a1622469cbe73fab04800066e03acc83d1e6822c73a37d75ae",
+            "before": "5d105c300a7d555f3b375ef3c748f7f92ef7157ab4b1eca9fb3a29271532b7e7"
+          },
+          "github.openai.com/openai/codex/docs/execpolicy.md": {
+            "after": "6340020761932807f5a1300af9d8c60afe0d99e78c069dc92207403401af0ec4",
+            "before": "16326fd79faddf396df2917d96778d18aa6c69cd7ddfc968494b16d4365f9a08"
+          },
+          "github.openai.com/openai/codex/docs/getting-started.md": {
+            "after": "446b8e6f494d9758d2543b17eec579536733fc5416272ec3b0f5350f14ead1a4",
+            "before": "738682382f7e2578ee65b4048c97184effe23cac3afed87cc800000b7fa183bc"
+          },
+          "github.openai.com/openai/codex/docs/install.md": {
+            "after": "05a895d4cc162212942cc7eec052fb12359458bbe8bbbce6454f3a6166ce6863",
+            "before": "ebe7216240062cd24d0cd734aebf186c18e770f578dc7c163d2cc79a9f6bf67e"
+          },
+          "github.openai.com/openai/codex/docs/license.md": {
+            "after": "1c7b0f3a47cd8017fe430bc4a6fd50a502f5c0fdd4d360205574e318d0b0de42",
+            "before": "f1f2a616d07cfae9652abddfe056ac5abae8615362eb69a9d58ed2c979660ae3"
+          },
+          "github.openai.com/openai/codex/docs/open-source-fund.md": {
+            "after": "6db7823bb4737841b3e0678cf5858038f15389e4d71af7368aed3be3f4c2e3d6",
+            "before": "2d204429e09b72cc8ea164c2bbe7d26f73a04b4c12ba3dc7f139e38f231e1326"
+          },
+          "github.openai.com/openai/codex/docs/sandbox.md": {
+            "after": "28ada1ebc7bbf2288f409ccd0ddbef61f575ff34e5cfe378fb9b3e74577e184e",
+            "before": "864d6b5f279ad47f67b4384466a6c13a02be6626034146b67e2fbab5a8d95a54"
+          },
+          "github.openai.com/openai/codex/docs/skills.md": {
+            "after": "2b0011dc77ecfdee8f8e7e21a6ec8b7d81c2a49dcf0b10e9138fdbb9ebcfb616",
+            "before": "81d8626cbc0e26dff103f995f78792262ebf5ae42b2a332ccd01208ed66340d6"
+          },
+          "github.openai.com/openai/codex/docs/slash_commands.md": {
+            "after": "fea0d05c36f42207362627740c88507988e76678d7af38af82e1aefd9c9e1eee",
+            "before": "b3b7467a5f6886700a27ed9abc92b5a7a7e79e57c624874d83cc8cdfd872097a"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.174.0",
+          "codex_cli_source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
+          "codex_cli_version": "0.174.0",
+          "codex_cli_version_raw": "codex-cli 0.174.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "release"
+        },
+        "updated": [
+          "cli-surface/linux-x86_64.json",
+          "cli-surface/macos-arm64.json",
+          "codex_capabilities.json",
+          "codex_cli_surface.json",
+          "codex_models.json",
+          "dot_codex/skills/dot_system/create-statusline/SKILL.md",
+          "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts",
+          "dot_codex/skills/dot_system/dot_codex-system-skills.marker",
+          "dot_codex/skills/dot_system/imagegen/SKILL.md",
+          "dot_codex/skills/dot_system/imagegen/references/cli.md",
+          "dot_codex/skills/dot_system/imagegen/references/codex-network.md",
+          "dot_codex/skills/dot_system/imagegen/references/image-api.md",
+          "dot_codex/skills/dot_system/imagegen/references/prompting.md",
+          "dot_codex/skills/dot_system/imagegen/references/sample-prompts.md",
+          "dot_codex/skills/dot_system/openai-docs/SKILL.md",
+          "dot_codex/skills/dot_system/openai-docs/references/codex-self-knowledge.md",
+          "dot_codex/skills/dot_system/openai-docs/references/latest-model.md",
+          "dot_codex/skills/dot_system/openai-docs/references/mcp-diagnostics.md",
+          "dot_codex/skills/dot_system/openai-docs/references/model-migration.md",
+          "dot_codex/skills/dot_system/openai-docs/references/model-selection.md",
+          "dot_codex/skills/dot_system/openai-docs/references/official-docs.md",
+          "dot_codex/skills/dot_system/openai-docs/references/prompting-guide.md",
+          "dot_codex/skills/dot_system/openai-docs/references/upgrade-guide.md",
+          "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md",
+          "dot_codex/skills/dot_system/review-agent/SKILL.md",
+          "dot_codex/skills/dot_system/skill-creator/SKILL.md",
+          "dot_codex/skills/dot_system/skill-creator/references/openai_yaml.md",
+          "dot_codex/skills/dot_system/skill-creator/scripts/generate_openai_yaml.py",
+          "dot_codex/skills/dot_system/skill-creator/scripts/quick_validate.py",
+          "dot_codex/skills/dot_system/skill-installer/SKILL.md",
+          "feature-flags/lifecycle.json",
+          "feature-flags/lifecycle.md",
+          "github.openai.com/openai/codex/CHANGELOG.md",
+          "github.openai.com/openai/codex/README.md",
+          "github.openai.com/openai/codex/SECURITY.md",
+          "github.openai.com/openai/codex/codex-cli/scripts/README.md",
+          "github.openai.com/openai/codex/codex-rs/README.md",
+          "github.openai.com/openai/codex/codex-rs/config.md",
+          "github.openai.com/openai/codex/codex-rs/docs/bazel.md",
+          "github.openai.com/openai/codex/codex-rs/docs/protocol_v1.md",
+          "github.openai.com/openai/codex/docs/CLA.md",
+          "github.openai.com/openai/codex/docs/agents_md.md",
+          "github.openai.com/openai/codex/docs/authentication.md",
+          "github.openai.com/openai/codex/docs/config.md",
+          "github.openai.com/openai/codex/docs/contributing.md",
+          "github.openai.com/openai/codex/docs/example-config.md",
+          "github.openai.com/openai/codex/docs/exec.md",
+          "github.openai.com/openai/codex/docs/execpolicy.md",
+          "github.openai.com/openai/codex/docs/getting-started.md",
+          "github.openai.com/openai/codex/docs/install.md",
+          "github.openai.com/openai/codex/docs/license.md",
+          "github.openai.com/openai/codex/docs/open-source-fund.md",
+          "github.openai.com/openai/codex/docs/sandbox.md",
+          "github.openai.com/openai/codex/docs/skills.md",
+          "github.openai.com/openai/codex/docs/slash_commands.md"
+        ]
+      },
+      "id": "7ffd698c5f40f33340cacbfa925b7e6af7f2285fe64e70be86d9ebe2909903cb",
+      "observed_at": "2026-12-04T07:35:42+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}

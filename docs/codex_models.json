@@ -1,5 +1,5 @@
 {
-  "codex_cli_version": "0.173.0",
+  "codex_cli_version": "0.174.0",
   "models": [
     {
       "apply_patch_tool_type": "freeform",
@@ -867,8 +867,8 @@
     }
   ],
   "schema_version": 1,
-  "source_commit": "fcff6f6317b59220fa4a928b10c8f75cc706960d",
+  "source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
   "source_kind": "release_bundled_model_catalog",
   "source_path": "codex-rs/models-manager/models.json",
-  "source_ref": "rust-v0.173.0"
+  "source_ref": "rust-v0.174.0"
 }
