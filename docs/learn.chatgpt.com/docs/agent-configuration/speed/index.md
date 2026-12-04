@@ -62,10 +62,10 @@ On GPT-6.2 Astra and GPT-6.2 Sol, Ultrafast generates tokens at up to
 [composer](#choose-a-speed-in-the-composer) in ChatGPT Work or the Codex app,
 or use the [Codex CLI](#codex-cli-controls).
 
-- **Pro.** The models you can use with Ultrafast depend on your plan. See
-  [GPT-6.2 Ultrafast availability by Pro plan](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol).
+- **Pro.** On Pro $200, Ultrafast is available only with GPT-6.2 Sol in Codex.
   On Pro $500, both models are available. Ultrafast uses your included
   allowance first, then any available credits.
+  [Compare ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers).
 - **Enterprise and Edu.** Both models support Ultrafast in eligible workspaces.
   If you don't see it, ask your workspace owner to check
   [model access and Ultrafast permissions](#ultrafast-plan-and-workspace-requirements).

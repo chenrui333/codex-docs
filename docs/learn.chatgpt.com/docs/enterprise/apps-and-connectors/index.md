@@ -59,8 +59,15 @@ In the weekly update example, the skill supplies the reporting instructions and
 template. The app retrieves project documents the connected account can access.
 
 You can read a plugin's skills in its preview to check whether they suit the task.
-The preview doesn't let you edit the instructions or select individual skills
-from the plugin. See [Skill controls](https://learn.chatgpt.com/docs/enterprise/skills) for more guidance.
+To update a personal or workspace plugin you have edit access to, use the
+[plugin editor](https://learn.chatgpt.com/docs/build-plugins#edit-an-existing-plugin). The visual editor
+lets you change the plugin's name and description, add or remove bundled skills,
+and edit their instructions and files. Saving makes the changes current
+immediately for everyone with access, so review them before saving.
+
+Reading a skill in the preview doesn't give you edit access or let you select it
+separately from the plugin. See [Skill controls](https://learn.chatgpt.com/docs/enterprise/skills) for more
+guidance.
 
 <a id="choose-a-starting-set-of-apps"></a>
 <a id="choose-a-focused-initial-set"></a>
@@ -190,6 +197,60 @@ Plugins in Sites use each visitor's connected accounts and have a separate
   Sites permission. See [Plugin access in
   Sites](https://learn.chatgpt.com/docs/enterprise/sites#enable-plugin-use-in-sites) for defaults and
   setup.
+
+### Manage dynamic tools
+
+Dynamic tools are on by default when you create a custom MCP plugin for your
+workspace. Existing plugins keep their current setting until an admin changes
+it. With dynamic tools on, ChatGPT discovers tools on each member's connection.
+Members can use only the tools their account offers and the workspace allows.
+
+#### Turn dynamic tools on or off
+
+For a new plugin, go to **Plugins** → **Add** → **Create MCP plugin** in the
+Admin console. Enter the plugin name and connection details. Below
+**Authentication**, leave **Use dynamic tools** checked to discover tools for
+each member, or clear it to use a shared tool list. Review the risks. If you
+trust the server, select **I understand and want to continue**, then **Create**.
+
+For an existing plugin, open it under **Plugins** and select **App** → **Tools**.
+Turn on **Dynamic tools** below the tool groups. The switch takes effect
+immediately. If you have unsaved tool changes, save or undo them first.
+
+To return to a shared tool list, connect your own account to the plugin in
+ChatGPT, then turn off **Dynamic tools**. ChatGPT uses the tools it finds on
+your connection as the workspace list. If it can't fetch the list, dynamic
+tools stay on. Switching modes preserves your explicit choices to turn
+individual tools on or off.
+
+#### Choose which tools members can use
+
+Under **App** → **New tools**, choose how to handle newly discovered tools.
+
+- **Enable all new tools** allows new read and write tools.
+- **Only enable new read tools** allows tools the server marks as read-only on
+  that member's connection. An admin must enable write tools.
+- **Disable new tools** keeps new tools off until an admin enables them.
+  If you switch from **Only enable new read tools** to **Disable new tools**,
+  tools that relied on automatic read access also need approval. Tools you
+  explicitly enabled stay on.
+
+The **Tools** row shows **Dynamic tools enabled**. Open it to see tools
+discovered across members' connections. At 1,000 distinct tool names, including
+tools that are off, the row shows **Tool limit reached**.
+
+Search by name or expand **Read tools** or **Write tools**. Turn a tool on or
+off and select **Save changes**. Your choice applies to that tool name across
+the workspace. If the same tool can only read on one connection but can write on
+another, it appears under **Write tools**. To finish a review without changing
+any settings, select **Mark all tools as reviewed** if shown.
+
+#### Refresh tools after a server change
+
+In **Tools**, select **Refresh** next to **Search**. Once the request reaches
+a member's connection, ChatGPT fetches the latest tools the next time the
+member uses that connection. New tools follow your **New tools** policy. A tool
+can stay in the admin list even after a member loses access to it.
 
 ### Review content access
 
@@ -331,4 +392,4 @@ For locally configured MCP servers, see [Codex MCP configuration](https://learn.
 - [Install and use plugins](https://learn.chatgpt.com/docs/plugins)
 - [Understand skills and plugins](https://learn.chatgpt.com/docs/skills-and-plugins)
 - [Import and sync plugins from GitHub](https://learn.chatgpt.com/docs/enterprise/plugin-management)
-- Read the [App Security Whitepaper (PDF, June 2026)](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf)
+- Read the [app security whitepaper (PDF, June 2026)](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf)

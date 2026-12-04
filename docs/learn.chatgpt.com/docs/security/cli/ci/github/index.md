@@ -76,7 +76,7 @@ jobs:
         uses: openai/codex-security@a98b35d7eef9f85c298c86229445bb64ac427aaf # action-v0.9.1
         with:
           scope: repository
-          model: gpt-6-sol
+          model: gpt-5.6-sol
           # For approved Daybreak Blue access, uncomment the next input.
           # cyber-access-program: daybreak_blue
           effort: high
@@ -140,12 +140,12 @@ Cyber](https://learn.chatgpt.com/docs/cyber-safety#trusted-access-for-cyber), se
 compatible model in the scan step's `with` block:
 
 ```yaml
-model: gpt-6-sol
+model: gpt-5.6-sol
 cyber-access-program: daybreak_blue
 ```
 
 Use an API key from a project enabled for Daybreak Blue with access to
-`gpt-6-sol`.
+`gpt-5.6-sol`.
 
 The input also accepts `daybreak_red` for projects with Red access. To select
 standard safeguards, set `cyber-access-program` to `standard`. Omitting the

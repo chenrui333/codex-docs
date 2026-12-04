@@ -19,8 +19,8 @@ problem calls for more careful reasoning. This guide introduces our latest
 models, shows where each one shines, and helps you find a starting point for
 your work.
 
-GPT-5.5 retirement: [See replacement models and migration
-  steps](#gpt-55-retirement).
+See the replacement models for [GPT-5.6 Sol and
+  Terra](#gpt-56-sol-and-terra-retirement) and [GPT-5.5](#gpt-55-retirement).
 
 <ContentModeSwitch group="codex-surface" id="app">
 
@@ -420,6 +420,17 @@ slider, go to **Settings** > **Configuration**, then turn on
 **Ultra in model picker slider**.
 
 </ContentModeSwitch>
+
+## GPT-5.6 Sol and Terra retirement
+
+On December 2, 2026, Codex removed GPT-5.6 Sol and GPT-5.6 Terra from the
+model picker for most users. Starting December 23, Codex will automatically
+switch models the next time you send a message in an affected thread.
+
+- GPT-5.6 Sol → **GPT-6.2 Sol**
+- GPT-5.6 Terra → **GPT-6.1 Terra**
+
+The [Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes) list exceptions for Daybreak Blue and workspaces with UAE inference residency.
 
 ## GPT-5.5 retirement
 

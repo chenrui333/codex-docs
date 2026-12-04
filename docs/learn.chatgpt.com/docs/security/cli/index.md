@@ -108,7 +108,7 @@ npx @openai/codex-security scan "$REPOSITORY" \
 ```
 
 If you have Daybreak Blue access in your ChatGPT workspace, add
-`--model gpt-6-sol --cyber-access-program daybreak_blue` to the scan command.
+`--model gpt-5.6-sol --cyber-access-program daybreak_blue` to the scan command.
 
 An interactive terminal shows a live dashboard. Non-interactive terminals show progress
 lines. Add `--headless` to use progress lines in an interactive terminal too.

@@ -91,7 +91,7 @@ In Business or Enterprise, invite teammates through the plugin's sharing control
 
 Teammates need access to the plugin, its app, and the Site (at least viewer access). Each person installs and connects with their own account. Access to records depends on the server's API connection.
 
-To edit this Sites-hosted plugin, return to your Plugin Creator conversation, ask it to update the existing Site, and publish the changes. For other editable plugins, choose **Edit Plugin** to start an editing conversation with Plugin Creator. See [Edit an existing plugin](https://learn.chatgpt.com/docs/build-plugins#edit-an-existing-plugin).
+To edit this Sites-hosted plugin, return to your Plugin Creator conversation, ask it to update the existing Site, and publish the changes. For changes to a plugin's details, skills, or bundled files, see [Edit an existing plugin](https://learn.chatgpt.com/docs/build-plugins#edit-an-existing-plugin).
 
 </ToggleSection>
 

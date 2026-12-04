@@ -263,10 +263,10 @@
       "source_url": "https://developers.openai.com/blog/building-frontend-uis-with-codex-and-figma"
     },
     "developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security/index.md": {
-      "sha256": "a73a85b996635a3a2bc120bcc8677808587d16f63823ab83933d7cfdf03b275e",
+      "sha256": "f14317bfbf1c26e5e5c42e7ea22f33d450dcf57054a77da2d817341f3bab8df2",
       "source_area": "codex_blog",
-      "source_etag": "W/\"75f8d78588669e37d2348e16478848e6\"",
-      "source_last_modified": "2026-11-23T20:58:19Z",
+      "source_etag": "W/\"5624864e62bc4b40cee0405b0b1c101d\"",
+      "source_last_modified": "2026-12-04T02:14:09Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security"
     },
@@ -8606,7 +8606,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "3ee546fb4290e8c8916431136c94f95379e1a8c3158375b7977d983d93065e1f",
+      "sha256": "402f814a9cb65b6db683adb0c0c8069fc9fdf2478fe8ac00d68fa39a55901294",
       "source_area": "learn_agent_configuration",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -8923,7 +8923,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "a4dec24f409796ecf9c0545c2e320755fae859c8cd97351d94d69fd8ad0fffc8",
+      "sha256": "54fb3181970900b4ed61be06717954b3c70cff33c2416a686d316681f043b8f4",
       "source_area": "learn_build_plugins",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9862,7 +9862,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "4c3a688e8537b78621f444b0eef52932dcea30ab9628211c58381cca0f921c19",
+      "sha256": "047b4a9f0ce65d1c553e973602be1d683e49f065b671c01cabc8b1a15e3dbc79",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10025,7 +10025,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway"
     },
     "learn.chatgpt.com/docs/enterprise/connect-to-vertex-ai/index.md": {
-      "sha256": "ab0855d9b10769e9e78405d6a832a3d281af7f77941553c2b0528a655ac017ea",
+      "sha256": "99252a9ceadb5d8f2e37a79b9add0bd8a15599bffafb33b916eac3d39752c09f",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10747,7 +10747,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "51723aa171d01c0b042299b4a30b8a93636c030c3067f0f5c9ea4f3bc995c937",
+      "sha256": "6eab6a2a52c10e130dfbc6a861d410fb9a2ae748242dbbccde14cfdc1db45b45",
       "source_area": "learn_extend",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11331,7 +11331,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "79d1af7f4031c0f784824c25cc473866117d1fe112763ce48d836401690f6e44",
+      "sha256": "2ab6501812aed5bb31824c4e49df3114939f754afe5785438ad2290ea77279a7",
       "source_area": "learn_models",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11610,7 +11610,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "ba9643335f259baf456429bbf850e276d23e16954935f395ac3d409f1edb61f0",
+      "sha256": "559c501ac9d2408ca237f032c79ad11564ef8c65e5d398930e6f80a4764d8d7f",
       "source_area": "learn_pricing",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11896,7 +11896,7 @@
       "source_url": "https://learn.chatgpt.com/docs/security/cli/bulk-scans"
     },
     "learn.chatgpt.com/docs/security/cli/ci/github/index.md": {
-      "sha256": "f0de78a6f0147a6b61d24ee5fafcf7b714c457d11f11c9be4da1f29a069af7c4",
+      "sha256": "2512fed1eb5065cd8a687cd7e5acce4df9d082b030b77d2a746d77988b051d35",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11948,7 +11948,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "df03f9f48212a4246acd6f0bda48adc4d7d23f4cd954e56734de74aa94d1ec37",
+      "sha256": "fbe0bc3c56eb2f9b107da52eed2f35ece62d2a4f0d5d31418b5b678ab026b170",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -12010,7 +12010,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "48c9016ee8478f695e09510780ce6b3753f9e52abf5c569bc8941eb228c711b4",
+      "sha256": "0fa416298b8f92233c91282b5cbb62627442b9ef2174a48d05e2623ea319e1dc",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -12041,7 +12041,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "c355294ab074aa550aa478607b61633e2fe81f863ea2048052201afbf87db8e7",
+      "sha256": "28370170b9321b6ef4db160b9782cbc068802df446a40c8f078dd1aeb4e0d9d5",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",

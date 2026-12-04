@@ -30,8 +30,8 @@ deployment steps in separate jobs.
 
 For Daybreak Blue access through [Trusted Access for
 Cyber](https://learn.chatgpt.com/docs/cyber-safety#trusted-access-for-cyber), set the GitHub Action's
-`model` input to `gpt-6-sol` and `cyber-access-program` to
-`daybreak_blue`. For direct CLI scans, use `--model gpt-6-sol`
+`model` input to `gpt-5.6-sol` and `cyber-access-program` to
+`daybreak_blue`. For direct CLI scans, use `--model gpt-5.6-sol`
 and `--cyber-access-program daybreak_blue`.
 
 Use an API key from a project that has Daybreak Blue enabled and access to the
