@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-04T20:39:16+00:00",
-  "manifest_sha256": "3996084d046bdeeaa4c96ab0c5496914a274e3efaacbfb6058994572d67bc227",
+  "generated_at": "2026-12-05T06:33:18+00:00",
+  "manifest_sha256": "01c3a38ae3223f1e8487d0a465930096858f80ec444f1d7c9dd3dff415aab511",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,8 +17,6 @@
   },
   "total_files": 312,
   "updated": [
-    "learn.chatgpt.com/docs/environments/network-file-systems/index.md",
-    "learn.chatgpt.com/docs/migrate-custom-gpts/index.md",
-    "learn.chatgpt.com/docs/sites/managing-a-site/index.md"
+    "learn.chatgpt.com/docs/security/notifications/index.md"
   ]
 }
