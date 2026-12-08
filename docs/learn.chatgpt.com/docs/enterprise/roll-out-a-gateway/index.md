@@ -12,8 +12,8 @@ Source: https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
 As the gateway administrator, configure the model routes and authorize a pilot user. Test the connection on each client you support before distributing settings to developers. Use native gateway OAuth, API keys, or credential helpers for gateway
-authentication. To combine gateway authentication with ChatGPT workspace sign-in, see
-[Sign in with ChatGPT through a gateway](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#enable-chatgpt-sign-in-recommended).
+authentication. For first-party OpenAI inference, see
+[Sign in with ChatGPT through a gateway](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#sign-in-with-chatgpt-through-a-gateway).
 
 <a id="connect-to-an-existing-gateway"></a>
 
@@ -31,7 +31,7 @@ To configure Codex on your own machine with values you were given, see
 Before deploying Codex to developers, confirm that you have:
 
 - A gateway serving HTTPS at the exact base URL you will distribute.
-- An upstream provider credential held by the gateway.
+- For provider-authenticated routes, credentials the gateway can use to authenticate to the upstream service.
 - Approved Codex-facing model aliases mapped to intended upstream models.
 - A tested authentication method: native gateway OAuth, scoped gateway API keys,
   or a credential helper.
@@ -202,9 +202,9 @@ on the gateway.
 
 Before distributing anything, follow [Configure the provider](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#configure-the-provider) to configure one isolated test user with the provider block and authentication method you plan to distribute.
 
-If the gateway serves the model catalog, confirm it returns a Codex-compatible `models` array. For OpenAI inference using the user's credential, confirm the gateway forwards the required ChatGPT headers to the Codex backend.
+If the gateway serves the model catalog, confirm it returns a Codex-compatible `models` array. If developers sign in with ChatGPT, verify that the gateway sends model requests to `https://chatgpt.com/backend-api/codex` and [forwards the required headers](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#handle-credentials-at-the-gateway).
 
-Record the client version, operating system, provider ID, model alias, and authentication method for your pilot. Run the checks below from each CLI or desktop surface you plan to support. If you offer both gateway-only authentication and gateway authentication alongside ChatGPT sign-in, test each combination separately.
+Record the client version, operating system, provider ID, model alias, and authentication method for your pilot. Run the checks below from each CLI or desktop surface you plan to support. If you offer both provider-credential and ChatGPT sign-in deployments, test each separately.
 
 | Check                   | Action                                                                                                       | Passing evidence                                                                                                                                                       |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

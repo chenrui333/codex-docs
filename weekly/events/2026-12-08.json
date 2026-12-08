@@ -59,6 +59,72 @@
       "id": "c2b19f0ddb4e60fdd19ed954b0cd9b6394f7700b6bac687d73870fba181cbc49",
       "observed_at": "2026-12-08T01:29:43+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [
+          "learn.chatgpt.com/docs/enterprise/self-managed-overview/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/administration/index.md": {
+            "after": "be8347738b19a01fbc26e07d1a4b68ff26152c201e1ec4871bfb761ab1378eb9",
+            "before": "cf47797e2baff66e69b2f4f0851e43f67be0670e8a1faafde1a41ebf05b9ee2b"
+          },
+          "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md": {
+            "after": "931984f0379cfc567bad421c8098d1a1067e554ed015e773ea7b7dcab4ce360b",
+            "before": "91a085a3ae7c3d4039304361acbb6412f130df745083a364fa9e90e19b11fd73"
+          },
+          "learn.chatgpt.com/docs/enterprise/gateway-compatibility/index.md": {
+            "after": "b86bbce99193cc6b669496812915dfcf2475e387b1a1032bec61ef45f0dbb4f4",
+            "before": "c4d83c0d0e656b2dfbe3cbb9e8aa3ade6c7bf6f4eac420656812bf2058e82503"
+          },
+          "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md": {
+            "after": "8afd4f510b0ef1076185b281114dd95ce35d473996e04f532bd2c59445ebfcb7",
+            "before": "ba12409155da40895e2c36382bc7917c63f4aeb58a0196602d78a4cdf9919096"
+          },
+          "learn.chatgpt.com/docs/enterprise/self-managed-overview/index.md": {
+            "after": "d2032118e2271d35a898909991a557bf6b82725fd8b831f0911c80958ae6ba79",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/security/scanner-imports/index.md": {
+            "after": "638fb172c2421d58b5a6721c34572ce1b14f4f61d610ea52b50db20ed0290859",
+            "before": "8caa7d7531068ece7564b6339a34f7a4a31d04ddf1a4f67875663145a11498c2"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.174.0",
+          "codex_cli_source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
+          "codex_cli_version": "0.174.0",
+          "codex_cli_version_raw": "codex-cli 0.174.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/administration/index.md",
+          "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md",
+          "learn.chatgpt.com/docs/enterprise/gateway-compatibility/index.md",
+          "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md",
+          "learn.chatgpt.com/docs/security/scanner-imports/index.md"
+        ]
+      },
+      "id": "e8f9489fa6250e0af01a3ab5e086060ab3e3b4b756f949331c614e57719aa6d8",
+      "observed_at": "2026-12-08T17:55:09+00:00",
+      "previous_id": "c2b19f0ddb4e60fdd19ed954b0cd9b6394f7700b6bac687d73870fba181cbc49"
     }
   ],
   "schema_version": 1

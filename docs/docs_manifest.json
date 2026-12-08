@@ -8482,7 +8482,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "cf47797e2baff66e69b2f4f0851e43f67be0670e8a1faafde1a41ebf05b9ee2b",
+      "sha256": "be8347738b19a01fbc26e07d1a4b68ff26152c201e1ec4871bfb761ab1378eb9",
       "source_area": "learn_administration",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10018,7 +10018,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/configuration-server"
     },
     "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md": {
-      "sha256": "91a085a3ae7c3d4039304361acbb6412f130df745083a364fa9e90e19b11fd73",
+      "sha256": "931984f0379cfc567bad421c8098d1a1067e554ed015e773ea7b7dcab4ce360b",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10067,7 +10067,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/education-plans"
     },
     "learn.chatgpt.com/docs/enterprise/gateway-compatibility/index.md": {
-      "sha256": "c4d83c0d0e656b2dfbe3cbb9e8aa3ade6c7bf6f4eac420656812bf2058e82503",
+      "sha256": "b86bbce99193cc6b669496812915dfcf2475e387b1a1032bec61ef45f0dbb4f4",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10311,7 +10311,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions"
     },
     "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md": {
-      "sha256": "ba12409155da40895e2c36382bc7917c63f4aeb58a0196602d78a4cdf9919096",
+      "sha256": "8afd4f510b0ef1076185b281114dd95ce35d473996e04f532bd2c59445ebfcb7",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10323,6 +10323,13 @@
       "source_kind": "learn_markdown",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/enterprise/security-cookbook"
+    },
+    "learn.chatgpt.com/docs/enterprise/self-managed-overview/index.md": {
+      "sha256": "d2032118e2271d35a898909991a557bf6b82725fd8b831f0911c80958ae6ba79",
+      "source_area": "learn_enterprise",
+      "source_kind": "learn_markdown",
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview"
     },
     "learn.chatgpt.com/docs/enterprise/service-accounts/index.md": {
       "codex_cli_versions": [
@@ -12465,7 +12472,7 @@
       "source_url": "https://learn.chatgpt.com/docs/security/plugin/workbench"
     },
     "learn.chatgpt.com/docs/security/scanner-imports/index.md": {
-      "sha256": "8caa7d7531068ece7564b6339a34f7a4a31d04ddf1a4f67875663145a11498c2",
+      "sha256": "638fb172c2421d58b5a6721c34572ce1b14f4f61d610ea52b50db20ed0290859",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",

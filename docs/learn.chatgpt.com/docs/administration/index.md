@@ -233,6 +233,13 @@ Source: https://learn.chatgpt.com/docs/administration
         "Configure a direct cloud connection or an organization gateway, then choose which models your users can access.",
       pages: [
         {
+          title: "Advanced deployments",
+          description:
+            "Choose how local Codex clients authenticate and where model requests go.",
+          href: "/codex/enterprise/self-managed-overview",
+          icon: "connect",
+        },
+        {
           title: "Amazon Bedrock",
           description:
             "Configure supported local clients to use models available through Bedrock.",

@@ -1,9 +1,11 @@
 {
-  "added": [],
+  "added": [
+    "learn.chatgpt.com/docs/enterprise/self-managed-overview/index.md"
+  ],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-08T01:29:43+00:00",
-  "manifest_sha256": "a41e3dce8d1b188304af0f5320242f6e11860fda9506ee572e10db8511df9aaa",
+  "generated_at": "2026-12-08T17:55:09+00:00",
+  "manifest_sha256": "ef9cddb9562b95c94eac6aac932ee51a495bd3a82ff26d3701cc56a6133c98e2",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -15,12 +17,12 @@
     "source_kind": "installed_codex_cli",
     "sync_scope": "full"
   },
-  "total_files": 312,
+  "total_files": 313,
   "updated": [
-    "codex_capabilities.json",
-    "learn.chatgpt.com/docs/code-review/index.md",
-    "learn.chatgpt.com/docs/environments/cloud-environments/index.md",
-    "learn.chatgpt.com/docs/plugins/index.md",
-    "platform.openai.com/docs/guides/tools-web-search/index.md"
+    "learn.chatgpt.com/docs/administration/index.md",
+    "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md",
+    "learn.chatgpt.com/docs/enterprise/gateway-compatibility/index.md",
+    "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md",
+    "learn.chatgpt.com/docs/security/scanner-imports/index.md"
   ]
 }
