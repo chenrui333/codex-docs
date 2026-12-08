@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-05T06:33:18+00:00",
-  "manifest_sha256": "01c3a38ae3223f1e8487d0a465930096858f80ec444f1d7c9dd3dff415aab511",
+  "generated_at": "2026-12-08T01:29:43+00:00",
+  "manifest_sha256": "a41e3dce8d1b188304af0f5320242f6e11860fda9506ee572e10db8511df9aaa",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,6 +17,10 @@
   },
   "total_files": 312,
   "updated": [
-    "learn.chatgpt.com/docs/security/notifications/index.md"
+    "codex_capabilities.json",
+    "learn.chatgpt.com/docs/code-review/index.md",
+    "learn.chatgpt.com/docs/environments/cloud-environments/index.md",
+    "learn.chatgpt.com/docs/plugins/index.md",
+    "platform.openai.com/docs/guides/tools-web-search/index.md"
   ]
 }

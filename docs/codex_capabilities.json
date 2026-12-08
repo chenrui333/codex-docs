@@ -142332,8 +142332,8 @@
         "learn.chatgpt.com/docs/agent-approvals-security/index.md"
       ],
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"d1b42b88322dfbbbc232440e7208b98b\"",
-      "source_last_modified": "2026-11-17T23:39:44Z",
+      "source_etag": "W/\"13e189e00e8ae077677d970e8b0f4297\"",
+      "source_last_modified": "2026-12-07T23:31:05Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search",
       "title": "Web search"

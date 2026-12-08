@@ -66,6 +66,9 @@ app, you can configure the task without leaving the chat.
 Choose the named environment when you start another task. Reopen the original
 chat to continue working with that task's files.
 
+To check which plugin tools a running task can use, see
+[Check a plugin in an existing Codex Cloud chat](https://learn.chatgpt.com/docs/plugins#check-a-plugin-in-an-existing-codex-cloud-chat).
+
 ## Create and publish an environment
 
 Create a reusable environment on the web or in the [desktop app](https://learn.chatgpt.com/docs/app)

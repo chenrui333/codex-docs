@@ -81,6 +81,7 @@ Extend what ChatGPT and Codex can do, for example:
 - Install the Google Drive plugin to work across Drive, Docs, Sheets, and
   Slides.
 - Install the Slack plugin to summarize channels or draft replies.
+- Use Capture in the desktop app to [get a visual demo of your code](https://learn.chatgpt.com/docs/code-review?surface=app#app-show-a-visual-change-with-capture).
 - Use the SVG & 3D Design plugin to [create editable SVG graphics and 3D scenes](https://learn.chatgpt.com/guides/svg-3d-design).
 
 A plugin can contain one or more of these parts:
@@ -112,6 +113,39 @@ If you are building an integration, start with
 [Build an MCP server](https://developers.openai.com/plugins/build/mcp-server).
 If the plugin needs custom UI, use the
 [optional UI guide](https://developers.openai.com/plugins/build/chatgpt-ui).
+
+## Check a plugin in an existing Codex Cloud chat
+
+Ask Codex in the current chat, “Which plugin tools are available here?”
+You can also ask about a specific task, such as “Can you search Google Drive
+in this chat? Don't run a search.”
+
+Local and Cloud chats share the public plugin catalog. Codex Cloud can use
+supported plugins installed and enabled for your account in the current workspace.
+
+If Codex doesn't list a tool you need, look for the plugin that provides it.
+
+1. On the web or in the ChatGPT desktop app, open the **Plugins** tab in the
+   same workspace, even if the chat doesn't show **Sources**. Check
+   **Installed** or browse the tab labeled with your workspace's name.
+2. If you need to install the plugin, open its details and select the plus
+   button. Connect the service when prompted.
+3. Repeat your question in the same chat. If the new tools or skills are still missing,
+   try a new Cloud chat. Return to the original chat to continue working
+   with its files.
+
+**Desktop only** means you need the ChatGPT desktop app. Opening a Cloud chat
+there doesn't give the cloud environment access to plugins installed only on
+your computer or to your local files, credentials, or desktop tools.
+
+If a plugin is missing or a tool can't complete the task, review these settings.
+
+- If the plugin appears under **Installed**, check that it's enabled.
+- If your workspace blocks the plugin
+  or action, ask your admin to review [plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors).
+- Even if Codex lists the tool, check that the connected account has permission
+  to perform the task.
+- For tools that run in the cloud, check the [cloud environment's permissions](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#review-permissions-for-the-computer-or-cloud-environment).
 
 ## Use and install plugins
 

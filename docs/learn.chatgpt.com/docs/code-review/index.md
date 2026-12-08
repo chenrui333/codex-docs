@@ -56,6 +56,24 @@ sidebar from your installed plugins.
 
 <ContentModeSwitch group="codex-surface" id="app">
 
+### Show a visual change with Capture
+
+Install [Capture](https://chatgpt.com/plugins/plugin_connector_1p_278dbe8efe8881918f033811c3d6c37f?open_in_app) from **Plugins**.
+In a Codex chat, describe what changed in your project and ask for a short video
+or screenshots that show it.
+
+You can also start from a GitHub pull request you created. Open **Summary** and
+select **Record a demo** if it appears. Codex installs Capture and starts a new
+chat to record a draft video.
+
+```text
+@Capture Record a short demo of the new filters on the issue board.
+Switch from Open to Closed. Let me review the video before posting.
+```
+
+Check the video or screenshots for anything private before sharing. If you're
+working on a pull request, you can ask Codex to add them there.
+
 ### Find reviews that need attention
 
 Use your personal inbox to find GitHub pull requests across repositories.

@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-11-17T23:39:44Z'
-source_etag: 'W/"d1b42b88322dfbbbc232440e7208b98b"'
+source_last_modified: '2026-12-07T23:31:05Z'
+source_etag: 'W/"13e189e00e8ae077677d970e8b0f4297"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -801,6 +801,10 @@ Each `image_result` includes:
 - `source_website_url`: The page where the image was found.
 - `thumbnail_url`: A thumbnail URL when available.
 - `caption`: A short caption or description when available.
+- `image_width` and `image_height`: The original image’s width and height in pixels.
+- `thumbnail_width` and `thumbnail_height`: The thumbnail’s width and height in pixels.
+
+Width and height are optional and may be returned independently. Dimensions come from the search index and may differ from the image’s current size.
 
 ```json
 {
@@ -814,7 +818,11 @@ Each `image_result` includes:
           "image_url": "https://cdn.example/golden-gate-sunset.jpg",
           "thumbnail_url": "https://cdn.example/golden-gate-sunset-thumb.jpg",
           "source_website_url": "https://example.com/source-page",
-          "caption": "Golden Gate Bridge at sunset"
+          "caption": "Golden Gate Bridge at sunset",
+          "image_width": 2400,
+          "image_height": 1600,
+          "thumbnail_width": 640,
+          "thumbnail_height": 427
         }
       ]
     }

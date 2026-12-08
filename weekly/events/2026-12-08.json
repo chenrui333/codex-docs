@@ -1,0 +1,65 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "3ca1044d9ef97225a73b7faffecf58a9d4e81ec9ec03cdb245e39742c5bedfe6",
+            "before": "d8a1d0e501197ae2d9226c5af4f2b15e6e6125c16bd6535e9cde7bea642cc4b4"
+          },
+          "learn.chatgpt.com/docs/code-review/index.md": {
+            "after": "7f277ae24033b646d1edcc32af2215c584d48ef5fe08c06a63c8ff7f1fc4e82d",
+            "before": "3044e6317b9be6d5f5546a9933de6aacf0115900af3c57555f6bd7fe44da25db"
+          },
+          "learn.chatgpt.com/docs/environments/cloud-environments/index.md": {
+            "after": "6abf3f5a7bacf613aa2927796eb7736d89bc76a0f823a2ac5aec6de1dc4b12ba",
+            "before": "b37da6d59fee4e61d02100e96491788d1bf36a228b426438aa5691a8bf68cecb"
+          },
+          "learn.chatgpt.com/docs/plugins/index.md": {
+            "after": "8263c024feb0621064debe0c13dda40b53ef98b8f1043d01ae0ed797c20b738b",
+            "before": "722e620010c710f0f92b3525541dad435667bc9199ba101d5cd57775362b658e"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "480bc67767f86ce9a2210dcf1c3ae2d9f62b533db774e956588cfb9625aae895",
+            "before": "cda13e7fa858530c7aad062225f98ebed7bfb8a9b10b3a6986d28b7bd64ada5c"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.174.0",
+          "codex_cli_source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
+          "codex_cli_version": "0.174.0",
+          "codex_cli_version_raw": "codex-cli 0.174.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "learn.chatgpt.com/docs/code-review/index.md",
+          "learn.chatgpt.com/docs/environments/cloud-environments/index.md",
+          "learn.chatgpt.com/docs/plugins/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "c2b19f0ddb4e60fdd19ed954b0cd9b6394f7700b6bac687d73870fba181cbc49",
+      "observed_at": "2026-12-08T01:29:43+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}
