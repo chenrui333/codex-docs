@@ -1,11 +1,11 @@
 {
   "capability_inventory": {
     "counts": {
-      "active": 1195,
+      "active": 1196,
       "by_category": {
         "cli_command": 97,
         "cli_option": 394,
-        "config_key": 533,
+        "config_key": 534,
         "feature_flag": 238,
         "linked_tool_guide": 2,
         "system_prompt_snapshot": 1,
@@ -19,7 +19,7 @@
         "under development": 101
       },
       "inactive": 77,
-      "total": 1272
+      "total": 1273
     },
     "mirrored_paths": [
       "codex_capabilities.json"
@@ -292,7 +292,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-09T03:22:42+00:00",
+  "generated_at": "2026-12-09T20:14:17+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -334,11 +334,11 @@
   },
   "learn": {
     "counts": {
-      "discovered_urls": 203,
+      "discovered_urls": 204,
       "html_fallback_pages": 2,
-      "markdown_pages": 200,
-      "mirrored_paths_count": 202,
-      "mirrored_urls": 202,
+      "markdown_pages": 201,
+      "mirrored_paths_count": 203,
+      "mirrored_urls": 203,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
@@ -444,6 +444,7 @@
       "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability",
       "https://learn.chatgpt.com/docs/environments/cloud-environment",
       "https://learn.chatgpt.com/docs/environments/cloud-environments",
+      "https://learn.chatgpt.com/docs/environments/dev-box",
       "https://learn.chatgpt.com/docs/environments/git-worktrees",
       "https://learn.chatgpt.com/docs/environments/local-environment",
       "https://learn.chatgpt.com/docs/environments/modes",
@@ -652,6 +653,7 @@
       "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability",
       "https://learn.chatgpt.com/docs/environments/cloud-environment",
       "https://learn.chatgpt.com/docs/environments/cloud-environments",
+      "https://learn.chatgpt.com/docs/environments/dev-box",
       "https://learn.chatgpt.com/docs/environments/git-worktrees",
       "https://learn.chatgpt.com/docs/environments/local-environment",
       "https://learn.chatgpt.com/docs/environments/modes",
@@ -855,6 +857,7 @@
       "learn.chatgpt.com/docs/enterprise/workspace-model-availability/index.md",
       "learn.chatgpt.com/docs/environments/cloud-environment/index.md",
       "learn.chatgpt.com/docs/environments/cloud-environments/index.md",
+      "learn.chatgpt.com/docs/environments/dev-box/index.md",
       "learn.chatgpt.com/docs/environments/git-worktrees/index.md",
       "learn.chatgpt.com/docs/environments/local-environment/index.md",
       "learn.chatgpt.com/docs/environments/modes/index.md",
@@ -962,7 +965,7 @@
       "learn.chatgpt.com/docs/windows/wsl/index.md",
       "learn.chatgpt.com/docs/working-with-agents/index.md"
     ],
-    "mirrored_paths_count": 202,
+    "mirrored_paths_count": 203,
     "mirrored_urls": [
       "https://learn.chatgpt.com/docs",
       "https://learn.chatgpt.com/docs/administration",
@@ -1061,6 +1064,7 @@
       "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability",
       "https://learn.chatgpt.com/docs/environments/cloud-environment",
       "https://learn.chatgpt.com/docs/environments/cloud-environments",
+      "https://learn.chatgpt.com/docs/environments/dev-box",
       "https://learn.chatgpt.com/docs/environments/git-worktrees",
       "https://learn.chatgpt.com/docs/environments/local-environment",
       "https://learn.chatgpt.com/docs/environments/modes",
@@ -1273,6 +1277,7 @@
           "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability",
           "https://learn.chatgpt.com/docs/environments/cloud-environment",
           "https://learn.chatgpt.com/docs/environments/cloud-environments",
+          "https://learn.chatgpt.com/docs/environments/dev-box",
           "https://learn.chatgpt.com/docs/environments/git-worktrees",
           "https://learn.chatgpt.com/docs/environments/local-environment",
           "https://learn.chatgpt.com/docs/environments/modes",
@@ -1380,7 +1385,7 @@
           "https://learn.chatgpt.com/docs/windows/wsl",
           "https://learn.chatgpt.com/docs/working-with-agents"
         ],
-        "discovered_urls_sha256": "c782321a46d93849b5365bbfff33cce3b05fbf3f840a75fa1c27b52e0cafbd64",
+        "discovered_urls_sha256": "e43f23853ccc55379a5eea81c921685b21d38a6fadd0f9a0ca124aeb51ed8651",
         "status": "complete",
         "unique_discovered_urls": [
           "https://learn.chatgpt.com/docs",
@@ -1480,6 +1485,7 @@
           "https://learn.chatgpt.com/docs/enterprise/workspace-model-availability",
           "https://learn.chatgpt.com/docs/environments/cloud-environment",
           "https://learn.chatgpt.com/docs/environments/cloud-environments",
+          "https://learn.chatgpt.com/docs/environments/dev-box",
           "https://learn.chatgpt.com/docs/environments/git-worktrees",
           "https://learn.chatgpt.com/docs/environments/local-environment",
           "https://learn.chatgpt.com/docs/environments/modes",
@@ -1699,9 +1705,9 @@
   "sync": {
     "failure_count": 0,
     "preserve_missing_sources": [],
-    "scope": "release",
+    "scope": "full",
     "status": "complete",
-    "web_observation": "last_known_good"
+    "web_observation": "current"
   },
   "system_prompts": {
     "counts": {
@@ -1782,7 +1788,7 @@
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-12-08T17:55:09+00:00",
+    "last_successful_full_sync_at": "2026-12-09T20:14:17+00:00",
     "status": "complete"
   }
 }

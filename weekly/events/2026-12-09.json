@@ -365,6 +365,93 @@
       "id": "88a25e941fcd9e8c8d1c6fe4bf2d1c8a70eb22e205f526493a63ca7dbf94ed5e",
       "observed_at": "2026-12-09T03:23:41+00:00",
       "previous_id": "70b953cf8ee2bffd6f9482a7dd8fbe665475811f6bdf79077f03e463c31b1fbb"
+    },
+    {
+      "changes": {
+        "added": [
+          "learn.chatgpt.com/docs/environments/dev-box/index.md"
+        ],
+        "capability_changes": {
+          "added": [
+            "config_key:tui.max_conversation_width"
+          ],
+          "added_by_category": {
+            "config_key": [
+              "config_key:tui.max_conversation_width"
+            ]
+          },
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "e2617531e1fb6060e1993dff808ef056e41a800416f1a32cc3a2842d752b691c",
+            "before": "68b56b560df7145483e35b2810212e44efa7f63ae16ac9b6f93ecd22d5670a77"
+          },
+          "feature-flags/lifecycle.json": {
+            "after": "7c75701e1e16af696443f86e6732f57f2c9567fe7e9f9cbb0edab3fd21f6d71d",
+            "before": "b61637e176e87b44b3afc7b7d4c23ea8e7b491de36e560ec75f78b30bafbb874"
+          },
+          "feature-flags/lifecycle.md": {
+            "after": "5a5dc434a5dd3e3cabcd617e1f5fd52f69897e9d9f97acf4c85597d0680d89e6",
+            "before": "55929dbdb03353f186b7891b4c0aebd6c6ac082afacdebba3dcd0e8958e50260"
+          },
+          "learn.chatgpt.com/docs/cli-customization/index.md": {
+            "after": "4b583f8ac8ee4f0428d25cfee2d7b8ed9e4dbefca771c2bda20be3edd7360417",
+            "before": "9b678fb33c3beaa5a3c8e8d6accb87c6c7512c7745b2157dc05886a837b6d3f8"
+          },
+          "learn.chatgpt.com/docs/config-file/config-advanced/index.md": {
+            "after": "d9d52ee015c980244afec59fd0b735488ddad3fd8795eb9c1313d41d34821e3f",
+            "before": "949b9e4b04443f55e5a9c36f88f93ea6d4afcb89d20544c9c002ce22820ce957"
+          },
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md": {
+            "after": "00c2942886b241664ae30d3904ad30b7b565ae9f6713637d62df7c266860c899",
+            "before": "1bc17e9905259a0addcb8bf451f3280474c9e413ce5221433956b4b47f238651"
+          },
+          "learn.chatgpt.com/docs/developers/index.md": {
+            "after": "507a89a75ca4b6d627ffba6a3db933e00315f7e750c10b8e942cadbb8fe649b9",
+            "before": "c0a86ae0063884cae28508b46cbd3839460a1e4d1230926c57d74fc0beedef73"
+          },
+          "learn.chatgpt.com/docs/environments/dev-box/index.md": {
+            "after": "186d3aa75fd897bffa03da3336423fc4120646270bfd7da8bdb47d98bf203d4c",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/remote-connections/index.md": {
+            "after": "1f0793c3ebbdecd4b42501efc61b427b5b3fe4774e07ce098f0291627bb63eaf",
+            "before": "2117058a20a1e7a05cb953a5c8fdfb4f386536a50a1b224c4e5653910010d355"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.175.0",
+          "codex_cli_source_commit": "e238de1bcd1053af0d24da373a37391f5dd4df63",
+          "codex_cli_version": "0.175.0",
+          "codex_cli_version_raw": "codex-cli 0.175.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "feature-flags/lifecycle.json",
+          "feature-flags/lifecycle.md",
+          "learn.chatgpt.com/docs/cli-customization/index.md",
+          "learn.chatgpt.com/docs/config-file/config-advanced/index.md",
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "learn.chatgpt.com/docs/developers/index.md",
+          "learn.chatgpt.com/docs/remote-connections/index.md"
+        ]
+      },
+      "id": "c8cde771b26c19e3d6bea72b7330bd347730245da243eab5daac83ff71e9082d",
+      "observed_at": "2026-12-09T20:14:17+00:00",
+      "previous_id": "88a25e941fcd9e8c8d1c6fe4bf2d1c8a70eb22e205f526493a63ca7dbf94ed5e"
     }
   ],
   "schema_version": 1

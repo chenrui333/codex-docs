@@ -113,6 +113,12 @@ Source: https://learn.chatgpt.com/docs/developers
           href: "/codex/environments/git-worktrees",
           icon: "folder",
         },
+        {
+          title: "Dev box",
+          description: "Connect Codex to a private development host over SSH.",
+          href: "/codex/environments/dev-box",
+          icon: "storage",
+        },
       ],
     },
     {

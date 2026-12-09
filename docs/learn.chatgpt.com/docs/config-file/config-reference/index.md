@@ -1688,6 +1688,12 @@ Set `model` to one available to your signed-in account or workspace. See
         "Summarize tool calls and fold completed activity beneath each prompt in the full-screen transcript. Answers stay visible. Defaults to `false`.",
     },
     {
+      key: "tui.max_conversation_width",
+      type: "integer (20–65535)",
+      description:
+        "Maximum width of the conversation and prompt box in terminal columns. If unset, Codex will use the full terminal width. With raw scrollback enabled, inline output still wraps at the terminal width.",
+    },
+    {
       key: "tui.resume_cwd",
       type: "current | session",
       description:

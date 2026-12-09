@@ -1,9 +1,11 @@
 {
-  "added": [],
+  "added": [
+    "learn.chatgpt.com/docs/environments/dev-box/index.md"
+  ],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-09T03:23:41+00:00",
-  "manifest_sha256": "e280d4fd6bb22fe207720e19f9cc0d9cd3a84f3135e322cd8b203d32f03dce86",
+  "generated_at": "2026-12-09T20:14:17+00:00",
+  "manifest_sha256": "00146f694061da3c856a09f8357148ee1bfcba2b305419acb18024555a1360cd",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -15,11 +17,15 @@
     "source_kind": "installed_codex_cli",
     "sync_scope": "full"
   },
-  "total_files": 313,
+  "total_files": 314,
   "updated": [
-    "learn.chatgpt.com/docs/cloud/index.md",
-    "learn.chatgpt.com/docs/codex/cli/index.md",
-    "learn.chatgpt.com/docs/dots/channels/index.md",
-    "learn.chatgpt.com/docs/enterprise/dots-security/index.md"
+    "codex_capabilities.json",
+    "feature-flags/lifecycle.json",
+    "feature-flags/lifecycle.md",
+    "learn.chatgpt.com/docs/cli-customization/index.md",
+    "learn.chatgpt.com/docs/config-file/config-advanced/index.md",
+    "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+    "learn.chatgpt.com/docs/developers/index.md",
+    "learn.chatgpt.com/docs/remote-connections/index.md"
   ]
 }

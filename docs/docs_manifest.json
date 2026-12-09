@@ -180,7 +180,7 @@
         "codex-cli 0.175.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "68b56b560df7145483e35b2810212e44efa7f63ae16ac9b6f93ecd22d5670a77",
+      "sha256": "e2617531e1fb6060e1993dff808ef056e41a800416f1a32cc3a2842d752b691c",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -4826,12 +4826,12 @@
       "source_url": "codex-cli://skills/.system/skill-installer/scripts/list-skills.py"
     },
     "feature-flags/lifecycle.json": {
-      "sha256": "b61637e176e87b44b3afc7b7d4c23ea8e7b491de36e560ec75f78b30bafbb874",
+      "sha256": "7c75701e1e16af696443f86e6732f57f2c9567fe7e9f9cbb0edab3fd21f6d71d",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
     "feature-flags/lifecycle.md": {
-      "sha256": "55929dbdb03353f186b7891b4c0aebd6c6ac082afacdebba3dcd0e8958e50260",
+      "sha256": "5a5dc434a5dd3e3cabcd617e1f5fd52f69897e9d9f97acf4c85597d0680d89e6",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
@@ -9139,7 +9139,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "9b678fb33c3beaa5a3c8e8d6accb87c6c7512c7745b2157dc05886a837b6d3f8",
+      "sha256": "4b583f8ac8ee4f0428d25cfee2d7b8ed9e4dbefca771c2bda20be3edd7360417",
       "source_area": "learn_cli_customization",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9387,7 +9387,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "949b9e4b04443f55e5a9c36f88f93ea6d4afcb89d20544c9c002ce22820ce957",
+      "sha256": "d9d52ee015c980244afec59fd0b735488ddad3fd8795eb9c1313d41d34821e3f",
       "source_area": "learn_config_file",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9449,7 +9449,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "1bc17e9905259a0addcb8bf451f3280474c9e413ce5221433956b4b47f238651",
+      "sha256": "00c2942886b241664ae30d3904ad30b7b565ae9f6713637d62df7c266860c899",
       "source_area": "learn_config_file",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9758,7 +9758,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "c0a86ae0063884cae28508b46cbd3839460a1e4d1230926c57d74fc0beedef73",
+      "sha256": "507a89a75ca4b6d627ffba6a3db933e00315f7e750c10b8e942cadbb8fe649b9",
       "source_area": "learn_developers",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10718,6 +10718,13 @@
       "source_kind": "learn_markdown",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/environments/cloud-environments"
+    },
+    "learn.chatgpt.com/docs/environments/dev-box/index.md": {
+      "sha256": "186d3aa75fd897bffa03da3336423fc4120646270bfd7da8bdb47d98bf203d4c",
+      "source_area": "learn_environments",
+      "source_kind": "learn_markdown",
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/environments/dev-box"
     },
     "learn.chatgpt.com/docs/environments/git-worktrees/index.md": {
       "codex_cli_versions": [
@@ -11862,7 +11869,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "2117058a20a1e7a05cb953a5c8fdfb4f386536a50a1b224c4e5653910010d355",
+      "sha256": "1f0793c3ebbdecd4b42501efc61b427b5b3fe4774e07ce098f0291627bb63eaf",
       "source_area": "learn_remote_connections",
       "source_kind": "learn_markdown",
       "source_type": "learn",

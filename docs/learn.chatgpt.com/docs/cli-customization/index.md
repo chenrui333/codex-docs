@@ -25,6 +25,21 @@ selection to `tui.theme` in `$CODEX_HOME/config.toml`.
 To add a custom theme, place a `.tmTheme` file in `$CODEX_HOME/themes`, then
 select it from the theme picker.
 
+## Conversation width
+
+`tui.max_conversation_width` sets the maximum width of the conversation and
+prompt box in terminal columns. Supported widths range from 20 to 65535 columns.
+If unset, Codex will use the full terminal width.
+
+To limit the width to 80 columns, add this to `~/.codex/config.toml`:
+
+```toml
+[tui]
+max_conversation_width = 80
+```
+
+If you already have a `[tui]` section, add only the second line to that section.
+
 ## Shell completions
 
 Generate a completion script for Bash, the Z shell, Fish, or PowerShell:

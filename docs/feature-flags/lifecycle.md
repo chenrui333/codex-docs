@@ -488,4 +488,4 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
 - `features/src/lib.rs` sha256: `36bbf708efbc962ea6a6068601246fdc713d8260d1c2ee5fbd4a70757350d6f5`
 - `client.rs` sha256: `64b9770183d760cee89f7a09f78dcc8aa2b38ed1205cf2fb61b9df831702c3f8`
 - `docs/learn.chatgpt.com/docs/config-file/config-basic/index.md` sha256: `ef66bf6ba4924aa96f3076c44dc989ffacbf4183688d0025058730bb34df2d1d` (13 parsed keys; `config_basic`)
-- `docs/learn.chatgpt.com/docs/config-file/config-reference/index.md` sha256: `1bc17e9905259a0addcb8bf451f3280474c9e413ce5221433956b4b47f238651` (41 parsed keys; `config_reference`)
+- `docs/learn.chatgpt.com/docs/config-file/config-reference/index.md` sha256: `00c2942886b241664ae30d3904ad30b7b565ae9f6713637d62df7c266860c899` (41 parsed keys; `config_reference`)
