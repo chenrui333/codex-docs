@@ -3,10 +3,10 @@ source_type: 'codex_cli_system_skill'
 source_area: 'system_skill_create_statusline'
 source_url: 'codex-cli://skills/.system/create-statusline/SKILL.md'
 source_kind: 'installed_codex_cli'
-codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0"]
-codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0"]
-codex_cli_release_ref: 'rust-v0.174.0'
-codex_cli_source_commit: '2d42293d1d32079068f1e4ed8aa70fdbf146ec01'
+codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0"]
+codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0"]
+codex_cli_release_ref: 'rust-v0.175.0'
+codex_cli_source_commit: 'e238de1bcd1053af0d24da373a37391f5dd4df63'
 name: 'create-statusline'
 description: 'Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.'
 ---
@@ -47,9 +47,9 @@ Use named theme or status colors to follow the user's theme. Codex accepts up to
 
 #### Refresh timing and errors
 
-Each read has one second to finish. After a successful read, Codex waits one second before reading again.
+Codex debounces changes to the snapshot for 300 ms. It also refreshes one second after the last successful read completes, even if the snapshot stays the same or keeps changing.
 
-An error or timeout stops polling. The footer directs you to `/statusline`. Reselect the provider there to restart polling.
+Each read attempt has a 5-second deadline. Codex retries timeouts and app-server errors up to twice, with delays of 1 second and then 2 seconds. A timed-out read must return during the delay before Codex can start the next attempt. Invalid responses and transport failures stop the reader immediately. Reselect the provider in `/statusline` to restart it after a failure.
 
 ### Enable and verify
 

@@ -621,6 +621,11 @@
       "stage": "stable"
     },
     {
+      "enabled": false,
+      "key": "mcp_refresh_reason_telemetry",
+      "stage": "under development"
+    },
+    {
       "enabled": true,
       "key": "mcp_shared_repl_cwd",
       "stage": "stable"
@@ -714,6 +719,16 @@
       "enabled": false,
       "key": "personality",
       "stage": "removed"
+    },
+    {
+      "enabled": true,
+      "key": "pets",
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
+      "key": "pets_creation",
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -1171,7 +1186,7 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.174.0",
+  "codex_cli_version": "codex-cli 0.175.0",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
@@ -1201,6 +1216,8 @@
       "mcp_shared_repl_cwd",
       "mentions_v2",
       "multi_agent_v2",
+      "pets",
+      "pets_creation",
       "prediction_preserve_parent_tools",
       "reasoning_effort_override",
       "recommended_plugins",
@@ -1337,6 +1354,7 @@
       "mcp_2026_07_28",
       "mcp_connection_sharing",
       "mcp_oauth_refresh_coordination",
+      "mcp_refresh_reason_telemetry",
       "mcp_shared_repl_cwd",
       "mcp_tool_list_changed",
       "mentions_v2",
@@ -1352,6 +1370,8 @@
       "omit_skill_descriptions",
       "output_token_replay",
       "per_environment_context",
+      "pets",
+      "pets_creation",
       "plugin_discovery_prefetch",
       "plugin_hooks",
       "powershell_shell_version",
@@ -1516,6 +1536,8 @@
         "mcp_shared_repl_cwd",
         "mentions_v2",
         "multi_agent_v2",
+        "pets",
+        "pets_creation",
         "prediction_preserve_parent_tools",
         "reasoning_effort_override",
         "recommended_plugins",
@@ -1594,6 +1616,7 @@
         "interrupt_on_cancel",
         "local_thread_store_compression",
         "mcp_2026_07_28",
+        "mcp_refresh_reason_telemetry",
         "mcp_tool_list_changed",
         "model_catalog_in_context",
         "multi_agent_v2_dynamic_tools",
@@ -1698,7 +1721,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
+  "source_commit": "e238de1bcd1053af0d24da373a37391f5dd4df63",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -2713,6 +2736,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "mcp_refresh_reason_telemetry": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "mcp_shared_repl_cwd": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2866,6 +2897,22 @@
       "default_enabled_expr": "false",
       "effective_behavior": "no_op",
       "stage_from_source": "removed"
+    },
+    "pets": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "pets_creation": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "plugin_discovery_prefetch": {
       "behavior_evidence": "Removed compatibility flag for plugin discovery prefetch.",
@@ -3626,13 +3673,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "6759e7e1aada6537687889d7a558ba92e3545e14732860250be2fb7f147a14bd",
-    "features_rs_sha256": "5f19ef963d19eb947d54d001007b08e4c42e07e81d89327000510bcbbdb227eb"
+    "client_rs_sha256": "64b9770183d760cee89f7a09f78dcc8aa2b38ed1205cf2fb61b9df831702c3f8",
+    "features_rs_sha256": "36bbf708efbc962ea6a6068601246fdc713d8260d1c2ee5fbd4a70757350d6f5"
   },
-  "source_ref": "rust-v0.174.0",
+  "source_ref": "rust-v0.175.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/2d42293d1d32079068f1e4ed8aa70fdbf146ec01/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/2d42293d1d32079068f1e4ed8aa70fdbf146ec01/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/e238de1bcd1053af0d24da373a37391f5dd4df63/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/e238de1bcd1053af0d24da373a37391f5dd4df63/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,

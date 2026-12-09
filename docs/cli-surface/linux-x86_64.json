@@ -1,6 +1,6 @@
 {
-  "codex_cli_version": "0.174.0",
-  "codex_cli_version_raw": "codex-cli 0.174.0",
+  "codex_cli_version": "0.175.0",
+  "codex_cli_version_raw": "codex-cli 0.175.0",
   "command": "codex --help; codex <command> --help",
   "commands": [
     {
@@ -8,7 +8,7 @@
       "name": "agents",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -25,7 +25,7 @@
           "synopsis": "--cloud"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -41,7 +41,7 @@
           "synopsis": "--env <ENV_ID>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -109,7 +109,7 @@
       "name": "exec",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -118,7 +118,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -126,12 +126,28 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
           "primary_flag": "--disable",
           "synopsis": "--disable <FEATURE>"
+        },
+        {
+          "description": "Open the session on Codex Cloud",
+          "flags": [
+            "--cloud"
+          ],
+          "primary_flag": "--cloud",
+          "synopsis": "--cloud"
+        },
+        {
+          "description": "Use this saved Cloud environment when starting a thread with --cloud",
+          "flags": [
+            "--env"
+          ],
+          "primary_flag": "--env",
+          "synopsis": "--env <ENV_ID>"
         },
         {
           "description": "Connect to an existing app server. Explicit --model and -c model_reasoning_effort overrides update the remote thread for this turn and subsequent turns; omitted settings are inherited from the server",
@@ -394,7 +410,7 @@
       "name": "review",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -411,7 +427,7 @@
           "synopsis": "--strict-config"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -427,7 +443,7 @@
           "synopsis": "--trust"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -486,7 +502,7 @@
       "name": "login",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -503,7 +519,7 @@
           "synopsis": "--with-api-key"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -519,7 +535,7 @@
           "synopsis": "--with-access-token"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -563,7 +579,7 @@
       "name": "logout",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -572,7 +588,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -580,7 +596,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -607,7 +623,7 @@
       "name": "mcp",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -616,7 +632,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -624,7 +640,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -656,7 +672,7 @@
       "name": "plugin",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -665,7 +681,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -673,7 +689,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -721,7 +737,7 @@
       "name": "app-server",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -738,7 +754,7 @@
           "synopsis": "--startup-sign-out"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -754,7 +770,7 @@
           "synopsis": "--startup-oauth"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -922,7 +938,7 @@
       "name": "remote-control",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -939,7 +955,7 @@
           "synopsis": "--json"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -955,7 +971,7 @@
           "synopsis": "--no-daemon"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -999,7 +1015,7 @@
       "name": "completion",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1008,7 +1024,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1016,7 +1032,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1043,7 +1059,7 @@
       "name": "update",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1052,7 +1068,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1060,7 +1076,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1087,7 +1103,7 @@
       "name": "doctor",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1096,7 +1112,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1112,7 +1128,7 @@
           "synopsis": "--json"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1179,7 +1195,7 @@
       "name": "sandbox",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1196,7 +1212,7 @@
           "synopsis": "--transparent-tcp"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1212,7 +1228,7 @@
           "synopsis": "--sandbox-state-json <JSON>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1299,7 +1315,7 @@
       "name": "debug",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1308,7 +1324,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1316,7 +1332,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1356,55 +1372,11 @@
       ]
     },
     {
-      "description": "Apply the latest diff produced by Codex agent as a `git apply` to your local working tree [aliases: a]",
-      "name": "apply",
-      "options": [
-        {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
-          "flags": [
-            "-c",
-            "--config"
-          ],
-          "primary_flag": "--config",
-          "synopsis": "-c, --config <key=value>"
-        },
-        {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
-          "flags": [
-            "--enable"
-          ],
-          "primary_flag": "--enable",
-          "synopsis": "--enable <FEATURE>"
-        },
-        {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
-          "flags": [
-            "--disable"
-          ],
-          "primary_flag": "--disable",
-          "synopsis": "--disable <FEATURE>"
-        },
-        {
-          "description": "Print help (see a summary with '-h')",
-          "flags": [
-            "-h",
-            "--help"
-          ],
-          "primary_flag": "--help",
-          "synopsis": "-h, --help"
-        }
-      ],
-      "subcommands": [],
-      "usage": [
-        "codex apply [OPTIONS] <TASK_ID>"
-      ]
-    },
-    {
       "description": "Resume a previous interactive session (picker by default; use --last to continue the most recent)",
       "name": "resume",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1429,7 +1401,7 @@
           "synopsis": "--all"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1437,7 +1409,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1545,7 +1517,7 @@
           "synopsis": "-s, --sandbox <SANDBOX_MODE>"
         },
         {
-          "description": "Route approval requests through automatic review using the workspace-write sandbox",
+          "description": "Route approval requests through automatic review using the workspace-write sandbox. Applies to the initial conversation only. With `codex agents`, applies throughout the session.",
           "flags": [
             "--approve-for-me"
           ],
@@ -1663,7 +1635,7 @@
           "synopsis": "--thread <THREAD>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1679,7 +1651,7 @@
           "synopsis": "--message <TEXT>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1728,7 +1700,7 @@
           "synopsis": "--strict-config"
         },
         {
-          "description": "Override a startup configuration value (key=value). Queued messages use the thread's model.",
+          "description": "Deprecated. Override a legacy startup configuration key. Queued messages use the thread's model.",
           "flags": [
             "-c",
             "--config"
@@ -1773,7 +1745,7 @@
           "synopsis": "--remote <ADDR>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1789,7 +1761,7 @@
           "synopsis": "--remote-auth-token-env <ENV_VAR>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -1906,7 +1878,7 @@
           "synopsis": "--strict-config"
         },
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -1942,7 +1914,7 @@
           "synopsis": "--remote <ADDR>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -1958,7 +1930,7 @@
           "synopsis": "--remote-auth-token-env <ENV_VAR>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -2075,7 +2047,7 @@
           "synopsis": "--strict-config"
         },
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -2119,7 +2091,7 @@
           "synopsis": "--apply"
         },
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -2128,7 +2100,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -2144,7 +2116,7 @@
           "synopsis": "--thread <THREAD_ID>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -2195,7 +2167,7 @@
       "name": "migrate-nfs-db",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -2212,7 +2184,7 @@
           "synopsis": "--staging-dir <STAGING_DIR>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -2220,7 +2192,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -2255,7 +2227,7 @@
           "synopsis": "--remote <ADDR>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -2271,7 +2243,7 @@
           "synopsis": "--remote-auth-token-env <ENV_VAR>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -2388,7 +2360,7 @@
           "synopsis": "--strict-config"
         },
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -2416,7 +2388,7 @@
       "name": "fork",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -2441,7 +2413,7 @@
           "synopsis": "--all"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -2449,7 +2421,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -2549,7 +2521,7 @@
           "synopsis": "-s, --sandbox <SANDBOX_MODE>"
         },
         {
-          "description": "Route approval requests through automatic review using the workspace-write sandbox",
+          "description": "Route approval requests through automatic review using the workspace-write sandbox. Applies to the initial conversation only. With `codex agents`, applies throughout the session.",
           "flags": [
             "--approve-for-me"
           ],
@@ -2655,89 +2627,11 @@
       ]
     },
     {
-      "description": "[EXPERIMENTAL] Browse tasks from Codex Cloud and apply changes locally",
-      "name": "cloud",
-      "options": [
-        {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
-          "flags": [
-            "-c",
-            "--config"
-          ],
-          "primary_flag": "--config",
-          "synopsis": "-c, --config <key=value>"
-        },
-        {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
-          "flags": [
-            "--enable"
-          ],
-          "primary_flag": "--enable",
-          "synopsis": "--enable <FEATURE>"
-        },
-        {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
-          "flags": [
-            "--disable"
-          ],
-          "primary_flag": "--disable",
-          "synopsis": "--disable <FEATURE>"
-        },
-        {
-          "description": "Print help (see a summary with '-h')",
-          "flags": [
-            "-h",
-            "--help"
-          ],
-          "primary_flag": "--help",
-          "synopsis": "-h, --help"
-        },
-        {
-          "description": "Print version",
-          "flags": [
-            "-V",
-            "--version"
-          ],
-          "primary_flag": "--version",
-          "synopsis": "-V, --version"
-        }
-      ],
-      "subcommands": [
-        {
-          "description": "Submit a new Codex Cloud task without launching the TUI",
-          "name": "exec"
-        },
-        {
-          "description": "Show the status of a Codex Cloud task",
-          "name": "status"
-        },
-        {
-          "description": "List Codex Cloud tasks",
-          "name": "list"
-        },
-        {
-          "description": "Apply the diff for a Codex Cloud task locally",
-          "name": "apply"
-        },
-        {
-          "description": "Show the unified diff for a Codex Cloud task",
-          "name": "diff"
-        },
-        {
-          "description": "Print this message or the help of the given subcommand(s)",
-          "name": "help"
-        }
-      ],
-      "usage": [
-        "codex cloud [OPTIONS] [COMMAND]"
-      ]
-    },
-    {
       "description": "[EXPERIMENTAL] Run the standalone exec-server service",
       "name": "exec-server",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -2746,7 +2640,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -2762,7 +2656,7 @@
           "synopsis": "--strict-config"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -2810,7 +2704,7 @@
           "synopsis": "--concurrent-requests <COUNT>"
         },
         {
-          "description": "Transport endpoint URL. Supported values: `ws://IP:PORT` (default), `stdio`, `stdio://`",
+          "description": "Transport endpoint URL. Supported values: `ws://IP:PORT` (default), `stdio`, `stdio://`, `stdio-mux`",
           "flags": [
             "--listen"
           ],
@@ -3014,7 +2908,7 @@
       "name": "features",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -3023,7 +2917,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -3031,7 +2925,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -3075,7 +2969,7 @@
       "name": "help",
       "options": [
         {
-          "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+          "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
           "flags": [
             "-c",
             "--config"
@@ -3084,7 +2978,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+          "description": "Enable a feature (repeatable)",
           "flags": [
             "--enable"
           ],
@@ -3092,7 +2986,7 @@
           "synopsis": "--enable <FEATURE>"
         },
         {
-          "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+          "description": "Disable a feature (repeatable)",
           "flags": [
             "--disable"
           ],
@@ -3192,7 +3086,7 @@
           "synopsis": "-s, --sandbox <SANDBOX_MODE>"
         },
         {
-          "description": "Route approval requests through automatic review using the workspace-write sandbox",
+          "description": "Route approval requests through automatic review using the workspace-write sandbox. Applies to the initial conversation only. With `codex agents`, applies throughout the session.",
           "flags": [
             "--approve-for-me"
           ],
@@ -3350,10 +3244,6 @@
           "name": "debug"
         },
         {
-          "description": "Apply the latest diff produced by Codex agent as a `git apply` to your local working tree [aliases: a]",
-          "name": "apply"
-        },
-        {
           "description": "Resume a previous interactive session (picker by default; use --last to continue the most recent)",
           "name": "resume"
         },
@@ -3386,10 +3276,6 @@
           "name": "fork"
         },
         {
-          "description": "[EXPERIMENTAL] Browse tasks from Codex Cloud and apply changes locally",
-          "name": "cloud"
-        },
-        {
           "description": "[EXPERIMENTAL] Run the standalone exec-server service",
           "name": "exec-server"
         },
@@ -3410,7 +3296,7 @@
   ],
   "global_options": [
     {
-      "description": "Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`. Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed as TOML. If it fails to parse as TOML, the raw string is used as a literal. Examples: - `-c model=\"o3\"` - `-c 'sandbox_permissions=[\"disk-full-read-access\"]'` - `-c shell_environment_policy.inherit=all`",
+      "description": "Deprecated. Override a legacy configuration key. Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys. Values are parsed as TOML or, if parsing fails, as literal strings.",
       "flags": [
         "-c",
         "--config"
@@ -3419,7 +3305,7 @@
       "synopsis": "-c, --config <key=value>"
     },
     {
-      "description": "Enable a feature (repeatable). Equivalent to `-c features.<name>=true`",
+      "description": "Enable a feature (repeatable)",
       "flags": [
         "--enable"
       ],
@@ -3427,7 +3313,7 @@
       "synopsis": "--enable <FEATURE>"
     },
     {
-      "description": "Disable a feature (repeatable). Equivalent to `-c features.<name>=false`",
+      "description": "Disable a feature (repeatable)",
       "flags": [
         "--disable"
       ],
@@ -3527,7 +3413,7 @@
       "synopsis": "-s, --sandbox <SANDBOX_MODE>"
     },
     {
-      "description": "Route approval requests through automatic review using the workspace-write sandbox",
+      "description": "Route approval requests through automatic review using the workspace-write sandbox. Applies to the initial conversation only. With `codex agents`, applies throughout the session.",
       "flags": [
         "--approve-for-me"
       ],
@@ -3632,9 +3518,9 @@
     "os": "linux"
   },
   "schema_version": 2,
-  "source_commit": "2d42293d1d32079068f1e4ed8aa70fdbf146ec01",
+  "source_commit": "e238de1bcd1053af0d24da373a37391f5dd4df63",
   "source_kind": "installed_cli_help_observation",
-  "source_ref": "rust-v0.174.0",
+  "source_ref": "rust-v0.175.0",
   "usage": [
     "codex [OPTIONS] [PROMPT]",
     "codex [OPTIONS] <COMMAND> [ARGS]"
