@@ -310,6 +310,61 @@
       "id": "70b953cf8ee2bffd6f9482a7dd8fbe665475811f6bdf79077f03e463c31b1fbb",
       "observed_at": "2026-12-09T03:22:42+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/cloud/index.md": {
+            "after": "66cfd52659f3d56bd8a346b2815cb9aaebd625e637f49340b16877e6ff1839ae",
+            "before": "e8728cd09e2f3482ff35010572e1c7256ab287f650b766abea77a65e50868258"
+          },
+          "learn.chatgpt.com/docs/codex/cli/index.md": {
+            "after": "76a40d9061f924b788117a1a048ec0c31afd6d34123b47493fbd03d8bfc6b344",
+            "before": "a9079a144515aa6d3a0d4525e22ca69476b6e0a291a6efdf716ce29929b1e930"
+          },
+          "learn.chatgpt.com/docs/dots/channels/index.md": {
+            "after": "949f6bdd8eed716f8ab2906e41f96e5dfc87ef615ffbc03655b700eac0ea18fe",
+            "before": "dff5189f35b2ba154c1f87d18a030e2ff61f1b3c9aa1271a3ebce4ae2c77a0ad"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md": {
+            "after": "2727475fe3b8e0388ed9233663ef5c5e9392c48424df462e90a560c222466acd",
+            "before": "83d90eb447192871a297043e61354036ff255b0cb8c8c0095c5f7d4b747c55c3"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.175.0",
+          "codex_cli_source_commit": "e238de1bcd1053af0d24da373a37391f5dd4df63",
+          "codex_cli_version": "0.175.0",
+          "codex_cli_version_raw": "codex-cli 0.175.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/cloud/index.md",
+          "learn.chatgpt.com/docs/codex/cli/index.md",
+          "learn.chatgpt.com/docs/dots/channels/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md"
+        ]
+      },
+      "id": "88a25e941fcd9e8c8d1c6fe4bf2d1c8a70eb22e205f526493a63ca7dbf94ed5e",
+      "observed_at": "2026-12-09T03:23:41+00:00",
+      "previous_id": "70b953cf8ee2bffd6f9482a7dd8fbe665475811f6bdf79077f03e463c31b1fbb"
     }
   ],
   "schema_version": 1

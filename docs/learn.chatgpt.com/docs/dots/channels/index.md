@@ -23,6 +23,16 @@ To call your dot, open its conversation and select the phone button. In the desk
 
 > Illustration: An example voice call with a dot alongside chat messages preparing a product launch review and identifying open decisions.
 
+## Email your dot
+
+If email is available, forward a thread to your dot and ask, “Can you get rolling on a draft proposal based on what we agreed to here?” You don’t need to connect Gmail or Outlook. Giving your dot an address doesn’t give it access to the rest of your inbox.
+
+1. In a desktop browser or the ChatGPT desktop app, open your dot’s profile and select **Email**. If you don’t see it, check **Customize** > **Contact info**.
+2. Choose a handle or review the address your workspace assigns. Check the full address (`@dotmail.com` or a workspace subdomain such as `@acme.dotmail.com`) before you select **Connect email**. You can’t change it later.
+3. From the address you use for ChatGPT, send your dot a request or reply to its welcome email. Only you can give your dot tasks by email.
+
+For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
+
 <a id="slack"></a>
 
 ## Slack

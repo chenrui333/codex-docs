@@ -70,14 +70,14 @@ We’re developing additional rules in Agent Security so admins can choose which
 | **Category**                        | **Eligibility and data requirements**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Data and inference residency**    | Personal dots support data storage residency in Australia, Canada, Europe (EEA and Switzerland), India, Japan, Singapore, South Korea, the United Arab Emirates (UAE), the UK, and the US. Dots created during beta in workspaces with data residency will be migrated to the workspace’s designated region within 30 days of the GA date (November 4, 2026).<br />Dots inference residency is supported for the US and Europe but not UAE. Inference calls made by dots adhere to your workspace’s inference residency setting, if any. |
-| **Enterprise Key Management (EKM)** | Enterprise Key Management (EKM) is supported for eligible workspaces.                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **Enterprise Key Management (EKM)** | Dots support EKM in eligible workspaces. Workspaces that use EKM can’t enable [**Use dot’s email**](#email-your-dot) during the preview.                                                                                                                                                                                                                                                                                                                                                                                                 |
 | **HIPAA**                           | HIPAA supported for eligible workspaces. Confirm that your business associate agreement (BAA) and configuration cover the intended workflow.                                                                                                                                                                                                                                                                                                                                                                                             |
 | **Zero data retention**             | Neither dots nor Work with local computer access provides strict zero data retention.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | **FedRAMP**                         | Dots are unavailable in FedRAMP workspaces.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
 ### Data residency and EKM
 
-Customer data at rest is stored in accordance with the workspace’s [data residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) and [Enterprise Key Management (EKM)](https://help.openai.com/en/articles/20000943-openai-enterprise-key-management-ekm-overview) settings.
+Customer data at rest is stored in accordance with the workspace’s [data residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) and [Enterprise Key Management (EKM)](https://help.openai.com/en/articles/20000943-openai-enterprise-key-management-ekm-overview) settings. If your workspace uses EKM, you can’t enable [**Use dot’s email**](#email-your-dot) during the preview.
 
 The same access controls that protect other OpenAI services handling customer data also apply to the running cloud computer.
 
@@ -161,6 +161,8 @@ When authorizing a recurring task, name the action, recipients, trigger, and sch
 - **Wallet payments.** Even when an admin enables Wallet and a member gives their dot an ongoing instruction, the member must review and approve each Wallet payment using biometrics.
 
 ### Example: Sending the same external email through three routes
+
+These routes use the owner’s email account. From [its own address](#email-your-dot), a dot can reply to people the owner included, but it can’t start a new email to them.
 
 - Suppose the owner authorizes a dot to email the approved project update to Lee at the customer every Friday, with no attachments. Compare that send with adding a new recipient. A new recipient needs fresh authorization. If company policy prohibits the recipient, even the owner’s approval cannot authorize delivery.
 
@@ -263,11 +265,36 @@ The cloud browser keeps its own cookies, separate from the browser on your devic
 
 ## Review messaging and audience boundaries
 
+### Slack
+
 - **Slack identities:** During offboarding, check both the dot’s Slack identity and the owner’s Slack plugin connection. ChatGPT and enabled messaging channels reach the same dot. Their conversations are separate, but [saved notes and context](https://learn.chatgpt.com/docs/dots/tasks-and-memory#context-and-memory) can inform work across channels.
 
 - **Slack setup:** Check the workspace communication permission and any required Slack app approval. The member must then complete the setup. See [Manage dots permissions and capabilities](https://learn.chatgpt.com/docs/enterprise/dots-admin-guide) for Slack setup.
 
 - **Audience visibility:** Anyone with access to the conversation can read the dot’s posts. Use internal Slack channels for dot-assisted work. We recommend using your dot only in channels where everyone is part of your organization. That excludes Slack Connect channels shared with customers or partners. **Sharing restrictions:** As an example, if a dot can read a private HR document, posting its salary figures in a project channel would expose them to everyone who can read that channel. Before approving a post, specify what the dot may share and confirm that everyone in the channel is authorized to see it.
+
+### Email your dot
+
+Workspaces that use Enterprise Key Management (EKM) can’t enable **Use dot’s email** during the preview. This restriction doesn’t apply to connected Gmail or Outlook accounts.
+
+In eligible workspaces, members can email a task to their dot’s own address, forward a thread or attachment, or Cc the dot on a conversation. This works without a Gmail or Outlook connection and doesn’t give the dot access to the rest of the member’s inbox.
+
+**Currently, only the owner can give a dot a task by email.** The service enforces this rule in code. Before passing a request to the model, it checks that the sender matches the owner’s ChatGPT email address and that the message passes email authentication checks. If either check fails, the message can’t start a task.
+
+When an owner replies to or forwards an email, the dot can use earlier messages in the thread and any attachments as context. To make the task clear, owners can write their request above the quoted messages.
+
+For example, an owner asks their dot to summarize a project update. Who gets the reply depends on the **To** and **Cc** fields on the owner’s message.
+
+- **Forward to the dot alone.** Only the owner gets the summary. Addresses in the forwarded thread don’t count as recipients.
+- **Cc a colleague.** The colleague sees the owner’s message and any attachments. The dot can reply to both the owner and the colleague.
+
+The service limits replies to the owner and the recipients the owner included, even if they’re outside the workspace. A reply from anyone else can’t direct the dot or expand its recipient list.
+
+The dot can email its owner first, for example to share a task update. It can’t start a new email to anyone else from its own address.
+
+For replies to anyone besides the owner, Auto-review checks the proposed message and recipients. If the message passes review and the recipients match those the owner included, the reply can go out without another prompt. Auto-review can also ask the owner to confirm or block the send.
+
+Admins can turn off email for dots in the Admin Console. Turning off Gmail or Outlook alone doesn’t disable a dot’s own email address. The [Compliance API](https://learn.chatgpt.com/docs/enterprise/compliance-api) shows email tool calls, such as reads, sends, and deletions. A send record alone doesn’t confirm delivery.
 
 ## Collect audit evidence and protect exports
 
