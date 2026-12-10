@@ -278,10 +278,9 @@ For registered root domains, Codex also allows the corresponding `www` hostname.
 Other subdomains require their own allowed-domain entries. Add any other hosts
 your dependencies require under **Additional allowed domains**.
 
-For services reached over the public internet that filter connections by source IP, use the [agent egress IP feed](https://openai.com/chatgpt-agents.json).
-Allow every published range, check the feed daily, and update the service's
-allowlist when ranges change. These ranges are shared across customers; keep
-the service's authentication and authorization controls in place.
+For help with IP allowlists on services you access over the public internet,
+contact your OpenAI account team. If you don't have an account team, contact [OpenAI Support](https://help.openai.com/en/articles/6614161-how-can-i-contact-support).
+Keep the service's authentication and authorization controls in place.
 
 <a id="connect-to-private-services-with-tailscale"></a>
 

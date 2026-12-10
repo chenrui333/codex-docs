@@ -114,7 +114,7 @@ Depending on your workspace, the controls include:
 | Upload plugins with custom MCP servers | Upload or update plugins that include custom connections to tools. Members still need permission to create or edit the plugin. |
 | Share plugins                          | Share plugins they own with people or groups, or anyone in the workspace with a link.                                          |
 | Publish plugins to workspace           | Add plugins they own to the workspace's plugin directory.                                                                      |
-| Create plugins with MCPs               | Use developer mode to create custom app connections.                                                                           |
+| Create plugins with MCPs               | Create plugins that connect to custom MCP servers.                                                                             |
 
 Where role-based access control (RBAC) is supported, a role holds a set of
 permissions. Workspace owners can assign a role to a group so its members receive

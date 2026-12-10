@@ -9952,7 +9952,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "047b4a9f0ce65d1c553e973602be1d683e49f065b671c01cabc8b1a15e3dbc79",
+      "sha256": "601e73003dfcddfc21da66d99ad6c27db34c7cfa7eb001f2e67d3ac04e7b0fc5",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10713,7 +10713,7 @@
       "source_url": "https://learn.chatgpt.com/docs/environments/cloud-environment"
     },
     "learn.chatgpt.com/docs/environments/cloud-environments/index.md": {
-      "sha256": "6abf3f5a7bacf613aa2927796eb7736d89bc76a0f823a2ac5aec6de1dc4b12ba",
+      "sha256": "27a4f8d3700eca40a9c313c757893a229e56d2b2c36723fb952b89a74e51a5dc",
       "source_area": "learn_environments",
       "source_kind": "learn_markdown",
       "source_type": "learn",
