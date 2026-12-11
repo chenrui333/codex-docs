@@ -148199,8 +148199,8 @@
         "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md"
       ],
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"faa74c679c349afb0b4bdaffbcd8df89\"",
-      "source_last_modified": "2026-11-17T23:20:14Z",
+      "source_etag": "W/\"99e688de520cf6edf52a3aff8c9f0243\"",
+      "source_last_modified": "2026-12-11T09:14:30Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use",
       "title": "Computer use"
@@ -148326,8 +148326,8 @@
         "learn.chatgpt.com/docs/agent-approvals-security/index.md"
       ],
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"13e189e00e8ae077677d970e8b0f4297\"",
-      "source_last_modified": "2026-12-07T23:31:05Z",
+      "source_etag": "W/\"75dbec847ae57604b3cbb56146308626\"",
+      "source_last_modified": "2026-12-11T09:14:30Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search",
       "title": "Web search"

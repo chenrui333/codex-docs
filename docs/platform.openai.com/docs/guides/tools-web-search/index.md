@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-12-07T23:31:05Z'
-source_etag: 'W/"13e189e00e8ae077677d970e8b0f4297"'
+source_last_modified: '2026-12-11T09:14:30Z'
+source_etag: 'W/"75dbec847ae57604b3cbb56146308626"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -19,7 +19,7 @@ Web search allows models to access up-to-date information from the internet and 
 Choose a search workflow based on the question you need to answer.
 
 - For a quick lookup, ask a model to search for a specific fact and cite its source.
-- For a question that needs several sources, use a reasoning model such as `gpt-6.2-astra`. It can refine its searches as it reads results. Use [background mode](https://developers.openai.com/api/docs/guides/background) for a request that might take several minutes.
+- For a question that needs several sources, use a reasoning model such as `gpt-6.2-astra`. It can refine its searches as it reads results. Use [background mode](https://developers.openai.com/api/docs/guides/background.md) for a request that might take several minutes.
 
 ## Choose an integration
 
@@ -137,7 +137,7 @@ YAML
 Model responses that use the web search tool will include two parts:
 
 - A `web_search_call` output item with the ID of the search call, along with the action taken in `web_search_call.action`. The action is one of:
-  - `search`, which represents a web search. It will usually (but not always) includes the search `queries` which were searched. Search actions incur a tool call cost (see [pricing](https://developers.openai.com/api/docs/pricing#built-in-tools)).
+  - `search`, which represents a web search. It will usually (but not always) includes the search `queries` which were searched. Search actions incur a tool call cost (see [pricing](https://developers.openai.com/api/docs/pricing.md#built-in-tools)).
   - `open_page`, which represents a page being opened. Supported in reasoning models.
   - `find_in_page`, which represents searching within a page. Supported in reasoning models.
 - A `message` output item containing:
@@ -191,7 +191,7 @@ When your interface displays web results or information from them, you must
 | `web_search_preview` in Responses                       | Migrate to `web_search`                                                                                 | `web_search` supports newer controls such as `filters`, `external_web_access`, and `return_token_budget` |
 | `gpt-4o-search-preview` or `gpt-4o-mini-search-preview` | Migrate to Responses `web_search`, or use `gpt-5-search-api` if you must stay on Chat Completions       | The preview search models are deprecated and shut down on 2026-07-23                                     |
 | Chat Completions search integrations                    | Use `gpt-5-search-api`, or migrate to Responses `web_search` for more tool controls and optional search | Chat Completions search models always search before responding; Responses search is a tool               |
-| `o4-mini` in Responses                                  | Migrate to a supported reasoning model with `web_search`                                                | [The model shut down on October 23, 2026](https://developers.openai.com/api/docs/deprecations#2026-04-22-legacy-gpt-model-snapshots)  |
+| `o4-mini` in Responses                                  | Migrate to a supported reasoning model with `web_search`                                                | [The model shut down on October 23, 2026](https://developers.openai.com/api/docs/deprecations.md#2026-04-22-legacy-gpt-model-snapshots)  |
 
 For integrations still using `gpt-5`, web search requires reasoning effort above `minimal`.
 
@@ -314,7 +314,11 @@ curl "https://api.openai.com/v1/responses" \
 
 ## Run longer web research
 
-If your research also uses private records, [run public web search and private MCP lookups in separate requests](https://developers.openai.com/api/docs/guides/tools-connectors-mcp#prompt-injection).
+If your research also uses private records, [run public web search and private MCP lookups in separate requests](https://developers.openai.com/api/docs/guides/tools-connectors-mcp.md#prompt-injection).
+
+To limit tool calls in one response, set `max_tool_calls` alongside `tools` at the top level of your [Responses API request](https://developers.openai.com/api/reference/resources/responses/methods/create). All built-in tools share the limit. For example, with `"max_tool_calls": 4`, one call to file search leaves at most three calls to web search.
+
+If a task spans multiple responses, track the remaining calls in your application. To estimate [web search costs](https://developers.openai.com/api/docs/pricing.md#built-in-tools), account for both tool calls and token usage.
 
 `return_token_budget` controls how much web search result content the tool can return during a Responses API search run with GPT-5+ reasoning models. Keep the default for most requests. Set it to `unlimited` only for high-effort research or evaluation runs that need to inspect many pages and might otherwise stop at the standard returned-token cap.
 
@@ -1119,9 +1123,9 @@ The web search context window is limited to 128k, even when the underlying model
     with the tool.
   </td>
   <td style={{ maxWidth: "150px" }}>
-    [Pricing](https://developers.openai.com/api/docs/pricing#built-in-tools)
+    [Pricing](https://developers.openai.com/api/docs/pricing.md#built-in-tools)
 
-    [ZDR and data residency](https://developers.openai.com/api/docs/guides/your-data)
+    [ZDR and data residency](https://developers.openai.com/api/docs/guides/your-data.md)
   </td>
 </tr>
 

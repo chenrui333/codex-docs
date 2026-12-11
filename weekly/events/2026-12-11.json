@@ -370,6 +370,61 @@
       "id": "1086c9bf010d7c7b91db2a8f103698273d859f4ac829ab3a54a0b8029bbb989c",
       "observed_at": "2026-12-11T09:13:39+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "a95b02bf036370f84564221a6f9e2f0b2a1982409c21401dad5626b1df187972",
+            "before": "a20aeda02b2a586105c11bd24bdbfdfa0eb3202112f4ab8c1b12f0d5c8befd3e"
+          },
+          "developers.openai.com/api/docs/guides/tools-computer-use/index.md": {
+            "after": "b2979da47d84a743c38502c070e73603455238b6a7f62eaed42dbffc8c46584a",
+            "before": "9d03531850206a03122b12ae251f0546fdeddb6816ca1b0a04609429121578d9"
+          },
+          "learn.chatgpt.com/docs/security/plugin/index.md": {
+            "after": "e1f62c4bef621ea46b44e3ed818e710f02ca78d07242eeedcd47ce1d074b52a1",
+            "before": "d8ff60d5af4bf6f84412ac6d97aedf80af31aafe8580853477967ae691cad6e5"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "5804995609c0eba3ec8102cb3840fdcdd10414a5ee06896152cf0010c381be32",
+            "before": "480bc67767f86ce9a2210dcf1c3ae2d9f62b533db774e956588cfb9625aae895"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.177.1",
+          "codex_cli_source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
+          "codex_cli_version": "0.177.1",
+          "codex_cli_version_raw": "codex-cli 0.177.1",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "developers.openai.com/api/docs/guides/tools-computer-use/index.md",
+          "learn.chatgpt.com/docs/security/plugin/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "186785b7abf93ae18dc0562446d0bbd9b9b7b9b245fd30e26c82049e4569e278",
+      "observed_at": "2026-12-11T09:14:36+00:00",
+      "previous_id": "1086c9bf010d7c7b91db2a8f103698273d859f4ac829ab3a54a0b8029bbb989c"
     }
   ],
   "schema_version": 1

@@ -182,7 +182,7 @@
         "codex-cli 0.177.1"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "a20aeda02b2a586105c11bd24bdbfdfa0eb3202112f4ab8c1b12f0d5c8befd3e",
+      "sha256": "a95b02bf036370f84564221a6f9e2f0b2a1982409c21401dad5626b1df187972",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -215,10 +215,10 @@
       "source_url": "https://raw.githubusercontent.com/openai/codex/68bee04c62461278e97c4b88a9b04770aaa8539b/codex-rs/models-manager/models.json"
     },
     "developers.openai.com/api/docs/guides/tools-computer-use/index.md": {
-      "sha256": "9d03531850206a03122b12ae251f0546fdeddb6816ca1b0a04609429121578d9",
+      "sha256": "b2979da47d84a743c38502c070e73603455238b6a7f62eaed42dbffc8c46584a",
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"faa74c679c349afb0b4bdaffbcd8df89\"",
-      "source_last_modified": "2026-11-17T23:20:14Z",
+      "source_etag": "W/\"99e688de520cf6edf52a3aff8c9f0243\"",
+      "source_last_modified": "2026-12-11T09:14:30Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
     },
@@ -12529,7 +12529,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "d8ff60d5af4bf6f84412ac6d97aedf80af31aafe8580853477967ae691cad6e5",
+      "sha256": "e1f62c4bef621ea46b44e3ed818e710f02ca78d07242eeedcd47ce1d074b52a1",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13433,10 +13433,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "480bc67767f86ce9a2210dcf1c3ae2d9f62b533db774e956588cfb9625aae895",
+      "sha256": "5804995609c0eba3ec8102cb3840fdcdd10414a5ee06896152cf0010c381be32",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"13e189e00e8ae077677d970e8b0f4297\"",
-      "source_last_modified": "2026-12-07T23:31:05Z",
+      "source_etag": "W/\"75dbec847ae57604b3cbb56146308626\"",
+      "source_last_modified": "2026-12-11T09:14:30Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },

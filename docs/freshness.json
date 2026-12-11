@@ -4,11 +4,11 @@
     "coverage_source_ref": "rust-v0.177.1",
     "coverage_version": "0.177.1",
     "last_successful_full_sync_at": "2026-12-09T20:14:17+00:00",
-    "last_successful_release_sync_at": "2026-12-11T09:13:39+00:00",
+    "last_successful_release_sync_at": "2026-12-11T09:14:36+00:00",
     "provenance": "generated_sync_metadata",
     "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
     "source_ref": "rust-v0.177.1",
-    "sync_scope": "release",
+    "sync_scope": "full",
     "version": "0.177.1"
   },
   "checks": [

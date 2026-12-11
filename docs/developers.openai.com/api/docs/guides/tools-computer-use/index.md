@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_computer_use'
 source_url: 'https://developers.openai.com/api/docs/guides/tools-computer-use'
-source_last_modified: '2026-11-17T23:20:14Z'
-source_etag: 'W/"faa74c679c349afb0b4bdaffbcd8df89"'
+source_last_modified: '2026-12-11T09:14:30Z'
+source_etag: 'W/"99e688de520cf6edf52a3aff8c9f0243"'
 ---
 
 # Computer use
@@ -529,11 +529,11 @@ Choose a path based on what the model needs to see and who runs the environment:
 
 | Task | Start here |
 | --- | --- |
-| Use screenshots and mouse or keyboard actions in your browser or desktop | Use [`ComputerToolset`](https://developers.openai.com/api/docs/guides/tools-computer-use?sdk-task=computer#run-your-first-task) with the Responses computer tool. |
-| Read page text or use controls and tabs in your browser | Use [`BrowserToolset`](https://developers.openai.com/api/docs/guides/tools-computer-use?sdk-task=browser#run-your-first-task). Your driver exposes selected operations as function tools. |
-| Run a browser hosted by OpenAI | Follow the separate [Agents API computer use guide](https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use). |
+| Use screenshots and mouse or keyboard actions in your browser or desktop | Use [`ComputerToolset`](https://developers.openai.com/api/docs/guides/tools-computer-use.md?sdk-task=computer#run-your-first-task) with the Responses computer tool. |
+| Read page text or use controls and tabs in your browser | Use [`BrowserToolset`](https://developers.openai.com/api/docs/guides/tools-computer-use.md?sdk-task=browser#run-your-first-task). Your driver exposes selected operations as function tools. |
+| Run a browser hosted by OpenAI | Follow the separate [Agents API computer use guide](https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use.md). |
 
-For public information that needs no interaction, use [web search](https://developers.openai.com/api/docs/guides/tools-web-search).
+For public information that needs no interaction, use [web search](https://developers.openai.com/api/docs/guides/tools-web-search.md).
 
 ## Use the SDK
 
@@ -554,7 +554,7 @@ Set a session timeout and close or release the session even if the run fails. Ch
 
 ### Run your first task
 
-Use Python 3.11 or later, or Node.js 22.6 or later. [Create and export an API key](https://developers.openai.com/api/docs/quickstart#create-and-export-an-api-key). Both examples use a temporary local browser and make Responses API calls, which may incur charges.
+Use Python 3.11 or later, or Node.js 22.6 or later. [Create and export an API key](https://developers.openai.com/api/docs/quickstart.md#create-and-export-an-api-key). Both examples use a temporary local browser and make Responses API calls, which may incur charges.
 
 Install the packages and Chromium in a new folder:
 
@@ -1006,13 +1006,13 @@ func runComputerUse(ctx context.Context, client openai.Client, endpoint, prompt 
 
 <a id="connect-to-your-execution-service"></a>
 
-For a complete client adapter and the expected text and image output shape, see [Connect to your execution service](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#connect-to-your-execution-service). The service interface in those examples belongs to your application; it is not an OpenAI-hosted endpoint.
+For a complete client adapter and the expected text and image output shape, see [Connect to your execution service](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#connect-to-your-execution-service). The service interface in those examples belongs to your application; it is not an OpenAI-hosted endpoint.
 
 #### Preserve state and return observations
 
 Keep the browser or desktop session alive between calls. A persistent Python or JavaScript namespace can also preserve variables. Describe the available objects and helpers in the tool definition so the model knows what it can use.
 
-Give the model a current screenshot when the UI state is unknown. After a short group of actions, return another screenshot so it can check the result. Keep images in memory and use `detail: "original"` to preserve resolution. If you downscale a screenshot, map the model's coordinates back to the environment's coordinate space before executing actions. See [Screenshot capture and resolution](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#capture-screenshots).
+Give the model a current screenshot when the UI state is unknown. After a short group of actions, return another screenshot so it can check the result. Keep images in memory and use `detail: "original"` to preserve resolution. If you downscale a screenshot, map the model's coordinates back to the environment's coordinate space before executing actions. See [Screenshot capture and resolution](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#capture-screenshots).
 
 The API conversation and the execution environment have separate state. Preserve tool calls and their outputs in the conversation, and keep the corresponding environment available in your application. Continuing a response does not restore a browser session, login state, or runtime variables.
 
@@ -1031,7 +1031,7 @@ The API exchange has three steps: send a task, execute the returned actions, and
 <a id="1-prepare-your-browser-or-desktop"></a>
 <a id="create-a-docker-image"></a>
 
-For environment setup and action handlers, use the [integration recipes](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#prepare-an-environment).
+For environment setup and action handlers, use the [integration recipes](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#prepare-an-environment).
 
 <a id="1-send-the-first-request"></a>
 <a id="2-send-the-task"></a>
@@ -1133,7 +1133,7 @@ The first call may contain only a `screenshot` action. In that case, capture the
 <a id="supported-actions"></a>
 <a id="implement-action-handlers"></a>
 
-Use the [action-handler examples](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#implement-action-handlers) for key mappings, drag paths, and modifier keys.
+Use the [action-handler examples](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#implement-action-handlers) for key mappings, drag paths, and modifier keys.
 
 <a id="4-capture-and-return-the-updated-screenshot"></a>
 <a id="4-return-the-updated-screen"></a>
@@ -1261,7 +1261,7 @@ The same [screenshot and state guidance](#preserve-state-and-return-observations
 
 Continue until the model stops returning `computer_call` items. Inspect the remaining output for an answer, a request for help, or another tool call, and verify the result in the application. For this example, the Filters panel should be open and the search field should contain `penguin`.
 
-See [Repeat the computer-use loop](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#repeat-the-computer-use-loop) for the loop skeleton, including its required action and screenshot helpers.
+See [Repeat the computer-use loop](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#repeat-the-computer-use-loop) for the loop skeleton, including its required action and screenshot helpers.
 
 <a id="handle-user-confirmation-and-consent"></a>
 <a id="keep-a-human-in-the-loop"></a>
@@ -1289,13 +1289,13 @@ Computer use can affect real accounts and data. Apply these controls in your app
 <a id="require-explicit-consent-before-transmitting-sensitive-data"></a>
 <a id="stop-and-escalate-when-the-model-sees-prompt-injection-or-suspicious-instructions"></a>
 
-See the [confirmation and consent guidance](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#handle-user-confirmation-and-consent) for specific approval requirements, human handoff, and prompt examples.
+See the [confirmation and consent guidance](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#handle-user-confirmation-and-consent) for specific approval requirements, human handoff, and prompt examples.
 
 <a id="migration-from-computer-use-preview"></a>
 <a id="explore-more-examples"></a>
 
 ## Next steps
 
-- Use the [integration recipes](https://developers.openai.com/api/docs/guides/tools-computer-use-integration) for environment setup, action handlers, screenshot capture, and execution-service adapters.
-- Follow [Migration from computer-use-preview](https://developers.openai.com/api/docs/guides/tools-computer-use-integration#migration-from-computer-use-preview) when updating an older integration.
+- Use the [integration recipes](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md) for environment setup, action handlers, screenshot capture, and execution-service adapters.
+- Follow [Migration from computer-use-preview](https://developers.openai.com/api/docs/guides/tools-computer-use-integration.md#migration-from-computer-use-preview) when updating an older integration.
 - Explore the [CUA sample app](https://github.com/openai/openai-cua-sample-app) for complete browser and desktop workflows.
