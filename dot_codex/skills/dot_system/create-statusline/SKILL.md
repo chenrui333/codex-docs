@@ -3,10 +3,10 @@ source_type: 'codex_cli_system_skill'
 source_area: 'system_skill_create_statusline'
 source_url: 'codex-cli://skills/.system/create-statusline/SKILL.md'
 source_kind: 'installed_codex_cli'
-codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0"]
-codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0"]
-codex_cli_release_ref: 'rust-v0.175.0'
-codex_cli_source_commit: 'e238de1bcd1053af0d24da373a37391f5dd4df63'
+codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.1"]
+codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.1"]
+codex_cli_release_ref: 'rust-v0.177.1'
+codex_cli_source_commit: '68bee04c62461278e97c4b88a9b04770aaa8539b'
 name: 'create-statusline'
 description: 'Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.'
 ---
@@ -19,12 +19,12 @@ Advertise exactly one valid statusline entrypoint per tool in `tools/list`. Use 
 
 ### Available UI elements
 
-`row`, `col`, and `box` require a `gap`, an integer from 0 through 2^53 − 1.
+`row`, `col`, and `box` require a `gap`. Both `gap` and the optional `rowGap` take integers from 0 through 2^53 − 1. Adjacent strings form one item, so `["Sun", "day"]` renders as `Sunday`. Use separate `text` elements for fields that need a gap.
 
-- `col`: Stack items vertically. Put each field in its own `text` or `row` element. A gap of zero puts the fields on consecutive lines, and a gap of one leaves a blank line between them. Adjacent bare strings render together.
-- `row`: Group items horizontally. The gap is measured in terminal columns. Set `wrap: "wrap"` to allow items to flow onto another line, and use `justify` to position items on each line.
-- `box`: Choose the axis at runtime with optional `direction`, which defaults to `col`. With `direction: "row"`, the box accepts row props and groups adjacent strings into one flex item.
-- `spacer`: Put `{"type":"spacer"}` between fields in a row to push the following fields to the right. Spacers on each wrapped line share its spare width, and the row gap applies on both sides. In a content-height column, the spacer occupies a slot with the usual gaps.
+- `col`: Stack items vertically with `gap` blank lines between them.
+- `row`: Separate items by `gap` columns. Use `justify` to position items on each line. With `wrap: "wrap"`, the same gap adds blank lines between rows of items. Set `rowGap: 0` for compact wrapping. Text wrapping within an item adds no gap.
+- `box`: Choose the axis at runtime with optional `direction`, which defaults to `col`. With `direction: "row"`, the box accepts row props.
+- `spacer`: Put `{"type":"spacer"}` between fields in a row to push the following fields to the right. Spacers on each wrapped line share its spare width, with the horizontal gap on both sides. In a content-height column, the spacer occupies a slot with the usual gaps.
 - `text`: Group styled text. Set `preserveWhitespace: true` to keep indentation, repeated spaces and tabs across styled children. Set `maxLines` to an integer from 1 through 2^53 − 1 to limit the block after wrapping. Hidden lines end the visible block with an unlinked ellipsis. Clamping takes precedence over `preserveWhitespace` on the same element.
 - `bold`: Render children in bold.
 - `italic`: Render children in italics.
@@ -40,8 +40,6 @@ Advertise exactly one valid statusline entrypoint per tool in `tools/list`. Use 
 ### General behavior
 
 Codex requests the advertised URI with `resources/read`. Read the displayed thread's snapshot from `params._meta["com.openai/codex-statusline-state"]`. Return exactly one text resource at that URI, with MIME type `application/json` and a JSON-encoded UI tree. Optional account and usage fields may be absent. A `null` tree clears the footer.
-
-Check the rendering client’s `app.cli_version` before using newer features such as `spacer` or `maxLines`. If support is unknown or absent, return a literal string for the entire tree. An unsupported tag or property invalidates the whole response.
 
 Use named theme or status colors to follow the user's theme. Codex accepts up to 64 KiB of UI tree JSON, 16 KiB of UTF-8 leaf text, 256 non-null nodes, and a depth of 16 (root at 0).
 
