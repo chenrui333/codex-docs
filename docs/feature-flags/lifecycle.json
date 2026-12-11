@@ -187,6 +187,11 @@
     },
     {
       "enabled": false,
+      "key": "code_mode_schema_composition",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "code_mode_tool_description_first",
       "stage": "removed"
     },
@@ -211,9 +216,9 @@
       "stage": "removed"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "command_sessions_world_state",
-      "stage": "removed"
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -226,6 +231,11 @@
       "stage": "stable"
     },
     {
+      "enabled": false,
+      "key": "compress_skill_paths",
+      "stage": "under development"
+    },
+    {
       "enabled": true,
       "key": "computer_use",
       "stage": "stable"
@@ -234,6 +244,11 @@
       "enabled": true,
       "key": "concurrent_reasoning_summaries",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "config_tools",
+      "stage": "under development"
     },
     {
       "enabled": false,
@@ -289,6 +304,26 @@
       "enabled": false,
       "key": "default_mode_request_user_input",
       "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "defer_async_user_messaging",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "defer_current_time_tool",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "defer_environment_context",
+      "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "defer_goal_tools",
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -397,6 +432,11 @@
     },
     {
       "enabled": false,
+      "key": "guardian_audio_transcription",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "guardian_conversation_history_tools",
       "stage": "under development"
     },
@@ -484,6 +524,11 @@
       "enabled": false,
       "key": "guardianv3.shadow_enabled",
       "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "hide_model_catalog_in_context",
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -646,9 +691,14 @@
       "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "model_catalog_in_context",
-      "stage": "under development"
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
+      "key": "model_catalog_lookup",
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -701,8 +751,13 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "omit_skill_descriptions",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "omit_tool_namespace_descriptions",
       "stage": "under development"
     },
     {
@@ -1052,13 +1107,18 @@
     },
     {
       "enabled": false,
+      "key": "tui_dots",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "tui_extensions_statusline",
       "stage": "experimental"
     },
     {
       "enabled": false,
       "key": "tui_multi_backend",
-      "stage": "under development"
+      "stage": "experimental"
     },
     {
       "enabled": true,
@@ -1186,7 +1246,7 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.175.0",
+  "codex_cli_version": "codex-cli 0.177.0",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
@@ -1197,15 +1257,19 @@
       "code_mode_host",
       "code_mode_host_output_truncation",
       "code_mode_interrupt",
+      "command_sessions_world_state",
       "compaction_image_budget",
       "concurrent_reasoning_summaries",
       "content_item_kinds",
       "daemon_auto_start",
       "daemon_updates",
+      "defer_async_user_messaging",
+      "defer_goal_tools",
       "deferred_tool_world_state",
       "gcp_setup_wizard",
       "guardian_include_additional_context",
       "guardian_reuse_parent_compaction",
+      "hide_model_catalog_in_context",
       "image_generation",
       "incremental_tools",
       "incremental_tools_legacy",
@@ -1215,7 +1279,10 @@
       "mcp_oauth_refresh_coordination",
       "mcp_shared_repl_cwd",
       "mentions_v2",
+      "model_catalog_in_context",
+      "model_catalog_lookup",
       "multi_agent_v2",
+      "omit_skill_descriptions",
       "pets",
       "pets_creation",
       "prediction_preserve_parent_tools",
@@ -1230,6 +1297,7 @@
       "tool_call_mcp_elicitation",
       "tool_suggest",
       "tui_extensions_statusline",
+      "tui_multi_backend",
       "tui_workspace",
       "unbounded_connection_retries",
       "unified_exec_tty",
@@ -1281,6 +1349,7 @@
       "code_mode_only",
       "code_mode_only_strict_3p_tools",
       "code_mode_prewarm",
+      "code_mode_schema_composition",
       "code_mode_tool_description_first",
       "code_mode_tool_search",
       "codex_apps_mcp_2026_07_28",
@@ -1289,7 +1358,9 @@
       "command_sessions_world_state",
       "compact_filesystem_context",
       "compaction_image_budget",
+      "compress_skill_paths",
       "concurrent_reasoning_summaries",
+      "config_tools",
       "connector_tool_result_passthrough",
       "content_item_kinds",
       "context_management",
@@ -1301,6 +1372,10 @@
       "daemon_updates",
       "daybreak_program_propagation",
       "default_mode_request_user_input",
+      "defer_async_user_messaging",
+      "defer_current_time_tool",
+      "defer_environment_context",
+      "defer_goal_tools",
       "defer_image_generation",
       "defer_mailbox_preemption",
       "deferred_executor",
@@ -1317,6 +1392,7 @@
       "external_migration",
       "file_backed_tool_audio",
       "gcp_setup_wizard",
+      "guardian_audio_transcription",
       "guardian_conversation_history_tools",
       "guardian_denial_reconsideration",
       "guardian_enhanced_node_repl_transcripts",
@@ -1335,6 +1411,7 @@
       "guardianv2_decisions_comparison",
       "guardianv3",
       "guardianv3.shadow_enabled",
+      "hide_model_catalog_in_context",
       "image_detail_original",
       "image_generation",
       "image_generation_animation",
@@ -1359,6 +1436,7 @@
       "mcp_tool_list_changed",
       "mentions_v2",
       "model_catalog_in_context",
+      "model_catalog_lookup",
       "multi_agent_mode",
       "multi_agent_v2",
       "multi_agent_v2_dynamic_tools",
@@ -1368,6 +1446,7 @@
       "nonfatal_clock_read_errors",
       "omit_app_server_notification_media",
       "omit_skill_descriptions",
+      "omit_tool_namespace_descriptions",
       "output_token_replay",
       "per_environment_context",
       "pets",
@@ -1426,6 +1505,7 @@
       "tool_suggest",
       "transcript_v2",
       "tui_app_server",
+      "tui_dots",
       "tui_extensions_statusline",
       "tui_multi_backend",
       "tui_workspace",
@@ -1456,7 +1536,8 @@
         "analytics_plan_history",
         "login_shell_package_path",
         "respect_system_proxy",
-        "tui_extensions_statusline"
+        "tui_extensions_statusline",
+        "tui_multi_backend"
       ],
       "removed": [
         "apply_patch_freeform",
@@ -1467,7 +1548,6 @@
         "code_mode_tool_description_first",
         "codex_git_commit",
         "collaboration_modes",
-        "command_sessions_world_state",
         "elevated_windows_sandbox",
         "enable_fanout",
         "experimental_windows_sandbox",
@@ -1518,15 +1598,19 @@
         "code_mode_host",
         "code_mode_host_output_truncation",
         "code_mode_interrupt",
+        "command_sessions_world_state",
         "compaction_image_budget",
         "concurrent_reasoning_summaries",
         "content_item_kinds",
         "daemon_auto_start",
         "daemon_updates",
+        "defer_async_user_messaging",
+        "defer_goal_tools",
         "deferred_tool_world_state",
         "gcp_setup_wizard",
         "guardian_include_additional_context",
         "guardian_reuse_parent_compaction",
+        "hide_model_catalog_in_context",
         "image_generation",
         "incremental_tools",
         "incremental_tools_legacy",
@@ -1535,7 +1619,10 @@
         "mcp_oauth_refresh_coordination",
         "mcp_shared_repl_cwd",
         "mentions_v2",
+        "model_catalog_in_context",
+        "model_catalog_lookup",
         "multi_agent_v2",
+        "omit_skill_descriptions",
         "pets",
         "pets_creation",
         "prediction_preserve_parent_tools",
@@ -1575,9 +1662,12 @@
         "code_mode_only",
         "code_mode_only_strict_3p_tools",
         "code_mode_prewarm",
+        "code_mode_schema_composition",
         "code_mode_tool_search",
         "codex_apps_mcp_2026_07_28",
         "compact_filesystem_context",
+        "compress_skill_paths",
+        "config_tools",
         "connector_tool_result_passthrough",
         "context_management",
         "credential_masking",
@@ -1586,6 +1676,8 @@
         "cwd_relative_turn_diffs",
         "daybreak_program_propagation",
         "default_mode_request_user_input",
+        "defer_current_time_tool",
+        "defer_environment_context",
         "defer_image_generation",
         "defer_mailbox_preemption",
         "deferred_executor",
@@ -1596,6 +1688,7 @@
         "executor_capability_discovery_v2",
         "external_agent_memory_import",
         "file_backed_tool_audio",
+        "guardian_audio_transcription",
         "guardian_conversation_history_tools",
         "guardian_denial_reconsideration",
         "guardian_enhanced_node_repl_transcripts",
@@ -1618,14 +1711,13 @@
         "mcp_2026_07_28",
         "mcp_refresh_reason_telemetry",
         "mcp_tool_list_changed",
-        "model_catalog_in_context",
         "multi_agent_v2_dynamic_tools",
         "multi_env_copy_file",
         "multi_environment_mcp",
         "non_prefixed_mcp_tool_names",
         "nonfatal_clock_read_errors",
         "omit_app_server_notification_media",
-        "omit_skill_descriptions",
+        "omit_tool_namespace_descriptions",
         "output_token_replay",
         "per_environment_context",
         "powershell_shell_version",
@@ -1649,7 +1741,7 @@
         "subagent_thread_environments",
         "terminal_visualization_instructions",
         "token_budget",
-        "tui_multi_backend",
+        "tui_dots",
         "use_agent_identity",
         "use_xaa",
         "utc_environment_date",
@@ -1721,7 +1813,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "e238de1bcd1053af0d24da373a37391f5dd4df63",
+  "source_commit": "bc9a4ef2a0554de1e1f8f31733098cf4879efcab",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -2024,6 +2116,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "code_mode_schema_composition": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "code_mode_tool_description_first": {
       "behavior_evidence": "Removed compatibility flag for Code Mode tool description ordering.",
       "compatibility_flag": true,
@@ -2068,13 +2168,12 @@
       "stage_from_source": "removed"
     },
     "command_sessions_world_state": {
-      "behavior_evidence": "Removed compatibility flag. World state always tracks retained command sessions.",
-      "compatibility_flag": true,
-      "configurable": false,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
-      "effective_behavior": "unknown",
-      "stage_from_source": "removed"
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "compact_filesystem_context": {
       "compatibility_flag": false,
@@ -2092,6 +2191,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "compress_skill_paths": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "computer_use": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2107,6 +2214,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "config_tools": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "connector_tool_result_passthrough": {
       "compatibility_flag": false,
@@ -2195,6 +2310,38 @@
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
+    },
+    "defer_async_user_messaging": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "defer_current_time_tool": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "defer_environment_context": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "defer_goal_tools": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "defer_image_generation": {
       "compatibility_flag": false,
@@ -2368,6 +2515,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "guardian_audio_transcription": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "guardian_conversation_history_tools": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2514,6 +2669,14 @@
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
+    },
+    "hide_model_catalog_in_context": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "hooks": {
       "compatibility_flag": false,
@@ -2779,10 +2942,18 @@
     "model_catalog_in_context": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
+    },
+    "model_catalog_lookup": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "multi_agent": {
       "compatibility_flag": false,
@@ -2866,6 +3037,14 @@
       "stage_from_source": "under development"
     },
     "omit_skill_descriptions": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "omit_tool_namespace_descriptions": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -3449,6 +3628,14 @@
       "effective_behavior": "always_on",
       "stage_from_source": "removed"
     },
+    "tui_dots": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "tui_extensions_statusline": {
       "compatibility_flag": false,
       "configurable": true,
@@ -3463,7 +3650,7 @@
       "default_enabled": false,
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "experimental"
     },
     "tui_workspace": {
       "compatibility_flag": false,
@@ -3673,13 +3860,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "64b9770183d760cee89f7a09f78dcc8aa2b38ed1205cf2fb61b9df831702c3f8",
-    "features_rs_sha256": "36bbf708efbc962ea6a6068601246fdc713d8260d1c2ee5fbd4a70757350d6f5"
+    "client_rs_sha256": "efb901e35c08d3f3eb1e474fe28cdca85a90123cb59c54655d73a87b2b031797",
+    "features_rs_sha256": "1120c841461eec687599ee29d82780270751b07d796ce5bf558c61f04e5639fc"
   },
-  "source_ref": "rust-v0.175.0",
+  "source_ref": "rust-v0.177.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/e238de1bcd1053af0d24da373a37391f5dd4df63/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/e238de1bcd1053af0d24da373a37391f5dd4df63/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/bc9a4ef2a0554de1e1f8f31733098cf4879efcab/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/bc9a4ef2a0554de1e1f8f31733098cf4879efcab/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,
