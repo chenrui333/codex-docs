@@ -2236,7 +2236,7 @@
           "synopsis": "-c, --config <key=value>"
         },
         {
-          "description": "Use a local directory with space for the database and WAL files. The default is the system temporary directory [default: /var/folders/q2/p1t6rgxj5fj32g1dc7dmd49r0000gn/T/]",
+          "description": "Use a local directory with space for the database and WAL files. The default is the system temporary directory [default: /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/]",
           "flags": [
             "--staging-dir"
           ],
