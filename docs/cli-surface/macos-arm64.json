@@ -1,6 +1,6 @@
 {
-  "codex_cli_version": "0.177.1",
-  "codex_cli_version_raw": "codex-cli 0.177.1",
+  "codex_cli_version": "0.177.3",
+  "codex_cli_version_raw": "codex-cli 0.177.3",
   "command": "codex --help; codex <command> --help",
   "commands": [
     {
@@ -3582,9 +3582,9 @@
     "os": "darwin"
   },
   "schema_version": 2,
-  "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
+  "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
   "source_kind": "installed_cli_help_observation",
-  "source_ref": "rust-v0.177.1",
+  "source_ref": "rust-v0.177.3",
   "usage": [
     "codex [OPTIONS] [PROMPT]",
     "codex [OPTIONS] <COMMAND> [ARGS]"

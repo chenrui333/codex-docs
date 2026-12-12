@@ -41,17 +41,17 @@
     "platform_observations": {
       "linux-x86_64": {
         "arch": "x86_64",
-        "codex_cli_version": "0.177.1",
+        "codex_cli_version": "0.177.3",
         "os": "linux",
-        "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
-        "source_ref": "rust-v0.177.1"
+        "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+        "source_ref": "rust-v0.177.3"
       },
       "macos-arm64": {
         "arch": "arm64",
-        "codex_cli_version": "0.177.1",
+        "codex_cli_version": "0.177.3",
         "os": "darwin",
-        "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
-        "source_ref": "rust-v0.177.1"
+        "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+        "source_ref": "rust-v0.177.3"
       }
     },
     "prompt_output_prefix": "system_prompts/codex-cli/",
@@ -119,8 +119,8 @@
       "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py",
       "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py"
     ],
-    "version": "0.177.1",
-    "version_raw": "codex-cli 0.177.1"
+    "version": "0.177.3",
+    "version_raw": "codex-cli 0.177.3"
   },
   "developers": {
     "codex_related_urls": [
@@ -294,7 +294,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-11T09:13:39+00:00",
+  "generated_at": "2026-12-12T05:27:27+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -330,9 +330,9 @@
     "mirrored_paths_count": 24,
     "page_fetch_errors": [],
     "repo": "openai/codex",
-    "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
+    "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
     "source_errors": [],
-    "source_ref": "rust-v0.177.1"
+    "source_ref": "rust-v0.177.3"
   },
   "learn": {
     "counts": {
@@ -1616,11 +1616,11 @@
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
   "model_catalog": {
-    "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
+    "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
     "source_path": "codex-rs/models-manager/models.json",
-    "source_ref": "rust-v0.177.1",
+    "source_ref": "rust-v0.177.3",
     "status": "complete",
-    "version": "0.177.1"
+    "version": "0.177.3"
   },
   "platform_tool_guides": {
     "candidate_urls": [

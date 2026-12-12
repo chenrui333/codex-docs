@@ -1,5 +1,5 @@
 {
-  "codex_cli_version": "0.177.1",
+  "codex_cli_version": "0.177.3",
   "models": [
     {
       "apply_patch_tool_type": "freeform",
@@ -77,7 +77,7 @@
       "minimal_client_version": "0.124.0",
       "multi_agent_reasoning_effort": null,
       "multi_agent_version": null,
-      "priority": 13,
+      "priority": 14,
       "service_tiers": [
         {
           "description": "1.5x speed, increased usage",
@@ -136,7 +136,7 @@
       "minimal_client_version": "0.144.0",
       "multi_agent_reasoning_effort": null,
       "multi_agent_version": "v1",
-      "priority": 10,
+      "priority": 11,
       "service_tiers": [
         {
           "description": "1.5x speed, increased usage",
@@ -199,7 +199,7 @@
       "minimal_client_version": "0.144.0",
       "multi_agent_reasoning_effort": null,
       "multi_agent_version": "v2",
-      "priority": 8,
+      "priority": 9,
       "service_tiers": [
         {
           "description": "1.5x speed, increased usage",
@@ -266,7 +266,7 @@
       "minimal_client_version": "0.144.0",
       "multi_agent_reasoning_effort": null,
       "multi_agent_version": "v2",
-      "priority": 9,
+      "priority": 10,
       "service_tiers": [
         {
           "description": "1.5x speed, increased usage",
@@ -333,7 +333,7 @@
       "minimal_client_version": "0.153.0",
       "multi_agent_reasoning_effort": "xhigh",
       "multi_agent_version": "v2",
-      "priority": 5,
+      "priority": 6,
       "service_tiers": [
         {
           "description": "2x speed, increased usage",
@@ -396,7 +396,7 @@
       "minimal_client_version": "0.155.0",
       "multi_agent_reasoning_effort": null,
       "multi_agent_version": "v2",
-      "priority": 7,
+      "priority": 8,
       "service_tiers": [
         {
           "description": "1.5x speed",
@@ -455,7 +455,7 @@
       "minimal_client_version": "0.155.0",
       "multi_agent_reasoning_effort": null,
       "multi_agent_version": "v2",
-      "priority": 6,
+      "priority": 7,
       "service_tiers": [
         {
           "description": "1.5x speed",
@@ -518,7 +518,7 @@
       "minimal_client_version": "0.153.0",
       "multi_agent_reasoning_effort": "xhigh",
       "multi_agent_version": "v2",
-      "priority": 4,
+      "priority": 5,
       "service_tiers": [
         {
           "description": "2x speed, increased usage",
@@ -581,7 +581,7 @@
       "minimal_client_version": "0.153.0",
       "multi_agent_reasoning_effort": "xhigh",
       "multi_agent_version": "v2",
-      "priority": 3,
+      "priority": 4,
       "service_tiers": [
         {
           "description": "1.5x speed",
@@ -634,7 +634,7 @@
       "default_reasoning_level": "low",
       "default_service_tier": null,
       "default_verbosity": "low",
-      "description": "Our most capable model for complex coding and professional work.",
+      "description": "Previous generation model for complex coding and professional work.",
       "display_name": "GPT-6.2-Astra",
       "input_modalities": [
         "image",
@@ -644,7 +644,7 @@
       "minimal_client_version": "0.166.0",
       "multi_agent_reasoning_effort": "xhigh",
       "multi_agent_version": "v2",
-      "priority": 2,
+      "priority": 3,
       "service_tiers": [
         {
           "description": "2x speed, increased usage",
@@ -707,7 +707,7 @@
       "minimal_client_version": "0.166.0",
       "multi_agent_reasoning_effort": "xhigh",
       "multi_agent_version": "v2",
-      "priority": 1,
+      "priority": 2,
       "service_tiers": [
         {
           "description": "2x speed, increased usage",
@@ -760,6 +760,74 @@
       "default_reasoning_level": "low",
       "default_service_tier": null,
       "default_verbosity": "low",
+      "description": "Our most capable and intuitive model.",
+      "display_name": "GPT-6.3-Astra",
+      "input_modalities": [
+        "audio",
+        "image",
+        "text"
+      ],
+      "max_context_window": 872000,
+      "minimal_client_version": "0.177.0",
+      "multi_agent_reasoning_effort": "xhigh",
+      "multi_agent_version": "v2",
+      "priority": 1,
+      "service_tiers": [
+        {
+          "description": "2x speed, increased usage",
+          "id": "priority",
+          "name": "Fast"
+        }
+      ],
+      "shell_type": "shell_command",
+      "slug": "gpt-6.3-astra",
+      "support_verbosity": true,
+      "supported_in_api": true,
+      "supported_reasoning_levels": [
+        {
+          "description": "Balances speed and reasoning depth for everyday tasks",
+          "effort": "medium"
+        },
+        {
+          "description": "Extra high reasoning depth for complex problems",
+          "effort": "xhigh"
+        },
+        {
+          "description": "Fast responses with lighter reasoning",
+          "effort": "low"
+        },
+        {
+          "description": "Greater reasoning depth for complex problems",
+          "effort": "high"
+        },
+        {
+          "description": "Keep working on long-running tasks",
+          "effort": "persistent"
+        },
+        {
+          "description": "Maximum reasoning depth for the hardest problems",
+          "effort": "max"
+        },
+        {
+          "description": "Maximum reasoning with automatic task delegation",
+          "effort": "ultra"
+        }
+      ],
+      "supports_image_detail_original": true,
+      "supports_parallel_tool_calls": true,
+      "supports_search_tool": true,
+      "tool_mode": "code_mode_only",
+      "upgrade": null,
+      "visibility": "list",
+      "web_search_tool_type": "text_and_image"
+    },
+    {
+      "apply_patch_tool_type": "freeform",
+      "auto_compact_token_limit": null,
+      "context_window": 272000,
+      "default_reasoning_level": "low",
+      "default_service_tier": null,
+      "default_verbosity": "low",
       "description": "Latest frontier agentic coding model for broad defensive cybersecurity work.",
       "display_name": "Daybreak Blue",
       "input_modalities": [
@@ -769,7 +837,7 @@
       "max_context_window": 872000,
       "minimal_client_version": "0.144.0",
       "multi_agent_version": "v2",
-      "priority": 11,
+      "priority": 12,
       "service_tiers": [],
       "shell_type": "shell_command",
       "slug": "gpt-daybreak-blue-latest",
@@ -825,7 +893,7 @@
       "max_context_window": 372000,
       "minimal_client_version": "0.142.2",
       "multi_agent_version": "v2",
-      "priority": 12,
+      "priority": 13,
       "service_tiers": [],
       "shell_type": "shell_command",
       "slug": "gpt-daybreak-red-latest",
@@ -867,8 +935,8 @@
     }
   ],
   "schema_version": 1,
-  "source_commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
+  "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
   "source_kind": "release_bundled_model_catalog",
   "source_path": "codex-rs/models-manager/models.json",
-  "source_ref": "rust-v0.177.1"
+  "source_ref": "rust-v0.177.3"
 }
