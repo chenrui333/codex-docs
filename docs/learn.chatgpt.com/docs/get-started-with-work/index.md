@@ -168,7 +168,7 @@ Learn more about [plugins](https://learn.chatgpt.com/docs/plugins). To make a wo
 ## Use ChatGPT Work efficiently
 
 For demanding work that needs careful reasoning, visual judgment, or a polished
-final file, choose [GPT-6.2 Astra](https://learn.chatgpt.com/docs/models?surface=app#app-gpt-62-astra)
+final file, choose [GPT-6.3 Astra](https://learn.chatgpt.com/docs/models?surface=app#app-gpt-63-astra)
 from the model picker. Choose [GPT-6.2 Sol](https://learn.chatgpt.com/docs/models?surface=app#app-gpt-62-sol)
 for everyday coding and writing, or Luna for simpler tasks.
 Check [plan usage](https://learn.chatgpt.com/docs/pricing) before starting a large task.

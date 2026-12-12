@@ -1283,8 +1283,6 @@
       "model_catalog_lookup",
       "multi_agent_v2",
       "omit_skill_descriptions",
-      "pets",
-      "pets_creation",
       "prediction_preserve_parent_tools",
       "reasoning_effort_override",
       "recommended_plugins",
@@ -1449,8 +1447,6 @@
       "omit_tool_namespace_descriptions",
       "output_token_replay",
       "per_environment_context",
-      "pets",
-      "pets_creation",
       "plugin_discovery_prefetch",
       "plugin_hooks",
       "powershell_shell_version",
@@ -1623,8 +1619,6 @@
         "model_catalog_lookup",
         "multi_agent_v2",
         "omit_skill_descriptions",
-        "pets",
-        "pets_creation",
         "prediction_preserve_parent_tools",
         "reasoning_effort_override",
         "recommended_plugins",
@@ -1778,6 +1772,8 @@
     "multi_agent",
     "network_proxy",
     "personality",
+    "pets",
+    "pets_creation",
     "plugin_sharing",
     "plugins",
     "prefer_mxc",
@@ -1803,9 +1799,9 @@
       "sha256": "ef66bf6ba4924aa96f3076c44dc989ffacbf4183688d0025058730bb34df2d1d"
     },
     "config_reference": {
-      "parsed_feature_key_count": 41,
+      "parsed_feature_key_count": 43,
       "path": "docs/learn.chatgpt.com/docs/config-file/config-reference/index.md",
-      "sha256": "00c2942886b241664ae30d3904ad30b7b565ae9f6713637d62df7c266860c899"
+      "sha256": "4e6e667cf5791b02f2bb88c9f9e92e61c3a6e278cf565114a533b0d847ce975a"
     }
   },
   "observation_environment": {

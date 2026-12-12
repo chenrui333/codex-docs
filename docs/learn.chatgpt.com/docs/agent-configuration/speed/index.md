@@ -16,8 +16,8 @@ Source: https://learn.chatgpt.com/docs/agent-configuration/speed
 > Illustration: An animated starfield illustrates Ultrafast mode.
 
 In ChatGPT Work and Codex, **Fast** and **Ultrafast** generate tokens faster
-than **Standard** on the same model. Both use more of your plan's allowance
-or credits.
+than **Standard** on the same model. Both can use more of your plan's
+allowance or credits.
 
 ## Choose a speed in the composer
 
@@ -36,14 +36,11 @@ model picker and use the speed setting.
 
 ## Fast mode
 
-Fast mode supports GPT-6.2 Astra and GPT-6.2 Sol. You can also use it with
-GPT-6.1 Sol, GPT-6.1 Terra, GPT-6 Astra, GPT-6 Sol, and GPT-6 Luna. On
-GPT-6.2 Astra and GPT-5.6, Fast generates tokens at about 1.5 times the
-speed of Standard.
+You can use Fast mode with GPT-6.3 Astra and GPT-6.2 Sol. For the full list
+of supported models and their usage rates, see
+[Fast pricing](https://learn.chatgpt.com/docs/pricing?codex-pricing-speed=fast#speed-multipliers).
 
 With ChatGPT sign-in, you can also use Fast in the Codex CLI and IDE extension.
-See [Fast pricing](https://learn.chatgpt.com/docs/pricing?codex-pricing-speed=fast#speed-multipliers)
-for the usage rate for your model.
 
 <a
   id="astra-ultrafast"

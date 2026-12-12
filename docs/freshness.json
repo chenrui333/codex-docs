@@ -3,12 +3,12 @@
     "coverage_source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
     "coverage_source_ref": "rust-v0.177.3",
     "coverage_version": "0.177.3",
-    "last_successful_full_sync_at": "2026-12-09T20:14:17+00:00",
-    "last_successful_release_sync_at": "2026-12-12T05:27:27+00:00",
+    "last_successful_full_sync_at": "2026-12-12T05:28:30+00:00",
+    "last_successful_release_sync_at": "2026-12-12T05:28:30+00:00",
     "provenance": "generated_sync_metadata",
     "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
     "source_ref": "rust-v0.177.3",
-    "sync_scope": "release",
+    "sync_scope": "full",
     "version": "0.177.3"
   },
   "checks": [

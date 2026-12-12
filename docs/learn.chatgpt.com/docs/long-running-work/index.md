@@ -13,15 +13,70 @@ Source: https://learn.chatgpt.com/docs/long-running-work
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
+<ContentModeSwitch group="codex-surface" id="app">
+
+## Use Persistent mode
+
+**Persistent mode** lets Codex keep working toward your goal over time. When Codex sees an opportunity to improve its work, it can continue iterating without waiting for another prompt.
+
+**Persistent mode can use substantially more tokens on some tasks.** You may reach your [usage limits](https://learn.chatgpt.com/docs/pricing?surface=app) sooner.
+
+### Get started
+
+Persistent mode is off by default. In the ChatGPT desktop app, go to **Settings > General** and turn on **Persistent mode**. This adds the infinity button (∞) to the model picker.
+
+1. Return to your chat, open the model picker below the prompt, and select **GPT-6.3 Astra**.
+2. Select the infinity button next to the reasoning slider. The picker shows **Persistent**. Reasoning effort is fixed while Persistent mode is active.
+3. Describe what you want Codex to accomplish and then send your prompt.
+
+> Illustration: Select the infinity button beside the reasoning slider to turn on Persistent mode for GPT-6.3 Astra.
+
+### Long-running tasks
+
+Use Persistent mode when you want Codex to work through several stages of a task without waiting for you to start each one.
+
+You can ask Codex to rebuild a React Native app as two native apps, one in Kotlin for Android and one in Swift for iOS. Codex can use the existing app as a reference and work through the migration feature by feature.
+
+#### `/persistent` vs `/goal`
+
+The original `/goal` workflow relied on reminders between turns to resume unfinished work. In Persistent mode, Codex can act on feedback about one feature and continue with the rest of the migration in the same turn.
+
+On supported models, `/persistent` and `/goal` both turn on Persistent mode. You can keep typing `/goal` followed by your request. There’s no separate goal to manage.
+
+Your usual [permissions and approvals](https://learn.chatgpt.com/docs/sandboxing?surface=app) still apply.
+
+### Wait for new input
+
+Persistent mode can keep a task open while Codex waits for new input. Tell Codex what to check, what to do when something changes, and when to stop.
+
+When the app shows **Resting**, Codex is waiting between checks and uses no model tokens. It resumes on its own and uses tokens to check for changes and act on them.
+
+For example, while you review a [page in ChatGPT Space](https://learn.chatgpt.com/docs/space/pages#comment-and-collaborate), Codex can check for new comments, make the edits you request, and reply in each thread. Between comments, it waits for your next revision without a new prompt in chat.
+
+> Illustration: A reviewer asks which export formats are available. Codex names CSV and JSON in the draft and replies in the comment thread.
+
+### Iterate on visual work
+
+For a 3D scene, you can specify what the viewer should see and leave creative decisions to Codex. Changing the camera angle might reveal an area that needs more detail. Codex can inspect the render, adjust the geometry or lighting, and render the scene again to see how the changes work together.
+
+These clips show two results from the same request to animate a proof about the Navier–Stokes equations. Codex spent about 25 minutes in Persistent mode (left) and 7 minutes in Ultra mode (right).
+
+> Illustration: Two animations of the same proof, with Persistent mode on the left and Ultra mode on the right.
+
+### Steer Codex while it works
+
+Persistent mode helps Codex stay focused on your original goal through extended conversations. As you [steer Codex](https://learn.chatgpt.com/docs/prompting#steering-and-queuing), it can incorporate your feedback and return to unfinished work within the same turn.
+
+If you ask Codex what caused a bug while it’s fixing it, Codex can explain what it found and continue working on the fix without waiting for another prompt.
+
+</ContentModeSwitch>
+
+<ContentModeSwitch group="codex-surface" ids="web,cli,ide">
+
 For work that may take many steps, give ChatGPT a clear outcome, constraints,
 and definition of done. Keep related work in the same chat so
 ChatGPT can use the same context to choose the next step and decide when the
 work is complete.
-
-<ContentModeSwitch group="codex-surface" id="app">
-
-In the ChatGPT desktop app, enter `/goal` to start Goal mode. The progress row
-lets you pause, resume, edit, or clear the goal while ChatGPT works.
 
 </ContentModeSwitch>
 
@@ -53,6 +108,11 @@ workspace. Continue the same chat to steer the task while it runs.
 </ContentModeSwitch>
 
 <ContentModeSwitch group="codex-surface" id="app">
+
+## Use Goal mode on other models
+
+If Persistent mode isn't available, enter `/goal` to start Goal mode. The
+progress row lets you pause, resume, edit, or clear the goal while ChatGPT works.
 
 > Illustration: ChatGPT desktop app goal progress controls above the composer
 
@@ -104,9 +164,9 @@ compile in strict mode without explicit `any` types, and make the full test suit
 
 ## Steer a running goal
 
-In the ChatGPT desktop app, the goal progress row appears above the composer. Use it to
-pause or resume work, edit the goal, or clear it. You can also send follow-up
-messages while the goal runs to add context or adjust constraints.
+In Goal mode, use the progress row above the composer to pause or resume work,
+edit the goal, or clear it. You can also send follow-up messages while the goal
+runs to add context or adjust constraints.
 
 Use a side chat when you want a status recap or an explanation without
 interrupting the main chat. Pause the goal before you expect to lose

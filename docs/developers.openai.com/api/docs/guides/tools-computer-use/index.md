@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_computer_use'
 source_url: 'https://developers.openai.com/api/docs/guides/tools-computer-use'
-source_last_modified: '2026-12-11T09:14:30Z'
-source_etag: 'W/"99e688de520cf6edf52a3aff8c9f0243"'
+source_last_modified: '2026-12-12T05:28:25Z'
+source_etag: 'W/"dedaa521c6799f4eb3dfa6db45f5bef2"'
 ---
 
 # Computer use
@@ -757,7 +757,7 @@ async function main() {
     const response = await new ResponsesToolRunner({ browser: tools }).run(
       client,
       {
-        model: "gpt-6.2-astra",
+        model: "gpt-6.3-astra",
         store: false,
         input: "Create a visitor badge for Mira.",
       },

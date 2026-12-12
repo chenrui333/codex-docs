@@ -73301,6 +73301,34 @@
       "active": true,
       "category": "config_key",
       "codex_cli_versions": [
+        "0.177.3"
+      ],
+      "codex_cli_versions_raw": [
+        "codex-cli 0.177.3"
+      ],
+      "config_key": "allow_local",
+      "id": "config_key:allow_local",
+      "lifecycle": {
+        "first_seen_version": "0.177.3",
+        "last_seen_version": "0.177.3",
+        "status": "active"
+      },
+      "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+      "name": "allow_local",
+      "provenance": [
+        {
+          "evidence_type": "official_documentation",
+          "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference"
+        }
+      ],
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference"
+    },
+    {
+      "active": true,
+      "category": "config_key",
+      "codex_cli_versions": [
         "0.151.0",
         "0.152.0",
         "0.152.1",
@@ -90061,6 +90089,64 @@
       },
       "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
       "name": "features.personality",
+      "provenance": [
+        {
+          "evidence_type": "official_documentation",
+          "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference"
+        }
+      ],
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference"
+    },
+    {
+      "active": true,
+      "category": "config_key",
+      "codex_cli_versions": [
+        "0.177.3"
+      ],
+      "codex_cli_versions_raw": [
+        "codex-cli 0.177.3"
+      ],
+      "config_key": "features.pets",
+      "feature_flag": "pets",
+      "id": "config_key:features.pets",
+      "lifecycle": {
+        "first_seen_version": "0.177.3",
+        "last_seen_version": "0.177.3",
+        "status": "active"
+      },
+      "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+      "name": "features.pets",
+      "provenance": [
+        {
+          "evidence_type": "official_documentation",
+          "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference"
+        }
+      ],
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/config-file/config-reference"
+    },
+    {
+      "active": true,
+      "category": "config_key",
+      "codex_cli_versions": [
+        "0.177.3"
+      ],
+      "codex_cli_versions_raw": [
+        "codex-cli 0.177.3"
+      ],
+      "config_key": "features.pets_creation",
+      "feature_flag": "pets_creation",
+      "id": "config_key:features.pets_creation",
+      "lifecycle": {
+        "first_seen_version": "0.177.3",
+        "last_seen_version": "0.177.3",
+        "status": "active"
+      },
+      "mirrored_path": "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+      "name": "features.pets_creation",
       "provenance": [
         {
           "evidence_type": "official_documentation",
@@ -139164,7 +139250,7 @@
       "config_keys": [
         "features.pets"
       ],
-      "documented_officially": false,
+      "documented_officially": true,
       "enabled_by_default": true,
       "feature_flag": "pets",
       "id": "feature_flag:pets",
@@ -139211,7 +139297,7 @@
       "config_keys": [
         "features.pets_creation"
       ],
-      "documented_officially": false,
+      "documented_officially": true,
       "enabled_by_default": true,
       "feature_flag": "pets_creation",
       "id": "feature_flag:pets_creation",
@@ -150647,8 +150733,8 @@
         "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md"
       ],
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"99e688de520cf6edf52a3aff8c9f0243\"",
-      "source_last_modified": "2026-12-11T09:14:30Z",
+      "source_etag": "W/\"dedaa521c6799f4eb3dfa6db45f5bef2\"",
+      "source_last_modified": "2026-12-12T05:28:25Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use",
       "title": "Computer use"
@@ -150776,8 +150862,8 @@
         "learn.chatgpt.com/docs/agent-approvals-security/index.md"
       ],
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"75dbec847ae57604b3cbb56146308626\"",
-      "source_last_modified": "2026-12-11T09:14:30Z",
+      "source_etag": "W/\"1e97e379b7975599c5f0ae1bc1d9238a\"",
+      "source_last_modified": "2026-12-12T04:00:20Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search",
       "title": "Web search"
@@ -150961,11 +151047,11 @@
     "codex-cli 0.177.3"
   ],
   "counts": {
-    "active": 1210,
+    "active": 1213,
     "by_category": {
       "cli_command": 97,
       "cli_option": 394,
-      "config_key": 534,
+      "config_key": 537,
       "feature_flag": 250,
       "linked_tool_guide": 2,
       "system_prompt_snapshot": 1,
@@ -150979,7 +151065,7 @@
       "under development": 106
     },
     "inactive": 76,
-    "total": 1286
+    "total": 1289
   },
   "evidence_types": {
     "generated_relationship": "A deterministic relationship derived from other recorded evidence.",

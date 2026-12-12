@@ -81,16 +81,38 @@ which model, reasoning, and speed options are available. If the result differs
 from the intended configuration, confirm the member's assigned roles and the
 client's support for these controls before making further changes.
 
+## Admin preview for ChatGPT Enterprise models
+
+During admin preview, you can let selected roles try a model before launch.
+**Preview** controls who can use it during the preview. **Launch** controls
+who gets access when the preview ends.
+
+Starting with GPT-6.3 Astra, the preview period and default launch access
+depend on the model family.
+
+| Release                           | Standard preview | Who gets access at launch if you make no changes             |
+| --------------------------------- | ---------------- | ------------------------------------------------------------ |
+| New version of an existing family | One week         | Only roles with access to any earlier version in that family |
+| First model in a new family       | Two weeks        | All roles                                                    |
+
+For example, a role with access to GPT-6.2 Astra automatically gets GPT-6.3
+Astra when the preview ends. A role with access only to Sol doesn't.
+
 ## Save Preview and Launch access
 
-Where separate Preview and Launch access settings are visible and editable,
-select **Save changes** to save your choices.
+To keep a model off for a role in ChatGPT Enterprise, turn off **Launch**
+for that role before the preview ends, even if you skipped the preview.
 
-If **Sync preview and launch access** is available and editable, turn it on to
-copy your Preview choices to Launch when you save. Sync runs when you save;
-it doesn't continuously update Launch access. Turning optional Sync off and
-saving keeps the latest saved Launch choices unless you also edit them. You
-can edit and save Launch choices separately with Sync off.
+1. Open **Admin Console** > **Workspace settings** > **Models**.
+2. Select the workspace default or the role you want to configure.
+3. Where you can edit both settings, choose **Preview** and **Launch** access
+   for the model. If you want different settings, turn off **Sync preview and
+   launch access** before editing **Launch**.
+4. Select **Save changes**.
+
+When available, **Sync preview and launch access** copies your Preview
+choices to Launch each time you save with sync on. Turning sync off and
+saving keeps your last saved Launch choices unless you edit them.
 
 After a successful save, reopen the access settings to verify the saved choices.
 If the page reports that it couldn't save all changes, some changes may
@@ -115,10 +137,10 @@ doesn't override workspace controls.
 
 ## GPT-6.1 Sol in Enterprise
 
-GPT-6.1 Sol has its own planned rollout. The plan keeps it off by default in
-Enterprise and Edu until an administrator enables it.
+GPT-6.1 Sol is off by default in Enterprise and Edu until an administrator
+enables it.
 Check your [workspace model settings](https://help.openai.com/en/articles/8411955)
-and the [Codex model rollout](https://learn.chatgpt.com/docs/models#gpt-61-sol) before changing a
+and [model availability](https://learn.chatgpt.com/docs/pricing#feature-availability) before changing a
 workspace default. Choosing a model in local configuration doesn't grant access.
 
 ## GPT-6 Astra in Enterprise
@@ -146,13 +168,12 @@ model or changing local configuration doesn't grant access by itself.
 
 ## Prepare for the GPT-5.5 retirement
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). The OpenAI API and Codex sessions authenticated with an API
 key aren't affected.
 
-Review Codex workspace defaults and choose an available replacement. Choose
-`gpt-6.1-sol` (GPT-6.1 Sol) once an administrator has enabled it for the
-affected users. Replace `gpt-5.5` in workspace defaults,
+For Codex workspace defaults, choose GPT-6.2 Sol (`gpt-6.2-sol`) if an
+administrator has enabled it for the affected users. Replace `gpt-5.5` in workspace defaults,
 saved model settings, managed configurations, custom agents, and scheduled
 tasks. Check scripts and commands that explicitly select `gpt-5.5` too.
 

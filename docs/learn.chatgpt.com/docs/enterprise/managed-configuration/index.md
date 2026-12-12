@@ -327,6 +327,9 @@ this feature.
 <a id="disable-codex-feature-surfaces"></a>
 
 - `in_app_browser = false` disables the built-in browser pane.
+- `pets = false` disables [desktop pets](https://learn.chatgpt.com/docs/pets?surface=app).
+- `pets_creation = false` disables custom pet creation. If you allow pets,
+  users can still choose existing pets or install shared pets.
 - `in_app_updates = false` disables the ChatGPT desktop app's own updater on
   restart, where supported. It doesn't affect external package deployment or
   extend support for older app versions. For setup and rollout guidance, see
@@ -354,6 +357,15 @@ for the controls that apply to each path.
 
 If you omit these keys, policy allows the features, subject to normal client,
 platform, and rollout availability.
+
+#### Disable local Codex sessions
+
+Set `allow_local = false` at the top level of `requirements.toml` to prevent
+Codex from starting sessions on the device that loads the policy. The
+restriction also applies if a session on that device would run commands on
+another computer. In the desktop app, **This computer** is no longer available
+as a location for new tasks. Omitting this key leaves local sessions subject to
+your other policies.
 
 #### Restrict locked computer use
 
@@ -1346,10 +1358,10 @@ startup, they override the user's local `config.toml` and any CLI `--config`
 overrides. Users can still change those settings during the current run, and the
 defaults apply again the next time the client starts.
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). If a managed default, macOS MDM profile, or saved
 configuration pins `gpt-5.5` for those users, replace it with an available
-model. Choose `gpt-6.1-sol` once an administrator has enabled it for the
+model. Choose `gpt-6.2-sol` once an administrator has enabled it for the
 affected users. The OpenAI API and Codex sessions authenticated with an API
 key aren't affected. See [workspace model availability](https://learn.chatgpt.com/docs/enterprise/workspace-model-availability#prepare-for-the-gpt-55-retirement).
 

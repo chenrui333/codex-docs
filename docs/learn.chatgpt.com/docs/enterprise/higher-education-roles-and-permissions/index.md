@@ -307,21 +307,21 @@ Open **Policy & security → Models**. Configure **Workspace default**, then use
 
 </RoleMatrix>
 
-**Model recommendations:** Keep 5.6 Sol available for ordinary Chat and 6 Luna for routine Work and Codex. Keep 5.6 Luna as a fallback where needed. Enable 6.1 Sol and 6 Sol for Power workflows, and review them for Advanced users. Approve Astra/Pro access and faster modes based on the expected work and budget. Keep Daybreak Blue outside general campus roles; consider a separately approved security role only where eligible.
+**Model recommendations:** Keep 5.6 Sol available for ordinary Chat and 6 Luna for routine Work and Codex. Keep 5.6 Luna as a fallback where needed. For Work and Codex, consider GPT-6.2 Sol for Power users and review access for Advanced users. For complex projects, consider GPT-6.3 Astra where available. Approve faster modes based on the expected work and budget. Keep Daybreak Blue outside general campus roles. Consider a separate security role only where eligible.
 
-A model being listed or enabled in the demo does not establish access for every Edu workspace or every product. In particular, 6.1 Sol and 6 Luna are Work and Codex options, not regular Chat defaults. Use **Models → Test** to check model access for the intended member. See [current model availability](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits).
+A model being listed or enabled in the demo does not establish access for every Edu workspace or every product. Use **Models → Test** to check model access for the intended member. See [current model availability](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits).
 
 ### Defaults by product
 
-| Console control          | Core and Plus                               | Advanced                                                 | Power                                                        | TEST                        |
-| ------------------------ | ------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------ | --------------------------- |
-| Chat → Model             | 5.6 Sol, or the current approved Chat model | Approved Chat model                                      | Approved Chat model                                          | Match the role being tested |
-| Chat → Effort            | Instant                                     | Medium for reasoning-heavy work                          | Medium                                                       | Match the role being tested |
-| Chat → New chats         | Admin default                               | Admin default                                            | Admin default                                                | Match the role being tested |
-| Work & Codex → Model     | 6 Luna; 5.6 Luna if needed                  | 6 Luna, with an approved Sol override for demanding work | 6.1 Sol when enabled; otherwise, an available approved model | Match the role being tested |
-| Work & Codex → Effort    | Medium                                      | Medium                                                   | Medium                                                       | Match the role being tested |
-| Work & Codex → Speed     | Standard                                    | Standard                                                 | Standard                                                     | Match the role being tested |
-| Work & Codex → New chats | Admin default                               | Admin default                                            | Admin default                                                | Match the role being tested |
+| Console control          | Core and Plus                               | Advanced                                                 | Power                                             | TEST                        |
+| ------------------------ | ------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------- | --------------------------- |
+| Chat → Model             | 5.6 Sol, or the current approved Chat model | Approved Chat model                                      | Approved Chat model                               | Match the role being tested |
+| Chat → Effort            | Instant                                     | Medium for reasoning-heavy work                          | Medium                                            | Match the role being tested |
+| Chat → New chats         | Admin default                               | Admin default                                            | Admin default                                     | Match the role being tested |
+| Work & Codex → Model     | 6 Luna; 5.6 Luna if needed                  | 6 Luna, with an approved Sol override for demanding work | GPT-6.2 Sol if enabled, or another approved model | Match the role being tested |
+| Work & Codex → Effort    | Medium                                      | Medium                                                   | Medium                                            | Match the role being tested |
+| Work & Codex → Speed     | Standard                                    | Standard                                                 | Standard                                          | Match the role being tested |
+| Work & Codex → New chats | Admin default                               | Admin default                                            | Admin default                                     | Match the role being tested |
 
 A starting default does not grant model access. **Allow medium/high/extra high effort** and **Allow Pro models** apply to Chat; **Allow fast mode** and **Allow Ultra Fast mode** apply to Work & Codex. Members can select other permitted options. Review role overrides for each product separately.
 

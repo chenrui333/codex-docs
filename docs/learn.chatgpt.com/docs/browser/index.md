@@ -26,7 +26,7 @@ on a website, or review a page you're building.
 
 Browser is available in ChatGPT on the web and in the ChatGPT desktop app.
 
-For tasks that need visual judgment, choose [GPT-6.2 Astra](https://learn.chatgpt.com/docs/models#recommended-models)
+For tasks that need visual judgment, choose [GPT-6.3 Astra](https://learn.chatgpt.com/docs/models#recommended-models)
 from the model picker.
 For example, ask ChatGPT to check a page against a screenshot and list any
 differences.

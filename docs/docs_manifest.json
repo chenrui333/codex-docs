@@ -184,7 +184,7 @@
         "codex-cli 0.177.3"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "f56740e3eb464168f246cec135f0b4341d8c6c8409e3b59c49a7be46c6d4a9b9",
+      "sha256": "991495cc34de109b8d35035b67d69b143f70986b501c46b5f49f82fcfa0af700",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -217,10 +217,10 @@
       "source_url": "https://raw.githubusercontent.com/openai/codex/58a34cdec07973026e933ce8ee6d436df11d22b9/codex-rs/models-manager/models.json"
     },
     "developers.openai.com/api/docs/guides/tools-computer-use/index.md": {
-      "sha256": "b2979da47d84a743c38502c070e73603455238b6a7f62eaed42dbffc8c46584a",
+      "sha256": "90575ffd9239023afbb1f56219f98a35e099099590eb5359cf13952744fce0df",
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"99e688de520cf6edf52a3aff8c9f0243\"",
-      "source_last_modified": "2026-12-11T09:14:30Z",
+      "source_etag": "W/\"dedaa521c6799f4eb3dfa6db45f5bef2\"",
+      "source_last_modified": "2026-12-12T05:28:25Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
     },
@@ -4948,12 +4948,12 @@
       "source_url": "codex-cli://skills/.system/skill-installer/scripts/list-skills.py"
     },
     "feature-flags/lifecycle.json": {
-      "sha256": "2a0f82b57a8ef2d03064c0805cf7ff3d1586f7fa0599806f813075c665ff2a17",
+      "sha256": "43712a13c8a8f182e83bda9b9373a18f0d6cb24c842d964e73064d9fa603cdb0",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
     "feature-flags/lifecycle.md": {
-      "sha256": "867f26dc5519ebc7a8bc21554048921e8467c8eb3a74f048ee899d1e904a6a5a",
+      "sha256": "8f0738049bab51d932d8c2d16a82631ea89e54429d3dc22d584fb6d6a8d0104e",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
@@ -8910,7 +8910,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "402f814a9cb65b6db683adb0c0c8069fc9fdf2478fe8ac00d68fa39a55901294",
+      "sha256": "62939dac03c6bdfaa5f797d54501f6cc5eb0214344eaa3c2b51037e48a8f9ae6",
       "source_area": "learn_agent_configuration",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -8941,7 +8941,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "fad1d192412efaafe368695901b26568d6e8213bd67a7260270107f870eb79c4",
+      "sha256": "2df44ee93263dba3676e258b4ad954bad9b4ad8219cd984ebf86fe2016c36394",
       "source_area": "learn_agent_configuration",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9165,7 +9165,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "e13ce2562fdbe83cf8e9fed81b012c0c9d6ea67952fea0f3f99af6e55d0ba384",
+      "sha256": "5393571d2681a5513eb723bc8cec5ace2f720d9cc5352345d87a9a5b4bf850f3",
       "source_area": "learn_automations",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9196,7 +9196,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "21863c8ef2c6b1dc6574654312fcb0daaddf40f0b49f77043a1f7ab9789059f9",
+      "sha256": "5768be2ce8c0f0c676101d0bf0564956e72b50c5b01751c97f6244d611d6942a",
       "source_area": "learn_browser",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9570,7 +9570,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "cb6798c80a08e129ac72cda252172cb65542d1f19997d0c57c8301c21e2c336f",
+      "sha256": "3977ada124b7fef31850b90080aa4349d12e97381729b926b6fbcf3fd03f86f0",
       "source_area": "learn_computer_use",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9663,7 +9663,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "00c2942886b241664ae30d3904ad30b7b565ae9f6713637d62df7c266860c899",
+      "sha256": "4e6e667cf5791b02f2bb88c9f9e92e61c3a6e278cf565114a533b0d847ce975a",
       "source_area": "learn_config_file",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10467,7 +10467,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/groups-and-provisioning"
     },
     "learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions/index.md": {
-      "sha256": "270a4f8dbc879ac0afe935393198e51d7439d3e071f4116a96761af7ffadca16",
+      "sha256": "209415c29faf3a26956e21b13cd2aa5dc51dc57681278d5a2fb0edde934e8e80",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10529,7 +10529,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "facf2c3b45b7769abbe3cae3d95665b73bd91dace77f7dc47330dcae036824f3",
+      "sha256": "a43718ed0ddb2cd669b52c3618b174b52b3634ac3d210912102d9baf8be63b47",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10889,7 +10889,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "2db348220d4db8b7fe05a6f302e20266df5d0d1ddc82cfb27b9b252bed54a167",
+      "sha256": "ed5754ecf83181318dad42c5f22940003a037e27fae72e7eeb7b80c2787ed8e7",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11258,7 +11258,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "9d7c0e791285ccc0339260901c363b5f31c4425c09d44993fac8f0177256cc37",
+      "sha256": "3e922e86ac9f1d2350d99f729ea3cd450ba0698d2362201c7ab8db18360a2a01",
       "source_area": "learn_get_started_with_work",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11475,11 +11475,11 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "5ef1ed4f5c6239015d46d8a567ee104526d12277de18415bb3b85ff82a1b2456",
+      "sha256": "02cde750296c6e193ae04939fecce4a91051f879164cc4725c7dc9d7c22fb431",
       "source_area": "learn_docs",
-      "source_etag": "W/\"14f2df67f36351574c618732d3dae39b\"",
+      "source_etag": "W/\"2b667c15318d51444a0c3b5c4151cd35\"",
       "source_kind": "learn_html_fallback",
-      "source_last_modified": "2026-11-17T22:52:58Z",
+      "source_last_modified": "2026-12-12T03:58:03Z",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs"
     },
@@ -11566,7 +11566,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "0dff01ae1a5825ee4d8acf53088848d2311604c3a5f2ce31afd314b801a3afd2",
+      "sha256": "ceb0c789d0c0753371b1b0d6279ce52e68ff537d2bdc49f48823471daaa96092",
       "source_area": "learn_long_running_work",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11618,7 +11618,7 @@
       "source_url": "https://learn.chatgpt.com/docs/mobile"
     },
     "learn.chatgpt.com/docs/model-selection/index.md": {
-      "sha256": "57103eba7a14fc0aa3611a99b1fe93ce4723506d57f1a3535b8d931ca7f9d648",
+      "sha256": "9c2a169b1b42c44fde7d432aa56056f927bf40dce2297cf23da12d6bf8b71f8b",
       "source_area": "learn_model_selection",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11649,7 +11649,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "2ab6501812aed5bb31824c4e49df3114939f754afe5785438ad2290ea77279a7",
+      "sha256": "5d17aa5410cc609bb96bd8299762324e272727fdba38d21f9eb75625f62c2a25",
       "source_area": "learn_models",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11866,7 +11866,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "c74539703fb65081f1f36a21b903fa7a0325c695fe3bae28b1522c8087b8095a",
+      "sha256": "c14f14076543a356fe750e00b9e0bcdaa2dd53c34595ff6d65dac87b231de38a",
       "source_area": "learn_pets",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11928,7 +11928,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "559c501ac9d2408ca237f032c79ad11564ef8c65e5d398930e6f80a4764d8d7f",
+      "sha256": "41a6ca5fe09b0633dc6aa748258576c06170a68b8b6dff3c5728114345f31682",
       "source_area": "learn_pricing",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11990,7 +11990,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "16d747343827802979d2ccb2f1f8252863a985f06f19f461f2069ab0251dbdfe",
+      "sha256": "c629c100e611a937e737b49daa33f4ef44ef20beac51ed7cd997a6028bbe46a5",
       "source_area": "learn_prompting",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13341,6 +13341,13 @@
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol"
     },
+    "learn.chatgpt.com/docs/whats-new/gpt-63-astra/index.md": {
+      "sha256": "a3d12c32d9adfb15693d5eb1979afa1145d9577a8a1c90463907749c79e068fc",
+      "source_area": "learn_whats_new",
+      "source_kind": "learn_markdown",
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+    },
     "learn.chatgpt.com/docs/whats-new/index.md": {
       "codex_cli_versions": [
         "0.146.0",
@@ -13366,7 +13373,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "f2d47adc6aab2210c5cd34dbff6a0dfa9e8536ec85c1d9f5f82b6fc783bb5316",
+      "sha256": "89d9ef99dd97cc36547c9e3ed5b84954a6e0535a9eda8ae6817fe98c39f8ab26",
       "source_area": "learn_whats_new",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13525,10 +13532,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "5804995609c0eba3ec8102cb3840fdcdd10414a5ee06896152cf0010c381be32",
+      "sha256": "b2fdc9a65fe388356ed0edf92d3fa48ad5d36340d78e7bd146119a658956d75d",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"75dbec847ae57604b3cbb56146308626\"",
-      "source_last_modified": "2026-12-11T09:14:30Z",
+      "source_etag": "W/\"1e97e379b7975599c5f0ae1bc1d9238a\"",
+      "source_last_modified": "2026-12-12T04:00:20Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },

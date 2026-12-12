@@ -114,7 +114,7 @@ Set `model` to one available to your signed-in account or workspace. See
     {
       key: "model",
       type: "string",
-      description: "Model to use (e.g., `gpt-6.1-sol`).",
+      description: "Model to use (for example, `gpt-6.2-sol`).",
     },
     {
       key: "review_model",
@@ -2472,6 +2472,12 @@ from either one wins.
         "Set to `false` to disable Appshots for managed users. If omitted, Appshots remain unconstrained by requirements and follow normal product availability.",
     },
     {
+      key: "allow_local",
+      type: "boolean",
+      description:
+        "Set to `false` to prevent Codex from starting sessions on the device that loads these requirements. This also applies when the session would run commands remotely. If omitted, this requirement doesn't restrict local sessions.",
+    },
+    {
       key: "allow_remote_control",
       type: "boolean",
       description:
@@ -2548,6 +2554,18 @@ from either one wins.
       type: "boolean",
       description:
         "Set to `false` to disable real-time Codex voice in the desktop app. Use `features.in_app_dictation` to manage dictation separately.",
+    },
+    {
+      key: "features.pets",
+      type: "boolean",
+      description:
+        "Set to `false` to disable pets in the desktop app, including pet creation.",
+    },
+    {
+      key: "features.pets_creation",
+      type: "boolean",
+      description:
+        "Set to `false` to disable custom pet creation in the desktop app. If you allow pets, users can still choose existing pets or install shared pets.",
     },
     {
       key: "features.in_app_local_automation",

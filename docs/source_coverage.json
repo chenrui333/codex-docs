@@ -1,11 +1,11 @@
 {
   "capability_inventory": {
     "counts": {
-      "active": 1210,
+      "active": 1213,
       "by_category": {
         "cli_command": 97,
         "cli_option": 394,
-        "config_key": 534,
+        "config_key": 537,
         "feature_flag": 250,
         "linked_tool_guide": 2,
         "system_prompt_snapshot": 1,
@@ -19,7 +19,7 @@
         "under development": 106
       },
       "inactive": 76,
-      "total": 1286
+      "total": 1289
     },
     "mirrored_paths": [
       "codex_capabilities.json"
@@ -294,7 +294,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-12T05:27:27+00:00",
+  "generated_at": "2026-12-12T05:28:30+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -336,11 +336,11 @@
   },
   "learn": {
     "counts": {
-      "discovered_urls": 204,
+      "discovered_urls": 205,
       "html_fallback_pages": 2,
-      "markdown_pages": 201,
-      "mirrored_paths_count": 203,
-      "mirrored_urls": 203,
+      "markdown_pages": 202,
+      "mirrored_paths_count": 204,
+      "mirrored_urls": 204,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
@@ -545,6 +545,7 @@
       "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
       "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
       "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
@@ -753,6 +754,7 @@
       "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
       "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
       "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
@@ -957,6 +959,7 @@
       "learn.chatgpt.com/docs/whats-new/dots-october-28-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/dots-october-9-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol/index.md",
+      "learn.chatgpt.com/docs/whats-new/gpt-63-astra/index.md",
       "learn.chatgpt.com/docs/whats-new/index.md",
       "learn.chatgpt.com/docs/whats-new/november-2-6-2026/index.md",
       "learn.chatgpt.com/docs/whats-new/october-26-30-2026/index.md",
@@ -967,7 +970,7 @@
       "learn.chatgpt.com/docs/windows/wsl/index.md",
       "learn.chatgpt.com/docs/working-with-agents/index.md"
     ],
-    "mirrored_paths_count": 203,
+    "mirrored_paths_count": 204,
     "mirrored_urls": [
       "https://learn.chatgpt.com/docs",
       "https://learn.chatgpt.com/docs/administration",
@@ -1164,6 +1167,7 @@
       "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
       "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
       "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
       "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
       "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
@@ -1378,6 +1382,7 @@
           "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
           "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
           "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+          "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
           "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
@@ -1387,7 +1392,7 @@
           "https://learn.chatgpt.com/docs/windows/wsl",
           "https://learn.chatgpt.com/docs/working-with-agents"
         ],
-        "discovered_urls_sha256": "e43f23853ccc55379a5eea81c921685b21d38a6fadd0f9a0ca124aeb51ed8651",
+        "discovered_urls_sha256": "63549749449175416aa051b38c7325f5ce83f619fc9ce2a1da403dc52d8c948c",
         "status": "complete",
         "unique_discovered_urls": [
           "https://learn.chatgpt.com/docs",
@@ -1586,6 +1591,7 @@
           "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
           "https://learn.chatgpt.com/docs/whats-new/dots-october-9-2026",
           "https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol",
+          "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra",
           "https://learn.chatgpt.com/docs/whats-new/november-2-6-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-26-30-2026",
           "https://learn.chatgpt.com/docs/whats-new/october-5-9-2026",
@@ -1707,9 +1713,9 @@
   "sync": {
     "failure_count": 0,
     "preserve_missing_sources": [],
-    "scope": "release",
+    "scope": "full",
     "status": "complete",
-    "web_observation": "last_known_good"
+    "web_observation": "current"
   },
   "system_prompts": {
     "counts": {
@@ -1792,7 +1798,7 @@
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-12-09T20:14:17+00:00",
+    "last_successful_full_sync_at": "2026-12-12T05:28:30+00:00",
     "status": "complete"
   }
 }
