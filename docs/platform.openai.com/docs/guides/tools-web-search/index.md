@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-12-12T04:00:20Z'
-source_etag: 'W/"1e97e379b7975599c5f0ae1bc1d9238a"'
+source_last_modified: '2026-12-13T05:28:00Z'
+source_etag: 'W/"d3217ca584d059e04f126556d4540d18"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -192,8 +192,7 @@ When your interface displays web results or information from them, you must
 | `gpt-4o-search-preview` or `gpt-4o-mini-search-preview` | Migrate to Responses `web_search`, or use `gpt-5-search-api` if you must stay on Chat Completions       | The preview search models are deprecated and shut down on 2026-07-23                                     |
 | Chat Completions search integrations                    | Use `gpt-5-search-api`, or migrate to Responses `web_search` for more tool controls and optional search | Chat Completions search models always search before responding; Responses search is a tool               |
 | `o4-mini` in Responses                                  | Migrate to a supported reasoning model with `web_search`                                                | [The model shut down on October 23, 2026](https://developers.openai.com/api/docs/deprecations.md#2026-04-22-legacy-gpt-model-snapshots)  |
-
-For integrations still using `gpt-5`, web search requires reasoning effort above `minimal`.
+| `gpt-5` in Responses                                    | Migrate to `gpt-6.2-sol` with `web_search`. If `reasoning.effort` is `minimal`, set it to `low`.        | [Update parameters](https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra.md#update-api-and-model-parameters)   |
 
 ## Search context size
 

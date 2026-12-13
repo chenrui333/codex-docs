@@ -186,7 +186,7 @@
         "codex-cli 0.177.4"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "947f7d1183515312b81f1670615ed9ec4d365b4eaaec161376fe0965a40935dd",
+      "sha256": "5c145a3672033297be3a2033617422bdd99999793a72a5324b393065009743e7",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -13624,10 +13624,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "b2fdc9a65fe388356ed0edf92d3fa48ad5d36340d78e7bd146119a658956d75d",
+      "sha256": "1d6496cb05e73446ca48232ac5abc1bd9f42aceec590c905656842b211246518",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"1e97e379b7975599c5f0ae1bc1d9238a\"",
-      "source_last_modified": "2026-12-12T04:00:20Z",
+      "source_etag": "W/\"d3217ca584d059e04f126556d4540d18\"",
+      "source_last_modified": "2026-12-13T05:28:00Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },

@@ -294,6 +294,51 @@
       "id": "8f93499135b49d00069ae8f520f91b1bd44139c910267f89948973fb0c8f416d",
       "observed_at": "2026-12-13T12:06:51+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "5c145a3672033297be3a2033617422bdd99999793a72a5324b393065009743e7",
+            "before": "947f7d1183515312b81f1670615ed9ec4d365b4eaaec161376fe0965a40935dd"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "1d6496cb05e73446ca48232ac5abc1bd9f42aceec590c905656842b211246518",
+            "before": "b2fdc9a65fe388356ed0edf92d3fa48ad5d36340d78e7bd146119a658956d75d"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.177.4",
+          "codex_cli_source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
+          "codex_cli_version": "0.177.4",
+          "codex_cli_version_raw": "codex-cli 0.177.4",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "b0bfe66aa2168745d92221f88f88a131c4668fed4c21dfa044b22cffa10dd26e",
+      "observed_at": "2026-12-13T12:08:02+00:00",
+      "previous_id": "8f93499135b49d00069ae8f520f91b1bd44139c910267f89948973fb0c8f416d"
     }
   ],
   "schema_version": 1
