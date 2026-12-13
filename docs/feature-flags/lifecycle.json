@@ -1246,7 +1246,7 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.177.3",
+  "codex_cli_version": "codex-cli 0.177.4",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
@@ -1809,7 +1809,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -3856,13 +3856,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "efb901e35c08d3f3eb1e474fe28cdca85a90123cb59c54655d73a87b2b031797",
+    "client_rs_sha256": "74acf4d9298b0def5e24015da28ab9c83db0745072c9d32c4db6f629db5ece88",
     "features_rs_sha256": "1120c841461eec687599ee29d82780270751b07d796ce5bf558c61f04e5639fc"
   },
-  "source_ref": "rust-v0.177.3",
+  "source_ref": "rust-v0.177.4",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/58a34cdec07973026e933ce8ee6d436df11d22b9/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/58a34cdec07973026e933ce8ee6d436df11d22b9/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,
