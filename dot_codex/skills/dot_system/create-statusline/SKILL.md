@@ -3,10 +3,10 @@ source_type: 'codex_cli_system_skill'
 source_area: 'system_skill_create_statusline'
 source_url: 'codex-cli://skills/.system/create-statusline/SKILL.md'
 source_kind: 'installed_codex_cli'
-codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.1", "0.177.3"]
-codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.1", "codex-cli 0.177.3"]
-codex_cli_release_ref: 'rust-v0.177.3'
-codex_cli_source_commit: '58a34cdec07973026e933ce8ee6d436df11d22b9'
+codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.1", "0.177.3", "0.177.4"]
+codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4"]
+codex_cli_release_ref: 'rust-v0.177.4'
+codex_cli_source_commit: '50c90d2e9294930c2a5ee77eb106498f1e2a096e'
 name: 'create-statusline'
 description: 'Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.'
 ---
