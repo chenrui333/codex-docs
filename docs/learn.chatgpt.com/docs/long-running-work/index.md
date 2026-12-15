@@ -82,8 +82,8 @@ work is complete.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-For hosted long-running work in ChatGPT web, use ChatGPT Work and put the
-outcome, constraints, and review criteria directly in your prompt.
+For a long-running task in ChatGPT on the web, consider a higher reasoning setting. Include the outcome,
+constraints, and review criteria in your prompt.
 
 Continue in the same web chat to add context, change constraints, or
 ask for a status update. Use separate chats when independent tasks can run in

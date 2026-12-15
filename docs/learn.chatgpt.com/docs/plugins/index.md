@@ -22,11 +22,9 @@ surfaces.
 
 [Watch: Plugins in ChatGPT](https://www.youtube.com/watch?v=pKwRNdDtai0)
 
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 and in Codex in the ChatGPT desktop app. Codex CLI also has a plugin browser
 for Codex environments. The IDE extension doesn't support plugins.
-
-On mobile, you can use plugins available to your account in Chat or Work.
 
 **For workspace admins:** See [Workspace connections](https://learn.chatgpt.com/docs/enterprise/shared-connections) to configure company-managed app accounts and control who can use them. The authentication method determines which external identity and permissions a request uses.
 
@@ -41,7 +39,7 @@ available on mobile.
 <ContentModeSwitch group="codex-surface" id="app">
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
-can use plugins in Chat or Work in ChatGPT, or in Codex. Installed plugins can
+can use plugins in ChatGPT or Codex. Installed plugins can
 add skills and MCP tools to new chats.
 
 </ContentModeSwitch>
@@ -49,7 +47,7 @@ add skills and MCP tools to new chats.
 <ContentModeSwitch group="codex-surface" id="web">
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
-can use plugins in Chat or Work. A plugin can prompt you to connect an external
+can use them in your chats. A plugin can prompt you to connect an external
 service before its tools become available.
 
 </ContentModeSwitch>
@@ -96,7 +94,7 @@ A plugin can contain one or more of these parts:
 - **Browser extensions:** browser capabilities that a plugin needs for its
   workflow.
 - **Hooks:** commands that run at configured lifecycle points in the Codex
-  runtime. Plugin hooks are not supported in cloud-orchestrated ChatGPT Work.
+  runtime. Plugin hooks are not supported in ChatGPT tasks coordinated in the cloud.
   Synced Work supports only admin-defined MCP hooks configured in Agent Security;
   see [Work thread sync compatibility](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#check-compatibility-and-data-requirements).
   Hook scripts must be available in the execution environment; installing a
@@ -240,10 +238,9 @@ access requirements.
 ### Use Apple Messages from Codex
 
 The Apple Messages plugin is available on all plans in the ChatGPT desktop app
-for macOS. In Codex and ChatGPT Work, it can read and search iMessage, SMS, and
+for macOS. It can read and search iMessage, SMS, and
 RCS chats on your Mac and send messages on your behalf through the Messages app.
-It doesn't let you interact with ChatGPT remotely through Messages, and it
-doesn't work in regular ChatGPT chats.
+Use it from a chat with access to your Mac. The plugin does not provide remote access to ChatGPT through Messages.
 
 For this release, the Messages plugin is included only in the Apple Silicon
 (arm64) build of the ChatGPT desktop app.
@@ -251,8 +248,7 @@ For this release, the Messages plugin is included only in the Apple Silicon
 <WorkflowSteps>
 
 1. Open **Plugins**, find the Apple Messages plugin, and install it.
-2. Start a new Codex or ChatGPT Work chat and ask it to find, summarize, draft,
-   or send a message.
+2. Start a new chat in ChatGPT or Codex. Ask it to find, summarize, draft, or send a message.
 3. Grant the requested macOS permissions before ChatGPT reads Messages.
 4. Review the message and its recipients before allowing a send.
 
@@ -323,8 +319,7 @@ on the [Platform Usage page](https://platform.openai.com/usage).
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT on the web, Chat and Work use the workspace permissions and tools
-available to that chat. MCP servers still require authorization and access to
+On the web, plugins use the permissions and tools available in your ChatGPT workspace. MCP servers still require authorization and access to
 the connected service. A personal connection uses your own account. A supported
 experience can reuse an authorized shared-account connection without requiring
 you to enter that account's credentials each time. Some methods also require

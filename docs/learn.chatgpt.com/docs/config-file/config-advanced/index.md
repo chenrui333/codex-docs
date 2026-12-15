@@ -281,7 +281,7 @@ If you omit `profile`, Codex uses the standard AWS credential chain. Set
 `region` to the supported Bedrock region that should handle requests.
 
 For the full setup flow, authentication options, supported models, and feature
-availability, see [Use ChatGPT Work and Codex with Amazon
+availability, see [Use ChatGPT and Codex with Amazon
 Bedrock](https://learn.chatgpt.com/docs/amazon-bedrock).
 
 ### Google Cloud Vertex AI provider
@@ -367,7 +367,7 @@ Pick approval strictness (affects when Codex pauses) and sandbox level (affects 
 
 For guidance on editing `config.toml`, see [Common sandbox and approval combinations](https://learn.chatgpt.com/docs/agent-approvals-security#common-sandbox-and-approval-combinations), [Protected paths in writable roots](https://learn.chatgpt.com/docs/agent-approvals-security#protected-paths-in-writable-roots), and [Network access](https://learn.chatgpt.com/docs/agent-approvals-security#network-access).
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`. See
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`. See
 [Migrate from the retired `untrusted` approval policy](https://learn.chatgpt.com/docs/agent-approvals-security#migrate-from-the-retired-untrusted-approval-policy)
 for supported settings and stricter project-derived approvals.
 

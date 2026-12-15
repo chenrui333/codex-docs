@@ -11,7 +11,7 @@ Source: https://learn.chatgpt.com/docs/enterprise/dots-admin-guide
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-A dot is a personal agent in ChatGPT that can take on ongoing work, use connected apps, and delegate tasks to Work or Codex. You choose who can use dots, configure their capabilities, and manage personal dots across your workspace. Members connect their accounts and tell their dots what to work on.
+A dot is a personal agent in ChatGPT that can take on ongoing work, use connected apps, and delegate tasks to ChatGPT or Codex. You choose who can use dots, configure their capabilities, and manage personal dots across your workspace. Members connect their accounts and tell their dots what to work on.
 
 **[dots security guide](https://learn.chatgpt.com/docs/enterprise/dots-security)**
 
@@ -34,7 +34,7 @@ For current availability, supported plans, and workspace settings, see [Manage d
 
 During the preview, admins in eligible ChatGPT Enterprise, Edu, and Healthcare workspaces can enable dots for selected roles. Starting November 18, 2026, members have access by default unless the workspace opts out. Each member chooses whether to create a personal dot.
 
-Workspace access and billing are separate. Eligible Enterprise workspaces can pay a flat rate based on the type of work a dot does or pay based on consumption. The preview is free. Tasks a dot delegates to ChatGPT Work or Codex threads incur separate charges at the standard rates. For billing details, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) in the Help Center.
+Workspace access and billing are separate. Eligible Enterprise workspaces can pay a flat rate based on the type of work a dot does or pay based on consumption. The preview is free. Tasks a dot delegates to ChatGPT or Codex threads incur separate charges at the standard rates. For billing details, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) in the Help Center.
 
 ## Set up dots for work
 
@@ -120,15 +120,15 @@ Compare the result with the requirements approved by your security team. Resolve
 
 ## Available admin controls
 
-| **Area**                            | **Admin capability**                                                                                                   |
-| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Access to dots                      | Grant or revoke dots access through workspace permissions.                                                             |
-| Cloud and connected local computers | Control Use a browser, Allow network access, Allow computer use, Use password manager, and local-computer access.      |
-| Wallet                              | Give eligible members access to Wallet. Off by default for Enterprise workspaces.                                      |
-| Messaging and participation         | Enable or disable Slack participation.                                                                                 |
-| Connected apps                      | Set available apps and allowed actions through [Plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors).               |
-| Custom dot rules                    | When disabled, members cannot add or edit custom rules, and saved rules do not apply.                                  |
-| Models                              | Enterprise model controls and defaults do not apply to the main dot. Review delegated Work and Codex tasks separately. |
+| **Area**                            | **Admin capability**                                                                                                      |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Access to dots                      | Grant or revoke dots access through workspace permissions.                                                                |
+| Cloud and connected local computers | Control Use a browser, Allow network access, Allow computer use, Use password manager, and local-computer access.         |
+| Wallet                              | Give eligible members access to Wallet. Off by default for Enterprise workspaces.                                         |
+| Messaging and participation         | Enable or disable Slack participation.                                                                                    |
+| Connected apps                      | Set available apps and allowed actions through [Plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors).                  |
+| Custom dot rules                    | When disabled, members cannot add or edit custom rules, and saved rules do not apply.                                     |
+| Models                              | Enterprise model controls and defaults do not apply to the main dot. Review delegated ChatGPT and Codex tasks separately. |
 
 For cloud-browser site rules and controls still in development, see [browser, network, and device access](https://learn.chatgpt.com/docs/enterprise/dots-security#review-browser-network-and-device-access). For connected computers and delegated tasks, see [controls by work environment](https://learn.chatgpt.com/docs/enterprise/dots-security#controls-by-work-environment).
 
@@ -136,7 +136,7 @@ For cloud-browser site rules and controls still in development, see [browser, ne
 
 Before enabling dots, review current availability in [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and the workspace notices shown during setup. Use the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) for current regional availability and coverage; review the security guide’s [eligibility and data requirements](https://learn.chatgpt.com/docs/enterprise/dots-security#confirm-eligibility-and-data-requirements) for additional rollout considerations. Confirm that your workspace configuration, any applicable business associate agreement (BAA), and the intended workflow meet your organization's requirements before enabling access.
 
-Check requirements for the dot itself, tasks it delegates to Work or Codex, and any connected computer. For cloud browser, network, and computer use, see [cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security). For work on employee devices, see [local computer access](https://learn.chatgpt.com/docs/enterprise/cloud-local-access).
+Check requirements for the dot itself, tasks it delegates to ChatGPT or Codex, and any connected computer. For cloud browser, network, and computer use, see [cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security). For work on employee devices, see [local computer access](https://learn.chatgpt.com/docs/enterprise/cloud-local-access).
 
 ## Manage dots in your workspace
 
@@ -175,7 +175,7 @@ Workspace analytics includes enabled-dot counts and total active users of dots. 
 
 For daily reporting by member or workspace, use the [Analytics API](https://learn.chatgpt.com/docs/enterprise/analytics-api). The daily usage endpoint `/v1/analytics/workspaces/{workspace_id}/usage` identifies dots with `client_id = DOTS`.
 
-Tasks a dot starts or manages in Work or Codex count toward those products' usage limits and appear in their reporting. Include those tasks when reviewing usage. See [Work usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost) for the available controls, and check the current terms for your plan when setting budgets.
+Tasks a dot starts or manages in ChatGPT or Codex count toward those products' usage limits and appear in their reporting. Include those tasks when reviewing usage. See [Work usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost) for the available controls, and check the current terms for your plan when setting budgets.
 
 ## Review admin activity and compliance records
 
@@ -197,14 +197,14 @@ When someone changes roles or leaves, check their dot's permissions, connections
 
 1. **Remove dots access.** Check the workspace default and every role assigned directly or through groups. Remove each permission that grants access; any remaining grant can keep it enabled.
 2. **Check connected accounts and devices.** Review plugin authorizations, website sessions, local computer access, and the dot's Slack identity. Each has its own settings.
-3. **Decide what happens to ongoing work.** Review the [pause and deletion controls](#manage-dots-in-your-workspace), then check active tasks, recurring schedules, and tasks delegated to Work or Codex separately. Decide what should stop and who should take over any remaining responsibilities.
+3. **Decide what happens to ongoing work.** Review the [pause and deletion controls](#manage-dots-in-your-workspace), then check active tasks, recurring schedules, and tasks delegated to ChatGPT or Codex separately. Decide what should stop and who should take over any remaining responsibilities.
 4. **Delete data where needed.** Access changes and deletion are separate steps. Follow the deletion process for the dot's context and any files or tasks stored elsewhere.
 
 For adding and removing workspace members, see [User lifecycle management](https://learn.chatgpt.com/docs/enterprise/user-lifecycle). For dots access removal, see [Manage dots in ChatGPT workspaces](https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces).
 
 ### Record access-removal results
 
-After completing the access-change checklist, record which permissions, app authorizations, website sessions, computer connections, and messaging identities were removed. Check active work and schedules separately, including work delegated to Work or Codex. Record any work that remains active and its responsible owner.
+After completing the access-change checklist, record which permissions, app authorizations, website sessions, computer connections, and messaging identities were removed. Check active work and schedules separately, including work delegated to ChatGPT or Codex. Record any work that remains active and its responsible owner.
 
 Removing access does not reverse actions already completed in another service. Check the receiving service when an action needs to be undone.
 

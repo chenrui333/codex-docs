@@ -298,9 +298,9 @@ Source: https://learn.chatgpt.com/docs/administration
       ],
     },
     {
-      title: "ChatGPT Work",
+      title: "ChatGPT",
       description:
-        "Review the ChatGPT Work overview and administration reference.",
+        "Review the ChatGPT task overview and administration reference.",
       pages: [
         {
           title: "Overview",
@@ -333,7 +333,7 @@ Source: https://learn.chatgpt.com/docs/administration
         {
           title: "Admin FAQ",
           description:
-            "Review access, data, governance, usage, and incident controls for ChatGPT Work.",
+            "Review access, data, governance, usage, and incident controls for ChatGPT.",
           href: "/codex/enterprise/work-admin-faq",
           icon: "userLock",
         },
@@ -401,7 +401,7 @@ Source: https://learn.chatgpt.com/docs/administration
         {
           title: "Usage Insights",
           description:
-            "Explore usage across ChatGPT Work and Codex and assess workflow results with your team.",
+            "Explore usage across ChatGPT and Codex and assess workflow results with your team.",
           href: "/codex/enterprise/usage-insights",
           icon: "dataControls",
         },

@@ -15,6 +15,18 @@ Source: https://learn.chatgpt.com/docs/whats-new
 
 For every versioned update, bug fix, and minor improvement, see the [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) and [API changelog](https://developers.openai.com/api/docs/changelog).
 
+## December 14, 2026
+
+### Control your Mac by voice with Skydive
+
+[Skydive](https://learn.chatgpt.com/docs/features/skydive) can start clicking, typing, and scrolling while you’re still talking. Keep speaking to steer it as it works.
+
+### [Chat and Work are now in one place](https://learn.chatgpt.com/docs/whats-new/chat-and-work)
+
+You no longer have to switch between Chat and Work tabs in ChatGPT. From a quick question to your most ambitious project, you can now do it all in one conversation.
+
+[Read the full update →](https://learn.chatgpt.com/docs/whats-new/chat-and-work)
+
 ## [December 11, 2026](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
 
 ### [GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
@@ -104,7 +116,7 @@ Give your dot ongoing responsibility. Dots keep making progress between conversa
 
 Start a synced Work task on desktop and continue on web or mobile.
 
-[Get started with Work](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices)
+[Use ChatGPT for work](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices)
 [Set up sync](https://learn.chatgpt.com/docs/enterprise/cloud-local-access)
 
 ### ChatGPT Space
@@ -406,7 +418,7 @@ notes](https://learn.chatgpt.com/docs/changelog#codex-2026-08-25-event-triggers)
 
 - **Computer History in Europe:** Use [Computer History](https://learn.chatgpt.com/docs/customization/computer-history) in the EEA, Switzerland, and the United Kingdom. It remains off by default for ChatGPT Pro, Business, and Enterprise users on macOS. Business and Enterprise administrators must enable access first.
 
-- **Shared thread snapshots:** [Share a read-only snapshot of a local Codex thread](https://learn.chatgpt.com/docs/use-chatgpt#share-a-read-only-snapshot-of-a-codex-thread) from the ChatGPT desktop app for macOS. Personal-account links are viewable by anyone with the link; workspace-account links are limited to the originating workspace. Codex redacts known secret patterns, but review the snapshot before sharing because sensitive content may remain.
+- **Shared thread snapshots:** [Share a read-only snapshot of a local Codex thread](https://learn.chatgpt.com/docs/get-started-with-chatgpt#share-a-read-only-snapshot-of-a-codex-thread) from the ChatGPT desktop app for macOS. Personal-account links are viewable by anyone with the link; workspace-account links are limited to the originating workspace. Codex redacts known secret patterns, but review the snapshot before sharing because sensitive content may remain.
 
 - **Unified pinned threads:** Keep your [pinned chats](https://learn.chatgpt.com/docs/projects?surface=app#app-organize-projects-and-chats) in sync between desktop and iOS.
 
@@ -851,7 +863,7 @@ in the desktop app. Codex keeps its dedicated view and separate history for
 developer workflows.
 
 [Compare ChatGPT Work and Codex on
-desktop](https://learn.chatgpt.com/docs/use-chatgpt#compare-chatgpt-work-and-codex-on-desktop) to choose the
+desktop](https://learn.chatgpt.com/docs/get-started-with-chatgpt#compare-chatgpt-work-and-codex-on-desktop) to choose the
 view that fits your task.
 
 **Prompt:**
@@ -892,7 +904,7 @@ links to newly created tasks. Read the
 
 ### Take on ambitious work in ChatGPT
 
-[ChatGPT Work](https://learn.chatgpt.com/docs/get-started-with-work) in ChatGPT can gather context from
+[ChatGPT Work](https://learn.chatgpt.com/docs/use-chatgpt-for-work) in ChatGPT can gather context from
 your files and [plugins](https://learn.chatgpt.com/docs/plugins),
 take action across workflows, and create reviewable documents, presentations,
 spreadsheets, Sites, and other finished work. Powered by

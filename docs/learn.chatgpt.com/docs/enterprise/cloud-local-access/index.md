@@ -25,7 +25,7 @@ Enabling local computer access in these features helps teams continue work acros
 
 ### Work
 
-Members can [continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices) and use approved local
+Members can [continue Work across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices) and use approved local
 resources through a connected computer. Administrators can manage local
 execution requirements in Agent Security and review cloud execution separately.
 
@@ -43,7 +43,7 @@ A task has two parts: coordination and execution. Coordination decides which ste
 
 | **Area**                                                           | **Before you enable this feature**                                                     | **After you enable this feature**                                                                                                                                                                                                |
 | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Continuing a local Work conversation                               | Members choose a local or cloud Work thread, where available.                          | When members select Cloud, eligible new conversations use cloud coordination and can continue across devices. When members select Local, both coordination and execution continue to happen locally.                             |
+| Continuing a conversation across devices                           | Workspace permissions determine where new tasks run.                                   | Eligible new cloud tasks can continue across devices. In a local task, both coordination and execution stay on the computer.                                                                                                     |
 | Task coordination                                                  | The existing local or cloud workflow applies.                                          | OpenAI’s cloud coordinates the Work task.                                                                                                                                                                                        |
 | Steps that need the user’s computer                                | Local Work can use the computer’s tools and files. Cloud Work cannot use the computer. | The computer still provides those tools and files and must be online and connected.                                                                                                                                              |
 | [Enterprise requirements](https://learn.chatgpt.com/docs/enterprise/managed-configuration) | Existing local requirements and precedence apply to local Work.                        | Local execution requirements govern the connected computer. Supported Global policy applies to cloud orchestration when managed policy is enabled; Work cloud containers use their own execution configuration and requirements. |
@@ -145,7 +145,7 @@ Before rollout, review the policies and compatibility requirements above. Review
 
 1. Have users update to ChatGPT desktop app version 26.929 or higher. The update is required for local computer access with **Work Cloud** to take effect.
 
-1. Have a member with the intended permissions select **Cloud** in the desktop composer and start a new task. Continue the task from another supported device and verify access to an approved local file or tool while the computer is connected.
+1. Have a member with the intended permissions start a new chat in the desktop app and choose an approved folder. Continue the task on another supported device and verify that ChatGPT can use a file in that folder while the computer is connected.
 
 #### Dots
 
@@ -175,10 +175,18 @@ For both Work and dots, local steps require the relevant computer to be online a
 
 ### Work
 
-Members must sign in with ChatGPT to the intended workspace. API keys and Codex
-access tokens cannot enable this feature. Share [Continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices)
-for instructions on starting an eligible task and continuing when the computer
-is offline. Before disabling the feature, review the
+Members must sign in to the intended ChatGPT workspace. API keys and Codex
+access tokens can't enable this feature.
+
+With both **Work Cloud** and **Work Local** enabled, new tasks run in the cloud.
+Members no longer choose where to run each task. To let these tasks use files
+on a connected computer, enable **Allow local computer access** under
+**Work Cloud**. Members with **Work Local** only continue to run tasks locally.
+Existing tasks keep their original settings.
+
+If the computer goes offline, see
+[troubleshooting for synced tasks](https://learn.chatgpt.com/docs/reference/troubleshooting#a-synced-task-cannot-use-the-computers-files-or-tools).
+Before disabling the feature, review the
 [rollback instructions](https://learn.chatgpt.com/docs/enterprise/admin-setup#if-you-need-to-turn-local-computer-access-off).
 
 ### Dots

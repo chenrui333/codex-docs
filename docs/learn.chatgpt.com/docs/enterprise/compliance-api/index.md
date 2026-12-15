@@ -84,9 +84,68 @@ PowerShell 7 to save UTF-8 without a byte-order mark:
   Set-Content -Encoding utf8NoBOM output.jsonl
 ```
 
+### Verify your first agent trace
+
+In an Enterprise workspace, use Agent Traces to compare a task with the
+activity recorded in your compliance export. Agent Traces covers only
+activity observed on the agent's cloud computer in Dots, ChatGPT Work,
+and Codex cloud. A trace groups related operations. Each span describes
+one operation. See the [Agent Traces reference](https://admin.openai.com/public/admin/api-reference#tag/Agent%20Traces)
+for supported executions and retrieval examples.
+
+1. Prepare your ChatGPT workspace ID and an Admin API key for that workspace.
+   If the key lacks access, ask a workspace owner to grant
+   **Agent traces** > **Read**. Keys with **Compliance logging platform** >
+   **Read** or the legacy Compliance export read permission already have access.
+2. Complete a task using non-sensitive data in a supported execution environment.
+   Record the user, conversation, time window, and tools actually used so you
+   can compare them with the export.
+3. Check for the first trace 10–15 minutes after the turn ends. It may
+   take longer to appear.
+   List files with `event_type=AGENT_TRACES`. Set `after` to an ISO 8601 UTC
+   timestamp before the task started. The filter applies to the file's
+   `end_time`. Individual events can have earlier timestamps. If `has_more`
+   is true, use `last_end_time` as the next `after` value.
+   Download each file by following the redirect to its signed URL. Never
+   forward the Admin bearer token to another host. Treat signed URLs and
+   files as sensitive. Files can include other workspace activity.
+4. Read every JSONL record and find `type: "AGENT_TRACES"` events for your task.
+   Confirm that `principal.id` matches your workspace and check the actor and
+   event timestamp against the recorded task. If the actor is an `AGENT`,
+   check `agent_runtime.delegator` in the actor record when present.
+5. In `payload`, check every entry in `resourceSpans`. For each entry,
+   open each group in `scopeSpans` and inspect its `spans` array.
+   Use `traceId`, `spanId`, and `parentSpanId` to follow related
+   operations, and `gen_ai.conversation.id` when present to match the
+   conversation. Compare the recorded tool names, arguments, and observed
+   results with the actions performed.
+
+Trace construction waits until a turn ends. Exports can be delayed, partial,
+redacted, or empty. Historical traces aren't added retroactively. If you don't find
+the expected activity, check the workspace, key permissions, task completion,
+file pagination, and documented execution coverage. Missing events or fields
+don't prove that an action didn't occur. The freshness endpoint reports the
+latest retained event timestamp. Earlier events can still arrive later.
+
+For ongoing collection, verify file integrity, deduplicate records by
+`event_id`, and save your collection checkpoint only after processing succeeds.
+See the reference for file checksums, pagination, retention, and export limits.
+
+#### Interpret the recorded activity
+
+| Activity                 | What to check and how to interpret it                                                                                                                                                                                                 |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Prompts and responses    | Recorded input and output contain filtered, reconstructed history, not necessarily the full model prompt. Private chain of thought is excluded.                                                                                       |
+| Shell and MCP tool calls | Tool spans describe observed shell commands and MCP calls on the agent's cloud computer. Arguments and results can be absent or redacted. Agent Traces doesn't capture commands run on a member's computer.                           |
+| Network activity         | `network.request` events describe selected proxy exchanges attributed to tools. Background traffic and unsupported environments are excluded. Request URL paths, headers, and bodies are not included.                                |
+| Browser activity         | Check the provenance of browser visits and reported URLs. Runtime observations and unverified tool reports provide different evidence. A URL does not prove navigation succeeded, and reported authority does not verify permissions. |
+
 ## Audit records for Local computer access with Work Cloud
 
 Local computer access with Work Cloud has the same Compliance API support as Work Cloud. Records appear under the `conversation_message` and `codex_log` event types. Local execution also generates OpenTelemetry (OTel) events, which you can collect by configuring an OTel collector endpoint. Collect these local events separately from Compliance API records. These sources do not establish a complete record of every local command, file operation, screenshot, approval, or external action.
+
+For supported hosted executions, [verify your first agent trace](#verify-your-first-agent-trace).
+Keep Agent Traces coverage separate from local telemetry and hook-based logging.
 
 When setting up collection:
 

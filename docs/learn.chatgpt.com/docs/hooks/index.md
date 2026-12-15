@@ -476,7 +476,8 @@ inspect their JSON arguments, and, for `PreToolUse`, block or rewrite the call.
 | Shell commands                    | Yes          | Yes           | Match as `Bash`.                                                                                                         |
 | Unified exec (`exec_command`)     | Yes          | Yes           | Match as `Bash`. A later `write_stdin` poll can deliver the original command's `PostToolUse` when that command finishes. |
 | `apply_patch`                     | Yes          | Yes           | Match as `apply_patch`, `Edit`, or `Write`.                                                                              |
-| MCP tools                         | Yes          | Yes           | Match the MCP tool name, such as `mcp__filesystem__read_file`.                                                           |
+| MCP tools called by the model     | Yes          | Yes           | Includes [calls from code mode](#tool-calls-from-code-mode). Match names such as `mcp__filesystem__read_file`.           |
+| Direct calls from MCP Apps        | No           | No            | For example, a widget sends `tools/call` when you click a button.                                                        |
 | Other local function tools        | Yes          | Yes           | Match the function tool name, such as `update_plan`. `spawn_agent` also matches `Agent`.                                 |
 | Hosted tools, such as `WebSearch` | No           | No            | These don't use the local function-tool hook path.                                                                       |
 

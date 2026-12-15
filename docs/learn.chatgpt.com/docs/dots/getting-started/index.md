@@ -67,7 +67,7 @@ Start with work you want your dot to keep track of, rather than treating each co
   prompt="Help me keep our offsite on track. Use the plan and venue emails I shared to keep track of decisions, deadlines, and unanswered questions. Let me know when something needs my attention, and draft suggested replies for my review."
 />
 
-Review the result and correct missing details. Your dot can delegate parts of a request to ChatGPT Work or Codex. In the desktop app, open your dot’s profile and select [Activity](https://learn.chatgpt.com/docs/dots/controls#review-work) to inspect delegated work and requests for input.
+Review the result and correct missing details. Your dot can delegate parts of a request to ChatGPT or Codex. In the desktop app, open your dot’s profile and select [Activity](https://learn.chatgpt.com/docs/dots/controls#review-work) to inspect delegated work and requests for input.
 
 For a guided walkthrough of sharing context, setting expectations, and giving feedback, see [Personalize your dot](https://developers.openai.com/training/walkthroughs/personalize-your-dot).
 

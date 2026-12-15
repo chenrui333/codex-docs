@@ -24,7 +24,7 @@ model version. Check the [models available in ChatGPT](https://learn.chatgpt.com
 
 ## How to think about models and reasoning effort
 
-- For most tasks in ChatGPT Work or Codex, start with **GPT-6.2 Sol**.
+- For most tasks in ChatGPT or Codex, start with **GPT-6.2 Sol**.
 - If **GPT-6.3 Astra** appears in your model picker, try it for complex projects. For example, ask it to build a screen from a mockup and test how it works in your app.
 - Use **GPT-6 Luna** for small, repeatable tasks, especially simple automations that run frequently.
 - Choose **GPT-6.1 Terra** when the task requires visual reasoning, such as navigating browser or desktop apps.

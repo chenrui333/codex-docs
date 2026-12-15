@@ -41,7 +41,8 @@ a focused revision.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT Work on the web, attach source files or ask ChatGPT to create a
+In ChatGPT on the web, attach
+any source files. Ask ChatGPT to create a
 document, presentation, spreadsheet, or PDF. Review the generated file in the
 chat, download it when needed, and give targeted feedback for the next version.
 

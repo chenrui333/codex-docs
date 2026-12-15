@@ -105,7 +105,7 @@ eligible workspaces, and available controls can differ by plan, workspace
 configuration, and rollout. A role can't expand the access allowed by a
 member's seat.
 
-**Work Cloud** governs supported ChatGPT Work tasks in the cloud. When the
+**Work Cloud** governs supported ChatGPT tasks in the cloud. When the
 controls are independent, **Work Local** without **Work Cloud** allows local
 work in the ChatGPT desktop app but doesn't allow members to start cloud tasks.
 Local Codex access uses **Allow members to use Codex locally** in **Codex
@@ -117,7 +117,7 @@ that layout, **Allow members to use Codex and Work Locally** controls both
 products.
 
 For current eligibility and settings, see
-[ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+[usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 Because available seats, roles, and permissions change with product and plan
 updates, use the Help Center for the current permission list and setup

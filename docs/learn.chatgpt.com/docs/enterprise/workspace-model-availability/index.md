@@ -41,7 +41,9 @@ Configure [Models settings](https://help.openai.com/en/articles/8411955) for you
 workspace before granting access. Workspace owners and admins can
 configure separate starting defaults for Chat and for Work and Codex. Where
 supported, choose a starting model, reasoning level, speed, and new-chat
-behavior for Chat, Work, and local Codex surfaces.
+behavior. Members with the combined ChatGPT picker see the model and effort
+options available to them in the message box. Workspace controls for Work
+still govern access to its tools.
 
 Treat these choices as defaults, not permissions. Available models still depend
 on the member's seat, role, workspace or API identity, enforced workspace
@@ -57,7 +59,7 @@ isn't a starting default and can't override workspace or product availability.
 
 ## Set reasoning and speed limits
 
-For ChatGPT Work and Codex, Enterprise admins can set a maximum reasoning
+For Work and Codex, Enterprise admins can set a maximum reasoning
 level and speed for each supported model. A starting default chooses where a
 member begins. A maximum limits the reasoning levels and speeds the member
 can select without requiring you to disable access to that model.
@@ -66,7 +68,7 @@ Choose limits for the workspace or a custom role based on the work those
 members need to do. For example, you might keep a model available for everyday
 work with lower limits and allow a research role to use higher settings.
 Reasoning level and speed affect consumption. For current availability and
-usage guidance, see [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+usage guidance, see [usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 To configure the limits:
 
@@ -123,7 +125,7 @@ remaining changes.
 
 Both models are off by default at launch. To give members access, enable the
 models in your [workspace model settings](https://help.openai.com/en/articles/8411955).
-Members also need access to ChatGPT Work or Codex to select a model there.
+Members also need the corresponding Work or Codex permissions.
 Eligible workspaces can separately enable
 [Ultrafast](https://learn.chatgpt.com/docs/agent-configuration/speed#gpt-62-speed-options).
 
@@ -149,8 +151,7 @@ Astra is off by default at launch in eligible ChatGPT Enterprise and Edu
 workspaces. A workspace owner must enable access through workspace model
 settings. Access does not automatically turn on after two weeks.
 Existing Early Model Access settings do not grant access to Astra.
-Workspace owners can enable Astra for the workspace or specific roles across
-Chat, Work, and Codex. Existing product eligibility still applies. Review your
+Workspace owners can enable Astra for the workspace or for specific roles. Existing product eligibility still applies. Review your
 [workspace model settings](https://help.openai.com/en/articles/8411955) and
 confirm availability on each client your users rely on.
 

@@ -110,7 +110,7 @@ file storage can contain:
 }
 ```
 
-A site appears in your sites list even after the ChatGPT Work chat that created it ends.
+A site appears in your sites list even after the ChatGPT conversation that created it ends.
 You don't need a local project or manifest to start a site on the web. A site is
 separate from a ChatGPT Project.
 

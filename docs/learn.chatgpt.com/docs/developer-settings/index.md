@@ -13,8 +13,7 @@ Source: https://learn.chatgpt.com/docs/developer-settings
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-ChatGPT web stores product and workspace preferences in ChatGPT settings. ChatGPT Work
-chats run in a managed environment and don't read local Codex
+On the web, manage product and workspace preferences in ChatGPT settings. Cloud tasks run in a managed environment and don't read local Codex
 configuration files. Use the controls your workspace exposes in ChatGPT
 settings; workspace administrators may manage some settings for you.
 

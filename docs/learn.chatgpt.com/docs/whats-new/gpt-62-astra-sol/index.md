@@ -21,6 +21,8 @@ GPT-6.2 Astra and Sol launch in ChatGPT Work, Codex, and the API. Choose Astra f
 
 ### ChatGPT Work
 
+This release describes the earlier Chat and Work options. If you see one message box, [choose a model there](https://learn.chatgpt.com/docs/models).
+
 Use Astra or Sol in Work on the web, desktop, or mobile with Plus, Pro, Business, Enterprise, or Edu. Enterprise and Edu admins must first [enable the models in workspace settings](https://learn.chatgpt.com/docs/enterprise/workspace-model-availability#gpt-62-astra-and-gpt-62-sol-in-enterprise-and-edu).
 
 On supported consumer plans, new Work chats default to Sol at **Light** reasoning effort. Enterprise workspaces with model access default to Sol at **Medium**. If you see the Power slider, open **Advanced** to [choose a model and reasoning effort](https://learn.chatgpt.com/docs/models).
@@ -33,7 +35,7 @@ Codex and Work share usage. Pro $200 subscribers can use Ultrafast with Sol. Pro
 
 ### Chat
 
-To use GPT-6.2 Astra or Sol in ChatGPT, open Work. For the models you can select in Chat, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt).
+If you see separate Chat and Work options, select **Work** to use GPT-6.2 Astra or Sol. For the models you can select in Chat, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt).
 
 ### Responses API
 

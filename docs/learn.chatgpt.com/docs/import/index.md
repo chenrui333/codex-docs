@@ -116,5 +116,5 @@ Review imported setup before you rely on it, especially:
 ## After you import
 
 Once the import finishes, open one of your imported projects and continue from
-there. See [Use ChatGPT](https://learn.chatgpt.com/docs/use-chatgpt) for guidance on starting your
+there. See [Get started with ChatGPT](https://learn.chatgpt.com/docs/get-started-with-chatgpt) for guidance on starting your
 next task.

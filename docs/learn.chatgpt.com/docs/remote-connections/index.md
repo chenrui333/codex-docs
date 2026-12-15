@@ -26,7 +26,7 @@ permissions, plugins, Computer Use, browser setup, and local tools.
 ## Local computer access with Work Cloud and Remote connections
 
 To continue a Work conversation on desktop, mobile, or web, follow
-[Continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices). Work Cloud can use approved local
+[Continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices). Work Cloud can use approved local
 resources through a connected computer. The instructions below cover connecting
 to a desktop host from Codex or opening a project on an SSH host.
 

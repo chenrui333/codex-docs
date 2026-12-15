@@ -140,7 +140,7 @@ If Pets are available for your account and workspace, open **Settings >
 Personalization > Pet > Select pet**. Choose a built-in pet, or choose
 **Default** to use ChatGPT without a pet.
 
-A web pet appears inside supported ChatGPT Work chats. It doesn't provide the
+A web pet appears in supported ChatGPT conversations. It doesn't provide the
 desktop app's floating overlay, activity tray, or `/pet` command.
 
 ### Upload a custom pet

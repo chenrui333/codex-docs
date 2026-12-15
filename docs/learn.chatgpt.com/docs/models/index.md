@@ -26,25 +26,19 @@ See the replacement models for [GPT-5.6 Sol and
 
 ## Choose a model
 
-In Work or Codex in the ChatGPT desktop app, use the model and reasoning control
-beneath the composer to choose an available model and adjust its reasoning effort.
-If you see the Power slider, open **Advanced** to choose a specific model,
-such as GPT-6.3 Astra.
+In the desktop app, select **ChatGPT** and open the model control in the
+message box. Move the slider to adjust how much time ChatGPT spends reasoning.
 
-**Reasoning effort** guides how much work the model puts into thinking through
-your request. Higher effort can improve results for complex tasks, but it takes
-longer and uses more tokens. Start with the default effort and increase it when
-the task needs deeper planning or analysis.
+> Illustration: The desktop ChatGPT composer’s thinking effort slider with model and effort shown together.
 
-**Ultra** mode goes
-beyond a single-agent run. It uses
-[subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) to accelerate complex work,
-making it useful for larger tasks that can be split across subagents.
+If you use **Codex** in the desktop app, open the model and reasoning control
+beneath the composer. If you see the Power slider, open **Advanced** to choose
+a specific model or reasoning effort.
 
-With GPT-6.3 Astra, use [Persistent mode](https://learn.chatgpt.com/docs/long-running-work?surface=app#app-use-persistent-mode)
+In Codex, **Ultra** mode uses [subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)
+to work on different parts of a task in parallel. With GPT-6.3 Astra, use
+[Persistent mode](https://learn.chatgpt.com/docs/long-running-work?surface=app#app-use-persistent-mode)
 when you want Codex to work through several stages of a task on its own.
-
-  <CodexModelSwitcher client:visible surface="work" className="lg:mt-7" />
 
 </ContentModeSwitch>
 
@@ -52,21 +46,9 @@ when you want Codex to work through several stages of a task on its own.
 
 ## Choose a model
 
-These recommendations apply to **ChatGPT Work** on the web. Use the
-model and reasoning control beneath the composer to choose an available model
-and adjust its reasoning effort.
+On the web, open the model or reasoning control in the message box.
 
-**Reasoning effort** guides how much work the model puts into thinking through
-your request. Higher effort can improve results for complex tasks, but it takes
-longer and uses more tokens. Start with the default effort and increase it when
-the task needs deeper planning or analysis.
-
-**Ultra** mode goes
-beyond a single-agent run. It uses
-[subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) to accelerate complex work,
-making it useful for larger tasks that can be split across subagents.
-
-  <CodexModelSwitcher client:visible surface="work" className="lg:mt-7" />
+> Illustration: The web ChatGPT composer’s thinking effort slider with a quick reply at the left and higher effort to the right.
 
 </ContentModeSwitch>
 
@@ -126,11 +108,18 @@ making it useful for larger tasks that can be split across subagents.
 
 <ContentModeSwitch group="codex-surface" ids="app,web">
 
-This example shows the Power slider for a ChatGPT Work account with access to
-  GPT-6.3 Astra and GPT-6.2 Sol. The starting model and effort can vary by plan
-  and workspace. Move the Power slider toward **Smarter** for deeper reasoning
-  or **Faster** for faster, lower-cost work. Open **Advanced** to choose a
-  specific model or reasoning effort from the options available to your account.
+Use **Instant** for quick replies. ChatGPT may use higher reasoning for a
+more involved request. You can also choose a setting before you send.
+
+With a range of models selected, moving the slider can change the model as well
+as the effort. If you'd like to stay with one model, open the model name in the
+picker and choose an available model. The slider then shows the efforts that
+model supports. Go back to the range to choose across models again.
+
+The example shows a Pro account with **Light**, **Medium**, and **Pro** for
+GPT-6.3 Astra. On Plus, the Astra options are **Light** and **Medium**.
+The models and settings you see depend on your plan, workspace, and rollout.
+You can adjust the effort again before sending a follow-up.
 
 </ContentModeSwitch>
 
@@ -152,7 +141,7 @@ Choose GPT-6.2 Sol for everyday coding, writing, and work across several sources
 GPT-6.1 Terra is a fast, efficient choice for writing, visual understanding, and
 computer use. Luna suits focused, repeatable tasks.
 
-These recommendations apply to ChatGPT Work and Codex. For Chat availability, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) in the Help Center.
+For more about model availability, see [models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) in the Help Center.
 
 <a id="app-compare-models"></a>
 
@@ -160,12 +149,12 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
   client:load
   name="GPT-6.3 Astra"
   slug="gpt-6.3-astra"
-  imageLabel="6.3 Astra"
+  imageLabel="GPT-6.3 Astra"
   wallpaperUrl="/images/api/models/gpt-6.3-astra-block.webp"
   description="Build a screen from a mockup, refine an animation to match a storyboard, or check a study’s assumptions against its data."
   data={{
     features: [
-      { title: "ChatGPT Work", value: "Web, mobile, and desktop" },
+      { title: "ChatGPT", value: "Web, mobile, and desktop" },
       { title: "Codex", value: "App and CLI" },
       { title: "Default context in Codex", value: "272,000 tokens" },
     ],
@@ -176,12 +165,12 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
   client:load
   name="GPT-6.2 Sol"
   slug="gpt-6.2-sol"
-  imageLabel="6.2 Sol"
+  imageLabel="GPT-6.2 Sol"
   wallpaperUrl="/images/api/models/gpt-6.2-sol-block.webp"
   description="Use GPT-6.2 Sol for everyday tasks like editing code, drafting a report, or turning project notes into a plan."
   data={{
     features: [
-      { title: "ChatGPT Work", value: "Web, mobile, and desktop" },
+      { title: "ChatGPT", value: "Web, mobile, and desktop" },
       { title: "Codex", value: "App and CLI" },
       { title: "Default context in Codex", value: "500,000 tokens" },
     ],
@@ -201,12 +190,12 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
   client:load
   name="GPT-6.2 Astra"
   slug="gpt-6.2-astra"
-  imageLabel="6.2 Astra"
+  imageLabel="GPT-6.2 Astra"
   wallpaperUrl="/images/api/models/gpt-6.2-astra-block.webp"
   description="An earlier Astra model for complex coding and research tasks."
   data={{
     features: [
-      { title: "ChatGPT Work", value: "Web, mobile, and desktop" },
+      { title: "ChatGPT", value: "Web, mobile, and desktop" },
       { title: "Codex", value: "App and CLI" },
       { title: "Default context in Codex", value: "272,000 tokens" },
     ],
@@ -217,7 +206,7 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
   client:load
   name="gpt-6-astra"
   slug="gpt-6-astra"
-  imageLabel="6 Astra"
+  imageLabel="GPT-6 Astra"
   wallpaperUrl="/images/api/models/gpt-6-astra-texture.webp"
   description="Combine reasoning and computer use to tackle complex work across code, apps, and research."
   data={{
@@ -248,9 +237,9 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
   client:load
   name="gpt-6.1-sol"
   slug="gpt-6.1-sol"
-  imageLabel="6.1 Sol"
+  imageLabel="GPT-6.1 Sol"
   wallpaperUrl="/images/api/models/gpt-6.1-sol-texture.webp"
-  description="An earlier Sol model with a default context window of 500,000 tokens in Codex and ChatGPT Work."
+  description="An earlier Sol model with a default context window of 500,000 tokens in Codex and ChatGPT."
   data={{
     features: [
       {
@@ -265,8 +254,8 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
         value: "",
         icons: ["openai.Flash", "openai.Flash", "openai.Flash"],
       },
-      { title: "Work and Codex in the desktop app", value: true },
-      { title: "ChatGPT Work on the web", value: true },
+      { title: "ChatGPT and Codex in the desktop app", value: true },
+      { title: "ChatGPT on the web", value: true },
       { title: "Codex CLI", value: true },
       { title: "Codex IDE extension", value: true },
       { title: "ChatGPT Credits", value: true },
@@ -285,7 +274,7 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
   client:load
   name="gpt-6.1-terra"
   slug="gpt-6.1-terra"
-  imageLabel="6.1 Terra"
+  imageLabel="GPT-6.1 Terra"
   wallpaperUrl="/images/api/models/gpt-6.1-terra-block.webp"
   description="A fast, efficient model for clear writing, visual understanding, and computer use. Try it for drafting proposals, interpreting charts, or working with information in an app."
   data={{
@@ -302,8 +291,8 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
         value: "",
         icons: ["openai.Flash", "openai.Flash", "openai.Flash", "openai.Flash"],
       },
-      { title: "Work and Codex in the desktop app", value: true },
-      { title: "ChatGPT Work on the web", value: true },
+      { title: "ChatGPT and Codex in the desktop app", value: true },
+      { title: "ChatGPT on the web", value: true },
       { title: "Codex CLI", value: true },
       { title: "ChatGPT Credits", value: true },
       { title: "API Access", value: true },
@@ -332,8 +321,8 @@ These recommendations apply to ChatGPT Work and Codex. For Chat availability, se
         value: "",
         icons: ["openai.Flash", "openai.Flash", "openai.Flash", "openai.Flash"],
       },
-      { title: "Work and Codex in the desktop app", value: true },
-      { title: "ChatGPT Work on the web", value: true },
+      { title: "ChatGPT and Codex in the desktop app", value: true },
+      { title: "ChatGPT on the web", value: true },
       { title: "Codex CLI", value: true },
       { title: "Codex IDE extension", value: true },
       { title: "ChatGPT Credits", value: true },
@@ -350,7 +339,7 @@ set `model_context_window` in
 The setting supports up to 872,000 tokens for either model.
 
 See [supported plans and clients](https://learn.chatgpt.com/docs/pricing#feature-availability),
-[credit rates](https://learn.chatgpt.com/docs/pricing#token-rates), and [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
+[credit rates](https://learn.chatgpt.com/docs/pricing#token-rates), and [ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) in the Help Center.
 
 <ContentModeSwitch group="codex-surface" ids="app,web,cli,ide">
 
@@ -416,7 +405,7 @@ on the task. For Luna, start with **High**. For GPT-6
 Astra, start with **Light** (`low` in configuration). Increase the effort for
 tasks that need more planning, analysis, or checking.
 
-- **Light** in the ChatGPT desktop app, ChatGPT Work on the web, and IDE extension, or **Low** in the
+- **Light** in the ChatGPT desktop app, ChatGPT on the web, and IDE extension, or **Low** in the
   CLI, suits quick, well-scoped tasks.
 - **Medium** balances speed and depth for tasks that need more planning.
 - **High** and **Extra High** suit difficult work with multiple steps, sources,
@@ -427,8 +416,7 @@ tasks that need more planning, analysis, or checking.
 ### Know when to use Max or Ultra
 
 **Max** gives the selected model more time to reason about a single task. Use it
-for the hardest problems, when depth matters more than speed or usage. If you
-don't see Max in the ChatGPT desktop app, check your app settings.
+for the hardest problems, when depth matters more than speed or usage. If you're using Codex and don't see Max in the desktop app, check your app settings.
 
 **Ultra** uses [subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) to handle
 separate parts of a complex task in parallel. Choose it when you can divide the
@@ -439,7 +427,7 @@ GPT-6 Luna supports reasoning efforts up to **Max**, but not **Ultra**.
 In the CLI, use `/model`, choose a model, then select **More reasoning…**
 to see its supported Max or Ultra options.
 
-If your model supports Ultra but it doesn't appear in the desktop app's model
+In Codex, if your model supports Ultra but it doesn't appear in the desktop app's model
 slider, go to **Settings** > **Configuration**, then turn on
 **Ultra in model picker slider**.
 

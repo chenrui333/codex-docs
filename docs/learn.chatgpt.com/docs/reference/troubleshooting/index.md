@@ -48,12 +48,12 @@ a chat, it reappears in its original sidebar location.
 ### A Work conversation does not appear on another device
 
 - Sign in with ChatGPT to the same account and workspace on each device, and look
-  in Work history. Codex has a separate history.
+  in your ChatGPT history. Codex has a separate history.
 - Ask your workspace owner to verify Work Cloud and **Allow local computer
   access** in [workspace permissions](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#how-to-set-up-local-computer-access). A cloud policy with
   `enforce_residency` blocks local computer access.
-- If the task predates local computer access, select **Cloud** in the desktop
-  composer and [start a new Work task](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices).
+- If the task predates local computer access, [start a new cloud task](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices)
+  in the desktop app. Existing tasks keep their original settings.
 
 ### A synced task cannot use the computer's files or tools
 

@@ -31,7 +31,7 @@ Dots are always-on agents that take on ongoing responsibility. Give your dot a g
 
 Start a new synced ChatGPT Work task on desktop and continue on web or mobile. An online, connected computer can run steps that need its local files and tools. Existing tasks keep their original mode.
 
-[Get started with Work](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices)
+[Continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices)
 [Set up sync](https://learn.chatgpt.com/docs/enterprise/cloud-local-access)
 
 ### ChatGPT Space

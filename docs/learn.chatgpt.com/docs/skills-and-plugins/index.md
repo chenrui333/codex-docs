@@ -24,7 +24,7 @@ same prompt, template, requirements, or process into every chat.
 - A **plugin** is an installable bundle that can include skills and Model Context
   Protocol (MCP) servers. MCP servers expose tools and can optionally include
   custom ChatGPT UI. Plugins can also include [lifecycle hooks](https://learn.chatgpt.com/docs/hooks)
-  for the Codex runtime, including ChatGPT Work and Codex.
+  for the Codex runtime, including ChatGPT and Codex.
 
 ## Use skills for repeatable work
 

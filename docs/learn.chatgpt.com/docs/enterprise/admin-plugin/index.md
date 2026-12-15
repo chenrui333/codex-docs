@@ -7,7 +7,7 @@ codex_cli_versions: ["0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# Using the Admin plugin in ChatGPT Work
+# Using the Admin plugin in ChatGPT
 
 Source: https://learn.chatgpt.com/docs/enterprise/admin-plugin
 
@@ -19,7 +19,7 @@ Use this guide to understand how the Admin plugin supports common administration
 
 ## 1. Understand what the Admin plugin is for
 
-The Admin plugin is designed to help manage settings, permissions, and controls directly inside ChatGPT Work. You describe the goal in everyday language, and the plugin gathers the right inputs, reads the current state, explains what it finds, and guides the next supported step.
+The Admin plugin is designed to help manage settings, permissions, and controls directly inside ChatGPT. You describe the goal in everyday language, and the plugin gathers the right inputs, reads the current state, explains what it finds, and guides the next supported step.
 
 ### What the Admin plugin is designed to solve
 

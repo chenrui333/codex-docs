@@ -137,7 +137,7 @@ information, so allow it only when the task requires that context.
 
 ## Computer Use in the browser
 
-In the desktop app, Computer Use lets ChatGPT Work or Codex operate the
+In the desktop app, Computer Use lets ChatGPT or Codex operate the
 built-in browser directly. The selected experience can open pages, click, type,
 inspect rendered state, take screenshots, and verify the result of its work in
 the page.
@@ -271,13 +271,15 @@ network traffic, then identify the bottleneck.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-## Use ChatGPT Work to get things done across the web
+<a id="web-use-chatgpt-work-to-get-things-done-across-the-web"></a>
 
-ChatGPT Work can complete tasks across websites, including sites where you need to sign in.
+## Complete tasks on the web
 
-Work uses its own browser, running on a separate computer in the cloud, not the browser on your phone or laptop.
+ChatGPT can complete tasks across websites, including sites where you need to sign in.
 
-Start a task from ChatGPT Work on web or mobile, and ChatGPT can continue working even if you step away and close your computer. Using its computer, Work can accomplish a wide variety of tasks on the internet by reading, clicking, and typing into web pages. Depending on your request, it may use a plugin, its browser, or both.
+The browser runs on a separate computer in the cloud.
+
+When you start a browser task on web or mobile, ChatGPT can read, click, and type into web pages even after you close your computer. Depending on your request, it may use a plugin, its browser, or both.
 
 For example, ChatGPT can help you:
 
@@ -289,19 +291,21 @@ For example, ChatGPT can help you:
 
 You control which websites ChatGPT can access, and it is trained to ask for confirmation before consequential actions, such as completing a booking or payment. If ChatGPT is ever blocked for any reason, you can take over its computer and use it yourself on mobile and desktop.
 
-The ability for ChatGPT Work to navigate to websites that need authentication is available on web and mobile on Plus and Pro plans.
+Website sign-in is available on web and mobile on Plus and Pro plans.
 
 Availability depends on rollout. Website sign-in isn't available for Enterprise or Edu workspaces.
 
-## How ChatGPT Work's computer works
+<a id="web-how-chatgpt-works-computer-works"></a>
+
+## How the cloud browser works
 
 When your task requires a website, ChatGPT uses its own browser to navigate pages, gather information, and complete steps online.
 
-By default, ChatGPT asks before accessing a new website. You can choose to approve requests individually or adjust your settings to let ChatGPT automatically approve websites relevant to your task. ChatGPT Work will always ask for confirmation before consequential actions, such as submitting your information to book an appointment or completing a payment.
+By default, ChatGPT asks before accessing a new website. You can choose to approve requests individually or adjust your settings to let ChatGPT automatically approve websites relevant to your task. ChatGPT will always ask for confirmation before consequential actions, such as submitting your information to book an appointment or completing a payment.
 
 ## Sign in to a website
 
-If a website requires you to sign in, ChatGPT Work will ask you to sign in. After you authenticate, it will continue working on the signed-in website. Your session will remain active for future tasks, so you do not need to sign in every time.
+When a website requires authentication, ChatGPT asks you to sign in. After you authenticate, it will continue working on the signed-in website. Your session will remain active for future tasks, so you do not need to sign in every time.
 
 ### Use the secure sign-in form
 
@@ -311,7 +315,7 @@ When ChatGPT encounters a login screen, it pauses and asks you to enter your cre
 
 Use the sign-in form provided by ChatGPT. Don't send passwords in the chat.
 
-![ChatGPT Work on iOS pausing a DMV task and showing a secure sign-in form with the website address and a masked password.](https://developers.openai.com/images/codex/cloud-browser-auth/sign-in.webp)
+> Illustration: Secure sign-in form on iOS showing the website address, username, and masked password.
 
 ### Sign in on the web page
 
@@ -321,9 +325,11 @@ If offered, select **Sign in on web page instead** to sign in directly in the cl
 <a id="start-browser-work"></a>
 <a id="web-start-browser-work"></a>
 
-## How to get started with a task in ChatGPT Work
+<a id="web-how-to-get-started-with-a-task-in-chatgpt-work"></a>
 
-1. Open ChatGPT on web or mobile and start a task in Work.
+## Start a browser task
+
+1. Start a chat on the web or in the ChatGPT mobile app.
 2. Describe what you want ChatGPT to do.
 3. Approve website access if prompted.
 4. Sign in directly if a website requires it.
@@ -345,7 +351,7 @@ In ChatGPT settings, open **Cloud browser** to manage website permissions. Avail
 - **Auto approve**: Let ChatGPT automatically approve access after it checks for the relevancy of the website to your task.
 - **Always allow**: Allow website access without that additional review step. We offer this option for minimal friction, but do not recommend this option.
 
-![Cloud browser settings showing the Always ask, Auto approve, and Always allow website permission options.](https://developers.openai.com/images/codex/cloud-browser-auth/website-permissions.webp)
+> Illustration: Cloud browser settings showing the Always ask, Auto approve, and Always allow website permission options.
 
 You can also allow or block individual websites to override your default permissions.
 
@@ -358,13 +364,13 @@ For full transparency, you'll see the website's address and a preview of its sig
 
 ## Privacy and browser data
 
-ChatGPT Work's computer runs separately from the browser on your device. It maintains its own cookies, browser data, and signed-in sessions. Information ChatGPT uses while completing a task follows the ChatGPT data-control settings you choose. You can review these in ChatGPT web and mobile under **Settings** > **Data controls**.
+ChatGPT's computer runs separately from the browser on your device. It maintains its own cookies, browser data, and signed-in sessions. Information ChatGPT uses while completing a task follows the ChatGPT data-control settings you choose. You can review these in ChatGPT web and mobile under **Settings** > **Data controls**.
 
 It doesn't use your personal browser's open tabs, browsing history, saved passwords, cookies, extensions, or existing signed-in sessions.
 
-To clear browser data, go to **Settings** > **Cloud browser** > **Browser data** > **Clear all**. This signs you out of websites in ChatGPT Work's browser, so you'll need to sign in again for future tasks.
+To clear browser data, go to **Settings** > **Cloud browser** > **Browser data** > **Clear all**. This signs you out of websites in ChatGPT's browser, so you'll need to sign in again for future tasks.
 
-![Cloud browser settings with a Browser data section and a Cookies control for managing cookies saved by the cloud browser.](https://developers.openai.com/images/codex/cloud-browser-auth/browser-data.webp)
+> Illustration: Cloud browser settings showing the Cookies control under Browser data.
 
 ## Limitations
 

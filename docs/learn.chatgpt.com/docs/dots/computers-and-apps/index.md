@@ -49,8 +49,7 @@ Your dot can work on several things in parallel, and you can keep talking to it 
 
 ## Sign in to a website
 
-Your dot uses the same private sign-in flow as ChatGPT Work. When a website
-needs a login, your dot can send a request with a private form. Enter your
+When a website needs a login, your dot can send you a request with a private form. Enter your
 credentials there and complete any verification the website requires, such as
 a verification code. The form sends this information to the remote browser
 outside your conversation.
@@ -90,7 +89,7 @@ To connect another computer, repeat these steps in the ChatGPT app on that compu
 Your dot’s cloud computer stays connected. Access to your computer applies
 wherever you message the same dot, including from your phone.
 
-Your dot can create local Work or Codex tasks and continue existing local Codex
+Your dot can create local ChatGPT or Codex tasks and continue existing local Codex
 tasks. A task can be managed
 in the cloud while using files and tools on your connected computer. Open the
 task to inspect where the work is happening or give instructions directly. See

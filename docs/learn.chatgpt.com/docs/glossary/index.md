@@ -121,7 +121,7 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
       href: "/codex/projects#start-a-chat",
       appliesTo: "Desktop app, Web, Mobile, CLI, IDE extension, Cloud",
       description:
-        "A saved space for exchanging messages with ChatGPT or Codex, including shared context, results, and actions. Quick chat starts a ChatGPT chat from Codex.",
+        "A saved space for exchanging messages with ChatGPT or Codex, including shared context, results, and actions.",
     },
     {
       key: "ChatGPT sign-in",
@@ -168,7 +168,7 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
       href: "/codex/app",
       appliesTo: "Desktop",
       description:
-        "Desktop app with ChatGPT and Codex, including Chat and Work, projects, file previews, scheduled tasks, and developer tools.",
+        "Desktop app with ChatGPT and Codex, including projects, file previews, scheduled tasks, and developer tools.",
     },
     {
       key: "Codex app-server",
@@ -248,7 +248,7 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
     {
       key: "Connector",
       href: "/codex/plugins",
-      appliesTo: "Desktop app (ChatGPT Work, Codex), Web (ChatGPT Work)",
+      appliesTo: "Desktop app, Web",
       description:
         "A component of a plugin that connects ChatGPT or Codex to data and actions in an external service.",
     },
@@ -507,7 +507,7 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
     {
       key: "Plugin",
       href: "/codex/plugins",
-      appliesTo: "Desktop app (ChatGPT Work, Codex), Web (ChatGPT Work), CLI",
+      appliesTo: "Desktop app, Web, CLI",
       description:
         "An installable bundle of capabilities, such as skills, connectors, and tools, distributed through the universal directory shared by ChatGPT and Codex.",
     },
@@ -534,7 +534,7 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
     {
       key: "Progressive disclosure",
       href: "/codex/build-skills",
-      appliesTo: "Desktop app, Web (ChatGPT Work), CLI, IDE extension",
+      appliesTo: "Desktop app, Web, CLI, IDE extension",
       description:
         "Loading skill details only when needed to preserve context.",
     },
@@ -648,14 +648,14 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
     {
       key: "Skill",
       href: "/codex/build-skills",
-      appliesTo: "Desktop app, Web (ChatGPT Work), CLI, IDE extension",
+      appliesTo: "Desktop app, Web, CLI, IDE extension",
       description:
         "Reusable workflow package with instructions and optional scripts or references.",
     },
     {
       key: "Skill invocation",
       href: "/codex/build-skills#how-codex-uses-skills",
-      appliesTo: "Desktop app, Web (ChatGPT Work), CLI, IDE extension",
+      appliesTo: "Desktop app, Web, CLI, IDE extension",
       description: "Explicit or implicit activation of a skill.",
     },
     {
@@ -749,10 +749,10 @@ Use this glossary as a quick reference for Codex terms across the app, CLI, IDE 
     },
     {
       key: "ChatGPT Work",
-      href: "/codex/get-started-with-work",
-      appliesTo: "Desktop app, Web",
+      href: "/codex/use-chatgpt-for-work",
+      appliesTo: "Desktop app, Web, Mobile",
       description:
-        "The agent in ChatGPT for research, analysis, and creating documents, presentations, spreadsheets, and other finished work.",
+        "A name you may still see for tasks such as analyzing files or creating presentations. If Chat and Work appear separately, select Work. Otherwise, ask ChatGPT in the same chat.",
     },
     {
       key: "Worktree",

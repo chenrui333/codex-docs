@@ -27,7 +27,7 @@ For a broader enterprise security overview, see the [Codex security white paper]
 
 ## Migrate from the retired `untrusted` approval policy
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 The retired setting can prevent either client from starting. Remove it from
 user or project configuration, profile files, startup scripts, and managed
 defaults. For interactive, read-only use:
@@ -86,7 +86,7 @@ Codex can also elicit approval for app (connector) tool calls that advertise sid
 
 ## Safety monitoring and paused tasks
 
-GPT-6 Astra includes safety monitoring in Codex and ChatGPT Work. Monitoring
+GPT-6 Astra includes safety monitoring in Codex and ChatGPT. Monitoring
 runs asynchronously and can pause a task if it detects potentially unsafe model
 behavior. A pause can arrive after the activity that triggered it; monitoring
 doesn't replace sandboxing, permissions, or review of the result.
@@ -96,11 +96,11 @@ only after checking that the task can safely continue. If the notice says the
 task has ended or doesn't offer an option to resume, you can't resume from that
 surface.
 
-| GPT-6 Astra surface and data controls                                                                   | Findings and resume                                       |
-| ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| Codex and ChatGPT Work clients with the findings and resume flow, without the data controls listed here | Review the findings before resuming.                      |
-| Codex CLI and mobile                                                                                    | Full findings and resume aren't available. The task ends. |
-| Zero data retention, Modified Abuse Monitoring, or non-US data storage residency                        | Full findings and resume aren't available. The task ends. |
+| GPT-6 Astra surface and data controls                                                              | Findings and resume                                       |
+| -------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Codex and ChatGPT clients with the findings and resume flow, without the data controls listed here | Review the findings before resuming.                      |
+| Codex CLI and mobile                                                                               | Full findings and resume aren't available. The task ends. |
+| Zero data retention, Modified Abuse Monitoring, or non-US data storage residency                   | Full findings and resume aren't available. The task ends. |
 
 Safety monitoring evaluates model behavior during a task.
 [Automatic approval review](https://learn.chatgpt.com/docs/sandboxing/auto-review) evaluates individual actions that
@@ -120,7 +120,7 @@ network_access = true
 
 ### Network isolation
 
-On supported managed Codex Cloud execution paths, Agent Security requirements constrain command networking. Codex Cloud environment internet settings apply separately. An allowed domain in Agent Security does not override a restriction in the Cloud environment's internet settings. These command-network controls do not, by themselves, disable hosted web search, apps, or MCP. ChatGPT Work Cloud has separate capability permissions and does not inherit these Agent Security requirements.
+On supported managed Codex Cloud execution paths, Agent Security requirements constrain command networking. Codex Cloud environment internet settings apply separately. An allowed domain in Agent Security does not override a restriction in the Cloud environment's internet settings. These command-network controls do not, by themselves, disable hosted web search, apps, or MCP. ChatGPT Cloud has separate capability permissions and does not inherit these Agent Security requirements.
 
 A managed command allowlist applies to commands using the managed proxy. Where policy permits full sandbox escalation and it is approved, that execution can bypass the command proxy. A narrow network grant is different from full sandbox escalation. Configure enforced approval and sandbox requirements for the intended boundary, and test both ordinary and escalated commands. See [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-network-access-requirements).
 

@@ -7,20 +7,19 @@ codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.1
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# ChatGPT Work admin FAQ
+# ChatGPT admin FAQ
 
 Source: https://learn.chatgpt.com/docs/enterprise/work-admin-faq
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-ChatGPT Work brings the technology behind Codex into ChatGPT for longer,
-multi-step tasks. It can gather context from chats, files, workspace
+Members can ask ChatGPT to complete multi-step tasks. ChatGPT can gather context from chats, files, workspace
 resources, and connected systems; use approved tools; and create review-ready
 outputs. Access, context, actions, network behavior, and credit use vary by
 plan, workspace settings, source permissions, and surface.
 
     {"For general usage and availability, see "}
-    [{"ChatGPT Work and Codex"}](https://help.openai.com/articles/20001275)
+    [{"usage and availability for ChatGPT and Codex"}](https://help.openai.com/articles/20001275)
     {" in the Help Center."}
 
 ## Work across devices
@@ -31,7 +30,7 @@ plan, workspace settings, source permissions, and surface.
 
 Members can continue an eligible cloud conversation across devices and use
 approved files or tools on a connected computer. For member instructions, see
-[Continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices).
+[Continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices).
 
 ### How do we enable it?
 
@@ -81,7 +80,7 @@ Keep orchestrator controls, including approvals and web search, in Global. Use t
 
 An eligible new turn can run in a cloud container with its own execution
 requirements. Local files, tools, and device policy are unavailable there. See
-[what members experience when their computer is offline](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices).
+[what members experience when their computer is offline](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices).
 
 <a id="what-happens-if-an-admin-turns-work-sync-off"></a>
 
@@ -94,7 +93,7 @@ Conversation retention and deletion policies still apply.
 ### What happens to existing chats and tasks in projects when sync is turned on?
 
 Existing tasks keep their original mode. Ask members to
-[start a new cloud task](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices) to use local computer access.
+[start a new cloud task](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices) to use local computer access.
 
 ### Does this change Codex?
 
@@ -106,25 +105,25 @@ No. Local computer access with Work Cloud does not provide strict zero data rete
 
 ## Overview
 
-ChatGPT Work lets users delegate longer, multi-step tasks to ChatGPT. It can gather
+Members can ask ChatGPT to complete a task in the same chat. ChatGPT can gather
 information from connected sources, reason across steps, create documents,
 presentations, or analyses, and return results for review.
 
-ChatGPT Work is available on supported web, mobile, and desktop surfaces for
+Tasks are available on the web, mobile, and desktop for
 eligible plans and workspaces. Where supported, workspace owners or authorized
 admins can manage Work Cloud, Work Local, and Codex Local through distinct
 permissions. For eligible Enterprise and Edu workspaces, the default workspace
 role includes Work unless an authorized administrator turns it off. Browser and
 network controls further restrict Work Cloud, and availability depends on role,
 plan, workspace, and region. See
-[ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+[usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 For the hosted execution model and security boundaries, see
-[ChatGPT Work Overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview).
+[ChatGPT task overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview).
 
 ## Core administrative controls
 
-Administrators govern ChatGPT Work through these control layers:
+Administrators govern ChatGPT through these control layers:
 
 - **Access to the enterprise workspace:** Identity and access controls manage
   authentication and access to the workspace. Depending on the plan and
@@ -137,7 +136,7 @@ Administrators govern ChatGPT Work through these control layers:
   SSO and related identity settings in the
   [Global Admin Console](https://help.openai.com/en/articles/12289294-admin-portal).
   See [Multi-factor authentication](https://help.openai.com/en/articles/7967234-enabling-or-disabling-multi-factor-authentication-mfa).
-- **Access to ChatGPT Work within the workspace:** Where available, Work Cloud
+- **Task permissions:** Where available, Work Cloud
   governs hosted Work across supported web, mobile, and desktop surfaces. Work
   Local governs local desktop Work, while Codex Local controls supported local
   Codex access in desktop, CLI, and IDE clients. Cloud browser and network
@@ -149,7 +148,7 @@ Administrators govern ChatGPT Work through these control layers:
   [Groups and provisioning](https://learn.chatgpt.com/docs/enterprise/groups-and-provisioning).
 - **Workspace and member roles:** Built-in Enterprise roles include Owner,
   Admin, Member, and Analytics Viewer. On supported plans, custom roles and
-  member RBAC control access to ChatGPT Work, plugins, and other capabilities.
+  member RBAC control access to delegated tasks, plugins, and other capabilities.
   Where seat types apply, members also need a seat that includes ChatGPT; a
   Codex-only seat doesn't grant access to Work. See
   [Roles and workspace permissions](https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions).
@@ -166,7 +165,7 @@ Administrators govern ChatGPT Work through these control layers:
   admins can allow all actions, read-only actions, or a custom set and decide
   how newly added actions are handled. App permissions separately determine
   when ChatGPT asks before using an app.
-- **Credits:** ChatGPT Work and Codex share pricing, credits, and usage limits.
+- **Credits:** Check which tasks draw from your workspace’s credits under your agreement.
   Eligible Enterprise and Edu admins can set monthly per-user limits through a
   workspace default, group defaults, and individual overrides. Users can
   request increases when the workspace allows it. Business follows a separate
@@ -183,11 +182,11 @@ Administrators govern ChatGPT Work through these control layers:
 
 ### How are access to data, systems, and user actions protected?
 
-ChatGPT Work is governed by the identity, access, and permission controls already
+ChatGPT is governed by the identity, access, and permission controls already
 established in your ChatGPT workspace. Administrators use identity management,
 workspace roles, and, on eligible plans,
 [RBAC](https://help.openai.com/en/articles/11750701-rbac) to determine who can
-use ChatGPT Work.
+delegate tasks in ChatGPT.
 
 Where supported, access can be synchronized with your identity provider through
 [SCIM](https://help.openai.com/en/articles/10011769-openai-platform-scim-integration-faq)
@@ -205,9 +204,11 @@ available actions, and agent audience to the intended business need. See
 <a id="how-does-work-access-data-and-context"></a>
 <a id="how-does-work-mode-access-data-and-context"></a>
 
-### How does ChatGPT Work access data and context?
+<a id="how-does-chatgpt-work-access-data-and-context"></a>
 
-ChatGPT Work can use the current chat, uploaded files, workspace resources, and
+### How does ChatGPT access data and context?
+
+ChatGPT can use the current chat, uploaded files, workspace resources, and
 connected systems through approved apps and, when applicable, plugins.
 Depending on enabled capabilities and permissions, this can include documents,
 repositories, tickets, channels, email, and calendars. Earlier files can be
@@ -217,10 +218,10 @@ own workspace and user controls.
 
 Each context source keeps its own controls: users supply chat context,
 admins manage workspace resources, and connected systems enforce authentication
-and permissions. ChatGPT Work can access only information authorized for the user or an
+and permissions. ChatGPT can access only information authorized for the user or an
 approved shared connection.
 
-ChatGPT Work inherits applicable ChatGPT workspace protections. Residency, retention,
+Delegated tasks inherit the applicable ChatGPT workspace protections. Residency, retention,
 logging, and feature availability vary by plan, region, surface, and connected
 system, so confirm coverage for your configuration.
 
@@ -255,27 +256,29 @@ permissions and security controls.
 <a id="how-does-work-support-enterprise-privacy-and-data-commitments"></a>
 <a id="how-does-work-mode-support-enterprise-privacy-and-data-commitments"></a>
 
-### How does ChatGPT Work support enterprise privacy and data commitments?
+<a id="how-does-chatgpt-work-support-enterprise-privacy-and-data-commitments"></a>
 
-ChatGPT Work uses the privacy, security, and data commitments applicable to the customer's ChatGPT workspace, subject to plan, configuration, surface, feature, and region. For ChatGPT Enterprise, this includes [no training on business data by default](https://help.openai.com/en/articles/8983130-what-if-i-want-to-keep-my-history-on-but-disable-model-training), encryption in transit and at rest, workspace-level access controls, and supported audit logging.
+### How does ChatGPT support enterprise privacy and data commitments?
+
+ChatGPT uses the privacy, security, and data commitments applicable to the customer's ChatGPT workspace, subject to plan, configuration, surface, feature, and region. For ChatGPT Enterprise, this includes [no training on business data by default](https://help.openai.com/en/articles/8983130-what-if-i-want-to-keep-my-history-on-but-disable-model-training), encryption in transit and at rest, workspace-level access controls, and supported audit logging.
 
 For current regional availability and data requirements, use the Help Center as the source of truth: [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt) and [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot). Work with local access does not provide strict zero data retention. Review [compatibility and data requirements](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#check-compatibility-and-data-requirements) before enabling local access. Confirm that the features and agreement in use meet your organization’s requirements.
 
-Connected services have their own retention, logging, access, residency, and compliance requirements. When ChatGPT Work uses plugins, repositories, or third-party systems, evaluate both the ChatGPT workspace controls and the connected system's controls.
+Connected services have their own retention, logging, access, residency, and compliance requirements. When ChatGPT uses plugins, repositories, or third-party systems, evaluate both the ChatGPT workspace controls and the connected system's controls.
 
 For Codex activity, enterprise controls can extend to development environments, repositories, configured tools, and related activity. Review [Admin rollout guide](https://learn.chatgpt.com/docs/enterprise/admin-setup) and [Governance](https://learn.chatgpt.com/docs/enterprise/governance) alongside the workspace controls.
 
 ### What data is stored, retained, or deleted?
 
-Data retention and deletion for ChatGPT Work are governed by the ChatGPT workspace
+Data retention and deletion for ChatGPT are governed by the ChatGPT workspace
 plan, administrative settings, and the capabilities in use. Retention can vary
-across the information ChatGPT Work accesses. Conversations and eligible Library
+across the information ChatGPT accesses. Conversations and eligible Library
 files follow their applicable workspace settings. Project files, transient
 uploads, saved memories, compliance events, synchronized app data, and
 third-party records can have separate retention and deletion rules. See
 [Chat and file retention policies](https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt).
 
-ChatGPT Work can create chat content, uploaded or generated files, artifacts,
+ChatGPT can create chat content, uploaded or generated files, artifacts,
 and execution metadata. Codex chats can also create repository or environment
 metadata, command output, diffs, and logs. Check the current product and
 [Compliance API](https://learn.chatgpt.com/docs/enterprise/compliance-api) documentation for exact data
@@ -318,8 +321,8 @@ and eligible workspaces can access active Library files through supported
 [Library-specific Compliance API endpoints](https://help.openai.com/en/articles/20001052-library-for-chatgpt).
 These records don't establish a complete audit trail for every hosted file
 operation, shell command, browser interaction, tool invocation, or approval.
-Confirm the current event and product coverage in the authenticated Compliance
-API documentation.
+For supported cloud-agent executions, [verify your first agent trace](https://learn.chatgpt.com/docs/enterprise/compliance-api#verify-your-first-agent-trace)
+and review the documented coverage limits.
 
 The Compliance Logs Platform retains data for 30 days. Export records
 continuously to an approved electronic discovery, data loss prevention, SIEM,
@@ -353,8 +356,8 @@ metadata, tool-approval decisions, and tool results. Prompt contents are
 redacted unless `otel.log_user_prompt = true` is enabled as a separate explicit
 opt-in. See
 [Monitoring and telemetry](https://learn.chatgpt.com/docs/agent-approvals-security#monitoring-and-telemetry).
-This local Codex telemetry doesn't provide an OpenTelemetry export for ChatGPT
-Work on the web.
+This local Codex telemetry doesn't provide an OpenTelemetry export for tasks in
+ChatGPT on the web.
 
 ## Governance
 
@@ -362,23 +365,23 @@ Work on the web.
 
 Governance spans three related but separate layers:
 
-- **ChatGPT Work access controls** determine who can use Work and whether local-thread sync is available.
+- **Work access controls** determine who can use Work and whether local-thread sync is available.
 
 - **Workspace Agent controls** determine who can build, publish, share, schedule, or configure reusable agents and shared connections, where available.
 
 - **Agent Security** holds the global cloud policy baseline for supported Work and Codex controls. For Work with local access and dots, supported Global policy applies to cloud orchestration when managed policy is enabled. Local execution requirements govern the connected computer; cloud computers use their own execution configuration and requirements. Codex retains its existing configuration behavior.
 
-[Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration) constrains supported runtime behavior. It doesn't grant workspace access, replace RBAC, or revoke a user's workspace access. These layers aren't one uniform ChatGPT Work policy surface. Analytics and compliance logs provide more visibility within their documented product and event scopes.
+[Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration) constrains supported runtime behavior. It doesn't grant workspace access, replace RBAC, or revoke a user's workspace access. These layers aren't one uniform ChatGPT policy surface. Analytics and compliance logs provide more visibility within their documented product and event scopes.
 
 For supported local Codex clients, enterprise administrators can apply
 [managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration) and
 [permission profiles](https://learn.chatgpt.com/docs/permissions). Those local-client controls don't
-grant access to, or replace the workspace permissions for, hosted ChatGPT Work.
+grant access to, or replace the workspace permissions for, ChatGPT cloud tasks.
 
 ### Can access be scoped by group, role, workspace, or capability?
 
 Yes. On eligible Enterprise and Edu plans that support custom member RBAC,
-ChatGPT Work capabilities can be scoped with workspace roles, identity groups,
+ChatGPT capabilities can be scoped with workspace roles, identity groups,
 and administrator-defined permissions. ChatGPT Business uses applicable
 workspace-level controls but doesn't include custom member RBAC or SCIM group
 synchronization. Assign supported capabilities based on business need and
@@ -387,7 +390,7 @@ organizational policy. See the
 [RBAC walkthrough](https://vimeo.com/1207482321/d1286e4467?share=copy&fl=sv&fe=ci).
 
 Where custom RBAC is available, organizations can use it to determine which
-users can access ChatGPT Work, manage workspace settings, configure approved
+users can delegate tasks in ChatGPT, manage workspace settings, configure approved
 plugins, or use supported Workspace Agent features. For eligible Enterprise and
 Edu workspaces, monthly usage limits can support a phased rollout through a
 workspace default, group defaults, and user overrides.
@@ -401,7 +404,7 @@ product-specific controls.
 
 ### How are runtime and network boundaries governed?
 
-The security boundaries for ChatGPT Work depend on the task. A standard Chat conversation, a
+The security boundaries for ChatGPT depend on the task. A standard Chat conversation, a
 connected workflow, a scheduled task, and a Codex chat can run in different
 environments with different permissions, tools, and network access.
 
@@ -426,9 +429,11 @@ servers, hooks, command rules, and other supported runtime behavior.
 <a id="how-does-work-usage-translate-into-spend-over-time"></a>
 <a id="how-does-work-mode-usage-translate-into-spend-over-time"></a>
 
-### How does ChatGPT Work usage translate into spend over time?
+<a id="how-does-chatgpt-work-usage-translate-into-spend-over-time"></a>
 
-[ChatGPT Work and Codex share pricing, credits, and usage limits](https://learn.chatgpt.com/docs/pricing).
+### How does ChatGPT usage translate into spend over time?
+
+Review [pricing and usage limits](https://learn.chatgpt.com/docs/pricing) for eligible ChatGPT and Codex tasks.
 For eligible credit-based agreements, review employees' combined Chat and Work
 usage against the shared workspace credit allocation. Consumption varies with
 the model, applicable reasoning or speed settings, processed input and output,
@@ -438,7 +443,7 @@ Using committed credits doesn't automatically increase your invoice. Actual
 charges depend on the remaining credit balance, contracted rates, account
 overage eligibility, and configured workspace overage limit. For planning
 examples, effective user limits, reporting boundaries, and billing details,
-see [ChatGPT Work: usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost).
+see [ChatGPT usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost).
 
 The highest-variance patterns are often workflows that run frequently,
 retrieve or process large amounts of information, call multiple tools or apps,
@@ -516,7 +521,7 @@ Revocation paths include:
 
 | Topic                    | Use this when explaining                                                      | Learn ChatGPT page                                               |
 | ------------------------ | ----------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Work overview            | How cloud execution, browser access, network policy, and data boundaries work | [ChatGPT Work Overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview) |
+| Work overview            | How cloud execution, browser access, network policy, and data boundaries work | [ChatGPT task overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview) |
 | Workspace setup and RBAC | Who can use and administer Codex                                              | [Admin rollout guide](https://learn.chatgpt.com/docs/enterprise/admin-setup)             |
 | Authentication           | How ChatGPT sign-in, API key sign-in, and workspace policy differ             | [Authentication](https://learn.chatgpt.com/docs/auth)                                    |
 | Approvals and sandboxing | How Codex controls file, command, network, and side-effecting tool actions    | [Agent approvals and security](https://learn.chatgpt.com/docs/agent-approvals-security)  |
@@ -529,17 +534,14 @@ Revocation paths include:
 
 ## Recommended admin actions
 
-- **Choose who needs ChatGPT Work.** Identify the users or groups and the tasks they need to complete, then grant access through the supported workspace and role settings.
-- **Set roles and permissions.** In **Permissions & roles**, grant ChatGPT Work access to the intended users or groups. Check all assigned roles to confirm their effective access.
-- **Review plugins and data sources.** ChatGPT Work is most useful with approved
+- **Choose who needs access to delegated tasks.** Identify the users or groups and the tasks they need to complete, then grant access through the supported workspace and role settings.
+- **Set roles and permissions.** In **Permissions & roles**, grant the relevant Work permissions to the intended users or groups. Check all assigned roles to confirm their effective access.
+- **Review plugins and data sources.** ChatGPT is most useful with approved
   business context such as files, email, calendars, Slack, or CRM. Review
   enabled plugins, their audiences, and whether app policies still match how users
   should delegate work.
-- **Set expectations for appropriate use cases.** Position ChatGPT Work for multi-step,
-  higher-value tasks such as research, synthesis, analysis, file creation,
-  workflow updates, and reusable outputs. Use Chat for quick questions,
-  light rewrites, or brainstorming.
-- **Set credit and usage controls.** ChatGPT Work can use more credits than a standard Chat conversation because tasks can run longer. Configure workspace defaults, group defaults, and user overrides. Give users guidance on choosing the right model and effort for each task.
+- **Set expectations for appropriate use cases.** In the combined ChatGPT picker, use **Instant** for quick questions, light rewrites, or brainstorming. Choose a higher thinking effort for multi-step tasks such as research, analysis, or creating a file.
+- **Set credit and usage controls.** Delegated tasks can use more credits than a standard Chat conversation because tasks can run longer. Configure workspace defaults, group defaults, and user overrides. Give users guidance on choosing the right model and effort for each task.
 - **Identify your first high-value workflows.** Start with clear, reviewable
   outcomes such as customer briefings, recurring reports, research synthesis,
   tracker updates, or polished documents and slides.

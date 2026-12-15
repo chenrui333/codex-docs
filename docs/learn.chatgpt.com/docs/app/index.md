@@ -30,7 +30,7 @@ Install ChatGPT, sign in, choose where to work, and send your first message.
 1. **Install the ChatGPT desktop app.** [Download ChatGPT](https://chatgpt.com/download/) for macOS or Windows, or follow the [Linux installation guide](https://learn.chatgpt.com/docs/linux/linux-app).
 2. **Open ChatGPT and sign in.** Open the app, then sign in with your ChatGPT account.
 3. **Choose where to work.** Start a chat, create a project, or open a folder. ChatGPT can use the files and context in the location you choose. [Learn about chats and projects](https://learn.chatgpt.com/docs/projects).
-4. **Send your first message.** Choose ChatGPT or Codex. In ChatGPT, use the toggle above the composer to select Chat or Work. In Codex, start with New chat. For a quick question, point to New chat and select the Quick chat icon on its right. Then describe the result you want and add any files or context ChatGPT needs. [Learn how to use ChatGPT](https://learn.chatgpt.com/docs/use-chatgpt).
+4. **Send your first message.** Select ChatGPT in the sidebar, then open New chat. If you see separate Chat and Work options, select Work to create a file. Otherwise, start in the message box. Describe the result you want and attach any files ChatGPT needs. For coding tasks, choose Codex in the sidebar. [Learn how to use ChatGPT](https://learn.chatgpt.com/docs/get-started-with-chatgpt).
 
 ### Next steps
 

@@ -14,8 +14,8 @@ Source: https://learn.chatgpt.com/docs/computer-use
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
 In supported regions, Computer Use in the ChatGPT desktop app is available on
-  macOS and Windows with ChatGPT Work and Codex. Open **Settings > Computer
-  use** to see which apps you can control.
+  macOS and Windows. Open **Settings > Computer use** to see which apps you can
+  control.
 
 With Computer Use, ChatGPT can see and operate graphical user interfaces on macOS
 or Windows. Use it for tasks where command-line tools or structured integrations
@@ -29,7 +29,8 @@ continuing.
 
 ## Set up Computer Use
 
-1. In the ChatGPT desktop app, switch to Work or select Codex.
+1. In the desktop app, open a ChatGPT chat and select a thinking effort above
+   **Instant** in the message box. You can also start from Codex.
 2. Open **Settings > Computer use**. Under **Control**, find **Any App**. If the
    row shows **Install**, select it and follow the prompts. If the switch is off,
    turn it on. If your app shows a **Computer Use** plugin page instead, follow

@@ -226,7 +226,7 @@ Before including a plugin or skill in the rollout:
 3. Test it with non-sensitive data and the least access it needs.
 4. Record who owns re-review and retirement.
 
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 in Codex in the ChatGPT desktop app, and through the Codex CLI plugin browser.
 They aren't available in the IDE extension.
 ChatGPT and Codex share one universal public plugin directory; workspace
@@ -267,7 +267,7 @@ Protect the integration boundary:
 
 ## Step 8: Verify and maintain the rollout
 
-Have a pilot user [start a new Work task and continue it on another device](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices).
+Have a pilot user [start a new cloud task in the desktop app and continue it on another device](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices).
 With the computer connected, check approvals, filesystem access, and network
 restrictions using an allowed action and a blocked action. Disconnect the
 computer and start another turn. Verify that the cloud container cannot access

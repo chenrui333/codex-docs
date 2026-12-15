@@ -13,7 +13,7 @@ Source: https://learn.chatgpt.com/docs/agent-configuration/subagents
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-ChatGPT Work and Codex can run subagent workflows by spawning specialized
+ChatGPT and Codex can run subagent workflows by spawning specialized
 agents in parallel and then collecting their results in one response. This can
 be particularly helpful for complex tasks that are highly parallel, such as
 codebase exploration or implementing a multi-step feature plan.
@@ -25,7 +25,7 @@ configurations and instructions for different tasks.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-ChatGPT Work exposes subagent workflows and activity to eligible accounts.
+ChatGPT exposes subagent workflows and activity to eligible accounts.
 
 </ContentModeSwitch>
 
@@ -43,7 +43,7 @@ consume more tokens than comparable single-agent runs.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT Work, ask ChatGPT to delegate independent work to subagents. The
+Ask ChatGPT to delegate independent work to subagents. The
 agents run in ChatGPT's hosted environment, and the chat shows their
 activity and results. At most intelligence levels, ask for delegation
 explicitly. With Ultra, ChatGPT can proactively delegate work when parallel
@@ -152,7 +152,7 @@ Different agents need different model and reasoning settings.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT Work, choose a model and an intelligence level from the composer.
+In ChatGPT, choose a supported model and reasoning level in the message box.
 Available intelligence levels can include **Light**, **Medium**, **High**,
 **Extra High**, and **Max**, depending on the selected model. **Ultra** is
 available only to eligible accounts and supported models. It uses maximum
@@ -289,7 +289,7 @@ Subagents inherit your current sandbox policy.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-ChatGPT Work runs subagents in its hosted environment and doesn't expose a
+For cloud tasks, ChatGPT runs subagents in its hosted environment and doesn't expose a
 local Codex sandbox or approval-mode control. Subagents use the tools available
 to the parent chat. Website and connector permissions remain
 tool-specific.

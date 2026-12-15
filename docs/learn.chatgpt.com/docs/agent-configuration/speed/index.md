@@ -15,29 +15,36 @@ Source: https://learn.chatgpt.com/docs/agent-configuration/speed
 
 > Illustration: An animated starfield illustrates Ultrafast mode.
 
-In ChatGPT Work and Codex, **Fast** and **Ultrafast** generate tokens faster
+In ChatGPT and Codex, **Fast** and **Ultrafast** generate tokens faster
 than **Standard** on the same model. Both can use more of your plan's
 allowance or credits.
 
 ## Choose a speed in the composer
 
-In ChatGPT Work on the web or in the Codex desktop app, open the model or
-effort picker at the bottom of the composer.
+To use Fast or Ultrafast with Sol in ChatGPT, select the model name above
+the slider, open **Older Models**, and choose **GPT-6.2 Sol Work**. The
+default **GPT-6.2 Sol** in ChatGPT uses Standard speed. If your workspace
+only gives you **Work Local** access, the Sol settings on the slider already
+use GPT-6.2 Sol Work.
+
+In ChatGPT on the web or in the Codex desktop app, open the model or effort
+picker in the composer. The speeds you see depend on your plan and permissions.
 
 - If **Ultrafast** is available to you, select the lightning bolt to open the
   speed menu, then choose a speed.
 - If your only options are **Standard** and **Fast**, selecting the lightning
   bolt switches between them immediately.
 
-In the advanced picker, select **Speed**. In ChatGPT Work on mobile, open the
+In the advanced picker, select **Speed**. In ChatGPT on mobile, open the
 model picker and use the speed setting.
 
 > Illustration: GPT-6.2 Astra speed picker with Standard, Fast, and Ultrafast.
 
 ## Fast mode
 
-You can use Fast mode with GPT-6.3 Astra and GPT-6.2 Sol. For the full list
-of supported models and their usage rates, see
+Fast mode is available with GPT-6.3 Astra, GPT-6.2 Sol in Codex, and
+GPT-6.2 Sol Work in ChatGPT. For the full list of supported models and their
+usage rates, see
 [Fast pricing](https://learn.chatgpt.com/docs/pricing?codex-pricing-speed=fast#speed-multipliers).
 
 With ChatGPT sign-in, you can also use Fast in the Codex CLI and IDE extension.
@@ -54,9 +61,10 @@ With ChatGPT sign-in, you can also use Fast in the Codex CLI and IDE extension.
   className="block scroll-mt-[var(--docs-scroll-offset)]"
 ></a>
 
-On GPT-6.2 Astra and GPT-6.2 Sol, Ultrafast generates tokens at up to
-4.5 times the speed of Standard on the same model. Choose Ultrafast in the
-[composer](#choose-a-speed-in-the-composer) in ChatGPT Work or the Codex app,
+On GPT-6.2 Astra and supported versions of GPT-6.2 Sol, Ultrafast generates
+tokens at up to 4.5 times the speed of Standard on the same model. For Sol,
+use **GPT-6.2 Sol Work** in ChatGPT or **GPT-6.2 Sol** in Codex. Choose Ultrafast in the
+[composer](#choose-a-speed-in-the-composer) in ChatGPT or the Codex app,
 or use the [Codex CLI](#codex-cli-controls).
 
 - **Pro.** On Pro $200, Ultrafast is available only with GPT-6.2 Sol in Codex.
@@ -67,7 +75,7 @@ or use the [Codex CLI](#codex-cli-controls).
   If you don't see it, ask your workspace owner to check
   [model access and Ultrafast permissions](#ultrafast-plan-and-workspace-requirements).
 
-ChatGPT Work and Codex share pricing, credits, and usage limits. See
+Usage depends on your plan and the speed you select. See
 [Ultrafast pricing](https://learn.chatgpt.com/docs/pricing?codex-pricing-speed=ultrafast#speed-multipliers)
 for included usage, purchased credits, and eligible pay-as-you-go rates.
 

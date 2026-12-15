@@ -26,12 +26,12 @@ Your dot can divide work among background agents that run in parallel and report
 
 New cloud threads appear in your desktop, web, and mobile apps, where you can open them and continue steering the work. Local Codex threads are available on the connected computer. For coding work that needs a particular repository and setup, your dot can use a Codex cloud environment you’ve created.
 
-| Task                         | How your dot can work with it                                                                           |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------- |
-| New local Work or Codex task | Create a task on a computer connected to your dot. Keep that computer online with the ChatGPT app open. |
-| Existing local Codex task    | Continue the task on a connected computer. Identify the task and what you want to change.               |
-| New cloud coding task        | Create a task in a Codex cloud environment you have already set up. Your computer can be offline.       |
-| Task your dot created        | Check results and send follow-up instructions using the task's original computer or cloud environment.  |
+| Task                            | How your dot can work with it                                                                           |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| New local ChatGPT or Codex task | Create a task on a computer connected to your dot. Keep that computer online with the ChatGPT app open. |
+| Existing local Codex task       | Continue the task on a connected computer. Identify the task and what you want to change.               |
+| New cloud coding task           | Create a task in a Codex cloud environment you have already set up. Your computer can be offline.       |
+| Task your dot created           | Check results and send follow-up instructions using the task's original computer or cloud environment.  |
 
 For cloud coding work, create the environment in Codex first, including its
 repository and setup configuration. Changing your dot's selected computer
@@ -70,7 +70,7 @@ For example:
 Ask your dot to confirm what it saved. Use **Scheduled** to review recurring
 work, or ask your dot to list, change, or cancel its scheduled tasks.
 
-Your dot can also read and edit your existing ChatGPT Work automations. Ask it
+Your dot can also read and edit your existing ChatGPT automations. Ask it
 to review what's scheduled or change a recurring task's instructions or timing.
 Identify the automation you want to change and ask it to confirm the update.
 

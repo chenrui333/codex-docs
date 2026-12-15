@@ -40,7 +40,7 @@ Dactyl
       </li>
       <li>
         [
-Devin*
+Devin
 ](https://app.devin.ai/login)
       </li>
       <li>
@@ -160,8 +160,9 @@ to the app, then look for the ChatGPT option in its account or billing settings.
 
 ## Use your ChatGPT plan
 
-Some apps also let you use your ChatGPT plan for eligible AI requests. It uses your
-Codex / ChatGPT work usage included in your plan.
+Some apps let you use your ChatGPT plan for eligible AI requests. These requests
+count toward the [usage allowance](https://learn.chatgpt.com/docs/pricing) your plan includes for Codex
+and eligible tasks in ChatGPT.
 
 When an app asks to use your plan, review the **Use your ChatGPT plan** permission
 and choose whether to allow it. Select **Continue** to proceed.
@@ -226,5 +227,3 @@ off ChatGPT plan usage for apps they've connected and used.
 ## For developers
 
 To add Sign in with ChatGPT to your app, start with the [Sign in with ChatGPT developer documentation](https://developers.openai.com/siwc).
-
-\* Devin does not support ChatGPT plan usage for ChatGPT Business plans.

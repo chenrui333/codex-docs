@@ -172,7 +172,7 @@ Review required apps separately: check workspace and role access, account sign-i
 
 #### For workspace admins: Migrate GPTs in bulk
 
-In ChatGPT Work, type **@** and select [ChatGPT Admin](https://learn.chatgpt.com/docs/enterprise/admin-plugin). Check that its Admin app shows **Connected**. For Codex, use the open or copy button on a prompt below. Review the prompt and selected plugin before sending.
+In ChatGPT, start a chat with access to plugins. Type **@** and select [ChatGPT Admin](https://learn.chatgpt.com/docs/enterprise/admin-plugin). Check that its Admin app shows **Connected**. For Codex, use the open or copy button on a prompt below. Review the prompt and selected plugin before sending.
 
 <a id="1-inventory-and-prioritize"></a>
 <a id="1-choose-the-gpts"></a>
@@ -443,7 +443,7 @@ Any included apps still require the appropriate app access and authorization. Co
 
   <ToggleSection title="Can employees use migrated plugins in Chat, or do they need Work?">
 
-Migrated plugins can be used in Chat when plugins are enabled for the user, as well as in Work. Available tools still depend on the plugin, workspace settings, and where it is used. For the creation and editing workflow and its prerequisites, see [Build plugins](https://learn.chatgpt.com/docs/build-plugins).
+You can use migrated plugins in ChatGPT when plugins are enabled for your account. Available tools still depend on the plugin, workspace settings, and where it is used. For the creation and editing workflow and its prerequisites, see [Build plugins](https://learn.chatgpt.com/docs/build-plugins).
 
 Check access for each task separately: using the plugin, creating or editing it, and sharing or publishing it. Before assigning maintainers, ask your admin to confirm that they can access the creation and editing experience; the built-in migration requirements do not answer that question.
 
@@ -501,7 +501,7 @@ Included apps retain their own access and action controls, so making a plugin av
 
 Converting a custom GPT to a plugin does not consume credits. Under credit-based pricing, editing or updating a plugin does consume credits. Conversion is separate from using the replacement plugin, so review the usage and costs of the workflow before rolling it out.
 
-Usage depends on whether the plugin runs in Chat or Work, the models and features involved, and your workspace’s agreement. Under credit-based pricing, Instant Chat is generally unlimited, but a request can switch to a reasoning model or use a feature that consumes credits. Work consumes credits based on the model and tokens used. Enterprise agreements billed in USD have different terms, including charges for Instant usage. Review your workspace’s [credit-based rate card](https://help.openai.com/en/articles/11481834) or [USD rate card](https://help.openai.com/en/articles/20001415) before rollout.
+Usage depends on the models and features the plugin uses and your workspace’s agreement. Under credit-based pricing, Instant Chat is generally unlimited, but a request can switch to a reasoning model or use a feature that consumes credits. Work consumes credits based on the model and tokens used. Enterprise agreements billed in USD have different terms, including charges for Instant usage. Review your workspace’s [credit-based rate card](https://help.openai.com/en/articles/11481834) or [USD rate card](https://help.openai.com/en/articles/20001415) before rollout.
 
 Review users’ effective usage limits and workspace spending controls separately. In a credit-based workspace, a zero overage limit prevents spending beyond the shared credit allocation; it does not prevent use of remaining credits. Usage alerts notify admins but do not stop usage. See [Manage usage limits and overages](https://help.openai.com/en/articles/20001001) for the controls that apply to your workspace.
 

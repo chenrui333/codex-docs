@@ -40,7 +40,7 @@ You can create a plugin by describing what you need in ChatGPT. The steps in thi
 
 ## Before you start
 
-These steps cover ChatGPT on the web when plugin creation and editing are enabled in your workspace. You can create and edit through a conversation in Chat or Work. When the visual editor is available in your workspace, you can also edit a plugin's details, skills, and bundled files directly.
+If your workspace allows plugin creation and editing, you can create or edit a plugin in a ChatGPT conversation on the web. If you have access to the visual editor, you can also edit the plugin’s details, skills, and bundled files directly.
 
 Have a specific task in mind, an example of a good result, and any reference files the plugin should use. If it needs an app, check that the app is allowed in your workspace and complete any required connection setup. A plugin does not give you additional access to that app's files, data, or actions.
 
@@ -50,16 +50,16 @@ You need **Use plugins** permission. For conversational creation or editing, Plu
 
 ## Using a plugin
 
-Use an installed plugin in Chat or Work when you want ChatGPT to follow its workflow or use its apps. Select it with an **@ mention** to choose the plugin for your task.
+Use an installed plugin when you want ChatGPT to follow its workflow or use its apps. Select it with an **@ mention** to choose the plugin for your task.
 
 1. Start a new conversation in ChatGPT.
 2. Type **@** in the message box, then begin typing the plugin’s name.
 3. Select the plugin under **Plugins** in the menu.
 4. Describe what you need, add any relevant files, and send your message.
 
-> Illustration: ChatGPT Work’s @ menu showing FAQ Practice Coach under Plugins and a separate Skills section after entering @faq.
+> Illustration: The ChatGPT @ menu showing FAQ Practice Coach under Plugins and a separate Skills section after entering @faq.
 
-_The @ menu in ChatGPT Work shows matching plugins and skills. Select a plugin under Plugins._
+_The @ menu in ChatGPT shows matching plugins and skills. Select a plugin under Plugins._
 
 If the plugin needs an app connection, follow the prompts to connect it. To find and install a plugin, see [Plugins](https://learn.chatgpt.com/docs/plugins).
 
@@ -73,7 +73,7 @@ This recording shows an initial plugin request and Plugin Creator’s first resp
 
 ### Step 1: Mention Plugin Creator
 
-Start a conversation in Chat or ChatGPT Work. Type **@**, search for **Plugin Creator**, and select it from the menu.
+Start a conversation in ChatGPT. Type **@**, search for **Plugin Creator**, and select it from the menu.
 
 ### Step 2: Describe the workflow
 
@@ -150,7 +150,7 @@ Install the plugin if prompted, then start a new conversation. Select it with an
 
 Check that the result follows your format, uses the right reference material, and identifies missing information. Then try a document with missing or unclear details and check that the summary identifies those gaps.
 
-If the plugin uses an app, check that it can access the information or actions the task requires. If you plan to use it in both Chat and Work, test it in each. Available tools and apps can differ.
+If the plugin uses an app, check that it can access the information or actions the task requires. Test it with the tools and workspace permissions your teammates will use.
 
 Keep a few example prompts to reuse after making changes.
 

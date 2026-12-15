@@ -1,15 +1,13 @@
 ---
 source_type: 'learn'
-source_area: 'learn_use_chatgpt'
-source_url: 'https://learn.chatgpt.com/docs/use-chatgpt'
+source_area: 'learn_get_started_with_chatgpt'
+source_url: 'https://learn.chatgpt.com/docs/get-started-with-chatgpt'
 source_kind: 'learn_markdown'
-codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
-codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# Use ChatGPT
+# Get started with ChatGPT
 
-Source: https://learn.chatgpt.com/docs/use-chatgpt
+Source: https://learn.chatgpt.com/docs/get-started-with-chatgpt
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
@@ -34,32 +32,29 @@ ChatGPT is an AI agent that you communicate with in natural language:
 
 ## Choose how you want to work
 
-Use Chat for a question or back-and-forth. Turn on Work in the switcher when you
-want ChatGPT to carry a larger task through to a reviewable result. Select Codex
-when you want developer views or more technical detail, especially for software
-development.
+Ask a question and follow up with a task in the same chat. For example,
+ask ChatGPT to summarize an interview, then turn the main findings into
+a presentation. Review the result and tell ChatGPT what to change.
 
-| Choose       | When you want to                              | Examples                                                                     |
-| ------------ | --------------------------------------------- | ---------------------------------------------------------------------------- |
-| Chat         | Work through something with ChatGPT           | Ask a question, search the web, brainstorm, draft a message, compare options |
-| ChatGPT Work | Define an outcome and get a reviewable result | Create a deck, analyze files, draft a report, build a project plan           |
-| Codex        | Use developer tools and see technical details | Debug code, run tests, review a PR, implement a feature                      |
+Use **Instant** for a quick reply. ChatGPT may spend more time reasoning
+through a complex request. You can also choose a setting yourself.
 
-Use Chat to ask questions, brainstorm, draft or revise text, summarize files,
-compare options, or clarify a larger task. In Codex, point to **New chat**, then
-select **Quick chat** when that option is available.
+- **On the web**, select the model or reasoning control in the message box.
+- **On desktop**, select **ChatGPT** and open the control in the message box. Select **Codex** for developer tools such as diffs and code review.
+- **On mobile**, tap the message box and open the reasoning control if it appears.
 
-When you need a finished, reviewable result, switch to **Work** and describe
-what it should include. See [Get started with ChatGPT
-Work](https://learn.chatgpt.com/docs/get-started-with-work) for example tasks, prompts, and best
-practices.
+The [models and settings](https://learn.chatgpt.com/docs/models) you see depend on your account.
+In supported chats, you can change the setting for a follow-up and keep
+your earlier messages. Temporary chats and custom GPTs can have different controls.
 
-### What ChatGPT Work can do
+<a id="what-chatgpt-work-can-do"></a>
 
-ChatGPT Work can plan a task, gather context, use tools, and carry the work
-through to a result you can review.
+### Delegate a task
 
-> Illustration: ChatGPT Work comparing vendors and producing a spreadsheet you can review.
+Describe the result you need and give ChatGPT the files or tools to do the work.
+See [Use ChatGPT for work](https://learn.chatgpt.com/docs/use-chatgpt-for-work) for example prompts.
+
+> Illustration: ChatGPT comparing vendors and producing a spreadsheet you can review.
 
 Ask it to:
 
@@ -95,21 +90,27 @@ Ask it to:
   change direction.
 
 Features depend on your plan, platform, region, rollout, and workspace
-  settings. Your workspace administrator can control access to ChatGPT Work,
-  plugins, browser use, and network access. ChatGPT Work and Codex share [usage
-  limits](https://learn.chatgpt.com/docs/pricing).
+  settings. Your workspace administrator can control access to tools for work,
+  plugins, browser use, and network access. See [pricing and
+  usage](https://learn.chatgpt.com/docs/pricing) for how higher reasoning and tools count toward your
+  plan.
 
-### Choose cloud or local work
+<a id="choose-cloud-or-local-work"></a>
 
-On the web, ChatGPT Work runs in a managed cloud environment. In the desktop
-app, you may also be able to choose where a task runs:
+### Where your task runs
 
-- **Cloud:** Run work in an isolated hosted environment. A task can keep going
-  after you close the desktop app and continue from the web or mobile app. Cloud
-  work can use uploaded files, connected tools, and approved websites.
-- **Work locally:** Use files, apps, or the browser on your computer. Local
-  work is available in the desktop app when enabled for your account or
-  workspace.
+On the web, tasks run in the cloud. You can close the desktop app and
+[continue a cloud chat on another device](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices).
+
+In a managed workspace, your permissions determine where new desktop tasks run.
+
+- **Work Cloud and Work Local.** New tasks run in the cloud automatically.
+  To use files or apps on your computer, your admin must also enable
+  [Allow local computer access](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#how-to-set-up-local-computer-access)
+  under **Work Cloud**. Keep your computer online and the desktop app open
+  for steps that need it.
+- **Work Local only.** Tasks run on your computer. Keep the desktop app open
+  while ChatGPT works.
 
 ChatGPT shows its progress and pauses when it needs information or approval.
 Review consequential actions before approving them, and check the final result
@@ -117,23 +118,24 @@ before you use or share it.
 
 <a id="compare-work-mode-and-codex-on-desktop"></a>
 
-### Compare ChatGPT Work and Codex on desktop
+<a id="compare-chatgpt-work-and-codex-on-desktop"></a>
 
-ChatGPT Work and Codex have overlapping capabilities. If you
+### Compare ChatGPT and Codex on desktop
+
+ChatGPT and Codex have overlapping capabilities. If you
 prefer Codex, you can keep using it for research, documents, presentations, and
 other knowledge work. When both are available to you, the desktop app changes
 the interface and how the agent presents its work.
 
 <ToggleSection title="Detailed comparison">
 
-| Difference          | ChatGPT in Desktop app                                                 | Codex in Desktop app                                              |
-| ------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| Where to start      | Select **ChatGPT**, then switch to **Work**                            | Select **Codex** in the product selector                          |
-| Chats you see       | See chats started with Chat on web and mobile, plus ChatGPT Work chats | Focus on Codex chats and development projects                     |
-| Quick chat          | Not available                                                          | When available, access ChatGPT chats from web and mobile in Codex |
-| Technical detail    | Hide technical details like Git or shell commands                      | See developer details, including diff and review views            |
-| Agent communication | Prefers nontechnical language and finished outputs                     | Can include technical and implementation details                  |
-| Pull requests pane  | Not available when using ChatGPT Work                                  | Available when enabled                                            |
+| Difference          | ChatGPT in the desktop app                                    | Codex in the desktop app                               |
+| ------------------- | ------------------------------------------------------------- | ------------------------------------------------------ |
+| Where to start      | Select **ChatGPT** and choose thinking effort in the composer | Select **Codex** in the product selector               |
+| Chats you see       | Open supported conversations from desktop, web, or mobile     | Focus on Codex chats and development projects          |
+| Technical detail    | Hide technical details like Git or shell commands             | See developer details, including diff and review views |
+| Agent communication | Prefers nontechnical language and finished outputs            | Can include technical and implementation details       |
+| Pull requests pane  | Not available in ChatGPT                                      | Available when enabled                                 |
 
 </ToggleSection>
 

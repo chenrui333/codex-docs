@@ -7,41 +7,41 @@ codex_cli_versions: ["0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.1
 codex_cli_versions_raw: ["codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# ChatGPT Work Overview
+# ChatGPT task overview
 
 Source: https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-ChatGPT Work and Codex share core execution, isolation, and permission
+Tasks in ChatGPT and Codex share core execution, isolation, and permission
 mechanisms, and fall within the same security boundaries that are part of your
 ChatGPT Business or Enterprise agreement. The capabilities and controls
 available to each experience depend on whether a task runs locally or in the
 cloud, its available tools, and applicable workspace policies.
 
-ChatGPT Work can complete multi-step tasks using a member's authorized files,
+ChatGPT can complete multi-step tasks using a member's authorized files,
 applications, and tools. With local computer access enabled, the cloud can
 coordinate a task that uses approved tools on a connected computer.
 
 > **Update the desktop app.** Users must update to the latest version of the ChatGPT desktop app for Local computer access with Work Cloud to take effect after it is enabled for their workspace.
 
-Availability and controls depend on your plan, workspace configuration, and rollout.
+When a member has both **Work Cloud** and **Work Local**, new tasks in ChatGPT run in the cloud. To let those tasks use the member’s computer, enable **Allow local computer access** under **Work Cloud**. Members with **Work Local** only continue to run tasks locally. Choosing a higher reasoning level doesn’t change those permissions.
 
     {"For general usage and availability, see "}
-    [{"ChatGPT Work and Codex"}](https://help.openai.com/articles/20001275)
+    [{"usage and availability for ChatGPT and Codex"}](https://help.openai.com/articles/20001275)
     {" in the Help Center."}
 
 For a focused review of hosted execution, connected-account permissions,
 browser and network settings, retention, and audit visibility, see
-[ChatGPT Work cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security).
+[ChatGPT cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security).
 
 For device access, local browser sessions, managed policies, and local data
 handling, see
-[ChatGPT Work local security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security).
+[ChatGPT local security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security).
 
 ## Execution isolation, files, and device access
 
-The files and tools available to ChatGPT Work depend on where Work is running,
+The files and tools available to ChatGPT depend on where the task runs,
 user permissions and admin configuration.
 
 ### Local Work
@@ -62,7 +62,7 @@ When [Library](https://help.openai.com/en/articles/20001052-file-storage-and-lib
 See [Code and shell sandboxing](https://learn.chatgpt.com/docs/sandboxing?surface=web), [Creating and editing documents, spreadsheets, and presentations](https://help.openai.com/en/articles/20001278-creating-and-editing-documents-spreadsheets-and-presentations-with-chatgpt-work), and [File storage and Library in ChatGPT](https://help.openai.com/en/articles/20001052-library-for-chatgpt).
 
 For task eligibility and the experience on each device, see
-[Continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices).
+[Continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices).
 
 ## Enable and govern Local computer access with Work Cloud
 
@@ -80,7 +80,7 @@ Keep orchestrator controls, including approvals and web search, in Global. Use t
 
 Before disabling access, review [what to tell affected users](https://learn.chatgpt.com/docs/enterprise/admin-setup#if-you-need-to-turn-local-computer-access-off).
 
-Local computer access with Work Cloud does not change Codex configuration behavior or combine Work history with Codex history. See [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration) and the [Work admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq).
+Codex keeps its own configuration and conversation history when you enable local computer access with Work Cloud. See [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration) and the [Work admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq).
 
 ## Network access and external destinations
 
@@ -115,7 +115,7 @@ which limit incoming access to the ChatGPT workspace or Compliance API.
 
 The
 [Cloud Browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt)
-is one of the tools ChatGPT Work can use and is distinct from the
+is one of the tools ChatGPT can use and is distinct from the
 [In-app Browser](https://help.openai.com/en/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app).
 It operates remotely and uses a browser session separate from the user's local
 browser. It can't access local tabs, extensions, browsing history, saved
@@ -161,7 +161,7 @@ For Enterprise and Edu workspaces, plugins and their underlying apps are off by
 default. For Business workspaces, plugins and apps are on by default. Making a
 plugin available doesn't automatically enable its required app or grant access
 to an account. The required connection must be authorized for an individual,
-shared, or agent-owned account before ChatGPT Work can access it. A shared or
+shared, or agent-owned account before ChatGPT can access it. A shared or
 agent-owned connection uses the connected account's source-system permissions,
 which can differ from the requesting user's permissions.
 
@@ -184,12 +184,12 @@ See
 
 ## Privacy and data handling
 
-ChatGPT Work follows the privacy, security, and data-handling policies applicable to your ChatGPT workspace. Local computer access with Work Cloud does not provide strict zero data retention. For current regional availability and coverage requirements, consult the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). Conversations, uploaded files, generated files, connected applications, and browser data can have different retention and deletion rules. If `enforce_residency` is enabled in any cloud policy, **Allow local computer access** is disabled for both Work and dots. This safeguard does not configure workspace residency or, by itself, disable Work Cloud or dots.
+ChatGPT follows the privacy, security, and data-handling policies applicable to your ChatGPT workspace. Local computer access with Work Cloud does not provide strict zero data retention. For current regional availability and coverage requirements, consult the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). Conversations, uploaded files, generated files, connected applications, and browser data can have different retention and deletion rules. If `enforce_residency` is enabled in any cloud policy, **Allow local computer access** is disabled for both Work and dots. This safeguard does not configure workspace residency or, by itself, disable Work Cloud or dots.
 
 For details, see [Enterprise privacy](https://openai.com/enterprise-privacy/),
 [Chat and file retention policies](https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt),
 [Data residency and inference residency](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt),
-and the [ChatGPT Work Admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq).
+and the [ChatGPT Admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq).
 
 ### Retention depends on the data type
 
