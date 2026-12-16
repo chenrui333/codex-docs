@@ -99,6 +99,35 @@ procedures:
 - [User lifecycle management](https://learn.chatgpt.com/docs/enterprise/user-lifecycle)
 - [Authentication](https://learn.chatgpt.com/docs/auth)
 
+### Model defaults when Chat and Work come together
+
+During the opt-in Enterprise beta, eligible members use one model picker
+for Chat and Work. Their existing permissions still apply. In
+**Admin Console > Workspace settings > Models**, review the
+[starting defaults](https://learn.chatgpt.com/docs/enterprise/workspace-model-availability#set-a-clear-starting-experience-for-employees)
+and [reasoning and speed limits](https://learn.chatgpt.com/docs/enterprise/workspace-model-availability#set-reasoning-and-speed-limits)
+for each role.
+
+Members with Work access keep their Work defaults. They can select Instant,
+but you can't set it as their workspace default.
+
+- **Work Cloud, with or without Work Local.** For Sol reasoning levels,
+  the slider defaults to **GPT-6.2 Sol**.
+  Members with access to **Fast** or **Ultrafast** can use those speeds by
+  selecting **Older models** → **GPT-6.2 Sol Work** in the model picker.
+- **Work Local only.** Tasks run on the member's computer. The latest
+  ChatGPT desktop app uses **GPT-6.2 Sol Work** by default for Sol reasoning
+  levels. On the web, members can use Instant only.
+- **Chat only.** Members keep their Chat default and can use Instant and
+  any Chat Thinking options still available to their role. The preview
+  doesn't grant Work access.
+
+If a role has both Work Cloud and Work Local, new desktop tasks run in the
+cloud. Members can't switch those tasks to local execution. If they need
+files on their computer, check
+[Allow local computer access](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#enable-local-computer-access)
+for their role. Work Local alone doesn't grant cloud tasks access to local files.
+
 Test sign-in and feature access with a member who has the intended permissions. Workspace access doesn't grant repository, file, or action access
 in a connected service.
 

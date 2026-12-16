@@ -22,8 +22,8 @@ still talking.
 
 ## Access
 
-Skydive is rolling out gradually in the ChatGPT desktop app for macOS.
-Eligible accounts may not have access yet.
+Skydive is available in the ChatGPT desktop app for Mac on macOS 26 or
+later.
 
 - **ChatGPT Pro:** Default model speed is available on Pro 100, Pro 200, and
   Pro 500. Fastest is available only on Pro 500. At launch, Skydive is

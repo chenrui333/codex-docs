@@ -43,6 +43,25 @@ Apply the organization's access, storage, and retention policy instead of
 assuming that an export has the same privacy characteristics as an aggregated
 dashboard.
 
+### Read Chat and Work usage in the combined view
+
+In **Admin Console > Permissions**, look for **Try new admin experience
+for unified Chat and Work** under the saved preview setting. If available,
+select it to preview reports without enrolling members in the beta.
+In the banner, select **View usage overview**, then open **Chat**.
+
+{/* Match the capitalization of the two chart labels in the Admin Console. */}
+
+Under **Daily active users**, select **Group by type** to compare
+**Non-agentic Chat** (Instant) with **Agentic Chat** (higher reasoning).
+
+A member who uses both modes on the same day can appear in both groups.
+Adding the two counts can overstate the number of unique users. To review
+Codex activity, open the **Codex** tab.
+
+These counts measure activity. To estimate costs, check
+[how your plan bills each request](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost#explain-usage-in-the-combined-composer).
+
 ## Review Codex analytics
 
 The authenticated [Codex analytics dashboard](https://admin.openai.com/analytics/codex)

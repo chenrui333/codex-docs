@@ -340,6 +340,61 @@
       "id": "db9accf0ec64a67e4b592c221a51b102fbb3ec3793cfac5f37c87ab6cd3b8f34",
       "observed_at": "2026-12-16T05:40:27+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md": {
+            "after": "fe80e18438306ccd3cf5b66c414defdafaab3f0dd3dbbee731e03cbe514a66b2",
+            "before": "e7b1dcc04fa307dd05131676fa59c22ab4610f0d9473cf36e8b65ff8ac2e20aa"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost/index.md": {
+            "after": "35b43ba30c78be954d3a047157346c398b4aede462568b68020e091ee33bda59",
+            "before": "983a08c0a82b785dfa36e143fb77a82120f556f43685ead5358ade35d2d2a2f2"
+          },
+          "learn.chatgpt.com/docs/enterprise/workspace-analytics/index.md": {
+            "after": "cd8f3bc935c6e478b9422782db6be8d1cdfc53fb7b5e24a179ce8e536830e30a",
+            "before": "4cd28e1bdeff7ef97598b6fdd7ae960d293a233be944d97942e1985d788f169e"
+          },
+          "learn.chatgpt.com/docs/features/skydive/index.md": {
+            "after": "acf382b3dc0251d1586d17b6b252859347d88ec88324818ef11aeb2623ad6bc2",
+            "before": "ad55a47523af934fe95cbf7a82c6dd27267580e9561750dba5e7cb8871bc8236"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.178.0",
+          "codex_cli_source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+          "codex_cli_version": "0.178.0",
+          "codex_cli_version_raw": "codex-cli 0.178.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost/index.md",
+          "learn.chatgpt.com/docs/enterprise/workspace-analytics/index.md",
+          "learn.chatgpt.com/docs/features/skydive/index.md"
+        ]
+      },
+      "id": "6e9b493a66a4407336d5fbe29bcae44ff146a366cc2faf96c057c2ca6b7bd08a",
+      "observed_at": "2026-12-16T05:41:27+00:00",
+      "previous_id": "db9accf0ec64a67e4b592c221a51b102fbb3ec3793cfac5f37c87ab6cd3b8f34"
     }
   ],
   "schema_version": 1

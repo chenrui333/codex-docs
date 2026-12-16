@@ -69,6 +69,25 @@ eligible usage from the shared workspace allocation. See
 
 If your Enterprise agreement instead specifies usage-based billing in USD, use the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing) and your agreement. Don't apply the credit calculation to a USD-billed workspace or treat consumed credits as an additional invoice charge.
 
+### Explain usage in the combined composer
+
+In the combined Chat and Work experience, two requests in the same chat
+can have different rates. For example, a member with Work Cloud access
+asks ChatGPT to summarize an agenda with Instant, then turns the summary
+into slides using Medium reasoning.
+
+- **Credit-based plans.** The Instant text summary uses no workspace credits.
+  The slide task uses credits based on the Work model's token rates.
+  See the [Enterprise credit rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-for-enterprise-and-edu-credit-based-pricing).
+- **Plans billed in USD.** You pay for both requests at the token rates
+  of the model that handles each request.
+  See the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing).
+
+With Work access, Medium and higher reasoning levels use Work token rates
+even for text replies. If ChatGPT switches from Instant to higher reasoning,
+check which model handled each step. For custom or legacy pricing, check
+your agreement or ask your account team.
+
 ## When usage affects your bill
 
 Whether eligible Work usage results in an additional charge depends on your
