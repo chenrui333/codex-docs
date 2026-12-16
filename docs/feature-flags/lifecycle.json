@@ -117,6 +117,11 @@
     },
     {
       "enabled": false,
+      "key": "chatgpt_account_switching",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "chronicle",
       "stage": "under development"
     },
@@ -537,6 +542,11 @@
     },
     {
       "enabled": false,
+      "key": "host_skills_read",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "image_detail_original",
       "stage": "removed"
     },
@@ -767,6 +777,11 @@
     },
     {
       "enabled": false,
+      "key": "pathless_host_skills",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "per_environment_context",
       "stage": "under development"
     },
@@ -818,6 +833,11 @@
     {
       "enabled": false,
       "key": "prefer_mxc",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "prefer_search_mcp",
       "stage": "under development"
     },
     {
@@ -914,6 +934,11 @@
       "enabled": true,
       "key": "retain_client_tool_outputs",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "reuse_executor_config_for_mcp",
+      "stage": "under development"
     },
     {
       "enabled": false,
@@ -1111,14 +1136,14 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "tui_extensions_statusline",
-      "stage": "experimental"
+      "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "tui_multi_backend",
-      "stage": "experimental"
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -1246,7 +1271,7 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.177.4",
+  "codex_cli_version": "codex-cli 0.178.0",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
@@ -1333,6 +1358,7 @@
       "background_paginated_rollout_migration",
       "bedrock_setup_wizard",
       "catalog_apps_instructions",
+      "chatgpt_account_switching",
       "chronicle",
       "cli_daybreak",
       "cli_resume_account_check",
@@ -1410,6 +1436,7 @@
       "guardianv3",
       "guardianv3.shadow_enabled",
       "hide_model_catalog_in_context",
+      "host_skills_read",
       "image_detail_original",
       "image_generation",
       "image_generation_animation",
@@ -1446,11 +1473,13 @@
       "omit_skill_descriptions",
       "omit_tool_namespace_descriptions",
       "output_token_replay",
+      "pathless_host_skills",
       "per_environment_context",
       "plugin_discovery_prefetch",
       "plugin_hooks",
       "powershell_shell_version",
       "prediction_preserve_parent_tools",
+      "prefer_search_mcp",
       "psp",
       "realtime_frames_local",
       "reasoning_effort_override",
@@ -1467,6 +1496,7 @@
       "restored_history_prewarm",
       "retain_client_developer_messages",
       "retain_client_tool_outputs",
+      "reuse_executor_config_for_mcp",
       "rollout_budget",
       "runtime_agent_instances",
       "runtime_metrics",
@@ -1531,9 +1561,7 @@
       "experimental": [
         "analytics_plan_history",
         "login_shell_package_path",
-        "respect_system_proxy",
-        "tui_extensions_statusline",
-        "tui_multi_backend"
+        "respect_system_proxy"
       ],
       "removed": [
         "apply_patch_freeform",
@@ -1629,6 +1657,8 @@
         "system_proxy_fallback",
         "tool_call_mcp_elicitation",
         "tool_suggest",
+        "tui_extensions_statusline",
+        "tui_multi_backend",
         "tui_workspace",
         "unbounded_connection_retries",
         "unified_exec_tty",
@@ -1648,6 +1678,7 @@
         "async_compaction_root_only",
         "background_paginated_rollout_migration",
         "catalog_apps_instructions",
+        "chatgpt_account_switching",
         "chronicle",
         "cli_resume_account_check",
         "code_mode",
@@ -1696,6 +1727,7 @@
         "guardianv2_decisions_comparison",
         "guardianv3",
         "guardianv3.shadow_enabled",
+        "host_skills_read",
         "image_generation_animation",
         "image_resize_notice",
         "incremental_exec_tools",
@@ -1713,13 +1745,16 @@
         "omit_app_server_notification_media",
         "omit_tool_namespace_descriptions",
         "output_token_replay",
+        "pathless_host_skills",
         "per_environment_context",
         "powershell_shell_version",
+        "prefer_search_mcp",
         "psp",
         "realtime_frames_local",
         "request_permissions_tool",
         "restored_history_prewarm",
         "retain_client_developer_messages",
+        "reuse_executor_config_for_mcp",
         "rollout_budget",
         "runtime_agent_instances",
         "runtime_metrics",
@@ -1809,7 +1844,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
+  "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -1991,6 +2026,14 @@
       "stage_from_source": "stable"
     },
     "catalog_apps_instructions": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "chatgpt_account_switching": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2682,6 +2725,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "host_skills_read": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "image_detail_original": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op so old wrappers can still pass `--enable image_detail_original`.",
       "compatibility_flag": true,
@@ -3056,6 +3107,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "pathless_host_skills": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "per_environment_context": {
       "compatibility_flag": false,
       "configurable": true,
@@ -3140,6 +3199,14 @@
       "stage_from_source": "stable"
     },
     "prefer_mxc": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "prefer_search_mcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -3306,6 +3373,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "reuse_executor_config_for_mcp": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "rollout_budget": {
       "compatibility_flag": false,
@@ -3635,18 +3710,18 @@
     "tui_extensions_statusline": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "experimental"
+      "stage_from_source": "stable"
     },
     "tui_multi_backend": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "experimental"
+      "stage_from_source": "stable"
     },
     "tui_workspace": {
       "compatibility_flag": false,
@@ -3856,13 +3931,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "74acf4d9298b0def5e24015da28ab9c83db0745072c9d32c4db6f629db5ece88",
-    "features_rs_sha256": "1120c841461eec687599ee29d82780270751b07d796ce5bf558c61f04e5639fc"
+    "client_rs_sha256": "78672ea7086b316dce7ae7b4d5af25376ebd2af0fe9cd86adfd76a40a79a55f6",
+    "features_rs_sha256": "b50688afed5d7fcc38e19b386c7b5879b985d8a0d5aa0376608efacd796c0e78"
   },
-  "source_ref": "rust-v0.177.4",
+  "source_ref": "rust-v0.178.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/50c90d2e9294930c2a5ee77eb106498f1e2a096e/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/1009efd55b938f3e7c7e04d2ca19e4e54b2d389d/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/1009efd55b938f3e7c7e04d2ca19e4e54b2d389d/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,
