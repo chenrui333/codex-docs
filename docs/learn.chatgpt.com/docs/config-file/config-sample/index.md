@@ -21,6 +21,10 @@ Where enabled for your workspace, Local computer access with Work Cloud supports
 
 Use this example configuration as a starting point. It includes most keys Codex reads from `config.toml`, along with default behaviors, recommended values where helpful, and short notes.
 
+The sample shows the built-in `approvals_reviewer` default for the CLI. Your
+system configuration or workspace policy can change it. For the desktop app, see
+[Permissions](https://learn.chatgpt.com/docs/permission-modes).
+
 For explanations and guidance, see:
 
 - [Config basics](https://learn.chatgpt.com/docs/config-file/config-basic)

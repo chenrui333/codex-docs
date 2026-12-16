@@ -45,7 +45,9 @@ The orchestrator coordinates the task. An executor is the computer or cloud cont
 
 ### Orchestrator controls
 
-Configure these controls in Global. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Environment overrides apply to supported execution settings and cannot override orchestrator controls. Of the approval, web search, app, MCP, plugin, and rule requirements listed below, only **Allowed approval policies** and **Allowed web search modes** have dedicated controls in the Agent Security UI. Configure the other fields through TOML.
+Configure these controls in Global. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Environment overrides apply to supported execution settings and cannot override orchestrator controls.
+
+Use the controls for approval policies, **Allowed approval reviewers**, and web search modes where available. Configure the other requirements in this table through TOML. To set a default reviewer, require manual approval, or customize the reviewer's rules, see [Configure Auto-review policy](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-auto-review-policy).
 
 | Control                          | What this controls                                                                 | `requirements.toml` fields                                                                                      |
 | -------------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |

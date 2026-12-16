@@ -44,11 +44,11 @@ For Work with local access and dots, supported Global policy applies to the shar
 #### Exposed in the Agent Security UI
 
 - Allowed approval policies
+- Allowed approval reviewers (`allowed_approvals_reviewers`)
 - Allowed web search modes
 
 #### Configured through TOML
 
-- `allowed_approvals_reviewers`
 - `auto_review`
 - `guardian_policy_config`
 - `apps`
@@ -208,7 +208,7 @@ Set `model` to one available to your signed-in account or workspace. See
       key: "approvals_reviewer",
       type: "user | auto_review",
       description:
-        "Who reviews eligible approval prompts under `on-request` or granular approval policies. Defaults to `user`; `auto_review` uses the reviewer subagent. This setting doesn't change sandboxing or review actions already allowed inside the sandbox.",
+        "Who reviews eligible requests under `on-request` or granular policies. Use `user` for manual review or `auto_review` for automatic review. The CLI uses `user` unless configuration or policy overrides it. On desktop, Codex defaults to `auto_review` unless you've chosen a setting or a workspace approval policy applies. This setting doesn't change the sandbox.",
     },
     {
       key: "auto_review.policy",

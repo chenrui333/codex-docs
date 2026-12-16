@@ -40,7 +40,7 @@ winget install --id 9PLM9XGG6VKS -s msstore
 
 ## Native sandbox
 
-The ChatGPT desktop app on Windows supports a native [Windows sandbox](https://learn.chatgpt.com/docs/windows/windows-sandbox#windows-sandbox) when the agent runs in PowerShell, and uses Linux sandboxing when you run the agent in [Windows Subsystem for Linux 2 (WSL2)](#windows-subsystem-for-linux-wsl). To apply sandbox protections in either mode, select **Ask for approval** beneath the composer before sending messages to Codex.
+The ChatGPT desktop app on Windows supports a native [Windows sandbox](https://learn.chatgpt.com/docs/windows/windows-sandbox#windows-sandbox) when the agent runs in PowerShell, and uses Linux sandboxing when you run the agent in [Windows Subsystem for Linux 2 (WSL2)](#windows-subsystem-for-linux-wsl). Both [permission modes](https://learn.chatgpt.com/docs/permission-modes), **Ask for approval** and **Approve for me**, keep sandbox protections in place in either environment.
 
 Running Codex in full access mode means Codex is not limited to your project
   directory and might perform unintentional destructive actions that can lead to

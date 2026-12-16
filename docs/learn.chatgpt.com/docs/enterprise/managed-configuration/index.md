@@ -101,6 +101,7 @@ configuration. Switch back with **Use settings controls** to keep experimenting.
 | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | [Restrict browser and native-app access](#control-browser-and-computer-use)                       | **Requirements** > **Desktop feature availability**, **Site rules**, and **App rules** | Controls which supported desktop capabilities are available and which sites or apps they can access.      |
 | [Limit approval, sandbox, or web search choices](#set-approval-sandbox-and-web-search-guardrails) | **Requirements** > **Policy guardrails**                                               | Restricts the choices available to supported clients.                                                     |
+| [Choose who reviews approval requests](#configure-auto-review-policy)                             | **Defaults** or **Requirements**                                                       | Sets a starting reviewer or limits members' choice of reviewers.                                          |
 | [Set starting approval, permission, search, or tool behavior](#set-configuration-defaults)        | **Defaults**                                                                           | Sets values members can change within enforced requirements.                                              |
 | [Restrict command network destinations](#configure-network-access)                                | **Requirements** > **Network use controls**                                            | Applies managed networking rules to supported command traffic. It isn't a workspace-wide internet switch. |
 | [Configure plugins and managed hooks](#configure-plugins-and-managed-hooks)                       | **Edit as TOML**                                                                       | Lets you configure supported policy fields that have no dedicated visual control.                         |
@@ -421,7 +422,7 @@ disable SSH remote connections.
 
 ## Set approvals and execution permissions
 
-Use this section to set approval behavior, permission boundaries, and starting defaults. Begin with [Policy guardrails](#set-approval-sandbox-and-web-search-guardrails) and [Defaults](#set-configuration-defaults). The later tasks explain TOML requirements for reviewer enforcement, custom permission profiles, filesystem restrictions, host overrides, and command rules.
+Use [Policy guardrails](#set-approval-sandbox-and-web-search-guardrails) to limit when Codex can request approval. [Choose who reviews those requests](#configure-auto-review-policy) separately. You can set a starting reviewer under [Defaults](#set-configuration-defaults) or require a reviewer for everyone covered by the policy.
 
 ### Admin-enforced requirements (requirements.toml)
 
@@ -532,22 +533,54 @@ for examples and security tradeoffs.
 
 ### Configure Auto-review policy
 
-To make Auto-review the default, select **Global** > **Defaults** > **Command execution** > **Approval reviewer**. Users can still choose another permitted
-reviewer. To require Auto-review or replace the reviewer policy, select
-**Edit as TOML** and edit Global `requirements.toml`. Browser actions have
-separate Auto-review controls.
+In the ChatGPT desktop app, Codex defaults to **Approve for me** for members
+who haven't chosen an approval setting and aren't covered by a workspace
+approval policy. If your existing policy already sets the behavior you want,
+you don't need to change it.
 
-The following example requires Auto-review for eligible approval requests.
-To also allow manual approval, include `"user"` in `allowed_approvals_reviewers`.
+In **Admin Console** > **Agent security**, open **Workspace default** or select
+a policy under **Overrides** for specific members. Keep approval settings in
+**Global**.
+
+| Goal                                                   | What to select                                                                                         |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| Start with **Ask for approval** and let members switch | Under **Defaults** > **Command execution** > **Approval reviewer**, select **User**.                   |
+| Start with **Approve for me** and let members switch   | In the same **Approval reviewer** setting, select **Automatic review**.                                |
+| Require manual review                                  | Under **Requirements** > **Policy guardrails** > **Allowed approval reviewers**, select only **User**. |
+| Require Auto-review                                    | Under **Allowed approval reviewers**, select only **Automatic review**.                                |
+
+To let members switch, allow both reviewers. If your workspace uses dots,
+allow **Ask when needed** under **Approval policies** and **Automatic review**
+under **Allowed approval reviewers**. Neither has to be the default.
+
+To require review, also select only **Ask when needed** under **Approval
+policies**. Actions that already have permission can still run without
+review. [Browser actions](#control-browser-and-computer-use) have separate
+Auto-review controls.
+
+Select **Save changes**, then [verify the policy on a member's device](#confirm-the-admin-and-employee-experience).
+
+#### Set reviewer requirements in TOML
+
+To set reviewer requirements directly, select **Edit as TOML**. This
+example in Global `requirements.toml` requires Auto-review for eligible requests.
 
 ```toml
 allowed_approval_policies = ["on-request"]
 allowed_approvals_reviewers = ["auto_review"]
 ```
 
-To replace the entire policy, use `guardian_policy_config`. See
-[Auto-review configuration](https://learn.chatgpt.com/docs/sandboxing/auto-review#configuration) for
-the default policy and how to prepare a replacement.
+To require manual review, replace `"auto_review"` with `"user"` in
+`allowed_approvals_reviewers`. To allow either reviewer, include both values.
+
+#### Customize the reviewer's rules
+
+For example, you might allow Codex to read production logs for an investigation
+while denying requests to restart a production service. Start with the
+[full Auto-review policy](https://learn.chatgpt.com/docs/sandboxing/auto-review#configuration), edit the
+relevant rules, and set `guardian_policy_config` in Global `requirements.toml`
+to the complete policy text. This replaces the default policy, so include every rule
+you want to keep. The managed policy takes precedence over local reviewer rules.
 
 ### Control available permission profiles
 
@@ -1153,7 +1186,7 @@ For local execution, MDM and legacy managed-device requirements rank above Agent
 
 Requirements impose constraints, while configuration defaults supply starting values. For Work with local access and dots, supported Global policy applies through the shared cloud orchestrator when managed policy is enabled. Applicable local `requirements.toml` requirements govern execution on a connected computer. Work cloud containers and dots cloud computers use their own execution configuration and requirements, rather than the managed environment bundle used by other executor types. Local execution restrictions do not automatically apply to these cloud computers. Review cloud capability permissions and test local and cloud execution separately.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the field list and execution scope.
 
 ### Cloud-managed requirements
 

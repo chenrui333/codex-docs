@@ -13,104 +13,96 @@ Source: https://learn.chatgpt.com/docs/sandboxing/auto-review
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Auto-review sends eligible approval requests to a separate reviewer agent.
-Your sandbox, command rules, and tool settings determine which actions need
-approval. The reviewer decides whether those actions can proceed.
+With **Approve for me**, Codex can keep working without interrupting you for
+every approval. A separate AI reviewer checks what a proposed action would do,
+whether it matches your request, and whether your workspace policy allows it.
+If the reviewer approves, Codex continues. If it declines, Codex can try a
+safer approach or pause to ask for your input.
 
-Auto-review only applies when approvals are interactive. In practice, that
-  means `approval_policy = "on-request"` or a granular approval policy that
-  still surfaces the relevant prompt category. With `approval_policy = "never"`,
-  there is nothing to review.
-
-In the ChatGPT desktop app, selecting an approved Daybreak model
-automatically switches the permissions control to **Approve for me** when that
-mode is available for your account and allowed by organization policy. This
-also applies when you use the desktop app's `/model` command. If that mode
-isn't available, the current permission mode stays unchanged. Model selection
-never overrides managed organization requirements.
-
-Before enabling **Full Access** for an approved security model, the
-ChatGPT desktop app shows a model-specific warning about dangerous actions. The
-warning recommends **Approve for me** instead and links to
-[reviewer-policy configuration](#configuration). The warning doesn't restore
-the sandbox boundary or override organization policy.
+In the ChatGPT desktop app, **Approve for me** is the default for Codex.
+If you've already chosen an approval setting or a workspace approval policy
+applies to you, your setting stays the same.
+ChatGPT plans exclude eligible Auto-review checks from Codex usage limits.
 
 ## Select Auto-review
 
-In the desktop app, choose **Approve for me** from the permissions control
-below the composer. Check that it's selected for the current chat. See
-[Permissions](https://learn.chatgpt.com/docs/permission-modes) for mode selection and troubleshooting.
+In the desktop app, open the permissions control below the composer to see
+the permission mode for the current chat. Select **Approve for me** for
+Auto-review or **Ask for approval** to review requests yourself. With the
+standard workspace settings, both modes use the same sandbox.
 
-For the CLI or a local Codex configuration, set
+If you don't see **Approve for me**, follow the
+[permission troubleshooting steps](https://learn.chatgpt.com/docs/reference/troubleshooting#approve-for-me-is-missing-or-disabled).
+
+If you see **Let Codex approve requests?**, select **Yes, allow** to use
+Auto-review or **Cancel** to keep reviewing requests yourself.
+
+Workspace admins can [set a default, require a reviewer, or customize the
+reviewer's rules](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-auto-review-policy).
+
+The CLI asks you to review requests unless your configuration or a managed
+policy selects another reviewer. To use Auto-review, set
 `approvals_reviewer = "auto_review"` with an eligible interactive approval
-policy, such as `approval_policy = "on-request"`. Changing the approval policy
-alone doesn't select the reviewer. Administrators can
-[require Auto-review](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-auto-review-policy)
-for their organization.
+policy, such as `approval_policy = "on-request"`. A granular policy can also
+send requests for the categories it allows. With `approval_policy = "never"`,
+Codex doesn't send interactive approval requests to the reviewer.
 
 ## How Auto-review works
 
-1. The main agent proposes an action, such as running a command.
-2. If the action needs approval, Codex creates a request.
-3. If `approvals_reviewer = "auto_review"`, Codex routes that approval request
-   to a separate reviewer agent instead of stopping for a person.
-4. The reviewer decides whether the action should run and returns a rationale.
-5. If the action is approved, execution continues. If it is denied, the main
-   agent is instructed to find a materially safer path or stop and ask the
-   user.
+Suppose you ask Codex to run your project's tests. It can run a test command
+that your sandbox and rules already allow. If the tests need to download a
+missing dependency and network access requires approval, the reviewer can
+check the destination and how the download relates to your request. An
+explicit network deny rule still blocks the download.
+
+In the desktop app, check the action in the chat for a decision such as
+**Auto-review approved** or **Auto-review denied**.
+The reviewer can make mistakes. Keep your sandbox and workspace
+restrictions in place and check the results of sensitive tasks.
 
 ## When it triggers
 
-Auto-review evaluates approval requests that would otherwise pause for a human.
-These include:
+Your sandbox, command rules, and tool settings determine which actions need
+approval. Most actions that already have permission run without a separate
+review. Some permission grants still require a check each time Codex uses
+them. The following actions can trigger Auto-review.
 
 - Shell or exec tool calls that request escalated sandbox permissions.
 - Commands that match a [command rule](https://learn.chatgpt.com/docs/agent-configuration/rules) with
   `decision = "prompt"`, including commands inside the sandbox.
-- Network requests to destinations that require approval. An explicit network
-  deny rule blocks the request.
+- Network requests to destinations that require approval.
 - File edits outside the allowed writable roots.
 - MCP or app tool calls that require approval based on their tool annotations
   or configured approval mode.
-
-Actions that already have permission to run proceed without review.
 
 Computer Use app-level access prompts go directly to the user. Eligible
 Computer Use tool calls can separately trigger Auto-review.
 
 ## What Auto-review blocks
 
-At a high level, Auto-review is designed to block actions such as:
+Auto-review can block actions that put your data or systems at risk.
 
-- sending private data, secrets, or credentials to untrusted destinations
-- probing for credentials, tokens, cookies, or session material
-- broad or persistent security weakening
-- destructive actions with significant risk of irreversible damage
+- Sending private data, secrets, or credentials to untrusted destinations.
+- Probing for credentials, tokens, cookies, or session material.
+- Weakening security across a system or leaving protections disabled.
+- Making destructive changes that could cause irreversible damage.
 
 See [Configuration](#configuration) for the default rules and how to customize them.
 
 ## What the reviewer sees
 
-The reviewer evaluates the specific action that triggered the approval request.
-
-The reviewer sees a compact transcript plus the exact approval request. That
-typically includes user messages, surfaced assistant updates, relevant tool
-calls and tool outputs, and the action now being proposed for approval. It can
-also perform read-only checks, such as inspecting a directory before approving
-its deletion.
-
-Hidden assistant reasoning is not included. Auto-review sees retained
-chat items and tool evidence, not private chain-of-thought.
+The reviewer sees the exact approval request and a short transcript. This
+typically includes your messages, visible assistant updates, and relevant
+tool calls and results. The transcript excludes hidden assistant reasoning.
+The reviewer can also run read-only checks, such as inspecting a directory
+before approving its deletion.
 
 ## Denials and failure behavior
 
-An explicit denial is not treated like an ordinary sandbox error. Codex returns
-the review rationale to the main agent and adds a stronger instruction:
-
-- Do not pursue the same outcome via workaround, indirect execution, or policy
-  circumvention.
-- Continue only with a materially safer alternative.
-- Otherwise, stop and ask the user.
+When the reviewer denies an action, Codex receives the reason and instructions
+to try a safer approach or stop and ask you. It must not work around the
+denial. If the review times out, the action doesn't run. A timeout alone
+doesn't mean the action was unsafe.
 
 For most models, the Codex CLI interrupts the turn after 3 consecutive denials
 or 10 denials in the last 50 reviews in that turn. For models designated for
@@ -119,29 +111,19 @@ cybersecurity, the CLI interrupts the turn on the first denial.
 Any other review outcome resets the consecutive-denial count. When Codex
 reaches a denial limit, it displays a warning and stops the turn.
 
-Timeouts are surfaced separately from explicit denials, and the main agent is
-informed that a timeout alone is not proof that the action is unsafe.
-
-Codex also provides an explicit override path for denied actions. In the current
-open-source TUI, run `/approve` to open the **Auto-review Denials** picker, then
-select one recent denied action to approve for one retry. Codex records up to 10
-recent denials per task. That approval is narrow: it applies to the exact
-denied action, not similar future actions; it is recorded for one retry in the
-same context; and the retry still goes through Auto-review. Under the hood,
-Codex injects a developer-scoped approval marker for that exact action. The
-reviewer then sees that explicit user override as context, but it still follows
-policy and can deny again if policy says the user cannot overwrite that class of
-denial.
+In the CLI, run `/approve` to open **Auto-review Denials**. Select one of the
+last 10 denials for the task to approve one retry of that exact action in
+the same context. The reviewer considers your approval and can still deny
+the retry if policy requires it.
 
 ## Configuration
 
-The [reviewer template](https://github.com/openai/codex/blob/rust-v0.167.0/codex-rs/prompts/templates/guardian/policy_template.md)
-tells the reviewer how to assess an action. Codex inserts the security policy
-into that template and specifies the response format separately. The CLI uses
-the reviewer model's default policy when available. Otherwise, it uses the
-[bundled policy (`policy.md`)](https://github.com/openai/codex/blob/rust-v0.167.0/codex-rs/prompts/templates/guardian/policy.md).
+The [reviewer template](https://github.com/openai/codex/blob/rust-v0.177.4/codex-rs/prompts/templates/guardian/policy_template.md) tells the reviewer how to assess an action.
+Codex inserts the security policy into that template and specifies the response
+format separately. The CLI uses the reviewer model's default policy when available.
+Otherwise, it uses the [bundled policy (`policy.md`)](https://github.com/openai/codex/blob/rust-v0.177.4/codex-rs/prompts/templates/guardian/policy.md).
 
-To replace the policy, copy the complete policy you want to adapt. If you
+To replace the default policy, copy the complete policy you want to adapt. If you
 use the bundled default, copy the full contents of `policy.md`. Edit the rules
 you want to change, then put the full text in local `[auto_review].policy` or
 managed `guardian_policy_config`. Omitted rules drop out of the replacement.
@@ -154,6 +136,19 @@ For organization-wide setup, see
 [Configure Auto-review policy](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-auto-review-policy).
 
 ## Configure an authorized cybersecurity engagement
+
+In the ChatGPT desktop app, selecting a specialized Daybreak security model
+automatically switches the permissions control to **Approve for me** when that
+mode is available for your account and allowed by organization policy. This
+also applies when you use the desktop app's `/model` command. If that mode
+isn't available, the current permission mode stays unchanged. Model selection
+never overrides managed organization requirements.
+
+Before enabling **Full access** for a specialized security model, the
+ChatGPT desktop app shows a model-specific warning about dangerous actions. The
+warning recommends **Approve for me** instead and links to
+[reviewer-policy configuration](#configuration). The warning doesn't restore
+the sandbox boundary or override organization policy.
 
 For authorized security work, combine Auto-review with a written
 engagement scope and a least-privilege [permission profile](https://learn.chatgpt.com/docs/permissions).
@@ -207,11 +202,8 @@ Agents SDK harnesses, use [Guardrails and human review](https://developers.opena
 
 ## Reduce review volume without weakening security
 
-Auto-review works best when the sandbox already covers your common safe
-workflows. If too many mundane actions need review, fix the boundary first
-instead of teaching the reviewer to approve noisy escalations forever.
-
-In practice, the highest-leverage changes are:
+If routine tasks repeatedly need approval, check which files and commands they
+use. Limit access changes to what those tasks need.
 
 - Add narrow
   [`writable_roots`](https://learn.chatgpt.com/docs/config-file/config-advanced#approval-policies-and-sandbox-modes)
@@ -228,14 +220,10 @@ policy or permissions.
 
 ## Limits
 
-Auto-review improves the default operating point for long-running agentic work,
-but it is not a deterministic security guarantee.
-
-- It only evaluates eligible approval requests, including requests triggered by
-  explicit command rules or tool approval settings.
-- It can still make mistakes, especially in adversarial or unusual contexts.
-- It should complement, not replace, good sandbox design, monitoring, and
-  organization-specific policy.
+Auto-review only evaluates eligible approval requests. The reviewer can
+misinterpret your intent or miss a risk, especially when a task involves
+untrusted content. Keep sandbox restrictions, monitoring, and workspace
+policies in place.
 
 For the research rationale and published evaluation results, see the
 [Alignment Research post on Auto-review](https://alignment.openai.com/auto-review/).

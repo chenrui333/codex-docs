@@ -165,7 +165,7 @@ Your dot can use background agents, start new cloud threads, and create ChatGPT 
 
 Cloud threads appear as separate conversations in the desktop, web, and mobile apps, where you can review results and give further instructions. Local Codex tasks appear on the connected computer. You can keep talking to your dot while these tasks run.
 
-In the desktop app, open your dot’s profile and select **Activity**, then open a task to inspect its progress, results, or requests for input. Your dot can check results and send follow-up instructions to tasks it created. See [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory#assigned-work) for where tasks run and how to continue them.
+[Activity](https://learn.chatgpt.com/docs/dots/controls#review-work) shows recent progress and requests for input across your dot’s work. Open the original task to review its files and results. Your dot can check results and send follow-up instructions to tasks it created. See [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory#assigned-work) for where tasks run and how to continue them.
 
 Connecting your computer lets your dot work with its tasks and files. It doesn't give your dot access to every conversation in every app.
 
@@ -228,9 +228,9 @@ Tell your dot what to keep current and which changes deserve your attention. It 
 
 When priorities change, tell your dot what to change in the work already underway.
 
-Ask your dot what it's working on and what needs your input. In the desktop app, open its profile and use **Activity** to review delegated tasks. Ask it to list recurring work and confirm what's scheduled.
+Open [Activity](https://learn.chatgpt.com/docs/dots/controls#review-work) to catch up on your dot’s one-off tasks and ongoing work. You can also ask your dot what it’s working on, what needs your input, and what’s scheduled.
 
-Use **Pause** to stop your dot’s current main task. Stop delegated tasks in **Activity** and cancel recurring tasks in **Scheduled** separately. Ending a voice call doesn’t necessarily stop assigned work. See [Stop work](https://learn.chatgpt.com/docs/dots/controls#stop-work).
+Use **Pause** to stop your dot’s current main task. Stop delegated work in the original task and cancel recurring tasks in **Scheduled** separately. Ending a voice call doesn’t necessarily stop assigned work. See [Stop work](https://learn.chatgpt.com/docs/dots/controls#stop-work).
 
 Review important results and their sources. Your dot can make mistakes, and stopping a task doesn't undo actions it has already completed.
 
