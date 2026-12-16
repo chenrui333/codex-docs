@@ -1,25 +1,25 @@
 {
   "capability_inventory": {
     "counts": {
-      "active": 1213,
+      "active": 1218,
       "by_category": {
         "cli_command": 97,
         "cli_option": 394,
         "config_key": 537,
-        "feature_flag": 250,
+        "feature_flag": 255,
         "linked_tool_guide": 2,
         "system_prompt_snapshot": 1,
         "system_skill": 8
       },
       "by_maturity": {
         "deprecated": 4,
-        "experimental": 7,
+        "experimental": 5,
         "removed": 51,
-        "stable": 82,
-        "under development": 106
+        "stable": 84,
+        "under development": 111
       },
       "inactive": 76,
-      "total": 1289
+      "total": 1294
     },
     "mirrored_paths": [
       "codex_capabilities.json"
@@ -36,22 +36,22 @@
       "cli_surface_paths": 1,
       "prompt_snapshot_paths": 1,
       "source_errors": 0,
-      "system_skill_paths": 55
+      "system_skill_paths": 56
     },
     "platform_observations": {
       "linux-x86_64": {
         "arch": "x86_64",
-        "codex_cli_version": "0.177.4",
+        "codex_cli_version": "0.178.0",
         "os": "linux",
-        "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
-        "source_ref": "rust-v0.177.4"
+        "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+        "source_ref": "rust-v0.178.0"
       },
       "macos-arm64": {
         "arch": "arm64",
-        "codex_cli_version": "0.177.4",
+        "codex_cli_version": "0.178.0",
         "os": "darwin",
-        "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
-        "source_ref": "rust-v0.177.4"
+        "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+        "source_ref": "rust-v0.178.0"
       }
     },
     "prompt_output_prefix": "system_prompts/codex-cli/",
@@ -67,6 +67,7 @@
       "dot_codex/skills/dot_system/create-statusline/agents/openai.yaml",
       "dot_codex/skills/dot_system/create-statusline/assets/statusline.py",
       "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts",
+      "dot_codex/skills/dot_system/create-statusline/references/ui-extensions-versioning.json",
       "dot_codex/skills/dot_system/dot_codex-system-skills.marker",
       "dot_codex/skills/dot_system/imagegen/LICENSE.txt",
       "dot_codex/skills/dot_system/imagegen/SKILL.md",
@@ -119,8 +120,8 @@
       "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py",
       "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py"
     ],
-    "version": "0.177.4",
-    "version_raw": "codex-cli 0.177.4"
+    "version": "0.178.0",
+    "version_raw": "codex-cli 0.178.0"
   },
   "developers": {
     "codex_related_urls": [
@@ -294,7 +295,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-15T09:40:16+00:00",
+  "generated_at": "2026-12-16T05:40:27+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -330,9 +331,9 @@
     "mirrored_paths_count": 24,
     "page_fetch_errors": [],
     "repo": "openai/codex",
-    "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
+    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
     "source_errors": [],
-    "source_ref": "rust-v0.177.4"
+    "source_ref": "rust-v0.178.0"
   },
   "learn": {
     "counts": {
@@ -1634,11 +1635,11 @@
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
   "model_catalog": {
-    "source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
+    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
     "source_path": "codex-rs/models-manager/models.json",
-    "source_ref": "rust-v0.177.4",
+    "source_ref": "rust-v0.178.0",
     "status": "complete",
-    "version": "0.177.4"
+    "version": "0.178.0"
   },
   "platform_tool_guides": {
     "candidate_urls": [
@@ -1725,9 +1726,9 @@
   "sync": {
     "failure_count": 0,
     "preserve_missing_sources": [],
-    "scope": "full",
+    "scope": "release",
     "status": "complete",
-    "web_observation": "current"
+    "web_observation": "last_known_good"
   },
   "system_prompts": {
     "counts": {
@@ -1744,7 +1745,7 @@
   },
   "system_skills": {
     "counts": {
-      "mirrored_paths_count": 55,
+      "mirrored_paths_count": 56,
       "page_fetch_errors": 0
     },
     "mirrored_paths": [
@@ -1752,6 +1753,7 @@
       "dot_codex/skills/dot_system/create-statusline/agents/openai.yaml",
       "dot_codex/skills/dot_system/create-statusline/assets/statusline.py",
       "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts",
+      "dot_codex/skills/dot_system/create-statusline/references/ui-extensions-versioning.json",
       "dot_codex/skills/dot_system/dot_codex-system-skills.marker",
       "dot_codex/skills/dot_system/imagegen/LICENSE.txt",
       "dot_codex/skills/dot_system/imagegen/SKILL.md",
@@ -1804,7 +1806,7 @@
       "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py",
       "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py"
     ],
-    "mirrored_paths_count": 55,
+    "mirrored_paths_count": 56,
     "output_prefix": "dot_codex/skills/dot_system/",
     "page_fetch_errors": [],
     "source_kind": "installed_codex_cli"
