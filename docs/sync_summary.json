@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-16T23:56:23+00:00",
-  "manifest_sha256": "a2b9efa4ce02aec201d6ce8b9a0a52c5ad7b83f547b44c93df3b042cdf56808e",
+  "generated_at": "2026-12-17T04:59:31+00:00",
+  "manifest_sha256": "4d897f12932de4335e4e1afd56ce3d842a3793d9b53bb177393ff87e34429636",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,23 +17,6 @@
   },
   "total_files": 320,
   "updated": [
-    "feature-flags/lifecycle.json",
-    "feature-flags/lifecycle.md",
-    "learn.chatgpt.com/docs/agent-approvals-security/index.md",
-    "learn.chatgpt.com/docs/config-file/config-reference/index.md",
-    "learn.chatgpt.com/docs/config-file/config-sample/index.md",
-    "learn.chatgpt.com/docs/dots/controls/index.md",
-    "learn.chatgpt.com/docs/dots/getting-started/index.md",
-    "learn.chatgpt.com/docs/dots/index.md",
-    "learn.chatgpt.com/docs/dots/tasks-and-memory/index.md",
-    "learn.chatgpt.com/docs/enterprise/agent-security/index.md",
-    "learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security/index.md",
-    "learn.chatgpt.com/docs/enterprise/chatgpt-work-overview/index.md",
-    "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md",
-    "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md",
-    "learn.chatgpt.com/docs/permission-modes/index.md",
-    "learn.chatgpt.com/docs/sandboxing/auto-review/index.md",
-    "learn.chatgpt.com/docs/sandboxing/index.md",
-    "learn.chatgpt.com/docs/windows/windows-app/index.md"
+    "learn.chatgpt.com/docs/amazon-bedrock/index.md"
   ]
 }

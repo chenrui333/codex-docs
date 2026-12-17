@@ -1,0 +1,45 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/amazon-bedrock/index.md": {
+            "after": "1eaa7c26d855e9c993f35e8a238b6e3a0410e1150d26edb6a2f308839dc3ac31",
+            "before": "e58537a3ac830d87a8a963a19018dcdfbb4ade90992e661c885afbe45131ed07"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.178.0",
+          "codex_cli_source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+          "codex_cli_version": "0.178.0",
+          "codex_cli_version_raw": "codex-cli 0.178.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/amazon-bedrock/index.md"
+        ]
+      },
+      "id": "123ddf7ebe9ecea503c4eb208fae2bc230fcfc8bf217431b2e297755abd80246",
+      "observed_at": "2026-12-17T04:59:31+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}
