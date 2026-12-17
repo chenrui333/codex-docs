@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-17T04:59:31+00:00",
-  "manifest_sha256": "4d897f12932de4335e4e1afd56ce3d842a3793d9b53bb177393ff87e34429636",
+  "generated_at": "2026-12-17T12:43:59+00:00",
+  "manifest_sha256": "f0943ec9b5aa7e9e1249106874aa00e9be950271a3c2b26d8c4dac73cad8bbbb",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -13,10 +13,10 @@
     "codex_cli_version_raw": "codex-cli 0.178.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
-    "sync_scope": "full"
+    "sync_scope": "release"
   },
   "total_files": 320,
   "updated": [
-    "learn.chatgpt.com/docs/amazon-bedrock/index.md"
+    "cli-surface/macos-arm64.json"
   ]
 }

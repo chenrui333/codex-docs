@@ -15,7 +15,7 @@
       "codex_cli_release_ref": "rust-v0.178.0",
       "codex_cli_source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
       "codex_cli_version": "0.178.0",
-      "sha256": "9fbdc96b326743e51c4e62017c60b77268ddf4b4eb6336a9ef776fb402198277",
+      "sha256": "4d6893fb6021b2e69e4c0d2c64e9e2827cff355a92fe83bac83622c231026bfc",
       "source_area": "codex_cli_platform_observation",
       "source_kind": "installed_cli_observation",
       "source_type": "codex_cli_platform_observation",
