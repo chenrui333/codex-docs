@@ -188,7 +188,7 @@
         "codex-cli 0.178.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "27a995e55d9a8dbe78af04580df0abb142b45e804f7d9832bfa238dd9d4632aa",
+      "sha256": "32dad1ec2e98d7e56f8a20c3da19780082f8d267066782698e37b7de029c2af6",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -5053,12 +5053,12 @@
       "source_url": "codex-cli://skills/.system/skill-installer/scripts/list-skills.py"
     },
     "feature-flags/lifecycle.json": {
-      "sha256": "a952fa7a3134dc18a7534bd9cacd72df123c6b775d4c766facaa32e7031b6210",
+      "sha256": "c0c3a114763699a8d68d240721784721831b3f0e821ba3eea2aebf597e6acffd",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
     "feature-flags/lifecycle.md": {
-      "sha256": "49d7d15f75a468418ad8a359c48fcc46db64c37d9ee90ea4e35665d61c3e9c94",
+      "sha256": "b815f7f7ce6a61efe024ade73018d71063e5a721c066a6a858af25513c3936d8",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
@@ -9331,7 +9331,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "7cab02283e1b439ecd18d14913201b807d8e90ac1721fc98918854c741649952",
+      "sha256": "d8571ee3aea37da84538a8a59fefdd446cb54c343d8001807afe735b36e3129f",
       "source_area": "learn_auth",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9860,7 +9860,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "61c0983a6d5e3a3f94260daaae63bf936a4c8b180d4b0e29f2a745bb838a514b",
+      "sha256": "01a6eb0c3e90a47e0fc32285fb7e3a774cc9f04640fc4e8f3758d0ca8899996b",
       "source_area": "learn_config_file",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10363,7 +10363,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "601e73003dfcddfc21da66d99ad6c27db34c7cfa7eb001f2e67d3ac04e7b0fc5",
+      "sha256": "d863988a774cd36c97007a6d4f78927c58e4783f8b19a209dce9614a5ecdef9e",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10519,7 +10519,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/configuration-server"
     },
     "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md": {
-      "sha256": "931984f0379cfc567bad421c8098d1a1067e554ed015e773ea7b7dcab4ce360b",
+      "sha256": "737a957d05e4d51f8ee9748e7ae3aefc172c5bf294a5ce15a26d3b5714c03d6c",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -10812,7 +10812,7 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions"
     },
     "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md": {
-      "sha256": "8afd4f510b0ef1076185b281114dd95ce35d473996e04f532bd2c59445ebfcb7",
+      "sha256": "1ef37404e3ecd95c67eafbbf76e65b66d59412166f7c0e410350d62279428ef3",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11124,7 +11124,7 @@
       "source_url": "https://learn.chatgpt.com/docs/environments/cloud-environment"
     },
     "learn.chatgpt.com/docs/environments/cloud-environments/index.md": {
-      "sha256": "27a4f8d3700eca40a9c313c757893a229e56d2b2c36723fb952b89a74e51a5dc",
+      "sha256": "928fbcdfab92a28bddedaf2159863d4617163b4d42d938736197100c50474db0",
       "source_area": "learn_environments",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11438,7 +11438,7 @@
       "source_url": "https://learn.chatgpt.com/docs/features/voice"
     },
     "learn.chatgpt.com/docs/get-started-with-chatgpt/index.md": {
-      "sha256": "f3f2e234065254f292e5e06a2e08b15d6528a42a58bd1bc7857047b6bbaaabcb",
+      "sha256": "e94fae9400cb935c6b05e8d5b899f3818ef94ec4bd73066d61ef1ffedf6d0646",
       "source_area": "learn_get_started_with_chatgpt",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11562,7 +11562,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "b30b1413920127299a8d022a1d0046234461a26e031ce5445a49743e2f9fe327",
+      "sha256": "80b788fbbd6d4d5919198c6552bc8a353cdf5f9bad46969edaebb66f9197ca23",
       "source_area": "learn_image_generation",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13189,7 +13189,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "be3a9fc87347b0360579f471ff4221d823af4e9f0835c4943a6d595931ea422f",
+      "sha256": "d33732346a8f8d8b06d0eb5afc593d1c6d37e30810d8cb4e37331618192b3bfb",
       "source_area": "learn_skills_and_plugins",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13664,7 +13664,7 @@
       "source_url": "https://learn.chatgpt.com/docs/windows/wsl"
     },
     "learn.chatgpt.com/docs/working-with-agents/index.md": {
-      "sha256": "c5d947b6269ec4d4d9cf0359dd9a5622a35d104a653d2f91e012227fc37faf2d",
+      "sha256": "871f8305c8e578bea60d5d442de4e591afa947d5a728b715415555f83277695c",
       "source_area": "learn_working_with_agents",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13695,10 +13695,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "1d6496cb05e73446ca48232ac5abc1bd9f42aceec590c905656842b211246518",
+      "sha256": "7b219f653617bfc54999036205dd0d8b702018467f8c8729e7b497bf51c2c239",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"d3217ca584d059e04f126556d4540d18\"",
-      "source_last_modified": "2026-12-13T05:28:00Z",
+      "source_etag": "W/\"f66a57ada6cc86d9a4c2d74d90d94d61\"",
+      "source_last_modified": "2026-12-17T22:45:34Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },

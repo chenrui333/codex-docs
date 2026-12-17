@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-17T12:43:59+00:00",
-  "manifest_sha256": "f0943ec9b5aa7e9e1249106874aa00e9be950271a3c2b26d8c4dac73cad8bbbb",
+  "generated_at": "2026-12-17T22:45:39+00:00",
+  "manifest_sha256": "bef98926f4587ae648aa5010c91cc3b2dc775b337815f8aeb65472c3f0a3f549",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -13,10 +13,23 @@
     "codex_cli_version_raw": "codex-cli 0.178.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
-    "sync_scope": "release"
+    "sync_scope": "full"
   },
   "total_files": 320,
   "updated": [
-    "cli-surface/macos-arm64.json"
+    "codex_capabilities.json",
+    "feature-flags/lifecycle.json",
+    "feature-flags/lifecycle.md",
+    "learn.chatgpt.com/docs/auth/index.md",
+    "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+    "learn.chatgpt.com/docs/enterprise/apps-and-connectors/index.md",
+    "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md",
+    "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md",
+    "learn.chatgpt.com/docs/environments/cloud-environments/index.md",
+    "learn.chatgpt.com/docs/get-started-with-chatgpt/index.md",
+    "learn.chatgpt.com/docs/image-generation/index.md",
+    "learn.chatgpt.com/docs/skills-and-plugins/index.md",
+    "learn.chatgpt.com/docs/working-with-agents/index.md",
+    "platform.openai.com/docs/guides/tools-web-search/index.md"
   ]
 }

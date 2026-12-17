@@ -92,6 +92,7 @@ account settings control access to connected information and actions.
 | Who can use, upload, share, or publish plugins.                              | [Member permissions](#choose-what-members-can-do-with-plugins).      |
 | Who can install a plugin and who gets it by default.                         | [Installation settings](#choose-installation-settings).              |
 | Who can use an app and which actions it allows.                              | [App access and actions](#manage-app-access-and-actions).            |
+| Who signs in automatically with their own work account.                      | [Managed authorization](#managed-authorization-for-plugins).         |
 | When ChatGPT asks before using an app.                                       | The app's **Permissions** settings.                                  |
 | Which files and records an account can access and which actions it can take. | Permissions in the connected service, such as Google Drive or Slack. |
 | Additional limits on content ChatGPT can access.                             | [Content restrictions](#review-content-access), where supported.     |
@@ -197,6 +198,70 @@ Plugins in Sites use each visitor's connected accounts and have a separate
   Sites permission. See [Plugin access in
   Sites](https://learn.chatgpt.com/docs/enterprise/sites#enable-plugin-use-in-sites) for defaults and
   setup.
+
+<a id="managed-authentication-beta"></a>
+<a id="managed-authorization-for-plugins-beta"></a>
+
+<HeadingWithAnchor
+  level={3}
+  id="managed-authorization-for-plugins"
+  slug="managed-authorization-for-plugins"
+  text="Managed authorization for plugins (beta)"
+/>
+
+With managed authorization for plugins, you set up each supported plugin once
+so employees can use their work tools in ChatGPT without signing in separately.
+You control who connects automatically, and employees keep their existing
+permissions.
+
+Managed authorization is rolling out in beta to all ChatGPT Business and
+Enterprise plans. It's off by default. Workspace owners and admins can turn it
+on for each supported plugin. The beta excludes custom plugins your workspace owns.
+
+You can also install the plugin by default.
+With both settings on, new and existing employees can open ChatGPT and ask for
+what they need without installing the plugin or signing in to the tool first.
+
+> Illustration: Without managed authorization, employees may need to install the plugin and sign in to the work tool separately. With managed authorization, OpenAI or a supported identity provider verifies the employee’s identity so ChatGPT can connect automatically. In both cases, the plugin uses the employee’s own work account and existing permissions.
+
+Employees need an active work account with the connected service and access
+to the plugin and its app in ChatGPT. Your [app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
+determine when ChatGPT asks employees to approve an action.
+
+For a team task that uses one company-managed account, consider a
+[workspace connection](https://learn.chatgpt.com/docs/enterprise/shared-connections).
+
+On ChatGPT Business, automatic sign-in applies to everyone with access to
+the plugin. On ChatGPT Enterprise, you can also limit automatic sign-in to
+specific roles.
+
+Available identity sources depend on the plugin.
+
+- **OpenAI-issued identity** lets you turn on automatic sign-in without an
+  external identity provider or single sign-on (SSO) for ChatGPT.
+- **Okta-issued identity** uses your existing Okta SAML SSO configuration for
+  ChatGPT through Okta Cross App Access.
+
+Microsoft Entra Agent ID support is coming soon. Organizations that use
+Microsoft Entra Agent ID will be able to centrally authorize supported
+ChatGPT plugins, so employees connect with the work account they already
+use and stay within their existing permissions in each app. [Join the waitlist](https://openai.com/form/microsoft-entra-waitlist/).
+
+Start with a plugin your team already uses. Go to **Workspace settings → Plugins**,
+open a supported plugin, and select **Set up** under **Managed authorization**.
+Follow the prompts to configure your identity source, test the connection, and
+choose who connects automatically. You can also choose to
+[install the plugin by default](#choose-installation-settings).
+
+> Illustration: Illustrative walkthrough of managed authorization for Notion in ChatGPT Enterprise. An admin chooses an identity source, who signs in automatically, and whether to install the plugin by default. Employees can then ask ChatGPT about a policy in Notion.
+
+For supported plugins, identity sources, and setup instructions,
+see [Setting up automatic sign-in for ChatGPT plugins](https://help.openai.com/articles/20001751) in the Help Center.
+
+#### Does ChatGPT support EMA and ID-JAG?
+
+Yes. ChatGPT supports Enterprise-Managed Authorization (EMA) for plugins
+using the Identity Assertion JWT Authorization Grant (ID-JAG).
 
 ### Manage dynamic tools
 

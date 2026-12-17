@@ -79,6 +79,117 @@
       "id": "ad107ddd899b33927ece28b2c5aa5dc53b436e2d7041be803f1009b2307aef3d",
       "observed_at": "2026-12-17T12:43:59+00:00",
       "previous_id": "123ddf7ebe9ecea503c4eb208fae2bc230fcfc8bf217431b2e297755abd80246"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [
+            "config_key:model_providers.<id>.gateway_oauth.openai_delivery"
+          ],
+          "added_by_category": {
+            "config_key": [
+              "config_key:model_providers.<id>.gateway_oauth.openai_delivery"
+            ]
+          },
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "32dad1ec2e98d7e56f8a20c3da19780082f8d267066782698e37b7de029c2af6",
+            "before": "27a995e55d9a8dbe78af04580df0abb142b45e804f7d9832bfa238dd9d4632aa"
+          },
+          "feature-flags/lifecycle.json": {
+            "after": "c0c3a114763699a8d68d240721784721831b3f0e821ba3eea2aebf597e6acffd",
+            "before": "a952fa7a3134dc18a7534bd9cacd72df123c6b775d4c766facaa32e7031b6210"
+          },
+          "feature-flags/lifecycle.md": {
+            "after": "b815f7f7ce6a61efe024ade73018d71063e5a721c066a6a858af25513c3936d8",
+            "before": "49d7d15f75a468418ad8a359c48fcc46db64c37d9ee90ea4e35665d61c3e9c94"
+          },
+          "learn.chatgpt.com/docs/auth/index.md": {
+            "after": "d8571ee3aea37da84538a8a59fefdd446cb54c343d8001807afe735b36e3129f",
+            "before": "7cab02283e1b439ecd18d14913201b807d8e90ac1721fc98918854c741649952"
+          },
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md": {
+            "after": "01a6eb0c3e90a47e0fc32285fb7e3a774cc9f04640fc4e8f3758d0ca8899996b",
+            "before": "61c0983a6d5e3a3f94260daaae63bf936a4c8b180d4b0e29f2a745bb838a514b"
+          },
+          "learn.chatgpt.com/docs/enterprise/apps-and-connectors/index.md": {
+            "after": "d863988a774cd36c97007a6d4f78927c58e4783f8b19a209dce9614a5ecdef9e",
+            "before": "601e73003dfcddfc21da66d99ad6c27db34c7cfa7eb001f2e67d3ac04e7b0fc5"
+          },
+          "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md": {
+            "after": "737a957d05e4d51f8ee9748e7ae3aefc172c5bf294a5ce15a26d3b5714c03d6c",
+            "before": "931984f0379cfc567bad421c8098d1a1067e554ed015e773ea7b7dcab4ce360b"
+          },
+          "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md": {
+            "after": "1ef37404e3ecd95c67eafbbf76e65b66d59412166f7c0e410350d62279428ef3",
+            "before": "8afd4f510b0ef1076185b281114dd95ce35d473996e04f532bd2c59445ebfcb7"
+          },
+          "learn.chatgpt.com/docs/environments/cloud-environments/index.md": {
+            "after": "928fbcdfab92a28bddedaf2159863d4617163b4d42d938736197100c50474db0",
+            "before": "27a4f8d3700eca40a9c313c757893a229e56d2b2c36723fb952b89a74e51a5dc"
+          },
+          "learn.chatgpt.com/docs/get-started-with-chatgpt/index.md": {
+            "after": "e94fae9400cb935c6b05e8d5b899f3818ef94ec4bd73066d61ef1ffedf6d0646",
+            "before": "f3f2e234065254f292e5e06a2e08b15d6528a42a58bd1bc7857047b6bbaaabcb"
+          },
+          "learn.chatgpt.com/docs/image-generation/index.md": {
+            "after": "80b788fbbd6d4d5919198c6552bc8a353cdf5f9bad46969edaebb66f9197ca23",
+            "before": "b30b1413920127299a8d022a1d0046234461a26e031ce5445a49743e2f9fe327"
+          },
+          "learn.chatgpt.com/docs/skills-and-plugins/index.md": {
+            "after": "d33732346a8f8d8b06d0eb5afc593d1c6d37e30810d8cb4e37331618192b3bfb",
+            "before": "be3a9fc87347b0360579f471ff4221d823af4e9f0835c4943a6d595931ea422f"
+          },
+          "learn.chatgpt.com/docs/working-with-agents/index.md": {
+            "after": "871f8305c8e578bea60d5d442de4e591afa947d5a728b715415555f83277695c",
+            "before": "c5d947b6269ec4d4d9cf0359dd9a5622a35d104a653d2f91e012227fc37faf2d"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "7b219f653617bfc54999036205dd0d8b702018467f8c8729e7b497bf51c2c239",
+            "before": "1d6496cb05e73446ca48232ac5abc1bd9f42aceec590c905656842b211246518"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.178.0",
+          "codex_cli_source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+          "codex_cli_version": "0.178.0",
+          "codex_cli_version_raw": "codex-cli 0.178.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "feature-flags/lifecycle.json",
+          "feature-flags/lifecycle.md",
+          "learn.chatgpt.com/docs/auth/index.md",
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "learn.chatgpt.com/docs/enterprise/apps-and-connectors/index.md",
+          "learn.chatgpt.com/docs/enterprise/connect-to-a-gateway/index.md",
+          "learn.chatgpt.com/docs/enterprise/roll-out-a-gateway/index.md",
+          "learn.chatgpt.com/docs/environments/cloud-environments/index.md",
+          "learn.chatgpt.com/docs/get-started-with-chatgpt/index.md",
+          "learn.chatgpt.com/docs/image-generation/index.md",
+          "learn.chatgpt.com/docs/skills-and-plugins/index.md",
+          "learn.chatgpt.com/docs/working-with-agents/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "0684524cb27e944175994ab9d42b5c52387860d34b31435a57150b4ab77bf8ff",
+      "observed_at": "2026-12-17T22:45:39+00:00",
+      "previous_id": "ad107ddd899b33927ece28b2c5aa5dc53b436e2d7041be803f1009b2307aef3d"
     }
   ],
   "schema_version": 1

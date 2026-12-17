@@ -152,4 +152,4 @@ Give your dot an orientation, set responsibilities, and use feedback to improve 
 
 Explore structured learning and guided practice.
 
-[Browse courses](https://academy.openai.com/pages/courses)
+[Browse courses](https://academy.openai.com/pages/courses?utm_source=learn_website)

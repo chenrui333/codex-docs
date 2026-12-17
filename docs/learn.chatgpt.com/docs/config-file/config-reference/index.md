@@ -1224,6 +1224,12 @@ Set `model` to one available to your signed-in account or workspace. See
         "Use a command as the gateway credential source. Set `command` to an executable that prints one access token. Optional fields are `args` and `timeout_ms` (default `30000`). Omit the OAuth client ID and endpoint settings when using this table.",
     },
     {
+      key: "model_providers.<id>.gateway_oauth.openai_delivery",
+      type: "table",
+      description:
+        'Send the provider\'s selected credential in a custom header, preserving the authorization scheme. Set `kind` to `"header"` and `name` to an unused header name. Use this option with `requires_openai_auth = true` and the gateway token in `Authorization`.',
+    },
+    {
       key: "model_providers.<id>.wire_api",
       type: "responses",
       description:

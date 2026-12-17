@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-12-13T05:28:00Z'
-source_etag: 'W/"d3217ca584d059e04f126556d4540d18"'
+source_last_modified: '2026-12-17T22:45:34Z'
+source_etag: 'W/"f66a57ada6cc86d9a4c2d74d90d94d61"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -678,7 +678,6 @@ const client = new OpenAI();
 const tools: OpenAI.Responses.Tool[] = [
   {
     type: "web_search",
-    // @ts-expect-error The published SDK omits the documented image-search options.
     search_content_types: ["image", "text"],
     image_settings: {
       max_results: 3,

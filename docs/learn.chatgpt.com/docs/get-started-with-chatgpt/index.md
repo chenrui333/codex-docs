@@ -172,7 +172,7 @@ You can continue with simple directions such as:
 - “Ask me questions before you continue.”
 
 Learn more about [prompting](https://learn.chatgpt.com/docs/prompting), or take the
-[AI Foundations course](https://academy.openai.com/home/courses/ai-foundations-juzjs)
+[AI Foundations course](https://academy.openai.com/home/courses/ai-foundations-juzjs?utm_source=learn_website)
 for guided practice.
 
 ## Bring the right context into ChatGPT

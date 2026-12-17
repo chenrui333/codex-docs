@@ -184,7 +184,7 @@ the asset in a design tool when needed.
 - [Image inputs](https://learn.chatgpt.com/docs/image-inputs)
 - [Image generation API guide](https://developers.openai.com/api/docs/guides/image-generation)
 - [Work with files](https://learn.chatgpt.com/docs/artifacts-viewer)
-- [Creating images with ChatGPT](https://openai.com/academy/image-generation/)
+- [Creating images with ChatGPT](https://openai.com/academy/image-generation/?utm_source=learn_website)
 
 [Image generation gallery](https://developers.openai.com/api/docs/guides/image-generation?gallery=open)
 
@@ -197,7 +197,7 @@ Explore more image generation prompts and results.
 - [Image inputs](https://learn.chatgpt.com/docs/image-inputs)
 - [Image generation API guide](https://developers.openai.com/api/docs/guides/image-generation)
 - [Work with files](https://learn.chatgpt.com/docs/artifacts-viewer)
-- [Creating images with ChatGPT](https://openai.com/academy/image-generation/)
+- [Creating images with ChatGPT](https://openai.com/academy/image-generation/?utm_source=learn_website)
 
 [Image generation gallery](https://developers.openai.com/api/docs/guides/image-generation?gallery=open)
 

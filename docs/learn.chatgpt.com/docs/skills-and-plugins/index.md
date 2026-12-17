@@ -115,4 +115,4 @@ If your plugin needs to connect to a service or expose MCP tools, see
 see [Submit plugins](https://developers.openai.com/plugins/deploy/submission).
 
 For more examples of reusable workflows, see [Using skills in OpenAI
-Academy](https://openai.com/academy/skills/).
+Academy](https://openai.com/academy/skills/?utm_source=learn_website).

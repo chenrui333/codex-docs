@@ -162,8 +162,8 @@ MCP connections, plugin distribution, and their policies separately.
 
 1. Register a public OAuth client that supports authorization code with PKCE, and
    approve the users or groups that can sign in.
-2. Configure the gateway to validate the issued access token in the selected
-   cookie or custom header. Apply the approved models, rate limits, and budgets
+2. Configure the gateway to validate the issued access token in `Authorization`, a
+   cookie, or a custom header. Apply the approved models, rate limits, and budgets
    to each user's identity.
 3. Follow [native gateway
    OAuth](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway#use-native-gateway-oauth) to collect
