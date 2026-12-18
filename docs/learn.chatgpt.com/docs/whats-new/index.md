@@ -33,6 +33,20 @@ To [set up email](https://learn.chatgpt.com/docs/dots/channels#email-your-dot), 
 
 Available on Pro and Business, and rolling out on Plus.
 
+### Open your dot from the Mac menu bar
+
+[Message your dot from the menu bar](https://learn.chatgpt.com/docs/dots/channels#use-your-dot-from-the-mac-menu-bar) without switching apps. For example, while you’re writing a proposal, ask your dot to check a deadline on your connected calendar. If you see the phone button, you can also start a call.
+
+On macOS 26 or later, open your primary dot’s profile in the ChatGPT desktop app and turn on **Show in menu bar** under **Customize** > **Menu bar**.
+
+### Use your iPhone apps with your dot
+
+Ask your dot to look up a contact, turn off the lights, or set an alarm. You can also say, “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.”
+
+To [connect an app](https://learn.chatgpt.com/docs/dots/computers-and-apps#connect-apps), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Contacts**, **Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
+
+Available on Plus and Pro. Alarms require iOS 26 or later.
+
 ## December 14, 2026
 
 ### Control your Mac by voice with Skydive

@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-12-17T22:45:34Z'
-source_etag: 'W/"f66a57ada6cc86d9a4c2d74d90d94d61"'
+source_last_modified: '2026-12-18T21:38:13Z'
+source_etag: 'W/"1a007d15fb3336ba5706dd023de2bb80"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -29,7 +29,7 @@ Choose a search workflow based on the question you need to answer.
 | Existing Chat Completions search integration  | Chat Completions with `gpt-5-search-api`                                                                 | Use this only when you need to preserve a Chat Completions integration                                      |
 | Multi-step research or long-running reporting | `gpt-6.3-astra` with `high` or `xhigh` reasoning    | Use background mode for reports that can take several minutes                                               |
 
-Using the [Responses API](https://developers.openai.com/api/reference/resources/responses), you can enable web search by configuring it in the `tools` array in an API request to generate content. Like any other tool, the model can choose to search the web or not based on the content of the input prompt.
+Using the [Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create), you can enable web search by configuring it in the `tools` array in an API request to generate content. Like any other tool, the model can choose to search the web or not based on the content of the input prompt.
 
 For new Responses API integrations, use `{ "type": "web_search" }`. The earlier `web_search_preview` tool remains available for legacy integrations, but it does not support newer controls such as `filters`, `external_web_access`, and `return_token_budget`.
 
@@ -1109,11 +1109,11 @@ The web search context window is limited to 128k, even when the underlying model
 <tr>
   <td>
 
-      [Responses](https://developers.openai.com/api/reference/resources/responses)
+      [Responses](https://developers.openai.com/api/reference/resources/responses/methods/create)
 
-      [Chat Completions](https://developers.openai.com/api/reference/resources/chat)
+      [Chat Completions](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create)
 
-      [Assistants](https://developers.openai.com/api/reference/resources/beta/subresources/assistants)
+      [Assistants (retired)](https://developers.openai.com/api/docs/assistants/migration.md)
 
   </td>
   <td style={{ maxWidth: "150px" }}>

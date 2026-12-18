@@ -63,6 +63,10 @@ If email is available, forward a thread to your dot and ask, “Can you get roll
 2. Choose a handle or review the address your workspace assigns. Check the full address (`@dotmail.com` or a workspace subdomain such as `@acme.dotmail.com`) before you select **Connect email**. You can’t change it later.
 3. From the address you use for ChatGPT, send your dot a request or reply to its welcome email. Only you can give your dot tasks by email.
 
+On eligible ChatGPT Plus, Pro, and Business accounts, your dot can receive emails and replies from other people. This capability rolls out separately from address setup, so you may not have it yet. For example, ask your dot to get an updated quote from a vendor and summarize the reply. Your dot needs your permission to contact the vendor.
+
+On Enterprise, or before your dot can receive email from other people, only your messages reach it. Forward other people’s replies to your dot and tell it what to do.
+
 For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
 
 <a id="slack"></a>
@@ -78,6 +82,24 @@ Tell your dot where you want different updates. For example, keep routine progre
 For monitoring, specify which channels to check, what to watch for, and when to notify you. Ask your dot to confirm the recurring task. Adding it to a channel doesn't establish a monitoring schedule.
 
 > Illustration: An example Slack direct message and reply thread: Alex forwards a launch plan. The next morning, the dot flags a schedule risk, and Alex reviews a draft follow-up in a thread.
+
+## Use your dot from the Mac menu bar
+
+On macOS 26 or later, you can message your primary dot without switching apps.
+
+1. In the ChatGPT desktop app, select your primary dot’s avatar, then choose **Customize** > **Menu bar**.
+2. Turn on **Show in menu bar**.
+3. In the menu bar, select the icon shaped like your dot and type a message. To call instead, select the phone button if it’s available.
+
+> Illustration: In the Mac menu bar, Alfred’s triangular icon changes to an upward chevron when selected. The compact panel opens below it with a “Send a message” field and a phone button when calling is available.
+
+Closing the panel doesn’t end the call. Reopen it from the menu bar, then select **End call**.
+
+If the menu bar is full and you can’t see your dot’s icon, switch to another app and press <kbd>Command</kbd>+<kbd>&nbsp;.&nbsp;</kbd> to open the panel at the top center of your screen.
+
+If the shortcut doesn’t work, check **Open your dot** under **Settings** > **Keyboard shortcuts** > **Dots**. The shortcut for sharing a window with your dot is separate. Change it under **Settings** > **Appshots**.
+
+If your dot disappears from the menu bar after you open Mini, turn **Show in menu bar** back on in your dot’s settings.
 
 ## Reply and share on iOS
 

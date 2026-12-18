@@ -131,33 +131,7 @@ and their signed-in browser sessions.
 
 ### Signing in to websites
 
-When a website needs a login, your dot can send you a sign-in request. Open the request to enter your credentials and any requested verification in a private form. Your credentials go to the browser outside the conversation. You can also select **Take over to sign in** to complete the steps on the website yourself, then select **Done** when you’ve finished.
-
-<DotWebsiteSignIn
-  client:load
-  copy={{
-    label:
-      "Two illustrative views of website sign-in: Alfred requests access to a saved venue proposal, then a private sign-in form offers optional saving and browser takeover.",
-    requestStep: "1. Open the sign-in request",
-    formStep: "2. Sign in privately",
-    name: "Alfred",
-    request:
-      "Sign in to your venue account so I can review the saved proposal.",
-    domain: "venues.example.com",
-    title: "Sign in to venues.example.com",
-    description: "Enter your login details to continue.",
-    help: "Learn more",
-    fields: [{ label: "Email address" }, { label: "Password", password: true }],
-    saveLabel: "Save to Passwords",
-    takeoverLabel: "Take over to sign in",
-    skipLabel: "Not now",
-    submitLabel: "Sign in",
-  }}
-/>
-
-The cloud browser has its own sessions, separate from the browser on your computer. Once you sign in, your dot can use that session for later work until you sign out or the website requires another login. When available, **Save to Passwords** lets you optionally save the login. Using a saved login for a new sign-in requires your confirmation. See [website sign-in](https://learn.chatgpt.com/docs/dots/computers-and-apps#sign-in-to-a-website).
-
-Some websites block cloud browsers or require extra verification. You can ask your dot to try a connected computer instead. This may create a separate task on that computer; it doesn’t transfer the cloud browser’s session.
+When your dot needs to sign in to a website, it sends you a request. You can [sign in with 1Password or enter your credentials securely](https://learn.chatgpt.com/docs/browser?surface=web#web-sign-in-to-a-website).
 
 ### Tasks and conversations
 

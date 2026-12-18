@@ -422,6 +422,91 @@
       "id": "878dd411e12a64957452cf8d955ce64fca6745217124232eef538ed15733e92c",
       "observed_at": "2026-12-18T21:46:33+00:00",
       "previous_id": "d5e6646f75e4ea7467e327344ab176d3a4df17a97509deef95ec81172eb886d7"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "216042618c6b99a5a539a4d0780e6a18e1c8a5fe6347cc332795113df1fa400f",
+            "before": "5dee3416420b4c1411500acf79e29462c4f5a67aecb6e57bee12bc116c57563b"
+          },
+          "learn.chatgpt.com/docs/browser/index.md": {
+            "after": "2afcc8dcab6c22a71eb40f7c17b86c43845d5361bc0dd399ed5261a452b604be",
+            "before": "d6b91aa4c87576aac82c1f88acb64394e2b1d81016255a532cdb8ef4349d7981"
+          },
+          "learn.chatgpt.com/docs/dots/channels/index.md": {
+            "after": "c2cb0b3817bac0c49bf14e940e281a3311183739387dc4328e10edeffc6b3363",
+            "before": "3f895e569a1b47abd07a0f11ce8d5861e780a9a6f59639a7b567ebc38e48db89"
+          },
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md": {
+            "after": "ac6ed1f8ba98149802a9136dc1c2c1b2abdf879317508ed8dd1b1b916a26a218",
+            "before": "0d11360b917c8d729fc1a570ec73fcf7d36b0d0e0976ca023517573e96a84a8c"
+          },
+          "learn.chatgpt.com/docs/dots/index.md": {
+            "after": "ce309b9c4f58d281d71b4a3a53fe3659d0d15822d37da5cf5e272418e8a08ebe",
+            "before": "2c5d22c679812bd0c7add6857e1b462809310de31282f392b952bb102c129a98"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md": {
+            "after": "1cb49e89778c3726f3523afbed76ed4c75f5d4a975b043e231969ef6879106a5",
+            "before": "e4ee8fd84e62f7b629ccdbd9d9b7be1183585c610d84aa4bae1b4968ceea5b4f"
+          },
+          "learn.chatgpt.com/docs/features/index.md": {
+            "after": "1411676994959e34c60c86833a7967d8abc85999da5366d4dca0056c9aeeb7bd",
+            "before": "2f2524ba9e4addd0e5881e7ad490d780e1c8b265d515bbae77ede25e084ae0a4"
+          },
+          "learn.chatgpt.com/docs/features/skydive/index.md": {
+            "after": "c246a42be828197997f15e5c24fa13e2234054e0005a59eaea247fee9980ae8c",
+            "before": "acf382b3dc0251d1586d17b6b252859347d88ec88324818ef11aeb2623ad6bc2"
+          },
+          "learn.chatgpt.com/docs/whats-new/index.md": {
+            "after": "b282b90ec84bb18ddc8c8cf8d7802cdb7514426ab919cdb648aefad7dbc5bc4c",
+            "before": "f77e72a73004678ad682766474a2d335b127a1ed7cf1b2afdc53a429795b239d"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "805a52004fda2eb5f65452b23c17e95e7e89b20a29be92243b9eaa5b1510a42c",
+            "before": "7b219f653617bfc54999036205dd0d8b702018467f8c8729e7b497bf51c2c239"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "learn.chatgpt.com/docs/browser/index.md",
+          "learn.chatgpt.com/docs/dots/channels/index.md",
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
+          "learn.chatgpt.com/docs/dots/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
+          "learn.chatgpt.com/docs/features/index.md",
+          "learn.chatgpt.com/docs/features/skydive/index.md",
+          "learn.chatgpt.com/docs/whats-new/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "6e748573db44adad339617096c2917b8635b77432e6fff7773af0d19ed4c3c1c",
+      "observed_at": "2026-12-18T21:47:28+00:00",
+      "previous_id": "878dd411e12a64957452cf8d955ce64fca6745217124232eef538ed15733e92c"
     }
   ],
   "schema_version": 1

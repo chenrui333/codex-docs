@@ -291,7 +291,7 @@ For example, ChatGPT can help you:
 
 You control which websites ChatGPT can access, and it is trained to ask for confirmation before consequential actions, such as completing a booking or payment. If ChatGPT is ever blocked for any reason, you can take over its computer and use it yourself on mobile and desktop.
 
-Website sign-in is available on web and mobile on Plus and Pro plans.
+Website sign-in is available on web and mobile on Plus, Pro, and Business plans.
 
 Availability depends on rollout. Website sign-in isn't available for Enterprise or Edu workspaces.
 
@@ -306,6 +306,18 @@ By default, ChatGPT asks before accessing a new website. You can choose to appro
 ## Sign in to a website
 
 When a website requires authentication, ChatGPT asks you to sign in. After you authenticate, it will continue working on the signed-in website. Your session will remain active for future tasks, so you do not need to sign in every time.
+
+### Sign in with 1Password
+
+You can use 1Password to sign in to websites for ChatGPT or your dot without sharing your password with the model.
+
+1. In ChatGPT, go to **Settings** > **Passwords** and select **Connect** next to **1Password**. Follow the prompts to connect your account.
+2. When ChatGPT or your dot asks you to sign in, select **Fill with 1Password** or **Sign in with 1Password**.
+3. Check the website address in 1Password and approve the login. Complete any additional verification the website requires.
+
+> Illustration: Example sign-in request for venues.example.com with Fill with 1Password and Use another method.
+
+1Password is available on ChatGPT Plus, Pro, and Business. You’ll need the latest 1Password app and a [supported individual or family account](https://support.1password.com/1password-dots/).
 
 ### Use the secure sign-in form
 

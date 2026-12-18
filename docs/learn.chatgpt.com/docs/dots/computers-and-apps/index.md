@@ -49,6 +49,8 @@ Your dot can work on several things in parallel, and you can keep talking to it 
 
 ## Sign in to a website
 
+You can [sign in with 1Password](https://learn.chatgpt.com/docs/browser?surface=web#web-sign-in-with-1password) in your dot’s cloud browser.
+
 When a website needs a login, your dot can send you a request with a private form. Enter your
 credentials there and complete any verification the website requires, such as
 a verification code. The form sends this information to the remote browser
@@ -121,3 +123,22 @@ to reconnect it before continuing.
 
 Adding a contact method doesn't grant access to your apps or computer. For
 example, messaging your dot in Slack doesn't connect your inbox.
+
+### Use Contacts, Reminders, Apple Home, and Alarms on iPhone
+
+With ChatGPT Plus or Pro, you can ask your dot to look up a contact and remind you to call them tomorrow.
+
+1. On your iPhone, open your dot’s profile in ChatGPT and go to **Customize** > **Plugins**.
+2. Search the directory for the plugin you want. For Contacts and Reminders, choose Apple’s apps.
+3. Open the plugin and select **Install plugin** if prompted.
+
+Go back to your chat on the same iPhone and try a request below. If asked, choose what to allow.
+
+| Search for     | Try asking your dot                                          |
+| -------------- | ------------------------------------------------------------ |
+| **Contacts**   | “What’s Sam’s phone number?”                                 |
+| **Reminders**  | “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.” |
+| **Apple Home** | “Turn off the living room lights.”                           |
+| **Alarms**     | “Set an alarm for 7 AM tomorrow.”                            |
+
+Alarms require iOS 26 or later. You can manage them in the Alarms plugin settings. They won’t appear in the Clock app.

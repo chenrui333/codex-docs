@@ -114,7 +114,7 @@ Source: https://learn.chatgpt.com/docs/features
         {
           title: "Skydive",
           description:
-            "Control your Mac by voice and steer ChatGPT as it works.",
+            "Control your Mac or Windows PC by voice and steer ChatGPT as it works.",
           href: "/codex/features/skydive",
           icon: "computerUse",
         },
