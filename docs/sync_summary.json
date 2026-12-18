@@ -1,11 +1,9 @@
 {
-  "added": [
-    "learn.chatgpt.com/docs/security/daybreak-red-team/index.md"
-  ],
+  "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-18T04:23:21+00:00",
-  "manifest_sha256": "dc4a482b744367f869f6bd1beb8e2da3e886b9ecc8d6b38dcf3bebc9e625cc15",
+  "generated_at": "2026-12-18T21:46:34+00:00",
+  "manifest_sha256": "24f1581e4280226edd46e071c67528d08e056cc8c4c8a883c13dfed0c5dcc03c",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -15,13 +13,10 @@
     "codex_cli_version_raw": "codex-cli 0.179.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
-    "sync_scope": "full"
+    "sync_scope": "release"
   },
   "total_files": 321,
   "updated": [
-    "learn.chatgpt.com/docs/dots/channels/index.md",
-    "learn.chatgpt.com/docs/index.md",
-    "learn.chatgpt.com/docs/security/index.md",
-    "learn.chatgpt.com/docs/whats-new/index.md"
+    "cli-surface/macos-arm64.json"
   ]
 }
