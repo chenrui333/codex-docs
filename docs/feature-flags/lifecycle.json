@@ -323,7 +323,7 @@
     {
       "enabled": false,
       "key": "defer_environment_context",
-      "stage": "under development"
+      "stage": "removed"
     },
     {
       "enabled": true,
@@ -396,9 +396,9 @@
       "stage": "removed"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "external_agent_memory_import",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -1271,7 +1271,7 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.178.0",
+  "codex_cli_version": "codex-cli 0.179.0",
   "coverage": {
     "actionable_missing_in_docs": [
       "analytics_plan_history",
@@ -1291,6 +1291,7 @@
       "defer_async_user_messaging",
       "defer_goal_tools",
       "deferred_tool_world_state",
+      "external_agent_memory_import",
       "gcp_setup_wizard",
       "guardian_include_additional_context",
       "guardian_reuse_parent_compaction",
@@ -1572,6 +1573,7 @@
         "code_mode_tool_description_first",
         "codex_git_commit",
         "collaboration_modes",
+        "defer_environment_context",
         "elevated_windows_sandbox",
         "enable_fanout",
         "experimental_windows_sandbox",
@@ -1631,6 +1633,7 @@
         "defer_async_user_messaging",
         "defer_goal_tools",
         "deferred_tool_world_state",
+        "external_agent_memory_import",
         "gcp_setup_wizard",
         "guardian_include_additional_context",
         "guardian_reuse_parent_compaction",
@@ -1702,7 +1705,6 @@
         "daybreak_program_propagation",
         "default_mode_request_user_input",
         "defer_current_time_tool",
-        "defer_environment_context",
         "defer_image_generation",
         "defer_mailbox_preemption",
         "deferred_executor",
@@ -1711,7 +1713,6 @@
         "executed_tool_call_metadata",
         "executor_capability_discovery",
         "executor_capability_discovery_v2",
-        "external_agent_memory_import",
         "file_backed_tool_audio",
         "guardian_audio_transcription",
         "guardian_conversation_history_tools",
@@ -1844,7 +1845,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+  "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -2367,12 +2368,13 @@
       "stage_from_source": "under development"
     },
     "defer_environment_context": {
-      "compatibility_flag": false,
-      "configurable": true,
+      "behavior_evidence": "Removed compatibility flag. Environment context deferral is controlled by the model catalog.",
+      "compatibility_flag": true,
+      "configurable": false,
       "default_enabled": false,
       "default_enabled_expr": "false",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
     },
     "defer_goal_tools": {
       "compatibility_flag": false,
@@ -2492,10 +2494,10 @@
     "external_agent_memory_import": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "external_migration": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op.",
@@ -3931,13 +3933,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "78672ea7086b316dce7ae7b4d5af25376ebd2af0fe9cd86adfd76a40a79a55f6",
-    "features_rs_sha256": "b50688afed5d7fcc38e19b386c7b5879b985d8a0d5aa0376608efacd796c0e78"
+    "client_rs_sha256": "b0e8ad2ff4ec323d806671eb5831a5de163024e2b9b380eb03f06e7fb8c98ecc",
+    "features_rs_sha256": "97deda5c7b80a43a7026cada682eb694c9f68b034db95f885da8c875f7d64a2d"
   },
-  "source_ref": "rust-v0.178.0",
+  "source_ref": "rust-v0.179.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/1009efd55b938f3e7c7e04d2ca19e4e54b2d389d/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/1009efd55b938f3e7c7e04d2ca19e4e54b2d389d/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,

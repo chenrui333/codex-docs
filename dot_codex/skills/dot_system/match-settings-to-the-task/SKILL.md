@@ -3,10 +3,10 @@ source_type: 'codex_cli_system_skill'
 source_area: 'system_skill_match_settings_to_the_task'
 source_url: 'codex-cli://skills/.system/match-settings-to-the-task/SKILL.md'
 source_kind: 'installed_codex_cli'
-codex_cli_versions: ["0.177.1", "0.177.3", "0.177.4", "0.178.0"]
-codex_cli_versions_raw: ["codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4", "codex-cli 0.178.0"]
-codex_cli_release_ref: 'rust-v0.178.0'
-codex_cli_source_commit: '1009efd55b938f3e7c7e04d2ca19e4e54b2d389d'
+codex_cli_versions: ["0.177.1", "0.177.3", "0.177.4", "0.178.0", "0.179.0"]
+codex_cli_versions_raw: ["codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4", "codex-cli 0.178.0", "codex-cli 0.179.0"]
+codex_cli_release_ref: 'rust-v0.179.0'
+codex_cli_source_commit: 'def35dcf1e9d26e96d542cbe87d9db15d088cb6b'
 name: 'match-settings-to-the-task'
 description: 'Adjust your own Codex settings to match the task. Use when the user asks for a settings change or their goals for depth, speed, cost, or parallel work may call for one.'
 ---

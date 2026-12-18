@@ -1,93 +1,93 @@
 {
   "canonical_mirror": {
-    "coverage_source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-    "coverage_source_ref": "rust-v0.178.0",
-    "coverage_version": "0.178.0",
+    "coverage_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "coverage_source_ref": "rust-v0.179.0",
+    "coverage_version": "0.179.0",
     "last_successful_full_sync_at": "2026-12-17T22:45:39+00:00",
-    "last_successful_release_sync_at": "2026-12-17T22:45:39+00:00",
+    "last_successful_release_sync_at": "2026-12-18T04:22:18+00:00",
     "provenance": "generated_sync_metadata",
-    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-    "source_ref": "rust-v0.178.0",
-    "sync_scope": "full",
-    "version": "0.178.0"
+    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "source_ref": "rust-v0.179.0",
+    "sync_scope": "release",
+    "version": "0.179.0"
   },
   "checks": [
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "installed_cli_matches_latest_stable",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "canonical_mirror_matches_latest_stable",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "source_coverage_matches_latest_stable",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "feature_snapshot_matches_latest_stable",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "canonical_mirror_release_ref_matches_version",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "source_coverage_release_ref_matches_version",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "feature_snapshot_release_ref_matches_version",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "canonical_mirror_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "source_coverage_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "feature_snapshot_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "model_catalog_matches_latest_stable",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "rust-v0.178.0",
+      "expected": "rust-v0.179.0",
       "name": "model_catalog_release_ref_matches_version",
-      "observed": "rust-v0.178.0",
+      "observed": "rust-v0.179.0",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "model_catalog_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     },
     {
@@ -97,45 +97,45 @@
       "status": "pass"
     },
     {
-      "expected": "0.178.0",
+      "expected": "0.179.0",
       "name": "cli_surface_matches_latest_stable",
-      "observed": "0.178.0",
+      "observed": "0.179.0",
       "status": "pass"
     },
     {
-      "expected": "rust-v0.178.0",
+      "expected": "rust-v0.179.0",
       "name": "cli_surface_release_ref_matches_version",
-      "observed": "rust-v0.178.0",
+      "observed": "rust-v0.179.0",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "cli_surface_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     },
     {
-      "expected": "rust-v0.178.0",
+      "expected": "rust-v0.179.0",
       "name": "cli_platform_linux-x86_64_release_ref_matches_version",
-      "observed": "rust-v0.178.0",
+      "observed": "rust-v0.179.0",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "cli_platform_linux-x86_64_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     },
     {
-      "expected": "rust-v0.178.0",
+      "expected": "rust-v0.179.0",
       "name": "cli_platform_macos-arm64_release_ref_matches_version",
-      "observed": "rust-v0.178.0",
+      "observed": "rust-v0.179.0",
       "status": "pass"
     },
     {
-      "expected": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "name": "cli_platform_macos-arm64_commit_matches_release_tag",
-      "observed": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
       "status": "pass"
     }
   ],
@@ -143,54 +143,54 @@
     "platform_observations": {
       "linux-x86_64": {
         "arch": "x86_64",
-        "codex_cli_version": "0.178.0",
+        "codex_cli_version": "0.179.0",
         "matches_latest_stable": true,
         "os": "linux",
-        "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-        "source_ref": "rust-v0.178.0"
+        "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+        "source_ref": "rust-v0.179.0"
       },
       "macos-arm64": {
         "arch": "arm64",
-        "codex_cli_version": "0.178.0",
+        "codex_cli_version": "0.179.0",
         "matches_latest_stable": true,
         "os": "darwin",
-        "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-        "source_ref": "rust-v0.178.0"
+        "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+        "source_ref": "rust-v0.179.0"
       }
     },
-    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-    "source_ref": "rust-v0.178.0",
-    "version": "0.178.0"
+    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "source_ref": "rust-v0.179.0",
+    "version": "0.179.0"
   },
   "feature_flag_snapshot": {
     "provenance": "release_matched_cli_and_source_snapshot",
-    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-    "source_ref": "rust-v0.178.0",
-    "version": "0.178.0",
-    "version_raw": "codex-cli 0.178.0"
+    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "source_ref": "rust-v0.179.0",
+    "version": "0.179.0",
+    "version_raw": "codex-cli 0.179.0"
   },
   "installed_cli": {
     "command": "codex --version",
     "provenance": "installed_cli_observation",
-    "version": "0.178.0",
-    "version_raw": "codex-cli 0.178.0"
+    "version": "0.179.0",
+    "version_raw": "codex-cli 0.179.0"
   },
   "latest_stable_release": {
     "provenance": "github_release_metadata",
-    "published_at": "2026-12-15T22:13:51Z",
-    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
-    "tag": "rust-v0.178.0",
-    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-    "version": "0.178.0"
+    "published_at": "2026-12-17T22:51:58Z",
+    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "tag": "rust-v0.179.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "version": "0.179.0"
   },
   "model_catalog": {
     "provenance": "release_bundled_model_catalog",
-    "source_commit": "1009efd55b938f3e7c7e04d2ca19e4e54b2d389d",
+    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
     "source_path": "codex-rs/models-manager/models.json",
-    "source_ref": "rust-v0.178.0",
-    "version": "0.178.0"
+    "source_ref": "rust-v0.179.0",
+    "version": "0.179.0"
   },
-  "release_grace_elapsed": true,
+  "release_grace_elapsed": false,
   "release_grace_hours": 12.0,
   "schema_version": 1,
   "status": "fresh"

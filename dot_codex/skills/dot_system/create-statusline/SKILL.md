@@ -3,10 +3,10 @@ source_type: 'codex_cli_system_skill'
 source_area: 'system_skill_create_statusline'
 source_url: 'codex-cli://skills/.system/create-statusline/SKILL.md'
 source_kind: 'installed_codex_cli'
-codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.1", "0.177.3", "0.177.4", "0.178.0"]
-codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4", "codex-cli 0.178.0"]
-codex_cli_release_ref: 'rust-v0.178.0'
-codex_cli_source_commit: '1009efd55b938f3e7c7e04d2ca19e4e54b2d389d'
+codex_cli_versions: ["0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.1", "0.177.3", "0.177.4", "0.178.0", "0.179.0"]
+codex_cli_versions_raw: ["codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4", "codex-cli 0.178.0", "codex-cli 0.179.0"]
+codex_cli_release_ref: 'rust-v0.179.0'
+codex_cli_source_commit: 'def35dcf1e9d26e96d542cbe87d9db15d088cb6b'
 name: 'create-statusline'
 description: 'Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.'
 ---
