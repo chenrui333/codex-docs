@@ -10268,7 +10268,7 @@
       "source_url": "https://learn.chatgpt.com/docs/developers"
     },
     "learn.chatgpt.com/docs/dots/channels/index.md": {
-      "sha256": "949f6bdd8eed716f8ab2906e41f96e5dfc87ef615ffbc03655b700eac0ea18fe",
+      "sha256": "3f895e569a1b47abd07a0f11ce8d5861e780a9a6f59639a7b567ebc38e48db89",
       "source_area": "learn_dots",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11747,11 +11747,11 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "7d6c1c9cca583b7b456ce2a7bbece798a08fc67c2fa994c8e2cf171e03381630",
+      "sha256": "da92b9881d92e0ddf952e8e72cdb7c8e214c32472bafd2e892691b2d2389bde4",
       "source_area": "learn_docs",
-      "source_etag": "W/\"797820b2d0aa90cf9a23d14bcd2fb571\"",
+      "source_etag": "W/\"ec54cfe23ee6723ae0541bddc30f48fa\"",
       "source_kind": "learn_html_fallback",
-      "source_last_modified": "2026-12-15T07:11:33Z",
+      "source_last_modified": "2026-12-18T02:59:34Z",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs"
     },
@@ -12637,6 +12637,13 @@
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/security/cli/reference"
     },
+    "learn.chatgpt.com/docs/security/daybreak-red-team/index.md": {
+      "sha256": "3eb0d767d22f1ee2416e3f0fe9f45e6950474c36e72ee1573a2c454411b7ece0",
+      "source_area": "learn_security",
+      "source_kind": "learn_markdown",
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/security/daybreak-red-team"
+    },
     "learn.chatgpt.com/docs/security/faq/index.md": {
       "codex_cli_versions": [
         "0.146.0",
@@ -12700,7 +12707,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "fce8d1315709071e60d95136b4783ac4074fd7681d90e1652bbf54698791345b",
+      "sha256": "3cf4e7ed063555bf7d4f63e1e4db43a720d5efc3ae43c7f2b8b7ebdd134ab43d",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13628,7 +13635,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "b72e6d480d4c8f20a4c9fa3384e052b71f13fcea4231ba06550f09811b3b5e54",
+      "sha256": "f77e72a73004678ad682766474a2d335b127a1ed7cf1b2afdc53a429795b239d",
       "source_area": "learn_whats_new",
       "source_kind": "learn_markdown",
       "source_type": "learn",

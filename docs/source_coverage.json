@@ -295,7 +295,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-18T04:22:18+00:00",
+  "generated_at": "2026-12-18T04:23:21+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -337,11 +337,11 @@
   },
   "learn": {
     "counts": {
-      "discovered_urls": 207,
+      "discovered_urls": 208,
       "html_fallback_pages": 2,
-      "markdown_pages": 204,
-      "mirrored_paths_count": 206,
-      "mirrored_urls": 206,
+      "markdown_pages": 205,
+      "mirrored_paths_count": 207,
+      "mirrored_urls": 207,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
@@ -501,6 +501,7 @@
       "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
       "https://learn.chatgpt.com/docs/security/cli/faq",
       "https://learn.chatgpt.com/docs/security/cli/reference",
+      "https://learn.chatgpt.com/docs/security/daybreak-red-team",
       "https://learn.chatgpt.com/docs/security/faq",
       "https://learn.chatgpt.com/docs/security/findings-and-fixes",
       "https://learn.chatgpt.com/docs/security/notifications",
@@ -712,6 +713,7 @@
       "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
       "https://learn.chatgpt.com/docs/security/cli/faq",
       "https://learn.chatgpt.com/docs/security/cli/reference",
+      "https://learn.chatgpt.com/docs/security/daybreak-red-team",
       "https://learn.chatgpt.com/docs/security/faq",
       "https://learn.chatgpt.com/docs/security/findings-and-fixes",
       "https://learn.chatgpt.com/docs/security/notifications",
@@ -919,6 +921,7 @@
       "learn.chatgpt.com/docs/security/cli/faq/index.md",
       "learn.chatgpt.com/docs/security/cli/index.md",
       "learn.chatgpt.com/docs/security/cli/reference/index.md",
+      "learn.chatgpt.com/docs/security/daybreak-red-team/index.md",
       "learn.chatgpt.com/docs/security/faq/index.md",
       "learn.chatgpt.com/docs/security/findings-and-fixes/index.md",
       "learn.chatgpt.com/docs/security/index.md",
@@ -977,7 +980,7 @@
       "learn.chatgpt.com/docs/windows/wsl/index.md",
       "learn.chatgpt.com/docs/working-with-agents/index.md"
     ],
-    "mirrored_paths_count": 206,
+    "mirrored_paths_count": 207,
     "mirrored_urls": [
       "https://learn.chatgpt.com/docs",
       "https://learn.chatgpt.com/docs/administration",
@@ -1129,6 +1132,7 @@
       "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
       "https://learn.chatgpt.com/docs/security/cli/faq",
       "https://learn.chatgpt.com/docs/security/cli/reference",
+      "https://learn.chatgpt.com/docs/security/daybreak-red-team",
       "https://learn.chatgpt.com/docs/security/faq",
       "https://learn.chatgpt.com/docs/security/findings-and-fixes",
       "https://learn.chatgpt.com/docs/security/notifications",
@@ -1346,6 +1350,7 @@
           "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
           "https://learn.chatgpt.com/docs/security/cli/faq",
           "https://learn.chatgpt.com/docs/security/cli/reference",
+          "https://learn.chatgpt.com/docs/security/daybreak-red-team",
           "https://learn.chatgpt.com/docs/security/faq",
           "https://learn.chatgpt.com/docs/security/findings-and-fixes",
           "https://learn.chatgpt.com/docs/security/notifications",
@@ -1403,7 +1408,7 @@
           "https://learn.chatgpt.com/docs/windows/wsl",
           "https://learn.chatgpt.com/docs/working-with-agents"
         ],
-        "discovered_urls_sha256": "2040b58cb4a9c0bac1a6c05dfdd7ac9c1f68fa6d7cb2ff91f6cb3911baf92e7a",
+        "discovered_urls_sha256": "c231e421bc2b987ce61c0fb3c85b6a0c394dc544f26f8d9b4f8886cffe0cd49c",
         "status": "complete",
         "unique_discovered_urls": [
           "https://learn.chatgpt.com/docs",
@@ -1557,6 +1562,7 @@
           "https://learn.chatgpt.com/docs/security/cli/ci/gitlab",
           "https://learn.chatgpt.com/docs/security/cli/faq",
           "https://learn.chatgpt.com/docs/security/cli/reference",
+          "https://learn.chatgpt.com/docs/security/daybreak-red-team",
           "https://learn.chatgpt.com/docs/security/faq",
           "https://learn.chatgpt.com/docs/security/findings-and-fixes",
           "https://learn.chatgpt.com/docs/security/notifications",
@@ -1726,9 +1732,9 @@
   "sync": {
     "failure_count": 0,
     "preserve_missing_sources": [],
-    "scope": "release",
+    "scope": "full",
     "status": "complete",
-    "web_observation": "last_known_good"
+    "web_observation": "current"
   },
   "system_prompts": {
     "counts": {
@@ -1812,7 +1818,7 @@
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-12-17T22:45:39+00:00",
+    "last_successful_full_sync_at": "2026-12-18T04:23:21+00:00",
     "status": "complete"
   }
 }

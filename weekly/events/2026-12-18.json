@@ -321,6 +321,67 @@
       "id": "c6dd5a094d3d86bb81a7f2df0638d5103a52735adaaf7c8b76ce5b5b4cbcc167",
       "observed_at": "2026-12-18T04:22:18+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [
+          "learn.chatgpt.com/docs/security/daybreak-red-team/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/dots/channels/index.md": {
+            "after": "3f895e569a1b47abd07a0f11ce8d5861e780a9a6f59639a7b567ebc38e48db89",
+            "before": "949f6bdd8eed716f8ab2906e41f96e5dfc87ef615ffbc03655b700eac0ea18fe"
+          },
+          "learn.chatgpt.com/docs/index.md": {
+            "after": "da92b9881d92e0ddf952e8e72cdb7c8e214c32472bafd2e892691b2d2389bde4",
+            "before": "7d6c1c9cca583b7b456ce2a7bbece798a08fc67c2fa994c8e2cf171e03381630"
+          },
+          "learn.chatgpt.com/docs/security/daybreak-red-team/index.md": {
+            "after": "3eb0d767d22f1ee2416e3f0fe9f45e6950474c36e72ee1573a2c454411b7ece0",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/security/index.md": {
+            "after": "3cf4e7ed063555bf7d4f63e1e4db43a720d5efc3ae43c7f2b8b7ebdd134ab43d",
+            "before": "fce8d1315709071e60d95136b4783ac4074fd7681d90e1652bbf54698791345b"
+          },
+          "learn.chatgpt.com/docs/whats-new/index.md": {
+            "after": "f77e72a73004678ad682766474a2d335b127a1ed7cf1b2afdc53a429795b239d",
+            "before": "b72e6d480d4c8f20a4c9fa3384e052b71f13fcea4231ba06550f09811b3b5e54"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/dots/channels/index.md",
+          "learn.chatgpt.com/docs/index.md",
+          "learn.chatgpt.com/docs/security/index.md",
+          "learn.chatgpt.com/docs/whats-new/index.md"
+        ]
+      },
+      "id": "d5e6646f75e4ea7467e327344ab176d3a4df17a97509deef95ec81172eb886d7",
+      "observed_at": "2026-12-18T04:23:21+00:00",
+      "previous_id": "c6dd5a094d3d86bb81a7f2df0638d5103a52735adaaf7c8b76ce5b5b4cbcc167"
     }
   ],
   "schema_version": 1

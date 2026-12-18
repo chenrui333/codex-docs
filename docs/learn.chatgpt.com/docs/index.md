@@ -3,8 +3,8 @@ source_type: 'learn'
 source_area: 'learn_docs'
 source_url: 'https://learn.chatgpt.com/docs'
 source_kind: 'learn_html_fallback'
-source_last_modified: '2026-12-15T07:11:33Z'
-source_etag: 'W/"797820b2d0aa90cf9a23d14bcd2fb571"'
+source_last_modified: '2026-12-18T02:59:34Z'
+source_etag: 'W/"ec54cfe23ee6723ae0541bddc30f48fa"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -69,6 +69,14 @@ CodeyI found a tiny loose thread in settings. Want me to tug it?
 
  [View all updates](/codex/whats-new)
 
+December 14–18, 2026
+
+[### Use your dot on Apple Watch
+
+Read messages, dictate replies, or call your dot without taking out your iPhone.](/codex/whats-new#use-your-dot-on-apple-watch)  [### Give your dot its own email address
+
+Email your dot a task, forward it a message, or CC it on a thread and tell it how to help.](/codex/whats-new#give-your-dot-its-own-email-address)
+
 December 14, 2026
 
 [### Control your Mac by voice with Skydive
@@ -76,9 +84,3 @@ December 14, 2026
 Skydive can start clicking, typing, and scrolling while you’re still talking.](/codex/whats-new#control-your-mac-by-voice-with-skydive)  [### Chat and Work are now in one place
 
 You no longer have to switch between Chat and Work tabs in ChatGPT.](/codex/whats-new/chat-and-work)
-
-December 11, 2026
-
-[### GPT-6.3 Astra
-
-Astra is better at writing code and designing interfaces.](/codex/whats-new/gpt-63-astra)

@@ -23,6 +23,38 @@ To call your dot, open its conversation and select the phone button. In the desk
 
 > Illustration: An example voice call with a dot alongside chat messages preparing a product launch review and identifying open decisions.
 
+## Use your dot on Apple Watch
+
+Use watchOS 26 or later and the latest ChatGPT app on your paired iPhone. Only your dot is available on Apple Watch.
+
+You need Plus, Pro, or Business and must be 18 or older in a [supported region](https://learn.chatgpt.com/docs/dots#access). Advanced Account Security and workspaces requiring single sign-on aren’t supported.
+
+### Set up your watch
+
+1. Sign in to ChatGPT on your iPhone and set up your dot.
+2. In the iPhone **Watch** app, go to **My Watch** > **Available Apps**. Tap **Install** next to ChatGPT if needed.
+3. In ChatGPT on your watch, tap **Sign in with iPhone**. Approve the request in ChatGPT on your iPhone, then choose a workspace on your watch if prompted.
+
+If your watch asks for extra verification, complete it on your iPhone and sign in again on your watch.
+
+Tap the chat button to read messages. Tap the microphone and speak. Tap Send to send your message or Cancel to discard it. To call, tap the phone button if available.
+
+### Add your dot to your watch face
+
+Add one or more shortcuts (complications) to a supported watch face.
+
+> Illustration: Infograph shows Alfred, Call, and Message in three corners. X-Large shows Alfred below the time.
+
+1. Touch and hold the watch face, tap **Edit**, then swipe left to **Complications**.
+2. Tap a slot and turn the Digital Crown to find **ChatGPT**. Choose **Open Chat**, **Start Dictation**, or **Call Dot**.
+3. Press the Digital Crown to save, then tap the watch face.
+
+On faces with labels, **Start Dictation** appears as **Message**. Dictation works even when calls are unavailable.
+
+### Notifications
+
+Your watch works over Wi-Fi or cellular. For alerts, keep your iPhone online. Notifications usually go to your unlocked watch when your iPhone is locked or asleep. Manage alerts in **Watch** > **My Watch** > **Notifications**.
+
 ## Email your dot
 
 If email is available, forward a thread to your dot and ask, “Can you get rolling on a draft proposal based on what we agreed to here?” You don’t need to connect Gmail or Outlook. Giving your dot an address doesn’t give it access to the rest of your inbox.
