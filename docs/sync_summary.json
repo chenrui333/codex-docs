@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-19T11:37:58+00:00",
-  "manifest_sha256": "a56ad565e476dd5205f0ca91ab48cb5284f7ae4e16745c7a6fdd7b25c0c34145",
+  "generated_at": "2026-12-19T16:39:30+00:00",
+  "manifest_sha256": "1f5fb880227448abd2065cc3d06adb253d9ef79d8c5f14139223380086871a26",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",

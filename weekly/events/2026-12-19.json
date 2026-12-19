@@ -79,6 +79,46 @@
       "id": "dccaf3986099d516a8f4cdf9af5ef5081d9e1c2f8b98cd0c881d897f7602e00e",
       "observed_at": "2026-12-19T11:37:58+00:00",
       "previous_id": "17e63eca1ce20c68924de7d50c0f7ee94a6bde688a7a89913b94e80e7483b73b"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "cli-surface/macos-arm64.json": {
+            "after": "31817e6561c15943c8ed7e235b31b318537dcac75ab187059a280048db946746",
+            "before": "623e24e86ad0e5af86db8a69cfe945f0f4b9b2204ff6b6643fdd3c847f0fd492"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "release"
+        },
+        "updated": [
+          "cli-surface/macos-arm64.json"
+        ]
+      },
+      "id": "168c6af1471d9e7181f76d905da1f13393b3b0b77236d3a8b9451130b68291a3",
+      "observed_at": "2026-12-19T16:39:30+00:00",
+      "previous_id": "dccaf3986099d516a8f4cdf9af5ef5081d9e1c2f8b98cd0c881d897f7602e00e"
     }
   ],
   "schema_version": 1
