@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-18T21:47:28+00:00",
-  "manifest_sha256": "a56ad565e476dd5205f0ca91ab48cb5284f7ae4e16745c7a6fdd7b25c0c34145",
+  "generated_at": "2026-12-19T04:17:18+00:00",
+  "manifest_sha256": "1f5fb880227448abd2065cc3d06adb253d9ef79d8c5f14139223380086871a26",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -13,19 +13,10 @@
     "codex_cli_version_raw": "codex-cli 0.179.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
-    "sync_scope": "full"
+    "sync_scope": "release"
   },
   "total_files": 321,
   "updated": [
-    "codex_capabilities.json",
-    "learn.chatgpt.com/docs/browser/index.md",
-    "learn.chatgpt.com/docs/dots/channels/index.md",
-    "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
-    "learn.chatgpt.com/docs/dots/index.md",
-    "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
-    "learn.chatgpt.com/docs/features/index.md",
-    "learn.chatgpt.com/docs/features/skydive/index.md",
-    "learn.chatgpt.com/docs/whats-new/index.md",
-    "platform.openai.com/docs/guides/tools-web-search/index.md"
+    "cli-surface/macos-arm64.json"
   ]
 }
