@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-20T03:59:23+00:00",
-  "manifest_sha256": "a56ad565e476dd5205f0ca91ab48cb5284f7ae4e16745c7a6fdd7b25c0c34145",
+  "generated_at": "2026-12-20T21:25:04+00:00",
+  "manifest_sha256": "7eb87e94159b87079be6111d93cdb93a0efd3744552c2e46415cf9819dd3e361",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -13,10 +13,13 @@
     "codex_cli_version_raw": "codex-cli 0.179.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
-    "sync_scope": "release"
+    "sync_scope": "full"
   },
   "total_files": 321,
   "updated": [
-    "cli-surface/macos-arm64.json"
+    "learn.chatgpt.com/docs/enterprise/admin-setup/index.md",
+    "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md",
+    "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md",
+    "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md"
   ]
 }

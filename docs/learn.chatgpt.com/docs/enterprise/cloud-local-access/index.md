@@ -137,15 +137,22 @@ Before rollout, review the policies and compatibility requirements above. Review
 
 #### Work
 
-1. As a workspace owner, open **Admin Console** > **Permissions**.
+In the Unified Chat and Work preview, members with both Work Cloud and Work Local
+start new desktop tasks in the cloud. Work Local alone doesn't give those tasks
+access to files on a connected computer.
 
-1. Enable **Work Cloud** for the intended users. **Use Codex locally on the ChatGPT desktop app** is not a prerequisite for this feature.
+1. As a workspace owner, open **Admin Console** > **Permissions**. Select the workspace default or the role you want to update.
 
-1. Under **Work Cloud**, turn on **Allow local computer access**. Review the confirmation modal, then open **Agent Security** to review or set policies, or confirm to turn on access.
+1. Check that **Work Cloud** is on for the intended users. You don't need to enable **Use Codex locally on the ChatGPT desktop app**.
+
+1. Turn on **Allow local computer access** under **Work Cloud**, or under **Cloud** in the combined **Chat** section. See [permission labels in each view](https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions#review-work-local-and-work-cloud-permissions). Review the confirmation dialog, then open **Agent Security** to review or set policies, or confirm to turn on access.
 
 1. Have users update to ChatGPT desktop app version 26.929 or higher. The update is required for local computer access with **Work Cloud** to take effect.
 
 1. Have a member with the intended permissions start a new chat in the desktop app and choose an approved folder. Continue the task on another supported device and verify that ChatGPT can use a file in that folder while the computer is connected.
+
+Local computer access doesn't enable SSH. To work on a remote project,
+[connect to an SSH host with Codex](https://learn.chatgpt.com/docs/remote-connections#connect-to-an-ssh-host).
 
 #### Dots
 

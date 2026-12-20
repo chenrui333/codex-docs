@@ -18,6 +18,12 @@ resources, and connected systems; use approved tools; and create review-ready
 outputs. Access, context, actions, network behavior, and credit use vary by
 plan, workspace settings, source permissions, and surface.
 
+    **Unified Chat and Work (Beta)**
+
+    Switching the Admin Console view leaves member access unchanged. Review the
+    [preview and permission controls](#core-administrative-controls)
+    separately.
+
     {"For general usage and availability, see "}
     [{"usage and availability for ChatGPT and Codex"}](https://help.openai.com/articles/20001275)
     {" in the Help Center."}
@@ -142,6 +148,13 @@ Administrators govern ChatGPT through these control layers:
   Codex access in desktop, CLI, and IDE clients. Cloud browser and network
   settings further restrict Work Cloud. Custom role-based access control (RBAC)
   and available permissions depend on the plan and workspace.
+- **Unified Chat and Work preview:** Changing the admin view does not enable
+  the preview for members or grant additional access.
+  [Manage preview participation](https://learn.chatgpt.com/docs/enterprise/admin-setup#manage-the-unified-chat-and-work-preview)
+  and feature permissions separately. Use **Agent security** to manage applicable
+  policies and **Plugins** to manage plugin availability. See
+  [Roles and workspace permissions](https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions#review-work-local-and-work-cloud-permissions)
+  for the permission labels in each view.
 - **Group membership:** On plans that support SCIM, synchronize groups through
   an identity provider so access updates as employees join the organization,
   change roles, or leave. See

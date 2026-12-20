@@ -39,6 +39,61 @@
       "id": "345a6fef0c347235632cbb436ea4535c2551bf978ede32bd7423002990c275ac",
       "observed_at": "2026-12-20T03:59:23+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md": {
+            "after": "ecff47238601502b9c09cd10d2455ab16292970793012d2727d7a32d2ce08930",
+            "before": "fe80e18438306ccd3cf5b66c414defdafaab3f0dd3dbbee731e03cbe514a66b2"
+          },
+          "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md": {
+            "after": "804a9e2b3fe3e30789c04c757b6da194ab26020fcf80a3f619294b434a64866d",
+            "before": "aea6a5baa0a82233510f04d42f940b9fde09e79dfdd707c06e6234b43a743cd6"
+          },
+          "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md": {
+            "after": "911b39267d64e3b6e09cf67ff0755d31f78bb51cfddb3807f0cd344a6702c3a8",
+            "before": "47f1ff7b36e5ed298ff558c04a53339b0746168ae1c79f0d8429a049b5c7e634"
+          },
+          "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md": {
+            "after": "81840c56f2fd00c7d4560f81c6c09a22d298e196ba987767585a56bcb0dc040b",
+            "before": "b97b1e4d574ba626afac6b77a3804df0352bb6724f823d30b7430f981cca0b28"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md",
+          "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md",
+          "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md",
+          "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md"
+        ]
+      },
+      "id": "a8abb3e0a5d8711115b5ecab65d83798e0e761ef3758fcbcb7edba56d5d61c49",
+      "observed_at": "2026-12-20T21:25:03+00:00",
+      "previous_id": "345a6fef0c347235632cbb436ea4535c2551bf978ede32bd7423002990c275ac"
     }
   ],
   "schema_version": 1

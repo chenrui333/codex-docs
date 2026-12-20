@@ -13,6 +13,12 @@ Source: https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permission
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
+**Unified Chat and Work (Beta)**
+
+If your workspace offers the preview, you may see Chat and Work permissions
+together under **Chat**. [Compare the permission labels in both views](#review-work-local-and-work-cloud-permissions)
+before you change access for a role.
+
 Different settings cover different parts of your organization's ChatGPT
 experience. Giving someone access in one area doesn't automatically give them
 access in another. Use this page to see how the six control boundaries work
@@ -104,6 +110,43 @@ workspace default and each applicable custom role. Work is available only to
 eligible workspaces, and available controls can differ by plan, workspace
 configuration, and rollout. A role can't expand the access allowed by a
 member's seat.
+
+In **Admin Console > Permissions**, select the workspace default or the role
+you want to check. The permission labels depend on your Admin Console view.
+
+{/* Preserve the capital A in the Admin Console label. */}
+
+- **Separate Chat and Work sections.** Under **Chat**, check **Enable Chat**
+  if available. Under **Work**, check **Use Work**.
+- **Combined Chat section.** Under **Chat**, check **Use instant chat** if
+  available. Open **Use Agentic reasoning and tools** to review local and
+  cloud access. Under **Cloud**, check **Allow local computer access** if
+  members need files on a connected computer.
+
+In either view, check **Locally on the ChatGPT desktop app** and
+**In the cloud on ChatGPT web, mobile, and desktop** separately.
+
+In the Enterprise preview, a member's permissions determine where new
+desktop tasks run.
+
+- **Work Local and Work Cloud.** New tasks run in the cloud. Members can't
+  choose to run them locally. Work Local alone doesn't give cloud tasks access
+  to files on a connected computer. If a team needs those files, review the
+  [local computer access requirements](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#enable-local-computer-access)
+  before you turn on the setting for their role.
+- **Work Local only.** Tasks continue to run on the member's computer.
+  Members can use **Instant** on the web. For deeper reasoning, they need
+  the latest version of the ChatGPT desktop app.
+
+During the Enterprise beta, the default model for Sol reasoning levels
+depends on the member's access:
+
+- **Work Cloud, with or without Work Local.** The slider uses **GPT-6.2 Sol**
+  by default. To use **Fast** or **Ultrafast**, members with access to those
+  speeds must open the model picker and choose **Older models** →
+  **GPT-6.2 Sol Work**.
+- **Work Local only.** The desktop slider already uses **GPT-6.2 Sol Work**.
+  Members with access to **Fast** or **Ultrafast** don't need to switch models.
 
 **Work Cloud** governs supported ChatGPT tasks in the cloud. When the
 controls are independent, **Work Local** without **Work Cloud** allows local

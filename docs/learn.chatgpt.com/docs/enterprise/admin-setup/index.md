@@ -13,6 +13,15 @@ Source: https://learn.chatgpt.com/docs/enterprise/admin-setup
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
+**Unified Chat and Work (Beta)**
+
+Before you [enable the preview](#manage-the-unified-chat-and-work-preview),
+[check each role's permissions](https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions#review-work-local-and-work-cloud-permissions).
+For members with both Work Local and Work Cloud, new desktop tasks run in the
+cloud. If those tasks need local files, review the
+[local computer access requirements](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#enable-local-computer-access).
+Members with only Work Local continue to run tasks locally.
+
 Use this guide to plan a ChatGPT Enterprise rollout across these administration
 boundaries:
 
@@ -130,6 +139,44 @@ for their role. Work Local alone doesn't grant cloud tasks access to local files
 
 Test sign-in and feature access with a member who has the intended permissions. Workspace access doesn't grant repository, file, or action access
 in a connected service.
+
+### Manage the Unified Chat and Work preview
+
+If your Enterprise workspace offers the preview, a workspace owner can
+enable it for selected roles or the whole workspace. Existing Work
+permissions and approval requirements still apply.
+
+**Run a pilot with one group**
+
+1. In **Admin Console**, select your workspace and open **Permissions**.
+1. Under **Workspace default > Chat**, leave **Unified Chat and Work preview**
+   off. Check that no other roles grant preview access to members outside
+   the pilot group.
+1. Open **Permissions by roles** and select a role assigned only to the pilot
+   group.
+1. Under **Chat**, turn on **Unified Chat and Work preview** and select
+   **Save changes**.
+
+> Illustration: Under Chat, the Unified Chat and Work preview switch is on and has a Beta badge. This permission is temporary. Existing Work permissions still apply.
+
+Allow up to 5 minutes for the change to take effect. Ask a pilot member to
+start a new chat and check that one model picker replaces the separate Chat
+and Work tabs.
+
+**To include everyone**, turn on the preview under
+**Workspace default > Chat** and select **Save changes**.
+
+**To switch the Admin Console view**, select
+**Try new admin experience for unified Chat and Work** below the saved
+setting, if available. Select **Exit preview** to return to the previous
+view. Neither action changes member access.
+
+**To end the pilot**, turn off **Unified Chat and Work preview** for the
+pilot role and select **Save changes**. Allow up to 5 minutes, then ask a
+pilot member to open a new chat and check for separate Chat and Work tabs.
+If the preview is still on, check the workspace default and all roles
+assigned directly or through groups. Once the full rollout reaches your
+workspace, the switch can no longer restore separate tabs.
 
 <a id="set-up-work-sync"></a>
 
