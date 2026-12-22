@@ -141,14 +141,9 @@
       "https://developers.openai.com/community/codex-ambassadors",
       "https://developers.openai.com/community/codex-ambassadors/directory",
       "https://developers.openai.com/community/codex-for-oss",
-      "https://developers.openai.com/cookbook/articles/codex_exec_plans",
-      "https://developers.openai.com/cookbook/examples/codex/autofix-github-actions",
-      "https://developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk",
       "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex",
       "https://developers.openai.com/cookbook/examples/codex/code_modernization",
-      "https://developers.openai.com/cookbook/examples/codex/codex_mcp_agents_sdk/building_consistent_workflows_codex_cli_agents_sdk",
       "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex",
-      "https://developers.openai.com/cookbook/examples/codex/jira-github",
       "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab",
       "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
       "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide",
@@ -165,8 +160,8 @@
     ],
     "counts": {
       "classified_skipped_codex_related_urls": 10,
-      "codex_related_urls": 37,
-      "mirrored_urls": 24,
+      "codex_related_urls": 32,
+      "mirrored_urls": 19,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
@@ -187,14 +182,9 @@
       "https://developers.openai.com/blog/production-monitoring-with-codex",
       "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
       "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
-      "https://developers.openai.com/cookbook/articles/codex_exec_plans",
-      "https://developers.openai.com/cookbook/examples/codex/autofix-github-actions",
-      "https://developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk",
       "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex",
       "https://developers.openai.com/cookbook/examples/codex/code_modernization",
-      "https://developers.openai.com/cookbook/examples/codex/codex_mcp_agents_sdk/building_consistent_workflows_codex_cli_agents_sdk",
       "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex",
-      "https://developers.openai.com/cookbook/examples/codex/jira-github",
       "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab",
       "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
       "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide",
@@ -295,7 +285,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-18T04:23:21+00:00",
+  "generated_at": "2026-12-22T13:44:29+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -1818,7 +1808,7 @@
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-12-18T04:23:21+00:00",
+    "last_successful_full_sync_at": "2026-12-22T13:44:29+00:00",
     "status": "complete"
   }
 }

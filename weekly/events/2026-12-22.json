@@ -54,6 +54,66 @@
       "id": "80061ec72916f96c3cf11327dcaff305443f68f3bee19e8e4fa9f81ca98305bd",
       "observed_at": "2026-12-22T00:09:54+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "developers.openai.com/cookbook/articles/codex_exec_plans/index.md": {
+            "after": null,
+            "before": "54dc7c22124c92788be3b189af82daeac2f496e25326d34de7e9362eb186148e"
+          },
+          "developers.openai.com/cookbook/examples/codex/autofix-github-actions/index.md": {
+            "after": null,
+            "before": "953be9493d71dfd09f3e889c942658c6e8823dae1e9a51522c248a226d68b727"
+          },
+          "developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk/index.md": {
+            "after": null,
+            "before": "529be0f87e0836a79ac711ceb994ae136be57b8303762a59bc728f148867dce4"
+          },
+          "developers.openai.com/cookbook/examples/codex/codex_mcp_agents_sdk/building_consistent_workflows_codex_cli_agents_sdk/index.md": {
+            "after": null,
+            "before": "f6dc5571af42e1bd569c4496781880dad515eb5187ddaf5c66c2a78e8dcf828e"
+          },
+          "developers.openai.com/cookbook/examples/codex/jira-github/index.md": {
+            "after": null,
+            "before": "38c19ec169c69e2d3845d63915264ce597d6d7142dd41bd6a040eb55ba3fb717"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [
+          "developers.openai.com/cookbook/articles/codex_exec_plans/index.md",
+          "developers.openai.com/cookbook/examples/codex/autofix-github-actions/index.md",
+          "developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk/index.md",
+          "developers.openai.com/cookbook/examples/codex/codex_mcp_agents_sdk/building_consistent_workflows_codex_cli_agents_sdk/index.md",
+          "developers.openai.com/cookbook/examples/codex/jira-github/index.md"
+        ],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": []
+      },
+      "id": "2942dbfeeb4ece8e2e3330f66c62b7b99af8202cdb59178dee71b6b90bfa9119",
+      "observed_at": "2026-12-22T13:44:29+00:00",
+      "previous_id": "80061ec72916f96c3cf11327dcaff305443f68f3bee19e8e4fa9f81ca98305bd"
     }
   ],
   "schema_version": 1

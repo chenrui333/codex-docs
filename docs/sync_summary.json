@@ -2,9 +2,15 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-22T00:09:54+00:00",
-  "manifest_sha256": "b6a63010fdfcb5a818e42c612d3fa41b8228cb42417322932d8fba4ce0547019",
-  "removed": [],
+  "generated_at": "2026-12-22T13:44:29+00:00",
+  "manifest_sha256": "b2ca0bbe2bc63edeaab52547dc7a97c437d99f4bb6db4db9cc03e9773ea88b62",
+  "removed": [
+    "developers.openai.com/cookbook/articles/codex_exec_plans/index.md",
+    "developers.openai.com/cookbook/examples/codex/autofix-github-actions/index.md",
+    "developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk/index.md",
+    "developers.openai.com/cookbook/examples/codex/codex_mcp_agents_sdk/building_consistent_workflows_codex_cli_agents_sdk/index.md",
+    "developers.openai.com/cookbook/examples/codex/jira-github/index.md"
+  ],
   "source_metadata": {
     "codex_cli_command": "codex --version",
     "codex_cli_release_ref": "rust-v0.179.0",
@@ -15,11 +21,6 @@
     "source_kind": "installed_codex_cli",
     "sync_scope": "full"
   },
-  "total_files": 321,
-  "updated": [
-    "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
-    "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md",
-    "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
-    "learn.chatgpt.com/docs/whats-new/index.md"
-  ]
+  "total_files": 316,
+  "updated": []
 }
