@@ -129,16 +129,16 @@ example, messaging your dot in Slack doesn't connect your inbox.
 With ChatGPT Plus or Pro, you can ask your dot to look up a contact and remind you to call them tomorrow.
 
 1. On your iPhone, open your dot’s profile in ChatGPT and go to **Customize** > **Plugins**.
-2. Search the directory for the plugin you want. For Contacts and Reminders, choose Apple’s apps.
+2. On the main **Plugins** screen, search for a name below, such as **Apple Contacts**.
 3. Open the plugin and select **Install plugin** if prompted.
 
 Go back to your chat on the same iPhone and try a request below. If asked, choose what to allow.
 
-| Search for     | Try asking your dot                                          |
-| -------------- | ------------------------------------------------------------ |
-| **Contacts**   | “What’s Sam’s phone number?”                                 |
-| **Reminders**  | “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.” |
-| **Apple Home** | “Turn off the living room lights.”                           |
-| **Alarms**     | “Set an alarm for 7 AM tomorrow.”                            |
+| Search for          | Try asking your dot                                          |
+| ------------------- | ------------------------------------------------------------ |
+| **Apple Contacts**  | “What’s Sam’s phone number?”                                 |
+| **Apple Reminders** | “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.” |
+| **Apple Home**      | “Turn off the living room lights.”                           |
+| **Alarms**          | “Set an alarm for 7 AM tomorrow.”                            |
 
-Alarms require iOS 26 or later. You can manage them in the Alarms plugin settings. They won’t appear in the Clock app.
+Alarms require iOS 26 or later. You can manage them in the Alarms plugin settings. They won’t appear in the Clock app, and your dot can’t see or change alarms you set there.

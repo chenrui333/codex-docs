@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-20T21:25:04+00:00",
-  "manifest_sha256": "7eb87e94159b87079be6111d93cdb93a0efd3744552c2e46415cf9819dd3e361",
+  "generated_at": "2026-12-22T00:09:54+00:00",
+  "manifest_sha256": "b6a63010fdfcb5a818e42c612d3fa41b8228cb42417322932d8fba4ce0547019",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,9 +17,9 @@
   },
   "total_files": 321,
   "updated": [
-    "learn.chatgpt.com/docs/enterprise/admin-setup/index.md",
-    "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md",
-    "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md",
-    "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md"
+    "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
+    "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md",
+    "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
+    "learn.chatgpt.com/docs/whats-new/index.md"
   ]
 }

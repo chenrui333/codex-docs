@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex'
-source_last_modified: '2026-08-29T10:28:35Z'
-source_etag: 'W/"97530b73cc749d48118dea130ac6e228"'
+source_last_modified: '2026-12-21T23:07:04Z'
+source_etag: 'W/"00263b29e2ca5eab34585667558e436a"'
 codex_cli_versions: ["0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -32,22 +32,23 @@ Validation closes the loop. The repaired notebook has to satisfy the checks that
 
 ## Setup
 
-This notebook uses [Codex CLI](https://developers.openai.com/codex/cli) in headless mode, so the repair steps can run from Python cells instead of a chat UI. The first code cell installs the CLI; if you already have it, you can skip that cell.
+To try the loop offline with Python 3.11 or later, run `python examples/codex/test_iterative_repair.py` from the repository root. The tests use the bundled notebooks and replace Codex and Jupyter with local stand-ins. No API key or extra packages are needed.
 
-Before you run the live repair loop, set `OPENAI_API_KEY` in your environment.
+The live loop uses the [Codex CLI](https://developers.openai.com/codex/cli) and `jupyter nbconvert`. Install both in a disposable development environment. Start the kernel in the Cookbook Git checkout, either at its root or in `examples/codex`. The loop makes paid calls and runs generated Python code on your machine. Use only trusted inputs and keep unrelated credentials and files out of the environment.
 
-The notebook defaults to a fast repair model so the full example can finish in a reasonable amount of time. To experiment with a different model, set `REPAIR_MODEL` before you start. The install cell pins a known Codex CLI version for reproducibility; update that version intentionally when you want newer CLI behavior.
+Set `CODEX_API_KEY` and `RUN_CODEX_REPAIRS=1` before starting the kernel. The example falls back to `OPENAI_API_KEY` if `CODEX_API_KEY` is unset. The validation subprocess receives neither key. The CLI uses its configured model unless you set `REPAIR_MODEL`. You can also set `COOKBOOK_CHAT_MODEL` for the model recommended in the repairs, `REPAIR_REASONING_EFFORT` for the effort level, and `CODEX_REPAIR_RUNS_DIR` for run artifacts. Each run keeps its own directory.
 
 ```
-!npm install -g @openai/codex@0.130.0
+# Check that this kernel can find the Codex CLI.
+import shutil
+
+print(shutil.which("codex") or "Install the Codex CLI before starting a live run.")
 ```
 
 ```
 import concurrent.futures
 import json
 import os
-import shlex
-import shutil
 import subprocess
 import tempfile
 from pathlib import Path
@@ -59,27 +60,33 @@ EXAMPLE_DIR = next((base for base in CANDIDATE_EXAMPLE_DIRS if (base / "data" / 
 if EXAMPLE_DIR is None:
     raise RuntimeError(
         "This notebook needs its companion sample notebooks. "
-        "Download the data folder that ships with this example and place it next to "
+        "Keep the data folder that ships with this example next to "
         "this notebook as ./data/docs, or run from a checkout where examples/codex/data/docs exists."
     )
 
-DATA_DIR = EXAMPLE_DIR / "data" / "docs"
-DEFAULT_RUNS_DIR = Path(tempfile.gettempdir()) / "codex_iterative_repair_loop_outputs"
-RUNS_DIR = Path(os.getenv("CODEX_REPAIR_RUNS_DIR", str(DEFAULT_RUNS_DIR))).expanduser()
-RUNS_DIR.mkdir(parents=True, exist_ok=True)
+DATA_DIR = (EXAMPLE_DIR / "data" / "docs").resolve()
+RUNS_ROOT = Path(os.getenv("CODEX_REPAIR_RUNS_DIR", tempfile.gettempdir())).expanduser().resolve()
+RUNS_ROOT.mkdir(parents=True, exist_ok=True)
+RUNS_DIR = Path(tempfile.mkdtemp(prefix="codex-repairs-", dir=RUNS_ROOT.resolve()))
+print("Run directory:", RUNS_DIR)
 ```
 
 ```
-MODEL = os.getenv("REPAIR_MODEL", "gpt-5.4-mini")
-COOKBOOK_CHAT_MODEL = os.getenv("COOKBOOK_CHAT_MODEL", "gpt-5.5")
+MODEL = os.getenv("REPAIR_MODEL")
+COOKBOOK_CHAT_MODEL = os.getenv("COOKBOOK_CHAT_MODEL", "gpt-6-luna")
 REPAIR_REASONING_EFFORT = os.getenv("REPAIR_REASONING_EFFORT", "low")
 
-if not os.environ.get("OPENAI_API_KEY"):
-    raise ValueError("Set the OPENAI_API_KEY environment variable before running the live Codex repair loop.")
+if os.getenv("RUN_CODEX_REPAIRS") != "1":
+    raise RuntimeError("Read the setup notes and set RUN_CODEX_REPAIRS=1 for a live run.")
+if not any((path / ".git").exists() for path in (Path.cwd(), *Path.cwd().parents)):
+    raise RuntimeError("Start the live loop inside the Cookbook Git checkout.")
+CODEX_KEY = os.getenv("CODEX_API_KEY") or os.getenv("OPENAI_API_KEY")
+if not CODEX_KEY:
+    raise ValueError("Set CODEX_API_KEY before running the live Codex repair loop.")
 
 CODEX_CLI = shutil.which("codex")
 if CODEX_CLI is None:
-    raise RuntimeError("Run the install cell before continuing; Codex CLI is not on PATH.")
+    raise RuntimeError("Install the Codex CLI and make it available on PATH.")
 ```
 
 ## Load the sample artifacts
@@ -88,7 +95,7 @@ The cells below load the three companion notebooks and summarize the metadata th
 
 The samples are small on purpose. They run quickly, but they still exercise the architecture: review finds substantive issues, repair makes focused edits, and validation produces feedback for the next pass.
 
-If you download this notebook by itself, also download the companion `data/docs/` folder and place it next to the notebook before running the cells below. The code expects those sample notebooks to be available locally.
+Use the `examples/codex/data/docs/` folder in the same Git checkout as this notebook. Keep the original samples in place. The loop writes its repairs to separate copies.
 
 In this example, validation executes each repaired notebook end to end. In another domain, validation might be a unit test, policy check, schema validator, simulation, or human approval step. The important part is that failures become structured feedback instead of a dead end.
 
@@ -252,10 +259,16 @@ def notebook_text(path: Path, max_chars: int = 7000) -> str:
         return text
     return text[:max_chars] + "\n\n[truncated for prompt size]"
 
-def run_command(command: str, *, stdin: str | None = None, cwd: Path | None = None, timeout: int | None = None):
+def run_command(command: list[str], *, stdin: str | None = None, cwd: Path | None = None, timeout: int | None = None):
     cwd = Path.cwd() if cwd is None else cwd
+    env = os.environ.copy()
+    env.pop("OPENAI_API_KEY", None)
+    env.pop("CODEX_API_KEY", None)
+    if command[0] == CODEX_CLI:
+        env["CODEX_API_KEY"] = CODEX_KEY
     return subprocess.run(
-        shlex.split(command),
+        command,
+        env=env,
         input=stdin,
         cwd=cwd,
         capture_output=True,
@@ -273,16 +286,20 @@ def run_codex_json(prompt: str, schema: dict[str, Any], run_dir: Path) -> dict[s
     prompt_file.write_text(prompt, encoding="utf-8")
     schema_file.write_text(json.dumps(schema, indent=2), encoding="utf-8")
 
-    command = f"""
-    {CODEX_CLI} exec
-      --model {MODEL}
-      --sandbox workspace-write
-      --ask-for-approval never
-      --config model_reasoning_effort={REPAIR_REASONING_EFFORT}
-      --output-schema {schema_file}
-      --output-last-message {answer_file}
-      -
-    """
+    # An interrupted run must never reuse an earlier answer.
+    answer_file.unlink(missing_ok=True)
+    command = [
+        CODEX_CLI, "exec",
+        "--sandbox", "workspace-write" if schema is fix_schema else "read-only",
+        "--config", f"model_reasoning_effort={REPAIR_REASONING_EFFORT}",
+        "--output-schema", str(schema_file),
+        "--output-last-message", str(answer_file),
+    ]
+    if schema is fix_schema:
+        command.extend(["--add-dir", str(run_dir.parent)])
+    if MODEL:
+        command.extend(["--model", MODEL])
+    command.append("-")
     result = run_command(command, stdin=prompt)
     (run_dir / "stdout.txt").write_text(result.stdout, encoding="utf-8")
     (run_dir / "stderr.txt").write_text(result.stderr, encoding="utf-8")
@@ -290,6 +307,8 @@ def run_codex_json(prompt: str, schema: dict[str, Any], run_dir: Path) -> dict[s
     if result.returncode != 0:
         raise RuntimeError(f"Codex exited with {result.returncode}. See {run_dir / 'stderr.txt'}.")
 
+    if not answer_file.is_file():
+        raise RuntimeError(f"Codex returned no answer. Check {run_dir / 'stderr.txt'}.")
     return json.loads(answer_file.read_text(encoding="utf-8"))
 
 def review_notebook(path: Path, run_dir: Path) -> list[dict[str, Any]]:
@@ -353,7 +372,12 @@ def repair_notebook(path: Path, iteration: int, findings: list[dict[str, Any]], 
     shutil.copy2(path, updated_path)
 
     prompt = repair_prompt(path, updated_path, findings, remaining_delta, iteration)
-    return run_codex_json(prompt, fix_schema, case_dir / "repair")
+    repair = run_codex_json(prompt, fix_schema, case_dir / "repair")
+    # Validate only the copy we created for this case.
+    if updated_path.is_symlink() or not updated_path.is_file():
+        raise RuntimeError("The repair did not leave a regular notebook copy.")
+    repair["updated_artifact_path"] = str(updated_path)
+    return repair
 ```
 
 ## Validation phase
@@ -388,8 +412,21 @@ def short_output(value: Any, limit: int = 1200) -> str:
     return str(value)[-limit:]
 
 def execute_notebook(path: Path) -> dict[str, Any]:
-    code_cells = sum(cell["cell_type"] == "code" for cell in read_notebook(path)["cells"])
-    command = f"jupyter nbconvert --to notebook --execute --inplace {path.name}"
+    code = [
+        cell for cell in read_notebook(path)["cells"]
+        if cell["cell_type"] == "code" and "".join(cell["source"]).strip()
+    ]
+    if not code or any("skip-execution" in cell.get("metadata", {}).get("tags", []) for cell in code):
+        return {
+            "status": "failed",
+            "executed_code_cells": 0,
+            "error": "The repaired example must have runnable code with no skipped cells.",
+            "summary": "Restore the example code and remove skip-execution tags.",
+        }
+    command = [
+        "jupyter", "nbconvert", "--to", "notebook", "--execute", "--inplace",
+        "--ExecutePreprocessor.force_raise_errors=True", path.name,
+    ]
 
     try:
         result = run_command(
@@ -415,7 +452,7 @@ def execute_notebook(path: Path) -> dict[str, Any]:
     output = result.stderr or result.stdout
     return {
         "status": "passed" if result.returncode == 0 else "failed",
-        "executed_code_cells": code_cells if result.returncode == 0 else 0,
+        "executed_code_cells": len(code) if result.returncode == 0 else 0,
         "error": "" if result.returncode == 0 else f"Notebook execution exited with code {result.returncode}.",
         "summary": short_output(output),
     }
@@ -428,6 +465,7 @@ def validation_prompt(updated_path: Path, before_path: Path, execution: dict[str
             f"Iteration: {iteration}",
             "Score each validation case independently and give concise feedback for the next repair pass.",
             "Set overall_passed to false when execution failed or any case has a material issue.",
+            "List only required repairs in remaining_delta. Return [] when the notebook passes.",
             "When execution failed, include the failure in remaining_delta so the next repair pass can address it.",
             "Use the business rules as the source of truth for current model names and API targets.",
             "Do not mark the preferred embedding model or preferred chat model as stale.",
@@ -455,13 +493,24 @@ def evaluate_notebook(updated_path: Path, before_path: Path, run_dir: Path, iter
     execution = execute_notebook(updated_path)
     judged = run_codex_json(validation_prompt(updated_path, before_path, execution, iteration), validation_schema, run_dir)
     failed_cases = [case for case in judged["cases"] if not case["passed"]]
+    expected = sorted(case["name"] for case in VALIDATION_CASES)
+    received = sorted(case["name"] for case in judged["cases"])
+    complete = received == expected
     execution_delta = []
+    if not complete:
+        execution_delta.append("Return exactly one result per validation case.")
+    for case in failed_cases:
+        execution_delta.append(f"{case['name']}: {case['feedback']}")
     if execution["status"] != "passed":
         execution_delta.append(f"Execution failed: {execution.get('error') or execution.get('summary')}")
 
     stage_delta = staged_delta(before_path, iteration)
     return {
-        "passed": judged["overall_passed"] and execution["status"] == "passed" and not stage_delta,
+        "passed": (
+            judged["overall_passed"] and complete and not failed_cases
+            and not judged["remaining_delta"]
+            and execution["status"] == "passed" and not stage_delta
+        ),
         "execution_status": execution["status"],
         "executed_code_cells": execution["executed_code_cells"],
         "execution_summary": execution["summary"],
@@ -472,7 +521,7 @@ def evaluate_notebook(updated_path: Path, before_path: Path, run_dir: Path, iter
 
 ## Save per-iteration outputs
 
-Each iteration writes a `record.json` file and, for this example, a repaired notebook under `CODEX_REPAIR_RUNS_DIR/iteration_N/<sample_name>/`. If you do not set `CODEX_REPAIR_RUNS_DIR`, the notebook writes to your system temp directory so a normal repo checkout stays clean.
+Each attempted repair writes `record.json` and an updated notebook under `<run directory>/iteration_N/<sample_name>/`. Cases that already passed keep their earlier files and results. If you do not set `CODEX_REPAIR_RUNS_DIR`, the notebook writes to your system temp directory so a normal repo checkout stays clean.
 
 Those files are the audit trail. You can see what the review found, what Codex changed, whether execution passed, and what feedback carried into the next iteration.
 
@@ -499,8 +548,8 @@ def save_json(payload: Any, path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
-def iteration_dir(number: int) -> Path:
-    path = RUNS_DIR / f"iteration_{number}"
+def iteration_dir(root: Path, number: int) -> Path:
+    path = root / f"iteration_{number}"
     path.mkdir(parents=True, exist_ok=True)
     return path
 ```
@@ -512,18 +561,18 @@ Each notebook case is independent, so we process the cases concurrently. This ke
 Iteration 1 reuses the initial review findings from the earlier review cell. After this pass, inspect the returned booleans: passing cases can stop, and failing cases carry their validation feedback into the next pass.
 
 ```
-current_notebooks = {path.name: path for path in NOTEBOOKS}
-history: dict[int, dict[str, Any]] = {}
-
 def review_findings_for(original: Path, current_path: Path, case_dir: Path, previous_results: dict[str, Any] | None) -> list[dict[str, Any]]:
     if previous_results is None:
         return initial_reviews[original.name]
     return review_notebook(current_path, case_dir / "review")
 
-def run_case(number: int, original: Path, run_dir: Path, previous_results: dict[str, Any] | None) -> tuple[str, dict[str, Any], Path]:
+def run_case(number: int, original: Path, run_dir: Path, previous_results: dict[str, Any] | None) -> tuple[str, dict[str, Any]]:
     name = original.name
     case_dir = run_dir / original.stem
-    current_path = current_notebooks[name]
+    current_path = (
+        original if previous_results is None
+        else Path(previous_results[name]["repair"]["updated_artifact_path"])
+    )
 
     findings = review_findings_for(original, current_path, case_dir, previous_results)
     delta = [] if previous_results is None else previous_results[name]["validation"]["remaining_delta"]
@@ -533,22 +582,28 @@ def run_case(number: int, original: Path, run_dir: Path, previous_results: dict[
 
     record = {"review": findings, "repair": repair, "validation": validation}
     save_json(record, case_dir / "record.json")
-    return name, record, updated_path
+    return name, record
 
-def run_iteration(number: int, previous_results: dict[str, Any] | None = None) -> dict[str, Any]:
+def run_iteration(
+    number: int,
+    previous_results: dict[str, Any] | None = None,
+    *,
+    root: Path = RUNS_DIR,
+) -> dict[str, Any]:
     results = {}
-    updates = {}
-    run_dir = iteration_dir(number)
+    run_dir = iteration_dir(root, number)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=min(3, len(NOTEBOOKS))) as executor:
-        futures = [executor.submit(run_case, number, original, run_dir, previous_results) for original in NOTEBOOKS]
+        futures = []
+        for original in NOTEBOOKS:
+            if previous_results and previous_results[original.name]["validation"]["passed"]:
+                results[original.name] = previous_results[original.name]
+                continue
+            futures.append(executor.submit(run_case, number, original, run_dir, previous_results))
         for future in concurrent.futures.as_completed(futures):
-            name, record, updated_path = future.result()
+            name, record = future.result()
             results[name] = record
-            updates[name] = updated_path
 
-    current_notebooks.update(updates)
-    history[number] = results
     return results
 
 iteration_1 = run_iteration(1)
@@ -608,6 +663,7 @@ For the included fixtures, the intended shape is simple: one notebook clears in 
 This summary is also useful for human review. A maintainer can start with the pass/fail pattern, open records for anything that still has a delta, and inspect only the repaired artifacts that are ready for review.
 
 ```
+history = {1: iteration_1, 2: iteration_2, 3: iteration_3}
 summary = []
 for iteration, results in history.items():
     for artifact, record in results.items():
@@ -667,12 +723,13 @@ The other production detail is the audit trail. Keep the review findings, repair
 
 ```
 def repair_until_done(max_iterations: int = 3) -> dict[int, dict[str, Any]]:
-    current_notebooks.update({path.name: path for path in NOTEBOOKS})
+    root = Path(tempfile.mkdtemp(prefix="codex-repairs-", dir=RUNS_ROOT.resolve()))
+    print("Run directory:", root)
     previous = None
     loop_history = {}
 
     for number in range(1, max_iterations + 1):
-        previous = run_iteration(number, previous)
+        previous = run_iteration(number, previous, root=root)
         loop_history[number] = previous
         if all(record["validation"]["passed"] for record in previous.values()):
             break

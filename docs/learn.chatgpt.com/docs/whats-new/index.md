@@ -43,7 +43,7 @@ On macOS 26 or later, open your primary dot’s profile in the ChatGPT desktop a
 
 Ask your dot to look up a contact, turn off the lights, or set an alarm. You can also say, “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.”
 
-To [connect an app](https://learn.chatgpt.com/docs/dots/computers-and-apps#connect-apps), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Contacts**, **Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
+To [connect an app](https://learn.chatgpt.com/docs/dots/computers-and-apps#use-contacts-reminders-apple-home-and-alarms-on-iphone), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Apple Contacts**, **Apple Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
 
 Available on Plus and Pro. Alarms require iOS 26 or later.
 

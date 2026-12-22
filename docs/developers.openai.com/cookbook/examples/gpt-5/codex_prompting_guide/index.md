@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide'
-source_last_modified: '2026-08-29T10:08:57Z'
-source_etag: 'W/"be9767e93af033a12f10054e7e728fad"'
+source_last_modified: '2026-12-21T22:53:01Z'
+source_etag: 'W/"e9b928b47c00a823af4fa18ad2b82974"'
 codex_cli_versions: ["0.125.0", "0.128.0", "0.129.0", "0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.125.0", "codex-cli 0.128.0", "codex-cli 0.129.0", "codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -212,7 +212,7 @@ For endpoint details see our `/responses/compact` [docs](https://platform.openai
 
 ### Apply\_patch
 
-The easiest way to implement apply\_patch is with our first-class implementation in the Responses API, but you can also use our freeform tool implementation with [context-free grammar](https://cookbook.openai.com/examples/gpt-5/gpt-5_new_params_and_tools?utm_source=chatgpt.com#3-contextfree-grammar-cfg). Both are demonstrated below.
+The easiest way to implement apply\_patch is with our first-class implementation in the Responses API, but you can also use our freeform tool implementation with [context-free grammar](https://cookbook.openai.com/examples/gpt-5/gpt-5_new_params_and_tools?utm_source=chatgpt.com#3-contextfree-grammar-cfg). Both examples below use `gpt-5.6-sol`, the [recommended replacement](https://developers.openai.com/api/docs/deprecations) for GPT-5.1-Codex-Max. Install the latest `openai` Python package and set `OPENAI_API_KEY` before running the two requests.
 
 ```
 # Sample script to demonstrate the server-defined apply_patch tool
@@ -275,7 +275,7 @@ tools: list[ToolParam] = [
 ]
 
 response = client.responses.create(
-    model="gpt-5.1-Codex-Max",
+    model="gpt-5.6-sol",
     input=input_items,
     tools=tools,
     parallel_tool_calls=False,
@@ -339,7 +339,7 @@ tools_with_cfg: list[ToolParam] = [
 ]
 
 response_cfg = client.responses.create(
-    model="gpt-5.1-Codex-Max",
+    model="gpt-5.6-sol",
     input=input_items,
     tools=tools_with_cfg,
     parallel_tool_calls=False,
@@ -363,7 +363,7 @@ for item in response_cfg.output:
         # *** End Patch
 ```
 
-Patches objects the Responses API tool can be implemented by following this [example](https://github.com/openai/openai-agents-python/blob/main/examples/tools/apply_patch.py) and patches from the freeform tool can be applied with the logic in our canonical GPT-5 [apply\_patch.py](https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/apply_patch.py%20) implementation.
+To handle patch operations from the Responses API, follow this [example](https://github.com/openai/openai-agents-python/blob/main/examples/tools/apply_patch.py) or apply freeform patches with the [apply\_patch.py](https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/apply_patch.py) implementation.
 
 ### Shell\_command
 

@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md": {
+            "after": "65955cbced94f1b25e2aa4362ca898c16b8774d4954f92bb7400913bbde12a13",
+            "before": "8909caf83ea3ec0c4960ed8c9b0310a5827a9e0c6050bdbbfe1712488cc9e9f2"
+          },
+          "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md": {
+            "after": "8bc5a9ed92a162ec9f27404be8f304369c57e7d5764e96052f852cd599bfd526",
+            "before": "ebe7db2c5900c52b8ab95e82d8de4fa2594c91d95963de760114fbadb1142b30"
+          },
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md": {
+            "after": "233251722b34099c9ed3d7fef3010c0e55c250629f0088f2c5ff6e4fed7365c4",
+            "before": "ac6ed1f8ba98149802a9136dc1c2c1b2abdf879317508ed8dd1b1b916a26a218"
+          },
+          "learn.chatgpt.com/docs/whats-new/index.md": {
+            "after": "0e2aafca3feecb22e246b2f492d7203d67141bd34b876bbd0870ff1d51dd2208",
+            "before": "b282b90ec84bb18ddc8c8cf8d7802cdb7514426ab919cdb648aefad7dbc5bc4c"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
+          "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md",
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
+          "learn.chatgpt.com/docs/whats-new/index.md"
+        ]
+      },
+      "id": "80061ec72916f96c3cf11327dcaff305443f68f3bee19e8e4fa9f81ca98305bd",
+      "observed_at": "2026-12-22T00:09:54+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}

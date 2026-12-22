@@ -791,10 +791,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "8909caf83ea3ec0c4960ed8c9b0310a5827a9e0c6050bdbbfe1712488cc9e9f2",
+      "sha256": "65955cbced94f1b25e2aa4362ca898c16b8774d4954f92bb7400913bbde12a13",
       "source_area": "cookbook",
-      "source_etag": "W/\"97530b73cc749d48118dea130ac6e228\"",
-      "source_last_modified": "2026-08-29T10:28:35Z",
+      "source_etag": "W/\"00263b29e2ca5eab34585667558e436a\"",
+      "source_last_modified": "2026-12-21T23:07:04Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex"
     },
@@ -1353,10 +1353,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "ebe7db2c5900c52b8ab95e82d8de4fa2594c91d95963de760114fbadb1142b30",
+      "sha256": "8bc5a9ed92a162ec9f27404be8f304369c57e7d5764e96052f852cd599bfd526",
       "source_area": "cookbook",
-      "source_etag": "W/\"be9767e93af033a12f10054e7e728fad\"",
-      "source_last_modified": "2026-08-29T10:08:57Z",
+      "source_etag": "W/\"e9b928b47c00a823af4fa18ad2b82974\"",
+      "source_last_modified": "2026-12-21T22:53:01Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide"
     },
@@ -10275,7 +10275,7 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/channels"
     },
     "learn.chatgpt.com/docs/dots/computers-and-apps/index.md": {
-      "sha256": "ac6ed1f8ba98149802a9136dc1c2c1b2abdf879317508ed8dd1b1b916a26a218",
+      "sha256": "233251722b34099c9ed3d7fef3010c0e55c250629f0088f2c5ff6e4fed7365c4",
       "source_area": "learn_dots",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13635,7 +13635,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "b282b90ec84bb18ddc8c8cf8d7802cdb7514426ab919cdb648aefad7dbc5bc4c",
+      "sha256": "0e2aafca3feecb22e246b2f492d7203d67141bd34b876bbd0870ff1d51dd2208",
       "source_area": "learn_whats_new",
       "source_kind": "learn_markdown",
       "source_type": "learn",
