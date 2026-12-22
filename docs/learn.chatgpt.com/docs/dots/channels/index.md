@@ -65,9 +65,11 @@ If email is available, forward a thread to your dot and ask, “Can you get roll
 
 On eligible ChatGPT Plus, Pro, and Business accounts, your dot can receive emails and replies from other people. This capability rolls out separately from address setup, so you may not have it yet. For example, ask your dot to get an updated quote from a vendor and summarize the reply. Your dot needs your permission to contact the vendor.
 
-On Enterprise, or before your dot can receive email from other people, only your messages reach it. Forward other people’s replies to your dot and tell it what to do.
+With the updated Enterprise email experience, only your messages reach your dot, and it sends email only to you from its own address, even if you include other people in **To** or **Cc**. Forward other people’s replies to your dot and tell it what to do.
 
-For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
+On Plus, Pro, and Business, if your dot can email other people, it may reply to you and a teammate you include in **To** or **Cc**. Workspace settings can limit who your dot can email. If your dot can’t receive email from others yet, forward their replies yourself.
+
+To keep the whole exchange private, forward the thread to your dot alone. Other recipients you include still receive your original message, even if your dot replies only to you.
 
 <a id="slack"></a>
 

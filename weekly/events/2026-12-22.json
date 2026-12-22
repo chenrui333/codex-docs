@@ -114,6 +114,87 @@
       "id": "2942dbfeeb4ece8e2e3330f66c62b7b99af8202cdb59178dee71b6b90bfa9119",
       "observed_at": "2026-12-22T13:44:29+00:00",
       "previous_id": "80061ec72916f96c3cf11327dcaff305443f68f3bee19e8e4fa9f81ca98305bd"
+    },
+    {
+      "changes": {
+        "added": [
+          "learn.chatgpt.com/docs/dots/meetings/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "53c393f3af28489febaa706adf85a128edd507351d4f7d993bd685c49441a9f1",
+            "before": "216042618c6b99a5a539a4d0780e6a18e1c8a5fe6347cc332795113df1fa400f"
+          },
+          "learn.chatgpt.com/docs/dots/channels/index.md": {
+            "after": "1767bcb1114633dafb04b4e6ef33103a74afd0266dd35d5505c08ad0b313f682",
+            "before": "c2cb0b3817bac0c49bf14e940e281a3311183739387dc4328e10edeffc6b3363"
+          },
+          "learn.chatgpt.com/docs/dots/index.md": {
+            "after": "f229e3a4b8ee7d7cbf1aa5b5a478ae33ff24d45a5096c315e827b453a5704624",
+            "before": "ce309b9c4f58d281d71b4a3a53fe3659d0d15822d37da5cf5e272418e8a08ebe"
+          },
+          "learn.chatgpt.com/docs/dots/meetings/index.md": {
+            "after": "602055610d72236792ecf0b679e85b0608965c4856fdc7a4ce742e61a652e529",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md": {
+            "after": "e79b18bd1b14ac97c0059970253e77ffca9d35d97a118a483b46d7821b43f3a1",
+            "before": "84932f172a936eb2d51ef108e6d1f1e41da2e127b9d3e39831ce083805213e5f"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md": {
+            "after": "b3f9cf9a8676f34ac650d19c46364532ebf7c69fa8ed1559bd1fe1075d23a4d9",
+            "before": "1cb49e89778c3726f3523afbed76ed4c75f5d4a975b043e231969ef6879106a5"
+          },
+          "learn.chatgpt.com/docs/features/index.md": {
+            "after": "013246812b5fa432cc5477861d2ba578d6a12015a090ee52be5220f640babd40",
+            "before": "1411676994959e34c60c86833a7967d8abc85999da5366d4dca0056c9aeeb7bd"
+          },
+          "learn.chatgpt.com/docs/security/daybreak-red-team/index.md": {
+            "after": "2eb4b3628ed765b5149802b9c53807c02004712860c3ab0cf46a45f21a696fa8",
+            "before": "3eb0d767d22f1ee2416e3f0fe9f45e6950474c36e72ee1573a2c454411b7ece0"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "11458928b2f0a5d9f11ac3a56722929a11758bfe8a1e8a268cebc045fafdeff6",
+            "before": "805a52004fda2eb5f65452b23c17e95e7e89b20a29be92243b9eaa5b1510a42c"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.179.0",
+          "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+          "codex_cli_version": "0.179.0",
+          "codex_cli_version_raw": "codex-cli 0.179.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "learn.chatgpt.com/docs/dots/channels/index.md",
+          "learn.chatgpt.com/docs/dots/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
+          "learn.chatgpt.com/docs/features/index.md",
+          "learn.chatgpt.com/docs/security/daybreak-red-team/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "b50b0506e4ec4755c6597b8ece6d847de962209c8885fa2088e06635285a61ad",
+      "observed_at": "2026-12-22T23:03:25+00:00",
+      "previous_id": "2942dbfeeb4ece8e2e3330f66c62b7b99af8202cdb59178dee71b6b90bfa9119"
     }
   ],
   "schema_version": 1

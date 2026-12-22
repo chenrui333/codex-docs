@@ -1,16 +1,12 @@
 {
-  "added": [],
+  "added": [
+    "learn.chatgpt.com/docs/dots/meetings/index.md"
+  ],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-22T13:44:29+00:00",
-  "manifest_sha256": "b2ca0bbe2bc63edeaab52547dc7a97c437d99f4bb6db4db9cc03e9773ea88b62",
-  "removed": [
-    "developers.openai.com/cookbook/articles/codex_exec_plans/index.md",
-    "developers.openai.com/cookbook/examples/codex/autofix-github-actions/index.md",
-    "developers.openai.com/cookbook/examples/codex/build_code_review_with_codex_sdk/index.md",
-    "developers.openai.com/cookbook/examples/codex/codex_mcp_agents_sdk/building_consistent_workflows_codex_cli_agents_sdk/index.md",
-    "developers.openai.com/cookbook/examples/codex/jira-github/index.md"
-  ],
+  "generated_at": "2026-12-22T23:03:25+00:00",
+  "manifest_sha256": "e71e6b1984d9ca1f87522e93643d0b578119a8ecf6ac7d9f06111f5eeffa4769",
+  "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
     "codex_cli_release_ref": "rust-v0.179.0",
@@ -21,6 +17,15 @@
     "source_kind": "installed_codex_cli",
     "sync_scope": "full"
   },
-  "total_files": 316,
-  "updated": []
+  "total_files": 317,
+  "updated": [
+    "codex_capabilities.json",
+    "learn.chatgpt.com/docs/dots/channels/index.md",
+    "learn.chatgpt.com/docs/dots/index.md",
+    "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md",
+    "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
+    "learn.chatgpt.com/docs/features/index.md",
+    "learn.chatgpt.com/docs/security/daybreak-red-team/index.md",
+    "platform.openai.com/docs/guides/tools-web-search/index.md"
+  ]
 }

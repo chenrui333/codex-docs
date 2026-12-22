@@ -234,12 +234,17 @@ For Pro and Business Premium, conversations with your dot don’t count toward y
 
 You can create your dot in the ChatGPT mobile app, desktop app, or a desktop browser. Use the latest version of the mobile app for mobile setup. Mobile web is not supported.
 
+<a id="take-meeting-notes-with-your-dot"></a>
+<a id="try-it-in-your-next-meeting"></a>
+<a id="whats-next"></a>
+
 ## Reference
 
 | Guide                                                | Covers                                                           |
 | ---------------------------------------------------- | ---------------------------------------------------------------- |
 | [Getting started](https://learn.chatgpt.com/docs/dots/getting-started)       | Setup, your first conversation, and assigning work.              |
 | [Messaging](https://learn.chatgpt.com/docs/dots/channels)                    | ChatGPT, calls, texting, and Slack.                              |
+| [Meetings](https://learn.chatgpt.com/docs/dots/meetings)                     | Take notes, ask questions privately, and follow up.              |
 | [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory)     | Assigned work, recurring tasks, context, and proactive research. |
 | [Computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps) | Cloud work, local access, plugins, and website sign-in.          |
 | [Controls](https://learn.chatgpt.com/docs/dots/controls)                     | Review activity, manage permissions, and stop work.              |

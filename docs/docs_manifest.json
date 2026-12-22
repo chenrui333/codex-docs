@@ -190,7 +190,7 @@
         "codex-cli 0.179.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "216042618c6b99a5a539a4d0780e6a18e1c8a5fe6347cc332795113df1fa400f",
+      "sha256": "53c393f3af28489febaa706adf85a128edd507351d4f7d993bd685c49441a9f1",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -9818,7 +9818,7 @@
       "source_url": "https://learn.chatgpt.com/docs/developers"
     },
     "learn.chatgpt.com/docs/dots/channels/index.md": {
-      "sha256": "c2cb0b3817bac0c49bf14e940e281a3311183739387dc4328e10edeffc6b3363",
+      "sha256": "1767bcb1114633dafb04b4e6ef33103a74afd0266dd35d5505c08ad0b313f682",
       "source_area": "learn_dots",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -9846,11 +9846,18 @@
       "source_url": "https://learn.chatgpt.com/docs/dots/getting-started"
     },
     "learn.chatgpt.com/docs/dots/index.md": {
-      "sha256": "ce309b9c4f58d281d71b4a3a53fe3659d0d15822d37da5cf5e272418e8a08ebe",
+      "sha256": "f229e3a4b8ee7d7cbf1aa5b5a478ae33ff24d45a5096c315e827b453a5704624",
       "source_area": "learn_dots",
       "source_kind": "learn_markdown",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/dots"
+    },
+    "learn.chatgpt.com/docs/dots/meetings/index.md": {
+      "sha256": "602055610d72236792ecf0b679e85b0608965c4856fdc7a4ce742e61a652e529",
+      "source_area": "learn_dots",
+      "source_kind": "learn_markdown",
+      "source_type": "learn",
+      "source_url": "https://learn.chatgpt.com/docs/dots/meetings"
     },
     "learn.chatgpt.com/docs/dots/tasks-and-memory/index.md": {
       "sha256": "0924aecb8a53fb5ddc8de920fde0ebb2d8fcfe869b1c28a9167b399ba7722ec2",
@@ -10182,14 +10189,14 @@
       "source_url": "https://learn.chatgpt.com/docs/enterprise/desktop-browser-policies"
     },
     "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md": {
-      "sha256": "84932f172a936eb2d51ef108e6d1f1e41da2e127b9d3e39831ce083805213e5f",
+      "sha256": "e79b18bd1b14ac97c0059970253e77ffca9d35d97a118a483b46d7821b43f3a1",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/enterprise/dots-admin-guide"
     },
     "learn.chatgpt.com/docs/enterprise/dots-security/index.md": {
-      "sha256": "1cb49e89778c3726f3523afbed76ed4c75f5d4a975b043e231969ef6879106a5",
+      "sha256": "b3f9cf9a8676f34ac650d19c46364532ebf7c69fa8ed1559bd1fe1075d23a4d9",
       "source_area": "learn_enterprise",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -11035,7 +11042,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "1411676994959e34c60c86833a7967d8abc85999da5366d4dca0056c9aeeb7bd",
+      "sha256": "013246812b5fa432cc5477861d2ba578d6a12015a090ee52be5220f640babd40",
       "source_area": "learn_features",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -12188,7 +12195,7 @@
       "source_url": "https://learn.chatgpt.com/docs/security/cli/reference"
     },
     "learn.chatgpt.com/docs/security/daybreak-red-team/index.md": {
-      "sha256": "3eb0d767d22f1ee2416e3f0fe9f45e6950474c36e72ee1573a2c454411b7ece0",
+      "sha256": "2eb4b3628ed765b5149802b9c53807c02004712860c3ab0cf46a45f21a696fa8",
       "source_area": "learn_security",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13344,10 +13351,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "805a52004fda2eb5f65452b23c17e95e7e89b20a29be92243b9eaa5b1510a42c",
+      "sha256": "11458928b2f0a5d9f11ac3a56722929a11758bfe8a1e8a268cebc045fafdeff6",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"1a007d15fb3336ba5706dd023de2bb80\"",
-      "source_last_modified": "2026-12-18T21:38:13Z",
+      "source_etag": "W/\"7cfb525e4cdfa88fce0016ee0784e00c\"",
+      "source_last_modified": "2026-12-22T23:03:20Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },

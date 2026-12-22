@@ -285,7 +285,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-22T13:44:29+00:00",
+  "generated_at": "2026-12-22T23:03:25+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -327,11 +327,11 @@
   },
   "learn": {
     "counts": {
-      "discovered_urls": 208,
+      "discovered_urls": 209,
       "html_fallback_pages": 2,
-      "markdown_pages": 205,
-      "mirrored_paths_count": 207,
-      "mirrored_urls": 207,
+      "markdown_pages": 206,
+      "mirrored_paths_count": 208,
+      "mirrored_urls": 208,
       "page_fetch_errors": 0,
       "redirected_urls": 0,
       "sitemap_fetch_errors": 0,
@@ -387,6 +387,7 @@
       "https://learn.chatgpt.com/docs/dots/computers-and-apps",
       "https://learn.chatgpt.com/docs/dots/controls",
       "https://learn.chatgpt.com/docs/dots/getting-started",
+      "https://learn.chatgpt.com/docs/dots/meetings",
       "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
       "https://learn.chatgpt.com/docs/enterprise/access-tokens",
       "https://learn.chatgpt.com/docs/enterprise/admin-plugin",
@@ -600,6 +601,7 @@
       "https://learn.chatgpt.com/docs/dots/computers-and-apps",
       "https://learn.chatgpt.com/docs/dots/controls",
       "https://learn.chatgpt.com/docs/dots/getting-started",
+      "https://learn.chatgpt.com/docs/dots/meetings",
       "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
       "https://learn.chatgpt.com/docs/enterprise/access-tokens",
       "https://learn.chatgpt.com/docs/enterprise/admin-plugin",
@@ -808,6 +810,7 @@
       "learn.chatgpt.com/docs/dots/controls/index.md",
       "learn.chatgpt.com/docs/dots/getting-started/index.md",
       "learn.chatgpt.com/docs/dots/index.md",
+      "learn.chatgpt.com/docs/dots/meetings/index.md",
       "learn.chatgpt.com/docs/dots/tasks-and-memory/index.md",
       "learn.chatgpt.com/docs/enterprise/access-tokens/index.md",
       "learn.chatgpt.com/docs/enterprise/admin-plugin/index.md",
@@ -970,7 +973,7 @@
       "learn.chatgpt.com/docs/windows/wsl/index.md",
       "learn.chatgpt.com/docs/working-with-agents/index.md"
     ],
-    "mirrored_paths_count": 207,
+    "mirrored_paths_count": 208,
     "mirrored_urls": [
       "https://learn.chatgpt.com/docs",
       "https://learn.chatgpt.com/docs/administration",
@@ -1019,6 +1022,7 @@
       "https://learn.chatgpt.com/docs/dots/computers-and-apps",
       "https://learn.chatgpt.com/docs/dots/controls",
       "https://learn.chatgpt.com/docs/dots/getting-started",
+      "https://learn.chatgpt.com/docs/dots/meetings",
       "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
       "https://learn.chatgpt.com/docs/enterprise/access-tokens",
       "https://learn.chatgpt.com/docs/enterprise/admin-plugin",
@@ -1236,6 +1240,7 @@
           "https://learn.chatgpt.com/docs/dots/computers-and-apps",
           "https://learn.chatgpt.com/docs/dots/controls",
           "https://learn.chatgpt.com/docs/dots/getting-started",
+          "https://learn.chatgpt.com/docs/dots/meetings",
           "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
           "https://learn.chatgpt.com/docs/enterprise/access-tokens",
           "https://learn.chatgpt.com/docs/enterprise/admin-plugin",
@@ -1398,7 +1403,7 @@
           "https://learn.chatgpt.com/docs/windows/wsl",
           "https://learn.chatgpt.com/docs/working-with-agents"
         ],
-        "discovered_urls_sha256": "c231e421bc2b987ce61c0fb3c85b6a0c394dc544f26f8d9b4f8886cffe0cd49c",
+        "discovered_urls_sha256": "d2a27a1a195f911c7de5cff39f9f45974055b61da7e7b9b9ad48359266c9ac2c",
         "status": "complete",
         "unique_discovered_urls": [
           "https://learn.chatgpt.com/docs",
@@ -1448,6 +1453,7 @@
           "https://learn.chatgpt.com/docs/dots/computers-and-apps",
           "https://learn.chatgpt.com/docs/dots/controls",
           "https://learn.chatgpt.com/docs/dots/getting-started",
+          "https://learn.chatgpt.com/docs/dots/meetings",
           "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
           "https://learn.chatgpt.com/docs/enterprise/access-tokens",
           "https://learn.chatgpt.com/docs/enterprise/admin-plugin",
@@ -1808,7 +1814,7 @@
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-12-22T13:44:29+00:00",
+    "last_successful_full_sync_at": "2026-12-22T23:03:25+00:00",
     "status": "complete"
   }
 }

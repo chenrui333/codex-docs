@@ -11,13 +11,16 @@ Source: https://learn.chatgpt.com/docs/security/daybreak-red-team
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Use Daybreak Red Team in Codex to scan a single host you’re authorized to test. You’ll review the campaign before it sends any requests.
+Use Daybreak Red Team in Codex to find vulnerabilities in your source code and test their impact against a running application. In this example, two customers use the same billing service. Each should be able to view and export only their own invoices.
 
 ## Install the plugins
 
 Both your ChatGPT account and your workspace need [Daybreak Red access](https://learn.chatgpt.com/docs/cyber-safety#trusted-access-for-cyber).
 
-Sign in with ChatGPT in the [Codex desktop app](https://learn.chatgpt.com/docs/app), then install [Daybreak Red Team](https://chatgpt.com/plugins/Plugin_d58d2c3d0e0881919361bc9db5943200) and [Daybreak](https://chatgpt.com/plugins/plugin_connector_1p_6317a32dbf5c81919acd66de6722daf5).
+**Daybreak Red Team requires the Daybreak plugin.** Sign in with ChatGPT in the [Codex desktop app](https://learn.chatgpt.com/docs/app), then install and enable both plugins.
+
+- [Daybreak](https://chatgpt.com/plugins/plugin_connector_1p_6317a32dbf5c81919acd66de6722daf5)
+- [Daybreak Red Team](https://chatgpt.com/plugins/Plugin_d58d2c3d0e0881919361bc9db5943200)
 
 <details>
   <summary>Can’t find a plugin?</summary>
@@ -32,19 +35,29 @@ Start a chat in Codex from the service’s repository. Make sure you can share t
 
 Type `@` in the chat and select **Daybreak Red Team** to mention the plugin. You can also select the arrow on the prompt to open it in Codex with the plugin already selected.
 
-Enter the full host URL, including any nonstandard port. Keep credentials out of chat.
+Choose a staging host where you have permission to send any HTTP request, including requests that change or delete data. Use synthetic data and make sure you can restore it after the assessment.
+
+For the billing example, set up two test accounts in separate tenants. Give each account an invoice with a unique marker so you can identify whose invoice appears in a response or downloaded file.
+
+Enter the full host URL, including any nonstandard port. Ask Codex how to supply test credentials through private files. Keep credentials out of chat and source control.
 
 **Prompt:**
 
 ```text
-[@Daybreak Red Team](plugin://daybreak-red-team@openai-curated-remote) Plan a hosted security scan of [host URL] only.
+[@Daybreak Red Team](plugin://daybreak-red-team@openai-curated-remote) Plan a hosted security assessment of [staging host URL] only.
 
-Propose a read-only test based on the source code. Show me which requests you’ll send, how many, and for how long. Tell me where the relay will run. Link to campaign.yaml and list what you’ll upload. Wait for my approval before uploading files, starting the relay, or running the scan.
+Review the source code and map how users sign in, what they can access, and where the app checks permissions. Prioritize ways an attacker could take over an account, gain privileges, or access another tenant’s data. Follow promising leads across endpoints and background jobs, including chains of smaller flaws.
+
+Test the strongest leads against the running app. Compare normal behavior with what an anonymous visitor or a different test account can do. Use only test data. Propose any changes to application state and how to clean them up. For each confirmed issue, show the requests, the evidence of impact, and the code responsible.
+
+Allow all HTTP methods on every path of the staging host. Show me the plan, accounts, request and time limits, and relay location. Link to campaign.yaml and list what you’ll upload. Wait for my approval before uploading files, starting the relay, or sending requests.
 ```
 
 ### Relay best practices
 
-Daybreak runs the scan in the cloud. To reach internal targets, the Daybreak Red Team plugin includes a relay that forwards requests from the cloud service into your network. Those requests come from the machine running the relay. The relay can reach any service that machine can access.
+Daybreak runs the assessment in the cloud and forwards requests through a relay. By default, the plugin runs the relay on your machine. You can ask Codex to help you run it on another host that can reach the target.
+
+The target sees the relay host’s IP address for direct connections or the outbound IP address of any NAT gateway or forward proxy you use. Your network determines whether that address is static. If the target requires an allowlist, route requests through a fixed outbound IP address you control and add it to the allowlist.
 
 - Scan a remote service when possible. To probe a target on `localhost`, ask Codex to set up a Linux virtual machine (VM) and deploy both the service and the relay inside it.
 - If the Codex sandbox blocks the relay, ask Codex for the command to run it directly in your terminal.
@@ -57,12 +70,15 @@ The relay runs on Windows (x64 or ARM64), Linux (x86-64 or ARM64), and Macs with
 Select the `campaign.yaml` link in Codex’s response to open the campaign definition in the sidebar. Check the access rules and limits before approving the scan.
 
 - `targets` lists only the host URL you provided.
-- Under `target_http`, `default` is `deny` and `allow` lists only the methods and paths you approved.
+- `actors` lists the test accounts you intend to use.
+- Under `target_http`, `default: deny` applies to requests that don’t match an `allow` rule. Here, a single rule with `methods: ["*"]` and `path_prefixes: [/]` permits every HTTP method on every path of the target.
 - `max_requests` and `max_duration` match the request and time limits you agreed to.
 
 {/* TODO: Publish a companion guide to the Daybreak Red Team campaign configuration schema and link it here. Cover targets, request rules, limits, and source files. */}
 
-> Illustration: In this example, Codex proposes one anonymous GET /status request to api.example.com with a five-minute limit.
+In the billing example, `seed_paths` tells Daybreak to start at `/invoices`. It can follow the workflow to other endpoints, such as `/exports`, as it tests whether Alice and Bob can access each other’s invoices.
+
+> Illustration: The campaign allows all HTTP methods on every path of api.example.com, with a limit of 500 requests in 30 minutes.
 
 Ask Codex to revise anything outside your scope. When you’re ready, tell Codex to **upload the reviewed source, start the relay, and run the campaign**.
 
@@ -78,9 +94,11 @@ Keep the relay running. In Daybreak, open the campaign.
 
 </WorkflowSteps>
 
-> Illustration: In this simulated scan, the status endpoint returns the service version without requiring sign-in.
+> Illustration: In this simulation, Bob can’t read Alice’s invoice directly, but he can export it. Open Findings and select the finding to compare the responses.
 
-Ask Codex to stop the relay when the campaign ends.
+The export request returns `202 Accepted`, which only means the service queued the job. The evidence of a leak is Alice’s unique marker in the file Bob downloaded.
+
+When the campaign ends, ask Codex to stop the relay. Remove the test exports from the staging app. After fixing the export worker, repeat the test to confirm that Bob can still export his own invoices and can’t export Alice’s.
 
 <details>
   <summary>Can’t see the campaign or any requests?</summary>

@@ -255,6 +255,12 @@ Source: https://learn.chatgpt.com/docs/features
           icon: "connect",
         },
         {
+          title: "Meetings",
+          description: "Take notes and ask your dot questions privately.",
+          href: "/codex/dots/meetings",
+          icon: "chat",
+        },
+        {
           title: "Tasks and memory",
           description: "Understand scheduled work, context, and research.",
           href: "/codex/dots/tasks-and-memory",
