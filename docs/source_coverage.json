@@ -48,10 +48,10 @@
       },
       "macos-arm64": {
         "arch": "arm64",
-        "codex_cli_version": "0.179.0",
+        "codex_cli_version": "0.180.0",
         "os": "darwin",
-        "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-        "source_ref": "rust-v0.179.0"
+        "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+        "source_ref": "rust-v0.180.0"
       }
     },
     "prompt_output_prefix": "system_prompts/codex-cli/",
@@ -285,7 +285,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-23T05:29:36+00:00",
+  "generated_at": "2026-12-23T13:25:50+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,

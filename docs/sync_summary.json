@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-23T05:32:39+00:00",
-  "manifest_sha256": "895f57cb57a036887ffca9384888451a285e386ce0ce0c6563e015fb5251389c",
+  "generated_at": "2026-12-23T13:25:50+00:00",
+  "manifest_sha256": "2866fc8a3843a9d5ac2277424c542d778d1fc37b3e8c15ce6bad543b7fe8a543",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -13,12 +13,12 @@
     "codex_cli_version_raw": "codex-cli 0.180.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
-    "sync_scope": "full"
+    "sync_scope": "release"
   },
   "total_files": 317,
   "updated": [
+    "cli-surface/macos-arm64.json",
     "codex_capabilities.json",
-    "learn.chatgpt.com/docs/sites/index.md",
-    "platform.openai.com/docs/guides/tools-web-search/index.md"
+    "codex_cli_surface.json"
   ]
 }

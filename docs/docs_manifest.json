@@ -12,10 +12,10 @@
       "source_url": "codex-cli://help"
     },
     "cli-surface/macos-arm64.json": {
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "sha256": "623e24e86ad0e5af86db8a69cfe945f0f4b9b2204ff6b6643fdd3c847f0fd492",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "sha256": "7507d9cef5c4a96da8be026b61826dc86f9180e7e846cdb05258176a2c5793a3",
       "source_area": "codex_cli_platform_observation",
       "source_kind": "installed_cli_observation",
       "source_type": "codex_cli_platform_observation",
@@ -192,7 +192,7 @@
         "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "890ca392447c9759998a2a768ce19175b433c3163aa4630b84b996828f2eab27",
+      "sha256": "d56e86d48cd1d86ce186643dc02f28b58a4b9c2cab69756ae416bae09f78e883",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -205,7 +205,7 @@
       "codex_cli_version": "0.180.0",
       "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "ca06bba463d791795e3dd6f922b4b75e8e0a74c1fd2cc204910eca444995f1af",
+      "sha256": "be36fa8cc51919c8ad2194b2b6c0432075a17c7148921455bf71d33641aa3117",
       "source_area": "codex_cli_surface",
       "source_kind": "aggregated_cli_observation",
       "source_type": "codex_cli_surface",

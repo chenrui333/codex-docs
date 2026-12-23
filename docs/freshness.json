@@ -4,11 +4,11 @@
     "coverage_source_ref": "rust-v0.180.0",
     "coverage_version": "0.180.0",
     "last_successful_full_sync_at": "2026-12-22T23:03:25+00:00",
-    "last_successful_release_sync_at": "2026-12-23T05:32:39+00:00",
+    "last_successful_release_sync_at": "2026-12-23T13:25:50+00:00",
     "provenance": "generated_sync_metadata",
     "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
     "source_ref": "rust-v0.180.0",
-    "sync_scope": "full",
+    "sync_scope": "release",
     "version": "0.180.0"
   },
   "checks": [
@@ -127,15 +127,15 @@
       "status": "pass"
     },
     {
-      "expected": "rust-v0.179.0",
+      "expected": "rust-v0.180.0",
       "name": "cli_platform_macos-arm64_release_ref_matches_version",
-      "observed": "rust-v0.179.0",
+      "observed": "rust-v0.180.0",
       "status": "pass"
     },
     {
-      "expected": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+      "expected": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
       "name": "cli_platform_macos-arm64_commit_matches_release_tag",
-      "observed": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+      "observed": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
       "status": "pass"
     }
   ],
@@ -151,11 +151,11 @@
       },
       "macos-arm64": {
         "arch": "arm64",
-        "codex_cli_version": "0.179.0",
-        "matches_latest_stable": false,
+        "codex_cli_version": "0.180.0",
+        "matches_latest_stable": true,
         "os": "darwin",
-        "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-        "source_ref": "rust-v0.179.0"
+        "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+        "source_ref": "rust-v0.180.0"
       }
     },
     "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",

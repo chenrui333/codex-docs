@@ -398,6 +398,56 @@
       "id": "7ea4f6d3679c8d3de7c8261931cfe2864b872ac931cb7c6daebc92bcc5af0577",
       "observed_at": "2026-12-23T05:32:39+00:00",
       "previous_id": "967a347a86e949f34368ec6336d3c61cb3457563ca3e8724606b6c30995e86f8"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "cli-surface/macos-arm64.json": {
+            "after": "7507d9cef5c4a96da8be026b61826dc86f9180e7e846cdb05258176a2c5793a3",
+            "before": "623e24e86ad0e5af86db8a69cfe945f0f4b9b2204ff6b6643fdd3c847f0fd492"
+          },
+          "codex_capabilities.json": {
+            "after": "d56e86d48cd1d86ce186643dc02f28b58a4b9c2cab69756ae416bae09f78e883",
+            "before": "890ca392447c9759998a2a768ce19175b433c3163aa4630b84b996828f2eab27"
+          },
+          "codex_cli_surface.json": {
+            "after": "be36fa8cc51919c8ad2194b2b6c0432075a17c7148921455bf71d33641aa3117",
+            "before": "ca06bba463d791795e3dd6f922b4b75e8e0a74c1fd2cc204910eca444995f1af"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "release"
+        },
+        "updated": [
+          "cli-surface/macos-arm64.json",
+          "codex_capabilities.json",
+          "codex_cli_surface.json"
+        ]
+      },
+      "id": "83ecf9ec541b4059358482e5382c5a42b39e46c2748d623bb50925b8be74b2f1",
+      "observed_at": "2026-12-23T13:25:50+00:00",
+      "previous_id": "7ea4f6d3679c8d3de7c8261931cfe2864b872ac931cb7c6daebc92bcc5af0577"
     }
   ],
   "schema_version": 1
