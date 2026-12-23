@@ -192,7 +192,7 @@
         "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "50a16e2eb1195fb946797a109470a4b7c7cb221e957b8cd29531b69ad5a8719e",
+      "sha256": "890ca392447c9759998a2a768ce19175b433c3163aa4630b84b996828f2eab27",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -12885,7 +12885,7 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "dc046482716897a776fe925c34093a8c27422886b722c5bfd55f3644646b992e",
+      "sha256": "33c3709e9acaacfa1ab885e03060544f8542cffdbf6c95027b0da18c1574299e",
       "source_area": "learn_sites",
       "source_kind": "learn_markdown",
       "source_type": "learn",
@@ -13443,10 +13443,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "11458928b2f0a5d9f11ac3a56722929a11758bfe8a1e8a268cebc045fafdeff6",
+      "sha256": "0828b499e04e810489994843c4e48cc21d2a25e01486fa1eef9db4876c2c0c72",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"7cfb525e4cdfa88fce0016ee0784e00c\"",
-      "source_last_modified": "2026-12-22T23:03:20Z",
+      "source_etag": "W/\"cb09f1535242078a77c7331e30caff56\"",
+      "source_last_modified": "2026-12-23T05:28:00Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },

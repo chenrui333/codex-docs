@@ -348,6 +348,56 @@
       "id": "967a347a86e949f34368ec6336d3c61cb3457563ca3e8724606b6c30995e86f8",
       "observed_at": "2026-12-23T05:29:36+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "890ca392447c9759998a2a768ce19175b433c3163aa4630b84b996828f2eab27",
+            "before": "50a16e2eb1195fb946797a109470a4b7c7cb221e957b8cd29531b69ad5a8719e"
+          },
+          "learn.chatgpt.com/docs/sites/index.md": {
+            "after": "33c3709e9acaacfa1ab885e03060544f8542cffdbf6c95027b0da18c1574299e",
+            "before": "dc046482716897a776fe925c34093a8c27422886b722c5bfd55f3644646b992e"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "0828b499e04e810489994843c4e48cc21d2a25e01486fa1eef9db4876c2c0c72",
+            "before": "11458928b2f0a5d9f11ac3a56722929a11758bfe8a1e8a268cebc045fafdeff6"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "learn.chatgpt.com/docs/sites/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "7ea4f6d3679c8d3de7c8261931cfe2864b872ac931cb7c6daebc92bcc5af0577",
+      "observed_at": "2026-12-23T05:32:39+00:00",
+      "previous_id": "967a347a86e949f34368ec6336d3c61cb3457563ca3e8724606b6c30995e86f8"
     }
   ],
   "schema_version": 1

@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-12-22T23:03:20Z'
-source_etag: 'W/"7cfb525e4cdfa88fce0016ee0784e00c"'
+source_last_modified: '2026-12-23T05:28:00Z'
+source_etag: 'W/"cb09f1535242078a77c7331e30caff56"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -1115,7 +1115,11 @@ The web search context window is limited to 128k, even when the underlying model
 
       [Responses](https://developers.openai.com/api/reference/resources/responses/methods/create)
 
+Supported
+
       [Chat Completions](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create)
+
+Search models only
 
       [Assistants (retired)](https://developers.openai.com/api/docs/assistants/migration.md)
 

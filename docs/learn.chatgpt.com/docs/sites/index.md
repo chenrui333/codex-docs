@@ -178,7 +178,9 @@ For current residency coverage and workspace requirements, see [Managing ChatGPT
 
 You can sell goods or services and collect payments through a third-party payment processor. Payment-card data must be collected and processed solely by that provider, not by your site or OpenAI. Other financial transactions remain prohibited. You're responsible for the integration, fulfillment, refunds, customer support, and applicable taxes. See the [Sites Terms](https://openai.com/policies/chatgpt-sites-terms/) for requirements.
 
-Don't use sites to process Protected Health Information, target children under 13 or the applicable age of digital consent, distribute malware, enable phishing, impersonate people or organizations, or otherwise violate OpenAI policies.
+Don't use sites to process Protected Health Information, distribute malware, enable phishing, impersonate people or organizations, or otherwise violate OpenAI policies.
+
+If your site or its content targets or is primarily designed for children under 13 or the applicable age of digital consent, you must keep the site private and use it only for personal, noncommercial purposes.
 
 For availability and usage limits, see [Creating and managing ChatGPT sites](https://help.openai.com/en/articles/20001339) in the Help Center.
 
