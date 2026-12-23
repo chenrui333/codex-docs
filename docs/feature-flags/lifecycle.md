@@ -3,16 +3,16 @@ source_type: 'feature_flag_snapshot'
 source_area: 'feature_flags'
 source_url: 'generated://feature-flags/lifecycle'
 source_kind: 'generated_feature_flag_lifecycle'
-codex_cli_versions: ["0.125.0", "0.128.0", "0.129.0", "0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.149.1", "0.150.1", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2", "0.153.3", "0.153.4", "0.154.0", "0.155.0", "0.155.1", "0.156.0", "0.156.1", "0.157.0", "0.157.1", "0.158.0", "0.159.0", "0.159.1", "0.159.2", "0.159.3", "0.160.0", "0.160.1", "0.161.0", "0.162.0", "0.162.1", "0.163.0", "0.164.0", "0.165.0", "0.166.0", "0.167.0", "0.167.1", "0.167.2", "0.168.0", "0.169.0", "0.169.1", "0.170.0", "0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.0", "0.177.1", "0.177.3", "0.177.4", "0.178.0", "0.179.0"]
-codex_cli_versions_raw: ["codex-cli 0.125.0", "codex-cli 0.128.0", "codex-cli 0.129.0", "codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.149.1", "codex-cli 0.150.1", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2", "codex-cli 0.153.3", "codex-cli 0.153.4", "codex-cli 0.154.0", "codex-cli 0.155.0", "codex-cli 0.155.1", "codex-cli 0.156.0", "codex-cli 0.156.1", "codex-cli 0.157.0", "codex-cli 0.157.1", "codex-cli 0.158.0", "codex-cli 0.159.0", "codex-cli 0.159.1", "codex-cli 0.159.2", "codex-cli 0.159.3", "codex-cli 0.160.0", "codex-cli 0.160.1", "codex-cli 0.161.0", "codex-cli 0.162.0", "codex-cli 0.162.1", "codex-cli 0.163.0", "codex-cli 0.164.0", "codex-cli 0.165.0", "codex-cli 0.166.0", "codex-cli 0.167.0", "codex-cli 0.167.1", "codex-cli 0.167.2", "codex-cli 0.168.0", "codex-cli 0.169.0", "codex-cli 0.169.1", "codex-cli 0.170.0", "codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.0", "codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4", "codex-cli 0.178.0", "codex-cli 0.179.0"]
+codex_cli_versions: ["0.125.0", "0.128.0", "0.129.0", "0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.149.1", "0.150.1", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2", "0.153.3", "0.153.4", "0.154.0", "0.155.0", "0.155.1", "0.156.0", "0.156.1", "0.157.0", "0.157.1", "0.158.0", "0.159.0", "0.159.1", "0.159.2", "0.159.3", "0.160.0", "0.160.1", "0.161.0", "0.162.0", "0.162.1", "0.163.0", "0.164.0", "0.165.0", "0.166.0", "0.167.0", "0.167.1", "0.167.2", "0.168.0", "0.169.0", "0.169.1", "0.170.0", "0.171.0", "0.172.0", "0.173.0", "0.174.0", "0.175.0", "0.177.0", "0.177.1", "0.177.3", "0.177.4", "0.178.0", "0.179.0", "0.180.0"]
+codex_cli_versions_raw: ["codex-cli 0.125.0", "codex-cli 0.128.0", "codex-cli 0.129.0", "codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.149.1", "codex-cli 0.150.1", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2", "codex-cli 0.153.3", "codex-cli 0.153.4", "codex-cli 0.154.0", "codex-cli 0.155.0", "codex-cli 0.155.1", "codex-cli 0.156.0", "codex-cli 0.156.1", "codex-cli 0.157.0", "codex-cli 0.157.1", "codex-cli 0.158.0", "codex-cli 0.159.0", "codex-cli 0.159.1", "codex-cli 0.159.2", "codex-cli 0.159.3", "codex-cli 0.160.0", "codex-cli 0.160.1", "codex-cli 0.161.0", "codex-cli 0.162.0", "codex-cli 0.162.1", "codex-cli 0.163.0", "codex-cli 0.164.0", "codex-cli 0.165.0", "codex-cli 0.166.0", "codex-cli 0.167.0", "codex-cli 0.167.1", "codex-cli 0.167.2", "codex-cli 0.168.0", "codex-cli 0.169.0", "codex-cli 0.169.1", "codex-cli 0.170.0", "codex-cli 0.171.0", "codex-cli 0.172.0", "codex-cli 0.173.0", "codex-cli 0.174.0", "codex-cli 0.175.0", "codex-cli 0.177.0", "codex-cli 0.177.1", "codex-cli 0.177.3", "codex-cli 0.177.4", "codex-cli 0.178.0", "codex-cli 0.179.0", "codex-cli 0.180.0"]
 ---
 
 # Feature Flag Lifecycle Snapshot
 
 Generated by `scripts/snapshot_feature_flags.py`.
 
-- Codex CLI version: `codex-cli 0.179.0`
-- Source release: `rust-v0.179.0` at `def35dcf1e9d26e96d542cbe87d9db15d088cb6b`
+- Codex CLI version: `codex-cli 0.180.0`
+- Source release: `rust-v0.180.0` at `cc8ab2ea5654c15673ca3095fee461c88429a0c3`
 - Observed platform: `linux/x86_64`
 - Inputs:
   - `codex features list` from an isolated temporary `CODEX_HOME` (observed default values + lifecycle stage labels)
@@ -25,7 +25,7 @@ Generated by `scripts/snapshot_feature_flags.py`.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `agent_message_board` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `agent_message_board_mcp` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
-| `analytics_plan_history` | `experimental` | `false` | `no` | `experimental` | `false` | `true` | `feature_gated` |
+| `analytics_plan_history` | `removed` | `true` | `no` | `removed` | `true` | `false` | `unknown` |
 | `api_key_cyber_access_programs` | `stable` | `true` | `yes` | `stable` | `true` | `true` | `feature_gated` |
 | `api_key_model_discovery` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
 | `app_server_websocket_compression` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
@@ -142,10 +142,9 @@ Generated by `scripts/snapshot_feature_flags.py`.
 | `in_app_local_automation` | `stable` | `true` | `yes` | `stable` | `true` | `true` | `feature_gated` |
 | `in_app_updates` | `stable` | `true` | `yes` | `stable` | `true` | `true` | `feature_gated` |
 | `in_app_voice` | `stable` | `true` | `yes` | `stable` | `true` | `true` | `feature_gated` |
-| `incremental_exec_tools` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
+| `incremental_exec_tools` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
 | `incremental_tools` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
 | `incremental_tools_legacy` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
-| `incremental_tools_legacy_gcp` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
 | `instant_interrupt` | `under development` | `true` | `no` | `under development` | `true` | `true` | `feature_gated` |
 | `interrupt_on_cancel` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `item_ids` | `removed` | `true` | `no` | `removed` | `true` | `false` | `always_on` |
@@ -156,6 +155,7 @@ Generated by `scripts/snapshot_feature_flags.py`.
 | `login_shell_package_path` | `experimental` | `false` | `no` | `experimental` | `false` | `true` | `feature_gated` |
 | `mcp_2026_07_28` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `mcp_connection_sharing` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
+| `mcp_direct_call_mixed_output` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `mcp_lazy_stdio_startup` | `stable` | `true` | `yes` | `stable` | `true` | `true` | `feature_gated` |
 | `mcp_oauth_refresh_coordination` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
 | `mcp_refresh_reason_telemetry` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
@@ -212,6 +212,7 @@ Generated by `scripts/snapshot_feature_flags.py`.
 | `retain_client_tool_outputs` | `stable` | `true` | `no` | `stable` | `true` | `true` | `feature_gated` |
 | `reuse_executor_config_for_mcp` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `rollout_budget` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
+| `rollout_image_blobs` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `runtime_agent_instances` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `runtime_metrics` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `safe_image_decoder` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
@@ -233,7 +234,7 @@ Generated by `scripts/snapshot_feature_flags.py`.
 | `sqlite` | `removed` | `true` | `no` | `removed` | `true` | `false` | `unknown` |
 | `stable_environment_tools` | `removed` | `false` | `no` | `removed` | `false` | `false` | `unknown` |
 | `standalone_web_search` | `under development` | `false` | `yes` | `under development` | `false` | `true` | `feature_gated` |
-| `statsig_gates` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
+| `statsig_gates` | `stable` | `true` | `no` | `stable` | `match option_env!("CODEX_BUNDLED_STATSIG_CLIENT_KEY") {` | `true` | `feature_gated` |
 | `steer` | `removed` | `true` | `no` | `removed` | `true` | `false` | `always_on` |
 | `step_model_switching` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
 | `subagent_default_context_limits` | `under development` | `false` | `no` | `under development` | `false` | `true` | `feature_gated` |
@@ -282,9 +283,9 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
 
 ## Coverage Gaps
 
-- Missing in docs across all lifecycle stages: `212`
+- Missing in docs across all lifecycle stages: `213`
 - Actionable missing in docs (`stable`, `experimental`): `55`
-  - `stable`: `52`
+  - `stable`: `53`
     - `api_key_model_discovery`
     - `auth_elicitation`
     - `bedrock_setup_wizard`
@@ -307,9 +308,9 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
     - `guardian_reuse_parent_compaction`
     - `hide_model_catalog_in_context`
     - `image_generation`
+    - `incremental_exec_tools`
     - `incremental_tools`
     - `incremental_tools_legacy`
-    - `incremental_tools_legacy_gcp`
     - `mcp_connection_sharing`
     - `mcp_oauth_refresh_coordination`
     - `mcp_shared_repl_cwd`
@@ -324,6 +325,7 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
     - `retain_client_tool_outputs`
     - `secret_auth_storage`
     - `sleep_tool`
+    - `statsig_gates`
     - `suppress_model_change_announcements`
     - `system_proxy_fallback`
     - `tool_call_mcp_elicitation`
@@ -337,14 +339,14 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
     - `untrusted_as_tool_output`
     - `web_search_indexed_default`
     - `write_stdin_approval`
-  - `experimental`: `3`
-    - `analytics_plan_history`
+  - `experimental`: `2`
     - `login_shell_package_path`
     - `respect_system_proxy`
 - Informational missing in docs:
   - `deprecated`: `1`
     - `use_legacy_landlock`
-  - `removed`: `50`
+  - `removed`: `51`
+    - `analytics_plan_history`
     - `apply_patch_freeform`
     - `apply_patch_preserve_line_endings`
     - `apps_mcp_path_override`
@@ -456,11 +458,11 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
     - `host_skills_read`
     - `image_generation_animation`
     - `image_resize_notice`
-    - `incremental_exec_tools`
     - `instant_interrupt`
     - `interrupt_on_cancel`
     - `local_thread_store_compression`
     - `mcp_2026_07_28`
+    - `mcp_direct_call_mixed_output`
     - `mcp_refresh_reason_telemetry`
     - `mcp_tool_list_changed`
     - `multi_agent_v2_dynamic_tools`
@@ -482,6 +484,7 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
     - `retain_client_developer_messages`
     - `reuse_executor_config_for_mcp`
     - `rollout_budget`
+    - `rollout_image_blobs`
     - `runtime_agent_instances`
     - `runtime_metrics`
     - `safe_image_decoder`
@@ -490,7 +493,6 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
     - `simplified_selection_hints`
     - `skill_catalog_deltas`
     - `skip_host_skill_discovery`
-    - `statsig_gates`
     - `step_model_switching`
     - `subagent_default_context_limits`
     - `subagent_thread_environments`
@@ -515,9 +517,9 @@ Removed keys are compatibility inputs, not configurable features. A true CLI def
 
 ## Source Fingerprints
 
-- Release tag: `rust-v0.179.0`
-- Source commit: `def35dcf1e9d26e96d542cbe87d9db15d088cb6b`
-- `features/src/lib.rs` sha256: `97deda5c7b80a43a7026cada682eb694c9f68b034db95f885da8c875f7d64a2d`
-- `client.rs` sha256: `b0e8ad2ff4ec323d806671eb5831a5de163024e2b9b380eb03f06e7fb8c98ecc`
+- Release tag: `rust-v0.180.0`
+- Source commit: `cc8ab2ea5654c15673ca3095fee461c88429a0c3`
+- `features/src/lib.rs` sha256: `8871d1afecf3793215ad5e9e906411e63226bc31f271b575039ae0611b1e894f`
+- `client.rs` sha256: `c4216a540839542c013c4045b3f2a8ea07867d5c534cb6eb2621ff753e8e208b`
 - `docs/learn.chatgpt.com/docs/config-file/config-basic/index.md` sha256: `ef66bf6ba4924aa96f3076c44dc989ffacbf4183688d0025058730bb34df2d1d` (13 parsed keys; `config_basic`)
 - `docs/learn.chatgpt.com/docs/config-file/config-reference/index.md` sha256: `01a6eb0c3e90a47e0fc32285fb7e3a774cc9f04640fc4e8f3758d0ca8899996b` (43 parsed keys; `config_reference`)

@@ -2,10 +2,10 @@
   "schema_version": 1,
   "sources": {
     "cli-surface/linux-x86_64.json": {
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "sha256": "564faecfec7dd441a28c5a75cac8859ae8d08c34902c8b04823c235500844727",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "sha256": "92e4328004afb44877fd18cb0c9fe38b790dec0cacd00a5ec363cdb2040ebe56",
       "source_area": "codex_cli_platform_observation",
       "source_kind": "installed_cli_observation",
       "source_type": "codex_cli_platform_observation",
@@ -23,10 +23,10 @@
     },
     "codex_capabilities.json": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -106,7 +106,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -187,10 +188,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "53c393f3af28489febaa706adf85a128edd507351d4f7d993bd685c49441a9f1",
+      "sha256": "50a16e2eb1195fb946797a109470a4b7c7cb221e957b8cd29531b69ad5a8719e",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -198,12 +200,12 @@
     },
     "codex_cli_surface.json": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "de584f0c84c8f52d9795cec248627339d8c601c85804834deb8b92f4ac863fe8",
+      "sha256": "ca06bba463d791795e3dd6f922b4b75e8e0a74c1fd2cc204910eca444995f1af",
       "source_area": "codex_cli_surface",
       "source_kind": "aggregated_cli_observation",
       "source_type": "codex_cli_surface",
@@ -211,16 +213,16 @@
     },
     "codex_models.json": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "7d2e6ced01cb4e5f666c552d768956e47f10e83d81fb037be04bc00161632aff",
+      "sha256": "1fa00ad110de53d153dfd9c7825c9ef1769c1f5754acfcbca8361209d5104ad9",
       "source_area": "models",
       "source_kind": "release_bundled_model_catalog",
       "source_type": "codex_model_catalog",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/models-manager/models.json"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/models-manager/models.json"
     },
     "developers.openai.com/api/docs/guides/tools-computer-use/index.md": {
       "sha256": "90575ffd9239023afbb1f56219f98a35e099099590eb5359cf13952744fce0df",
@@ -1092,10 +1094,10 @@
     },
     "dot_codex/skills/dot_system/create-statusline/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.171.0",
         "0.172.0",
@@ -1106,7 +1108,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.171.0",
@@ -1118,10 +1121,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "d53fb72fee54c81694341297a723dec3f303fdc21c77e1e83eb38c54e8eba1a8",
+      "sha256": "c638f607e639c3315472280228f80e6a019d8e4ee8545d0a81cd42e1a577a559",
       "source_area": "system_skill_create_statusline",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -1129,10 +1133,10 @@
     },
     "dot_codex/skills/dot_system/create-statusline/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
       "source_area": "system_skill_create_statusline",
@@ -1142,10 +1146,10 @@
     },
     "dot_codex/skills/dot_system/create-statusline/assets/statusline.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "d8f97cb13b2b2818068b83bb41d108a8f9b2ab14a068501557d149998b3df298",
       "source_area": "system_skill_create_statusline",
@@ -1155,10 +1159,10 @@
     },
     "dot_codex/skills/dot_system/create-statusline/references/statusline.d.ts": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "c5c14b84eeba77b7de0df0633bee399753da7dd863b330d23d61885c5afad276",
       "source_area": "system_skill_create_statusline",
@@ -1168,10 +1172,10 @@
     },
     "dot_codex/skills/dot_system/create-statusline/references/ui-extensions-versioning.json": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "0a6eb53b60562462428341a5bb8db65dab0da79de5deeba003fc581a4f553ba3",
       "source_area": "system_skill_create_statusline",
@@ -1181,10 +1185,10 @@
     },
     "dot_codex/skills/dot_system/dot_codex-system-skills.marker": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "fdafefa6b0918710221437d7fd31e02d04647fd5e53c5b20106756b7cbfa0815",
       "source_area": "system_skill_inventory",
@@ -1194,10 +1198,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/LICENSE.txt": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
       "source_area": "system_skill_imagegen",
@@ -1207,10 +1211,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -1290,7 +1294,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -1371,10 +1376,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "b3b4f70968c485c472c46f2988f121c2063cfe55eaede0d7d9def927821e505a",
+      "sha256": "d102c26886183aa348f43a4bc10539f8ffaa9d5c1859a0d70a1eceabfea6339c",
       "source_area": "system_skill_imagegen",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -1382,10 +1388,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "9ca574af14580dc7a2a3dc37a1796d17f93cb8850be66501f0799ef8603e9dc0",
       "source_area": "system_skill_imagegen",
@@ -1395,10 +1401,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/assets/imagegen-small.svg": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "cff5f34f57ff60b3ee92eaedd17b15e96dd4b9e776df3e78936c9e00d42be294",
       "source_area": "system_skill_imagegen",
@@ -1408,10 +1414,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/assets/imagegen.png": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "95952f644064eb9e890f98d8db07216347186526e4c41ad66d3420629eb86e20",
       "source_area": "system_skill_imagegen",
@@ -1421,10 +1427,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/references/cli.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -1504,7 +1510,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -1585,10 +1592,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "9157b0a7f4c3e0c48cd932538f87d38bd941a4c4a9d926235a693cb4ff550062",
+      "sha256": "506483cebdd2eda13334cc20360e335f4b438e9023b4596f817c7b287f0b094e",
       "source_area": "system_skill_imagegen",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -1596,10 +1604,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/references/codex-network.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -1679,7 +1687,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -1760,10 +1769,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "3e2a17e11924741a2291b4979a201f1cbb79be7ee6c6a188b3e0b970c8d2bb69",
+      "sha256": "11b4f2dcd19333cf1690a6a90f12c206827a48878dc639c4d828e5acfedc6781",
       "source_area": "system_skill_imagegen",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -1771,10 +1781,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/references/image-api.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -1854,7 +1864,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -1935,10 +1946,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "54371c2ff003e33a7583fac55a9a95e4cbe02d95e67cc9cabcec08c3716bf60f",
+      "sha256": "c6402b579a811dd74316d2601b031d7abf96ed5b783dfc4e1e7330cdebe78f47",
       "source_area": "system_skill_imagegen",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -1946,10 +1958,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/references/prompting.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -2029,7 +2041,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -2110,10 +2123,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "7299128cf7fbed8255b75812152ee009da012762b3b8c47703a72531b302d832",
+      "sha256": "0cbacfbabbc9704801b00a59a6f497c166d6bf6bd93d9f542e6ae0bacd1feadc",
       "source_area": "system_skill_imagegen",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2121,10 +2135,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/references/sample-prompts.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -2204,7 +2218,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -2285,10 +2300,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "48c0eeb7833638be7a2f74b144a39e6113887f4f888f9d4152c939869ad34d26",
+      "sha256": "aab72e2ecafccf7083e9dd902f7ed26c0a7f6473bf70585119acf48e84bc1018",
       "source_area": "system_skill_imagegen",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2296,10 +2312,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/scripts/image_gen.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "b4345cf835e5b593b97df6bb2b70bda493b8a97eee4cabbc99b2fa57dba9b448",
       "source_area": "system_skill_imagegen",
@@ -2309,10 +2325,10 @@
     },
     "dot_codex/skills/dot_system/imagegen/scripts/remove_chroma_key.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "a5893c4bd04b21abced33731ea89d2ac428e81d92a0368eb18ffbe4fda5253e2",
       "source_area": "system_skill_imagegen",
@@ -2322,26 +2338,28 @@
     },
     "dot_codex/skills/dot_system/match-settings-to-the-task/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.177.1",
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.177.1",
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "41bb5e2ff964339f344a3eb7b2328a8c066c38e5d712307abd5daaa00aa4210f",
+      "sha256": "ffd6d7492c23689a02c1f87a510ec198bb592303f7f2b81b5a72934b966dcb6a",
       "source_area": "system_skill_match_settings_to_the_task",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2349,10 +2367,10 @@
     },
     "dot_codex/skills/dot_system/match-settings-to-the-task/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
       "source_area": "system_skill_match_settings_to_the_task",
@@ -2362,10 +2380,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/LICENSE.txt": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
       "source_area": "system_skill_openai_docs",
@@ -2375,10 +2393,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -2458,7 +2476,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -2539,10 +2558,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "d2e368b4c63af1118359c4bd60b4bbada3b3edb1dd8b2816b424fd99bb5f7e20",
+      "sha256": "57e2a9f583eb22124aceb8c2a437f995b698974d7aa0624a4ebb8c85e2fbeaa7",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2550,10 +2570,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "50c24c61ca46129bd3f555c37a0e4da6ad179eea2debf9176a5deba23d8a9869",
       "source_area": "system_skill_openai_docs",
@@ -2563,10 +2583,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/assets/openai-small.svg": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "45be1f0757eb18889eefb1e7db79668ef46a275dc4e0e78e8df5ebd7f6cdeadc",
       "source_area": "system_skill_openai_docs",
@@ -2576,10 +2596,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/assets/openai.png": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "156cc84d7332bfe95b310350bd470b690d22aa33d65340cc6c2e06022946194c",
       "source_area": "system_skill_openai_docs",
@@ -2589,10 +2609,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/codex-self-knowledge.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.147.0",
         "0.148.0",
@@ -2641,7 +2661,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.147.0",
@@ -2691,10 +2712,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "32042c6f790d94f206b0e2e66b1b17128205942d3f81b42520184728649f48cf",
+      "sha256": "180595e28d581e5316785a304832c87ed7ee7bf686f1e94723fcf6f58c7abab0",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2702,10 +2724,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/latest-model.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -2785,7 +2807,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -2866,10 +2889,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "f9ca91ce4644687190489f7fa8e1767df1706b68e78b7f993b504488050ce173",
+      "sha256": "2222892e0ef51c0435512dd4ce1c04be8e3e217e7e2ffe33bb6b661eb749a907",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2877,10 +2901,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/mcp-diagnostics.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.147.0",
         "0.148.0",
@@ -2929,7 +2953,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.147.0",
@@ -2979,10 +3004,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "e500f7f0ab1294972fe4aae853ce1b51731b8792dc8b50844ae0f7f9c6c43e94",
+      "sha256": "a9a4c3b6a667b4f2a29af326116b9af91d054940b9240dc2bb6441a5215526f5",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -2990,10 +3016,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/model-migration.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.147.0",
         "0.148.0",
@@ -3042,7 +3068,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.147.0",
@@ -3092,10 +3119,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "779dcea7fedb608dfcb16a136dd770d8a0927e76def6f8164296dc6dd6f317d2",
+      "sha256": "3a7a2bcaf3d6bbe4f0c2769a859279fd18b19034308587d7294bc57a2e9e292b",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3103,10 +3131,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/model-selection.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.147.0",
         "0.148.0",
@@ -3155,7 +3183,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.147.0",
@@ -3205,10 +3234,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "787c99c4cd83c97513065ffc4f18320155711a4a770a0c415d4b9bac946558de",
+      "sha256": "e9dfc4f5ebdd176935312ebce7b450f24bf5d1ce5a9c01599408bdee9e377a1e",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3216,10 +3246,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/official-docs.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.147.0",
         "0.148.0",
@@ -3268,7 +3298,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.147.0",
@@ -3318,10 +3349,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "13eef0a7d95c2c3b13d921ff8cd7b01a1878cfb6d4299940ab79bb5dfc1251f5",
+      "sha256": "3c9ad2870ee724d152369b7d727b6f7d042b94305641a2857ceba2a092fabed4",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3329,10 +3361,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/prompting-guide.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -3412,7 +3444,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -3493,10 +3526,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "6da8109729e2c5ac705e9acc747353dd3602bbcac6f7607b764c87d18f20ad92",
+      "sha256": "e50f6efe1881c4be5c380a619bf79aa8ef3d8ffe56562f6cdaf2d9731e4a6e8f",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3504,10 +3538,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/upgrade-guide.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -3587,7 +3621,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -3668,10 +3703,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "2aa2028ce76ab1623b12d2577fdc64095b29de441fbb8e90d3d29ce55a9117fa",
+      "sha256": "07b5b973b23fbc49bf0338582104f031793537114aae83b65453cb2470549ab6",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3679,10 +3715,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.154.0",
         "0.155.0",
@@ -3721,7 +3757,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.154.0",
@@ -3761,10 +3798,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "a8b7d83cc9762e682673c03ba587a8a4b349ae31419d9a8a55a4565c8e378829",
+      "sha256": "2c36132e8bd9106d4d4c009624cb228d13a644ea438359748a0795e457680cd8",
       "source_area": "system_skill_openai_docs",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3772,10 +3810,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/scripts/fetch-codex-manual.mjs": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "1ea0ca869e3fdf06e83a9972fc4c602b0505a96b22e4b0d9629656f5b545e5ff",
       "source_area": "system_skill_openai_docs",
@@ -3785,10 +3823,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/scripts/resolve-latest-model-info": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "7354dbb030ca0736dd633a7ca1b930cf640abd40370725dea3a458cb51d49523",
       "source_area": "system_skill_openai_docs",
@@ -3798,10 +3836,10 @@
     },
     "dot_codex/skills/dot_system/openai-docs/scripts/resolve-latest-model-info.cjs": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "589b89515ab63fff87efde0b9c76eb72e674582aebc3afbc29ceae09abddafe3",
       "source_area": "system_skill_openai_docs",
@@ -3811,10 +3849,10 @@
     },
     "dot_codex/skills/dot_system/review-agent/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.145.0",
         "0.146.0",
@@ -3866,7 +3904,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.145.0",
@@ -3919,10 +3958,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "51b68517c6c2143217cc99e50268976350bf703d5ad3dab7034f529f169f763f",
+      "sha256": "8d177e6d631a38c5c99ba49e9b5a1b89f57e63c760ae2ade77dd90a275e7e421",
       "source_area": "system_skill_review_agent",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -3930,10 +3970,10 @@
     },
     "dot_codex/skills/dot_system/review-agent/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "4d867a46d15e36ac880176484aae160f59855340c6059b2ea6ab9fbc9af084de",
       "source_area": "system_skill_review_agent",
@@ -3943,10 +3983,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -4026,7 +4066,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -4107,10 +4148,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "56fe6003173dc3e4a94e69976594fb8bb44ead7047b6594a90bea083095ab8e1",
+      "sha256": "4e472881f8b210fea48e47a50c6baad799fa5e5a54f169a570e71b7abb531df5",
       "source_area": "system_skill_skill_creator",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -4118,10 +4160,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "d07d21b93fcf3d4dc8d9a3399c05fc226a49a333a96d3e1c68b451b8dd9eade6",
       "source_area": "system_skill_skill_creator",
@@ -4131,10 +4173,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/assets/skill-creator-small.svg": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "6591bf8ea9bb9435890dbdea299e0d2bd05f3aa893a335d26e4c535e93c8e7fb",
       "source_area": "system_skill_skill_creator",
@@ -4144,10 +4186,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/assets/skill-creator.png": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "a4024b0306ddb05847e1012879d37aaf1e658205199da596f5145ed7a88d9162",
       "source_area": "system_skill_skill_creator",
@@ -4157,10 +4199,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/license.txt": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "source_area": "system_skill_skill_creator",
@@ -4170,10 +4212,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/references/openai_yaml.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -4253,7 +4295,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -4334,10 +4377,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "556694349cc50be76c2c811e915080d50758c255f515c1a7ee0c25ebe345e08c",
+      "sha256": "cf83c82e7a967b3e161a29b6bc87f22f6af2bf620fbf561c24828113e499f445",
       "source_area": "system_skill_skill_creator",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -4345,10 +4389,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/scripts/generate_openai_yaml.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "dfc6109dfbf788caa6414d773608ef579e40bcbc77b34ecd390b25856a25a56b",
       "source_area": "system_skill_skill_creator",
@@ -4358,10 +4402,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/scripts/init_skill.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "bf0656a5f9d8d8cdecf0245eaf27e1df8e0e9b6d40ccdda814eb8e3d5f6992c8",
       "source_area": "system_skill_skill_creator",
@@ -4371,10 +4415,10 @@
     },
     "dot_codex/skills/dot_system/skill-creator/scripts/quick_validate.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "c00bc75b31db6df63970d320a226bcc5467e71130d9e170826c33337a36e31e7",
       "source_area": "system_skill_skill_creator",
@@ -4384,10 +4428,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/LICENSE.txt": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "source_area": "system_skill_skill_installer",
@@ -4397,10 +4441,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/SKILL.md": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
         "0.125.0",
         "0.128.0",
@@ -4480,7 +4524,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -4561,10 +4606,11 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "3e52ffddfa0271ba0f9ef42a528ef6c767d5d37f10ab539e833414b0c67eef4d",
+      "sha256": "5b7b31097e44e8399d9cf2c36ff2f19384b4cf6f9ad45b0900ee663e52b2e026",
       "source_area": "system_skill_skill_installer",
       "source_kind": "installed_codex_cli",
       "source_type": "codex_cli_system_skill",
@@ -4572,10 +4618,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/agents/openai.yaml": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "5ce223d8b1070b82c42298538f1b8d376f788eb9e7a42a987e8c094070d73f0e",
       "source_area": "system_skill_skill_installer",
@@ -4585,10 +4631,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/assets/skill-installer-small.svg": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "3928703ff00dc1a681e7a22401843b7edcbd4b2051651ce4c43b75f7e140504e",
       "source_area": "system_skill_skill_installer",
@@ -4598,10 +4644,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/assets/skill-installer.png": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "d0a230b1a79b71b858b7c215a0fbb0768d6459c14ea4ef80c61592629bf0e605",
       "source_area": "system_skill_skill_installer",
@@ -4611,10 +4657,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/scripts/github_utils.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "61c1bbe2ae217433b4b6f9f09f21aca4df52c12598068343ade719f706e4859b",
       "source_area": "system_skill_skill_installer",
@@ -4624,10 +4670,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "38f311b75664bb063808f982c600271ebc4b560830f491705190f88a94e3e781",
       "source_area": "system_skill_skill_installer",
@@ -4637,10 +4683,10 @@
     },
     "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "9d6dfb2abf3afeee7f027a89fb1626b918a973da18f4eb6c25681286301beb41",
       "source_area": "system_skill_skill_installer",
@@ -4649,12 +4695,12 @@
       "source_url": "codex-cli://skills/.system/skill-installer/scripts/list-skills.py"
     },
     "feature-flags/lifecycle.json": {
-      "sha256": "2942f227deaafaccc4dee2b4c1269bc31d67f324bd05c343486ba30425c335b9",
+      "sha256": "9459c9f2f09312b5d122ac35f383da75360df2ede03dbaa818f490d383df42ab",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
     "feature-flags/lifecycle.md": {
-      "sha256": "6f63afa9b7e49793443f5172c646b242e646511fb32ed00528593517b3e2c2ee",
+      "sha256": "d2f9e1aa85cd834ff9b0f9eb72a97f2cc6b9c95621dca56d224097e36942bf5e",
       "source_type": "feature_flags",
       "source_url": "generated://feature-lifecycle"
     },
@@ -4738,7 +4784,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -4819,24 +4866,25 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "17508b3be043ff26610b9db10e292999f5eae42288b9b464c9881857b4521fb5",
+      "sha256": "0b098bf1ecb9cc431f798bd089afa5a7363f87235ba24dd92da12fb8b3fe8fa5",
       "source_area": "github_root",
       "source_etag": "W/\"492657418e2afd7952496caf0a1198694485a9c5f47959644ca2a664a59fb072\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/CHANGELOG.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/CHANGELOG.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/LICENSE": {
       "sha256": "fbeda2145bd36d60a7dc61de4e78acf9d5e34f84e64f3d87f1815936434df61a",
       "source_area": "github_root",
       "source_etag": "W/\"4ec34c8c5dfcfdd3e3af22f1e08af2ce0872a47ced2255dcfc6f1bb707640853\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/LICENSE",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/LICENSE",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/README.md": {
       "codex_cli_versions": [
@@ -4918,7 +4966,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -4999,15 +5048,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "159b5736afa631a1e6c128627c9fe91894f84cc0350525eacdb556fa875b66e3",
+      "sha256": "7cad582f194ab194858fcc9913acb7a0b7e3a7c5a3e10c2f5d7ee8d6bf935681",
       "source_area": "github_root",
       "source_etag": "W/\"4074f496d81d7e5fbb90de8ee7a13cf5fee5fbc179008fe66794850689b7cd53\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/README.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/README.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/SECURITY.md": {
       "codex_cli_versions": [
@@ -5089,7 +5139,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -5170,15 +5221,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "771ddc600a635f1f1f61a4b91a52442d660288b668a6b90575aa2e2a2a374968",
+      "sha256": "4e61bcf5e65ce2ef2c43507e066970a6bcd4bb1ad347cabd3485ae00721fab12",
       "source_area": "github_root",
       "source_etag": "W/\"85cdf55682402eb9dba63777e1e7c541827d10bc2edd355da5d28a4f9af6bb1d\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/SECURITY.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/SECURITY.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/codex-cli/scripts/README.md": {
       "codex_cli_versions": [
@@ -5260,7 +5312,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -5341,15 +5394,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "399701e449420b83b88e69904937c6f682bc4b0d478262290c1041411b4196d3",
+      "sha256": "fac82f0b88cec07070067e298b7f740c545004d5b3609920071cdd53b6dfaa60",
       "source_area": "github_cli",
       "source_etag": "W/\"dca1d3ffd4de800f63e9da90b99a19b8080763ba2ee5f90eecb83a5792d3d29f\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-cli/scripts/README.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-cli/scripts/README.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/codex-rs/README.md": {
       "codex_cli_versions": [
@@ -5431,7 +5485,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -5512,15 +5567,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "e0e8d20e037a00a5fbae4ca05ebe3d9f268a2670cef470b326ad5f036702a55c",
+      "sha256": "1ddc7e8ae6822fc82ce56855bd4946652d94cf162913c7ecf84af0010748ffc4",
       "source_area": "github_rust",
       "source_etag": "W/\"6a110f913cb9c97e006894d137018e0d6f71abd1b21e2d5063c37d4fc6aaf023\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/README.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/README.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/codex-rs/config.md": {
       "codex_cli_versions": [
@@ -5602,7 +5658,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -5683,15 +5740,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "61b4d3d376a408ca065b6547c755419503da003f29000ce45c7c8fbf48867e24",
+      "sha256": "62b8e6fab3cec868b86ef904e78c80e69c7d2e5651f098dcf26f40b91d45cf13",
       "source_area": "github_rust",
       "source_etag": "W/\"b0bd83f283ccfb6aae247b8d2af236f3d717c235085c4f711b9c839393decc78\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/config.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/config.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/codex-rs/docs/bazel.md": {
       "codex_cli_versions": [
@@ -5773,7 +5831,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -5854,15 +5913,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "484d77e386dc9d3528f132c494387740898716f7ce0aa6af6f825e2389d288d4",
+      "sha256": "eaabb0feb3f4e3582c24b658f5c1b0fc829ecafe849b993d593a67e7471fd0f4",
       "source_area": "github_rust",
       "source_etag": "W/\"ac2ce9854b4642f87b1eb54f7357d2a53029ea30532ef5e0ed5561b1b792abd8\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/docs/bazel.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/docs/bazel.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/codex-rs/docs/protocol_v1.md": {
       "codex_cli_versions": [
@@ -5944,7 +6004,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -6025,15 +6086,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "a94dc8d49004405fbcaed5de975b1faafb8e7a390bc6673371912b6b5acecb4b",
+      "sha256": "4a65150d4decb231ff955c6685d69ec4037cb3d415a3511f527df2c419b0336c",
       "source_area": "github_rust",
       "source_etag": "W/\"6dbc3cfb19515b6657a4ca6663a56553384af9958309383e84911a4e80070f3d\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/docs/protocol_v1.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/docs/protocol_v1.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/CLA.md": {
       "codex_cli_versions": [
@@ -6115,7 +6177,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -6196,15 +6259,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "76a44896cab3b305fdee5faedf233fc897bb44f62cf3e083a191b9a405c38373",
+      "sha256": "4be4bd14497709d5481d7ca7a1a40786816060bc71deb94ba0a79f9db861e5c8",
       "source_area": "github_docs",
       "source_etag": "W/\"eb27d3139c1961daea50174a9fe876cfe113044ef06f80e73f3e68ec99ab8135\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/CLA.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/CLA.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/agents_md.md": {
       "codex_cli_versions": [
@@ -6286,7 +6350,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -6367,15 +6432,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "a2ea76ed9f33ab2e9cdf53152e859c2ef82f1f23c07f64ea93352efe9d910e1f",
+      "sha256": "d3b99bea62e78ec2f83c4cacf243a7725f02d5919de79b2acba2f85dbb170abb",
       "source_area": "github_docs",
       "source_etag": "W/\"96def5c6a5f7d28335591d60faeadf89b11527343850a8712eb21896ec6c5533\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/agents_md.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/agents_md.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/authentication.md": {
       "codex_cli_versions": [
@@ -6457,7 +6523,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -6538,15 +6605,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "e420e0aec017e0583935af8f5a6e18cc53e519475ee78529a49bdbe3e3d8224f",
+      "sha256": "9be38091c82cba86fd6d2ea017ca6fedec2640a102e11d779a1b777592c32dab",
       "source_area": "github_docs",
       "source_etag": "W/\"e5349891f8df99ec8d9e9b9fd394eb0357453da1778864da32348a2a54b452a8\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/authentication.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/authentication.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/config.md": {
       "codex_cli_versions": [
@@ -6628,7 +6696,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -6709,15 +6778,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "e940afb73472fd260d4343888ed53a446cf81277fb5848c0b9c59e4dba781b0b",
+      "sha256": "ecd8543201ad8f95964f3a204bb74550a4c069496f7412942a3177610e4bb5d4",
       "source_area": "github_docs",
       "source_etag": "W/\"49bad37e42f6d2d8c1720a46d1b18135c6d5407e1a770ff477b76585a843bb4a\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/config.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/config.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/contributing.md": {
       "codex_cli_versions": [
@@ -6799,7 +6869,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -6880,15 +6951,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "c84dec8a4df40c222b61d5a57646972f386b22e4132f82926e8fbf655cb18ddd",
+      "sha256": "56526c1950c5326b1de40aed64f8c47b8a45da0019ba2f639cced55616face4c",
       "source_area": "github_docs",
       "source_etag": "W/\"2463afb8447481c92119835e6e02329d0b3a9b1baf71b59e74c6c301888fcf10\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/contributing.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/contributing.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/example-config.md": {
       "codex_cli_versions": [
@@ -6970,7 +7042,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -7051,15 +7124,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "7d27a324e3cc577de60c9d4544c596a1457c20bf9e1f33a1357dcce7b4b675c7",
+      "sha256": "a0b429b23a53b8a05cd8afcdeec0240dee9330be02b3eb472c9c109b60f9cab7",
       "source_area": "github_docs",
       "source_etag": "W/\"b5e0c4896e74c34bc7cfb63a3049d7339e499a95bd599af755bd77bb2f113834\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/example-config.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/example-config.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/exec.md": {
       "codex_cli_versions": [
@@ -7141,7 +7215,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -7222,15 +7297,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "cdb32a0cde132fd3d0adf37e69af0ded0a1180f86cb2989d47d4dc4a86d562ae",
+      "sha256": "2b641e94056ec3ee0d6bb98416ef5afa5acaf36f3512ee00ef54aa54edfb433a",
       "source_area": "github_docs",
       "source_etag": "W/\"dcf1e3a75ec1080431c4ae55a70cb03c5124551b901ea3a5cdec01f14860c50b\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/exec.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/exec.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/execpolicy.md": {
       "codex_cli_versions": [
@@ -7312,7 +7388,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -7393,15 +7470,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "73b5262ce781901109f1c95d6c1289bccac27fe40bced0e4299c88316aa49979",
+      "sha256": "3ce59e27f283cd5cbe00e5a01a9aca19811192c46ae998a7195c87c2b0786584",
       "source_area": "github_docs",
       "source_etag": "W/\"fd39160d926f9439ca12d1a51f9dd74b2de78cde9b8478acb9f540dafc3b08b6\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/execpolicy.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/execpolicy.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/getting-started.md": {
       "codex_cli_versions": [
@@ -7483,7 +7561,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -7564,15 +7643,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "4e0419746d5be72e3913613e17db9f28713144b7effa32cd27e760f82ee4756f",
+      "sha256": "4e2065c8541461e8cb7857c981893dcf00b87106b64012731d4aaa0066b7fdac",
       "source_area": "github_docs",
       "source_etag": "W/\"82e24d79cb87d803a45e293541d6e49716158943df1eae47611ccda006bad8ca\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/getting-started.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/getting-started.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/install.md": {
       "codex_cli_versions": [
@@ -7654,7 +7734,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -7735,15 +7816,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "c6fc67aa05ca5a9c55611d8011e59df9fed301cf7d32b21625b8cf2aac73a016",
+      "sha256": "636121e89e73e084e292ec42089cee0de4b667bf4ecc60632657982e9a458d59",
       "source_area": "github_docs",
-      "source_etag": "W/\"8999f341f8f5485217d6255c3c0f05c9b4b49bc00cad5d43c1b2fc6ed3714d2d\"",
+      "source_etag": "W/\"f47a0eab3f4a34aa89a4536a24f1e07ed9d42487834b128989972c903982f535\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/install.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/install.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/license.md": {
       "codex_cli_versions": [
@@ -7825,7 +7907,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -7906,15 +7989,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "0143dbc6d677f16d4b9d3f4ad992b60fde8eff4b5f11942d37f2a12eec3b663d",
+      "sha256": "87e53bb2ab2d33ed0c282bbe95c157bdcf0bd60ffa3a8f704a8a20e7b53a6a1c",
       "source_area": "github_docs",
       "source_etag": "W/\"5e2091c10ba6fda84bf6ae22b1c8c1f557e61b08c73dd2ffcf13911453d4a1f8\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/license.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/license.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/open-source-fund.md": {
       "codex_cli_versions": [
@@ -7996,7 +8080,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -8077,15 +8162,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "5ba87e44f600c9cbee814501b26b0e9ddef1c6327d9709c6f294ace4bcfb69ef",
+      "sha256": "c9d286410b3e4a4115065bf26aea78ee74cbb4896ec501a25592eb71f0254e08",
       "source_area": "github_docs",
       "source_etag": "W/\"090e142cb811aa9aa4c9af31688872308cf68af2d6471e87665ed43f3f17c37c\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/open-source-fund.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/open-source-fund.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/sandbox.md": {
       "codex_cli_versions": [
@@ -8167,7 +8253,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -8248,15 +8335,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "aef65df802669994f52102bbe9ccc114c32da6b14a66d94932d8695e870d0eb1",
+      "sha256": "852882e77461693b8341c7b5908e4d4b1c7e238c33f3292db9142315b0382ef8",
       "source_area": "github_docs",
       "source_etag": "W/\"e2f71f0fae297ce95471d539c52107f55aa67d565488302138ccbf6bafb999b3\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/sandbox.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/sandbox.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/skills.md": {
       "codex_cli_versions": [
@@ -8338,7 +8426,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -8419,15 +8508,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "c6ae9cefc456f247a17aab51d345ce96b05580d1c9db84a3be02ab9047157b56",
+      "sha256": "3ac92ebf4933da4d32a1c695e290c996fbc6f6ea094fed6ca8f13d0022df9968",
       "source_area": "github_docs",
       "source_etag": "W/\"98db015a71bd40cdb336e59ad7d775aa63b119b711ec2622a8c9c4dd7e2fdc3f\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/skills.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/skills.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "github.openai.com/openai/codex/docs/slash_commands.md": {
       "codex_cli_versions": [
@@ -8509,7 +8599,8 @@
         "0.177.3",
         "0.177.4",
         "0.178.0",
-        "0.179.0"
+        "0.179.0",
+        "0.180.0"
       ],
       "codex_cli_versions_raw": [
         "codex-cli 0.125.0",
@@ -8590,15 +8681,16 @@
         "codex-cli 0.177.3",
         "codex-cli 0.177.4",
         "codex-cli 0.178.0",
-        "codex-cli 0.179.0"
+        "codex-cli 0.179.0",
+        "codex-cli 0.180.0"
       ],
-      "sha256": "832252cb49fbb1db3a1b748d0a7d6a550115d29da9d2f50c18b7b89089e0e6d4",
+      "sha256": "fd7d4f4c4a70c3f02044f2697d6525abb6cd484f208612349ca8b76d1049e5fe",
       "source_area": "github_docs",
       "source_etag": "W/\"a7d2abcaac56b52a8be40a5fbadd01885cd23676eb02c75088ba36d7e0d1791c\"",
       "source_type": "github",
-      "source_url": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/docs/slash_commands.md",
-      "upstream_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "upstream_source_ref": "rust-v0.179.0"
+      "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/docs/slash_commands.md",
+      "upstream_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "upstream_source_ref": "rust-v0.180.0"
     },
     "learn.chatgpt.com/docs/administration/index.md": {
       "codex_cli_versions": [
@@ -13360,10 +13452,10 @@
     },
     "system_prompts/codex-cli/prompt-input.json": {
       "codex_cli_command": "codex --version",
-      "codex_cli_release_ref": "rust-v0.179.0",
-      "codex_cli_source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-      "codex_cli_version": "0.179.0",
-      "codex_cli_version_raw": "codex-cli 0.179.0",
+      "codex_cli_release_ref": "rust-v0.180.0",
+      "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_prompt_snapshot_command": "codex debug prompt-input",
       "sha256": "6aaa9c9ecb4ce75cdaa0e086dbea64313bf3f1dfad881dd58db1f5db1a307314",
       "source_area": "system_prompt",

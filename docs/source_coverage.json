@@ -1,25 +1,25 @@
 {
   "capability_inventory": {
     "counts": {
-      "active": 1221,
+      "active": 1236,
       "by_category": {
         "cli_command": 97,
-        "cli_option": 397,
+        "cli_option": 412,
         "config_key": 538,
-        "feature_flag": 255,
+        "feature_flag": 257,
         "linked_tool_guide": 2,
         "system_prompt_snapshot": 1,
         "system_skill": 8
       },
       "by_maturity": {
         "deprecated": 4,
-        "experimental": 5,
-        "removed": 52,
-        "stable": 85,
+        "experimental": 4,
+        "removed": 53,
+        "stable": 87,
         "under development": 109
       },
-      "inactive": 77,
-      "total": 1298
+      "inactive": 79,
+      "total": 1315
     },
     "mirrored_paths": [
       "codex_capabilities.json"
@@ -41,10 +41,10 @@
     "platform_observations": {
       "linux-x86_64": {
         "arch": "x86_64",
-        "codex_cli_version": "0.179.0",
+        "codex_cli_version": "0.180.0",
         "os": "linux",
-        "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
-        "source_ref": "rust-v0.179.0"
+        "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+        "source_ref": "rust-v0.180.0"
       },
       "macos-arm64": {
         "arch": "arm64",
@@ -120,8 +120,8 @@
       "dot_codex/skills/dot_system/skill-installer/scripts/install-skill-from-github.py",
       "dot_codex/skills/dot_system/skill-installer/scripts/list-skills.py"
     ],
-    "version": "0.179.0",
-    "version_raw": "codex-cli 0.179.0"
+    "version": "0.180.0",
+    "version_raw": "codex-cli 0.180.0"
   },
   "developers": {
     "codex_related_urls": [
@@ -285,7 +285,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-22T23:03:25+00:00",
+  "generated_at": "2026-12-23T05:29:36+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -321,9 +321,9 @@
     "mirrored_paths_count": 24,
     "page_fetch_errors": [],
     "repo": "openai/codex",
-    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
     "source_errors": [],
-    "source_ref": "rust-v0.179.0"
+    "source_ref": "rust-v0.180.0"
   },
   "learn": {
     "counts": {
@@ -1637,11 +1637,11 @@
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
   "model_catalog": {
-    "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+    "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
     "source_path": "codex-rs/models-manager/models.json",
-    "source_ref": "rust-v0.179.0",
+    "source_ref": "rust-v0.180.0",
     "status": "complete",
-    "version": "0.179.0"
+    "version": "0.180.0"
   },
   "platform_tool_guides": {
     "candidate_urls": [
@@ -1728,9 +1728,9 @@
   "sync": {
     "failure_count": 0,
     "preserve_missing_sources": [],
-    "scope": "full",
+    "scope": "release",
     "status": "complete",
-    "web_observation": "current"
+    "web_observation": "last_known_good"
   },
   "system_prompts": {
     "counts": {

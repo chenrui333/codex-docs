@@ -11,9 +11,9 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "analytics_plan_history",
-      "stage": "experimental"
+      "stage": "removed"
     },
     {
       "enabled": true,
@@ -596,9 +596,9 @@
       "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "incremental_exec_tools",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -608,11 +608,6 @@
     {
       "enabled": true,
       "key": "incremental_tools_legacy",
-      "stage": "stable"
-    },
-    {
-      "enabled": true,
-      "key": "incremental_tools_legacy_gcp",
       "stage": "stable"
     },
     {
@@ -664,6 +659,11 @@
       "enabled": true,
       "key": "mcp_connection_sharing",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "mcp_direct_call_mixed_output",
+      "stage": "under development"
     },
     {
       "enabled": true,
@@ -947,6 +947,11 @@
     },
     {
       "enabled": false,
+      "key": "rollout_image_blobs",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "runtime_agent_instances",
       "stage": "under development"
     },
@@ -1051,9 +1056,9 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "statsig_gates",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -1271,10 +1276,9 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.179.0",
+  "codex_cli_version": "codex-cli 0.180.0",
   "coverage": {
     "actionable_missing_in_docs": [
-      "analytics_plan_history",
       "api_key_model_discovery",
       "auth_elicitation",
       "bedrock_setup_wizard",
@@ -1297,9 +1301,9 @@
       "guardian_reuse_parent_compaction",
       "hide_model_catalog_in_context",
       "image_generation",
+      "incremental_exec_tools",
       "incremental_tools",
       "incremental_tools_legacy",
-      "incremental_tools_legacy_gcp",
       "login_shell_package_path",
       "mcp_connection_sharing",
       "mcp_oauth_refresh_coordination",
@@ -1316,6 +1320,7 @@
       "retain_client_tool_outputs",
       "secret_auth_storage",
       "sleep_tool",
+      "statsig_gates",
       "suppress_model_change_announcements",
       "system_proxy_fallback",
       "tool_call_mcp_elicitation",
@@ -1445,7 +1450,6 @@
       "incremental_exec_tools",
       "incremental_tools",
       "incremental_tools_legacy",
-      "incremental_tools_legacy_gcp",
       "instant_interrupt",
       "interrupt_on_cancel",
       "item_ids",
@@ -1456,6 +1460,7 @@
       "login_shell_package_path",
       "mcp_2026_07_28",
       "mcp_connection_sharing",
+      "mcp_direct_call_mixed_output",
       "mcp_oauth_refresh_coordination",
       "mcp_refresh_reason_telemetry",
       "mcp_shared_repl_cwd",
@@ -1499,6 +1504,7 @@
       "retain_client_tool_outputs",
       "reuse_executor_config_for_mcp",
       "rollout_budget",
+      "rollout_image_blobs",
       "runtime_agent_instances",
       "runtime_metrics",
       "safe_image_decoder",
@@ -1560,11 +1566,11 @@
         "use_legacy_landlock"
       ],
       "experimental": [
-        "analytics_plan_history",
         "login_shell_package_path",
         "respect_system_proxy"
       ],
       "removed": [
+        "analytics_plan_history",
         "apply_patch_freeform",
         "apply_patch_preserve_line_endings",
         "apps_mcp_path_override",
@@ -1639,9 +1645,9 @@
         "guardian_reuse_parent_compaction",
         "hide_model_catalog_in_context",
         "image_generation",
+        "incremental_exec_tools",
         "incremental_tools",
         "incremental_tools_legacy",
-        "incremental_tools_legacy_gcp",
         "mcp_connection_sharing",
         "mcp_oauth_refresh_coordination",
         "mcp_shared_repl_cwd",
@@ -1656,6 +1662,7 @@
         "retain_client_tool_outputs",
         "secret_auth_storage",
         "sleep_tool",
+        "statsig_gates",
         "suppress_model_change_announcements",
         "system_proxy_fallback",
         "tool_call_mcp_elicitation",
@@ -1731,11 +1738,11 @@
         "host_skills_read",
         "image_generation_animation",
         "image_resize_notice",
-        "incremental_exec_tools",
         "instant_interrupt",
         "interrupt_on_cancel",
         "local_thread_store_compression",
         "mcp_2026_07_28",
+        "mcp_direct_call_mixed_output",
         "mcp_refresh_reason_telemetry",
         "mcp_tool_list_changed",
         "multi_agent_v2_dynamic_tools",
@@ -1757,6 +1764,7 @@
         "retain_client_developer_messages",
         "reuse_executor_config_for_mcp",
         "rollout_budget",
+        "rollout_image_blobs",
         "runtime_agent_instances",
         "runtime_metrics",
         "safe_image_decoder",
@@ -1765,7 +1773,6 @@
         "simplified_selection_hints",
         "skill_catalog_deltas",
         "skip_host_skill_discovery",
-        "statsig_gates",
         "step_model_switching",
         "subagent_default_context_limits",
         "subagent_thread_environments",
@@ -1845,7 +1852,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "def35dcf1e9d26e96d542cbe87d9db15d088cb6b",
+  "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -1864,12 +1871,13 @@
       "stage_from_source": "under development"
     },
     "analytics_plan_history": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "experimental"
+      "behavior_evidence": "Removed compatibility flag. Consumer plan history is always available in Analytics.",
+      "compatibility_flag": true,
+      "configurable": false,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
     },
     "api_key_cyber_access_programs": {
       "compatibility_flag": false,
@@ -2819,10 +2827,10 @@
     "incremental_exec_tools": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "incremental_tools": {
       "compatibility_flag": false,
@@ -2833,14 +2841,6 @@
       "stage_from_source": "stable"
     },
     "incremental_tools_legacy": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": true,
-      "default_enabled_expr": "true",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "stable"
-    },
-    "incremental_tools_legacy_gcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": true,
@@ -2931,6 +2931,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "mcp_direct_call_mixed_output": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "mcp_lazy_stdio_startup": {
       "compatibility_flag": false,
@@ -3392,6 +3400,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "rollout_image_blobs": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "runtime_agent_instances": {
       "compatibility_flag": false,
       "configurable": true,
@@ -3570,10 +3586,10 @@
     "statsig_gates": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": null,
+      "default_enabled_expr": "match option_env!(\"CODEX_BUNDLED_STATSIG_CLIENT_KEY\") {",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "steer": {
       "behavior_evidence": "Steer feature flag - when enabled, Enter submits immediately instead of queuing. Kept for config backward compatibility; behavior is always steer-enabled.",
@@ -3933,13 +3949,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "b0e8ad2ff4ec323d806671eb5831a5de163024e2b9b380eb03f06e7fb8c98ecc",
-    "features_rs_sha256": "97deda5c7b80a43a7026cada682eb694c9f68b034db95f885da8c875f7d64a2d"
+    "client_rs_sha256": "c4216a540839542c013c4045b3f2a8ea07867d5c534cb6eb2621ff753e8e208b",
+    "features_rs_sha256": "8871d1afecf3793215ad5e9e906411e63226bc31f271b575039ae0611b1e894f"
   },
-  "source_ref": "rust-v0.179.0",
+  "source_ref": "rust-v0.180.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,
