@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [
+          "developers.openai.com/api/docs/guides/tools-apply-patch/index.md"
+        ],
+        "capability_changes": {
+          "added": [
+            "tool_guide:apply_patch"
+          ],
+          "added_by_category": {
+            "linked_tool_guide": [
+              "tool_guide:apply_patch"
+            ]
+          },
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "718e50f2cdcb94e12fa5005f43a915e797f20919cb14c2a903fe3bb4fdf9d85a",
+            "before": "d56e86d48cd1d86ce186643dc02f28b58a4b9c2cab69756ae416bae09f78e883"
+          },
+          "developers.openai.com/api/docs/guides/tools-apply-patch/index.md": {
+            "after": "80f40d99f2c4249dafdbb589132440354dabefca795f8a4f69335b4507987734",
+            "before": null
+          },
+          "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md": {
+            "after": "7236f4029a17603217bbfc6a81f7d419e50624cbd20328dd50a7f99bfdb0fe76",
+            "before": "8bc5a9ed92a162ec9f27404be8f304369c57e7d5764e96052f852cd599bfd526"
+          },
+          "learn.chatgpt.com/docs/changelog/index.md": {
+            "after": "04ea69ce0806c8f9d6a689dccd5a936ab5ac509b166391c7e0bb72aeedec3ae4",
+            "before": "47a102d7eabcefc07fd3a5b9e58968df5b2f9a679710d490a44da1558df88933"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md",
+          "learn.chatgpt.com/docs/changelog/index.md"
+        ]
+      },
+      "id": "498993eb58fd122a3fc583324afaa6f1510ca941d0704fcbb163d9385fc14154",
+      "observed_at": "2026-12-24T05:20:59+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}

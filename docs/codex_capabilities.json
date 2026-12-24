@@ -162158,6 +162158,43 @@
       "codex_cli_version": "0.180.0",
       "codex_cli_version_raw": "codex-cli 0.180.0",
       "codex_cli_versions": [
+        "0.180.0"
+      ],
+      "codex_cli_versions_raw": [
+        "codex-cli 0.180.0"
+      ],
+      "first_seen_path": "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md",
+      "id": "tool_guide:apply_patch",
+      "lifecycle": {
+        "first_seen_version": "0.180.0",
+        "last_seen_version": "0.180.0",
+        "status": "active"
+      },
+      "mirrored_path": "developers.openai.com/api/docs/guides/tools-apply-patch/index.md",
+      "name": "apply_patch",
+      "provenance": [
+        {
+          "evidence_type": "official_documentation",
+          "mirrored_path": "developers.openai.com/api/docs/guides/tools-apply-patch/index.md",
+          "source_url": "https://developers.openai.com/api/docs/guides/tools-apply-patch"
+        }
+      ],
+      "referenced_from": [
+        "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md"
+      ],
+      "source_area": "tool_guide_apply_patch",
+      "source_etag": "W/\"1c6932c3e308597ec59716e031263e10\"",
+      "source_last_modified": "2026-12-24T02:11:53Z",
+      "source_type": "platform_tool_guide",
+      "source_url": "https://developers.openai.com/api/docs/guides/tools-apply-patch",
+      "title": "Apply Patch"
+    },
+    {
+      "active": true,
+      "category": "linked_tool_guide",
+      "codex_cli_version": "0.180.0",
+      "codex_cli_version_raw": "codex-cli 0.180.0",
+      "codex_cli_versions": [
         "0.154.0",
         "0.155.0",
         "0.155.1",
@@ -162589,13 +162626,13 @@
     "codex-cli 0.180.0"
   ],
   "counts": {
-    "active": 1236,
+    "active": 1237,
     "by_category": {
       "cli_command": 97,
       "cli_option": 412,
       "config_key": 538,
       "feature_flag": 257,
-      "linked_tool_guide": 2,
+      "linked_tool_guide": 3,
       "system_prompt_snapshot": 1,
       "system_skill": 8
     },
@@ -162607,7 +162644,7 @@
       "under development": 109
     },
     "inactive": 79,
-    "total": 1315
+    "total": 1316
   },
   "evidence_types": {
     "generated_relationship": "A deterministic relationship derived from other recorded evidence.",
