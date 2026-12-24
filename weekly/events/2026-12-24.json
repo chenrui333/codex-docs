@@ -126,6 +126,46 @@
       "id": "41459d70e2b1b43765b803bc131bf3b917a6b3e6682de98f194572991d14179f",
       "observed_at": "2026-12-24T13:42:00+00:00",
       "previous_id": "498993eb58fd122a3fc583324afaa6f1510ca941d0704fcbb163d9385fc14154"
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "learn.chatgpt.com/docs/changelog/index.md": {
+            "after": "8a94bf4e65f3632dd4c8411dd2bbd3c723c3af1f47438edb8bf6a7df0cc7ef02",
+            "before": "43e72e26b40fcaed845130a9170cd0510be6deb8acb18473ac87b54473407626"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "learn.chatgpt.com/docs/changelog/index.md"
+        ]
+      },
+      "id": "c5e5d735a1bf19fffa010907cf7f5f16b60e3a873ef65db32246d9064b798f4c",
+      "observed_at": "2026-12-24T22:43:26+00:00",
+      "previous_id": "41459d70e2b1b43765b803bc131bf3b917a6b3e6682de98f194572991d14179f"
     }
   ],
   "schema_version": 1

@@ -9228,11 +9228,11 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "43e72e26b40fcaed845130a9170cd0510be6deb8acb18473ac87b54473407626",
+      "sha256": "8a94bf4e65f3632dd4c8411dd2bbd3c723c3af1f47438edb8bf6a7df0cc7ef02",
       "source_area": "learn_changelog",
-      "source_etag": "W/\"e897ae677a39d5d8147aa5996c2675a5\"",
+      "source_etag": "W/\"ee3259f76675546a28fc4926d4a1627a\"",
       "source_kind": "learn_html_fallback",
-      "source_last_modified": "2026-12-24T13:13:44Z",
+      "source_last_modified": "2026-12-24T20:58:22Z",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/changelog"
     },

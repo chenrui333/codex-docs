@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-24T13:42:00+00:00",
-  "manifest_sha256": "61c437ba2aa7d885f5183c82394f06fd658f2e3d954624cba1099198f209bacf",
+  "generated_at": "2026-12-24T22:43:26+00:00",
+  "manifest_sha256": "4e5214ce16dc68a952b78c941f76a56597bfa4a37803ef45d450735c11d76671",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -17,11 +17,6 @@
   },
   "total_files": 318,
   "updated": [
-    "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
-    "developers.openai.com/cookbook/examples/codex/code_modernization/index.md",
-    "developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex/index.md",
-    "developers.openai.com/cookbook/examples/codex/using_goals_in_codex/index.md",
-    "developers.openai.com/cookbook/topic/codex/index.md",
     "learn.chatgpt.com/docs/changelog/index.md"
   ]
 }
