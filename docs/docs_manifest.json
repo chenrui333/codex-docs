@@ -531,10 +531,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "65955cbced94f1b25e2aa4362ca898c16b8774d4954f92bb7400913bbde12a13",
+      "sha256": "c782ac44966fd08063b348e079229d5adb914ba7bc4a50bb3546f07ccf28a3e8",
       "source_area": "cookbook",
-      "source_etag": "W/\"00263b29e2ca5eab34585667558e436a\"",
-      "source_last_modified": "2026-12-21T23:07:04Z",
+      "source_etag": "W/\"f088a4ed6c6b535361f6529a89d68307\"",
+      "source_last_modified": "2026-12-24T13:28:19Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex"
     },
@@ -621,10 +621,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "ed918a350f4965a85790143561609858b22c4fa57f2ff36d7707a301a8aa5363",
+      "sha256": "c901519f1a10670852b61acfacf312cf3d39fbd384f0f98d771904c50d063a4b",
       "source_area": "cookbook",
-      "source_etag": "W/\"226f60619733dd417453e0fc9c770e4f\"",
-      "source_last_modified": "2026-08-29T11:11:50Z",
+      "source_etag": "W/\"0f99fcc4af4d647a971a0550c1b354e5\"",
+      "source_last_modified": "2026-12-24T13:31:45Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/code_modernization"
     },
@@ -649,10 +649,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "a128f3927878e6377b166afdb29153c27d65f57cb51a68bca846833d38605b3f",
+      "sha256": "87c866a6d1dbb8e15eb1f566bc0514bf32782b45f87390d8293b7fde1cfd3b4f",
       "source_area": "cookbook",
-      "source_etag": "W/\"7dbac0da7f917824b55576ab89420d02\"",
-      "source_last_modified": "2026-08-29T10:27:49Z",
+      "source_etag": "W/\"571e70016c6a41cdb326b19bb21f4bf8\"",
+      "source_last_modified": "2026-12-24T13:17:18Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex"
     },
@@ -823,10 +823,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "507ddf5b7e7525457f34377e361dd90148a6c9de755799860ad77c0a1c910b2d",
+      "sha256": "c44bc5c6097d4c15558ca5c30ad2663989a394c4299b9a66dc292d0ff2888465",
       "source_area": "cookbook",
-      "source_etag": "W/\"5c23cf423cb0db332b4b2048bc1eeea6\"",
-      "source_last_modified": "2026-08-29T10:27:43Z",
+      "source_etag": "W/\"4fa757765962d2521e009387ea6d1781\"",
+      "source_last_modified": "2026-12-24T13:26:01Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex"
     },
@@ -1003,10 +1003,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "77f07552e276280ab5ca31ddabbc855e3eb5a90d2b31264ed2e32e51713381d9",
+      "sha256": "90f8fe19e1913bf8181c3b8fbc5a5fbde07c7c2110c2e18310406f09f048a5f5",
       "source_area": "cookbook",
-      "source_etag": "W/\"d382808915bec23998b5ff346230f7d2\"",
-      "source_last_modified": "2026-10-09T22:24:03Z",
+      "source_etag": "W/\"8cf444011170191f7e2b8eb6c672000d\"",
+      "source_last_modified": "2026-12-24T13:39:21Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/topic/codex"
     },
@@ -9228,11 +9228,11 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "04ea69ce0806c8f9d6a689dccd5a936ab5ac509b166391c7e0bb72aeedec3ae4",
+      "sha256": "43e72e26b40fcaed845130a9170cd0510be6deb8acb18473ac87b54473407626",
       "source_area": "learn_changelog",
-      "source_etag": "W/\"30013f796a445aaf66a0634abbb18e3a\"",
+      "source_etag": "W/\"e897ae677a39d5d8147aa5996c2675a5\"",
       "source_kind": "learn_html_fallback",
-      "source_last_modified": "2026-12-24T02:01:58Z",
+      "source_last_modified": "2026-12-24T13:13:44Z",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/changelog"
     },
