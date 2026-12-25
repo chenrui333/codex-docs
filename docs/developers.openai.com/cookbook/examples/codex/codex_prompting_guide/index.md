@@ -1,16 +1,14 @@
 ---
 source_type: 'developers'
 source_area: 'cookbook'
-source_url: 'https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide'
-source_last_modified: '2026-12-24T02:02:07Z'
-source_etag: 'W/"7d64b7ab1eb0522b4adae2676ac63f4a"'
-codex_cli_versions: ["0.125.0", "0.128.0", "0.129.0", "0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
-codex_cli_versions_raw: ["codex-cli 0.125.0", "codex-cli 0.128.0", "codex-cli 0.129.0", "codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
+source_url: 'https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide'
+source_last_modified: '2026-12-25T22:39:39Z'
+source_etag: 'W/"e3b01c4bbb0589fe5a05d79617352007"'
 ---
 
 # Codex Prompting Guide
 
-Source: https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide
+Source: https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide
 
 Learn how to prompt a coding agent for a precise edit, constrain its tools, and verify the result with the Responses API.
 
@@ -122,4 +120,8 @@ Save a few representative tasks and their acceptance checks. Change one instruct
 - **The agent stops after a progress update.** Check the response status, pending tool calls, and replayed message metadata before changing the prompt.
 - **The agent spends too long exploring.** Identify repeated reads and give it a concrete stopping condition. Ask for one instruction change that would have helped, then test that change on other tasks.
 
-For comparisons with older integrations, the [original notebook](https://github.com/openai/openai-cookbook/blob/1cb765677a840c887cdc5e18ca619ab89f2fc598/examples/gpt-5/codex_prompting_guide.ipynb) preserves the earlier starter prompt and tool definitions as historical examples.
+## Earlier implementations
+
+The [original notebook](https://github.com/openai/openai-cookbook/blob/1cb765677a840c887cdc5e18ca619ab89f2fc598/examples/gpt-5/codex_prompting_guide.ipynb) preserves the earlier starter prompt and tool definitions. The [standalone patch script](https://github.com/openai/openai-cookbook/blob/06e8eb7f290531f69c21ef2fee1648733d3cae63/examples/gpt-5/apply_patch.py) is archived for reference.
+
+For new integrations, follow the [current Python example](https://github.com/openai/openai-cookbook/tree/main/examples/codex/prompting), which applies diffs in memory with the Agents SDK.

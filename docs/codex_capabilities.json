@@ -162163,7 +162163,7 @@
       "codex_cli_versions_raw": [
         "codex-cli 0.180.0"
       ],
-      "first_seen_path": "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md",
+      "first_seen_path": "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md",
       "id": "tool_guide:apply_patch",
       "lifecycle": {
         "first_seen_version": "0.180.0",
@@ -162180,7 +162180,7 @@
         }
       ],
       "referenced_from": [
-        "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md"
+        "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md"
       ],
       "source_area": "tool_guide_apply_patch",
       "source_etag": "W/\"1c6932c3e308597ec59716e031263e10\"",

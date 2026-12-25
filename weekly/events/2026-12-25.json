@@ -39,6 +39,63 @@
       "id": "53c6c08e589f471fac3f03dd3dc16430d2649f827423e7235ea1a44e83895a26",
       "observed_at": "2026-12-25T05:27:28+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [
+          "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "b9971d475ad29886822f807631857e80e04b03211fe5cd6f5d99c6c858459257",
+            "before": "718e50f2cdcb94e12fa5005f43a915e797f20919cb14c2a903fe3bb4fdf9d85a"
+          },
+          "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md": {
+            "after": "358554416d04826f50d6762a69e8e498e6e5184c7f30ea9267ab80b046c611e0",
+            "before": null
+          },
+          "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md": {
+            "after": null,
+            "before": "7236f4029a17603217bbfc6a81f7d419e50624cbd20328dd50a7f99bfdb0fe76"
+          },
+          "developers.openai.com/cookbook/topic/codex/index.md": {
+            "after": "13679d114901ee5fd4bce739ca03315593e1fb0f2c957081868282f03417bc53",
+            "before": "90f8fe19e1913bf8181c3b8fbc5a5fbde07c7c2110c2e18310406f09f048a5f5"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [
+          "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md"
+        ],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "developers.openai.com/cookbook/topic/codex/index.md"
+        ]
+      },
+      "id": "73cbec690dff6abf8d748a3f6193da32cb4484431695437aad5fdce0a980d276",
+      "observed_at": "2026-12-25T22:57:39+00:00",
+      "previous_id": "53c6c08e589f471fac3f03dd3dc16430d2649f827423e7235ea1a44e83895a26"
     }
   ],
   "schema_version": 1

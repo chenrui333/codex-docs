@@ -1,10 +1,14 @@
 {
-  "added": [],
+  "added": [
+    "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md"
+  ],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-25T05:27:28+00:00",
-  "manifest_sha256": "228f0a6f469b61878b8f83f7ecdff9647342f74098468d646f5c588ad0445a2c",
-  "removed": [],
+  "generated_at": "2026-12-25T22:57:39+00:00",
+  "manifest_sha256": "993d19be21d53b365de9d6a20e7dee92be03653bd70dce92517d386d8dd0a4a3",
+  "removed": [
+    "developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide/index.md"
+  ],
   "source_metadata": {
     "codex_cli_command": "codex --version",
     "codex_cli_release_ref": "rust-v0.180.0",
@@ -17,6 +21,7 @@
   },
   "total_files": 318,
   "updated": [
-    "learn.chatgpt.com/docs/changelog/index.md"
+    "codex_capabilities.json",
+    "developers.openai.com/cookbook/topic/codex/index.md"
   ]
 }
