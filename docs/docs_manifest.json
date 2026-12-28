@@ -531,10 +531,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "c782ac44966fd08063b348e079229d5adb914ba7bc4a50bb3546f07ccf28a3e8",
+      "sha256": "78682b67aabbb4668486a174638234d884bcb577fdfd43b4dd0fcbdc9d2d8bc2",
       "source_area": "cookbook",
-      "source_etag": "W/\"f088a4ed6c6b535361f6529a89d68307\"",
-      "source_last_modified": "2026-12-24T13:28:19Z",
+      "source_etag": "W/\"606a786a9f646ac988076eed7e05505f\"",
+      "source_last_modified": "2026-12-28T11:09:53Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex"
     },
@@ -621,18 +621,18 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "c901519f1a10670852b61acfacf312cf3d39fbd384f0f98d771904c50d063a4b",
+      "sha256": "823e1982bc17407ccfe46dc44429ba90897d0c15a8381792e3603801d6c0a33f",
       "source_area": "cookbook",
-      "source_etag": "W/\"0f99fcc4af4d647a971a0550c1b354e5\"",
-      "source_last_modified": "2026-12-24T13:31:45Z",
+      "source_etag": "W/\"51c7c93193e18a08b95f4cff9c4275b9\"",
+      "source_last_modified": "2026-12-28T11:02:13Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/code_modernization"
     },
     "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md": {
-      "sha256": "358554416d04826f50d6762a69e8e498e6e5184c7f30ea9267ab80b046c611e0",
+      "sha256": "0270d5b5f1960ba4e377b65c5ae66392047f2b63280b35e8be65893db74d9fab",
       "source_area": "cookbook",
-      "source_etag": "W/\"e3b01c4bbb0589fe5a05d79617352007\"",
-      "source_last_modified": "2026-12-25T22:39:39Z",
+      "source_etag": "W/\"fe7e4861de403a5ae04d5953ef1a4975\"",
+      "source_last_modified": "2026-12-28T10:57:36Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide"
     },
@@ -657,10 +657,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "87c866a6d1dbb8e15eb1f566bc0514bf32782b45f87390d8293b7fde1cfd3b4f",
+      "sha256": "300091e0c0660a208c67bbfcccf7661fccbd141d27195ef50bc09255ed57abff",
       "source_area": "cookbook",
-      "source_etag": "W/\"571e70016c6a41cdb326b19bb21f4bf8\"",
-      "source_last_modified": "2026-12-24T13:17:18Z",
+      "source_etag": "W/\"f8bc997b10eab250c069246fdbc85eb6\"",
+      "source_last_modified": "2026-12-28T10:58:52Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex"
     },
@@ -747,10 +747,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "6148020bcd1c6ceec5c5177eebebce6056b7e6de42f3f7ffd7620e00866cb2a6",
+      "sha256": "618ecefc68e632619ba3387b739a6a6f285de3ed3c59c2b36acd92571d1d193d",
       "source_area": "cookbook",
-      "source_etag": "W/\"7dc4cb8815375ba0e74342d89074ade8\"",
-      "source_last_modified": "2026-08-31T22:35:34Z",
+      "source_etag": "W/\"101c39d0cbef5a9ddc78edb89805795b\"",
+      "source_last_modified": "2026-12-28T11:00:46Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab"
     },
@@ -831,10 +831,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "c44bc5c6097d4c15558ca5c30ad2663989a394c4299b9a66dc292d0ff2888465",
+      "sha256": "a97e8d85e12cb27dc9b930356ce2db206621d8b5aae13f63a13b4f731bf41da5",
       "source_area": "cookbook",
-      "source_etag": "W/\"4fa757765962d2521e009387ea6d1781\"",
-      "source_last_modified": "2026-12-24T13:26:01Z",
+      "source_etag": "W/\"ef0c0ac5915aa5fefcc6adfdd0ce43ac\"",
+      "source_last_modified": "2026-12-28T10:57:44Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex"
     },
@@ -921,10 +921,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "13679d114901ee5fd4bce739ca03315593e1fb0f2c957081868282f03417bc53",
+      "sha256": "7972cf8757918ebb1769874f8eb87061c421c5315b62c439202d1b9a160accbe",
       "source_area": "cookbook",
-      "source_etag": "W/\"1de28653089b18d804ef5aa82ee6ebb3\"",
-      "source_last_modified": "2026-12-25T22:57:05Z",
+      "source_etag": "W/\"f7713be625d672ef8bc1a286463fb040\"",
+      "source_last_modified": "2026-12-28T10:59:09Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/topic/codex"
     },

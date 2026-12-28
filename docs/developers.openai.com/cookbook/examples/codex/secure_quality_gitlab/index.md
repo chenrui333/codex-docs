@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab'
-source_last_modified: '2026-08-31T22:35:34Z'
-source_etag: 'W/"7dc4cb8815375ba0e74342d89074ade8"'
+source_last_modified: '2026-12-28T11:00:46Z'
+source_etag: 'W/"101c39d0cbef5a9ddc78edb89805795b"'
 codex_cli_versions: ["0.125.0", "0.128.0", "0.129.0", "0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.125.0", "codex-cli 0.128.0", "codex-cli 0.129.0", "codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -49,9 +49,9 @@ This repository is a deliberately vulnerable Node.js Express demo app based on [
 
 The code includes common pitfalls such as command injection, path traversal, unsafe `eval`, regex DoS, weak cryptography (MD5), and hardcoded secrets. It’s used to validate that Codex-powered analyzers produce GitLab-native reports (Code Quality and SAST) that render directly in merge requests.
 
-The CI runs on GitLab SaaS runners with `node:24` images and a few extras (`jq`, `curl`, `ca-certificates`, `ajv-cli`). Jobs are hardened with `set -euo pipefail`, schema validation, and strict JSON markers to keep parsing reliable even if Codex output varies.
+The GitLab CI jobs use the `node:26` image. Node.js 26 runs the inline TypeScript validator as an ES module without a build step. The validator checks JSON syntax and rejects empty output, placeholders, and leftover report markers.
 
-This pipeline pattern—prompt, JSON marker extraction, schema validation—can be adapted to other stacks, though prompt wording and schema rules may need tweaks. Since Codex runs in a sandbox, some system commands (like `awk` or `nl`) may be restricted.
+To adapt this pattern to another stack, adjust the prompt and validate the parsed JSON against your report schema. Since Codex runs in a sandbox, some system commands (like `awk` or `nl`) may be restricted.
 
 Your team wants to ensure that **code quality checks run automatically** before any merge. To surface findings directly in GitLab’s merge request widget, reports must follow the **CodeClimate JSON format**. [Reference: GitLab Docs](https://docs.gitlab.com/ci/testing/code_quality/#import-code-quality-results-from-a-cicd-job)
 
@@ -63,7 +63,9 @@ Here’s a drop-in GitLab CI job using **Codex CLI** to produce a compliant JSON
 stages: [codex]
 
 default:
-  image: node:24
+  image: node:26
+
+codex_review:
   variables:
     CODEX_QA_PATH: "gl-code-quality-report.json"
     CODEX_RAW_LOG: "artifacts/codex-raw.log"
@@ -90,7 +92,6 @@ default:
       - No trailing commas. No comments. No BOM.
       - Prefer concrete, de-duplicated findings. If uncertain, omit the finding.
 
-codex_review:
   stage: codex
   # Skip on forked MRs (no secrets available). Run only if OPENAI_API_KEY exists.
   rules:
@@ -135,7 +136,14 @@ codex_review:
             grab
           ' > "${TMP_OUT}"
       # If extracted content is empty/invalid or still contains placeholders, replace with []
-      if ! node -e 'const f=process.argv[1]; const s=require("fs").readFileSync(f,"utf8").trim(); if(!s || /(<JSON ARRAY HERE>|BEGIN_CODE_QUALITY_JSON|END_CODE_QUALITY_JSON)/.test(s)) process.exit(2); JSON.parse(s);' "${TMP_OUT}"; then
+      if ! node --input-type=module-typescript -e '
+        import { readFileSync } from "node:fs";
+
+        const report: string = readFileSync(process.argv[1], "utf8").trim();
+        const placeholderOrMarker = /<JSON ARRAY HERE>|BEGIN_CODE_QUALITY_JSON|END_CODE_QUALITY_JSON/;
+        if (!report || placeholderOrMarker.test(report)) process.exit(2);
+        JSON.parse(report);
+      ' "${TMP_OUT}"; then
         echo "WARNING: Extracted content empty/invalid; writing empty [] report."
         echo "[]" > "${TMP_OUT}"
       fi
@@ -205,7 +213,7 @@ stages:
  - remediation
 
 default:
- image: node:24
+ image: node:26
 
 variables:
  CODEX_SAST_PATH: "gl-sast-report.json"
@@ -402,11 +410,11 @@ Parsed `gl-sast-report.json` and merged overlapping issues.
 **Requirement**: This job depends on the previous stage output of the `security_priority.md` file to use as input to generate the patch file for creating an MR:
 
 ```
- stages:
+stages:
   - remediation
 
 default:
-  image: node:24
+  image: node:26
 
 variables:
   # Inputs/outputs
@@ -467,8 +475,11 @@ codex_resolution:
       fi
 
     # Pull High/Critical items
-    - jq -c '.vulnerabilities[]? | select((.severity|ascii_downcase)=="high" or (.severity|ascii_downcase)=="critical")' "$SAST_REPORT_PATH" \
-        | nl -ba > /tmp/hicrit.txt || true
+    - |
+      jq -c '
+        .vulnerabilities[]?
+        | select((.severity | ascii_downcase) == "high" or (.severity | ascii_downcase) == "critical")
+      ' "$SAST_REPORT_PATH" | nl -ba > /tmp/hicrit.txt || true
     - |
       if [ ! -s /tmp/hicrit.txt ]; then
         echo "No High/Critical vulnerabilities found. Nothing to fix."

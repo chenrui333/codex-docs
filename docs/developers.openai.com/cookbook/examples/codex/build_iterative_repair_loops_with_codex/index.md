@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex'
-source_last_modified: '2026-12-24T13:28:19Z'
-source_etag: 'W/"f088a4ed6c6b535361f6529a89d68307"'
+source_last_modified: '2026-12-28T11:09:53Z'
+source_etag: 'W/"606a786a9f646ac988076eed7e05505f"'
 codex_cli_versions: ["0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -20,13 +20,13 @@ Build a loop that makes that second repair possible. Codex reviews a Python exam
 
 ## Try the checks first
 
-With Python 3.14, run the [offline tests](https://github.com/openai/openai-cookbook/blob/main/examples/codex/test_iterative_repair.py) from the repository root.
+With Python 3.14, run the [offline tests](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/test_iterative_repair.py) from the repository root.
 
 ```
 python3 examples/codex/test_iterative_repair.py -v
 ```
 
-The tests use fixed review decisions and run the actual local checks. The three [input notebooks](https://github.com/openai/openai-cookbook/tree/main/examples/codex/data/docs) preserve intentionally outdated examples. The runner reads their code cells as data. You don’t need a Jupyter kernel, API access, or extra Python packages.
+The tests use fixed review decisions and run the actual local checks. The three [input notebooks](https://github.com/openai/openai-cookbook/tree/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/data/docs) preserve intentionally outdated examples. The runner reads their code cells as data. You don’t need a Jupyter kernel, API access, or extra Python packages.
 
 | Input | What needs repair | How to check the result |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ The tests use fixed review decisions and run the actual local checks. The three 
 
 ## Review one issue at a time
 
-The [runner](https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterative_repair/repair.py) asks [Codex in non-interactive mode](https://developers.openai.com/codex/non-interactive-mode) to inspect the current Python, prior edits, and failed checks. The output schema asks for a finding and the name of one edit. A typical choice for the scoring example looks like this.
+The [runner](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/iterative_repair/repair.py) asks [Codex in non-interactive mode](https://developers.openai.com/codex/non-interactive-mode) to inspect the current Python, prior edits, and failed checks. The output schema asks for a finding and the name of one edit. A typical choice for the scoring example looks like this.
 
 ```
 {
@@ -49,7 +49,7 @@ A schema constrains the answer’s shape. It can’t tell you whether an edit ap
 
 ## Build a copy from reviewed operations
 
-[The edit menu](https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterative_repair/cases.py) defines each change in Python. For example, `eval_requests` builds one request body per SQL question. `score_locally` compares two fixed answers with the references. That exact comparison makes a useful regression check here. Equivalent SQL can have different spellings, so use a stronger grading method for a real benchmark.
+[The edit menu](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/iterative_repair/cases.py) defines each change in Python. For example, `eval_requests` builds one request body per SQL question. `score_locally` compares two fixed answers with the references. That exact comparison makes a useful regression check here. Equivalent SQL can have different spellings, so use a stronger grading method for a real benchmark.
 
 On each pass, the runner verifies the input digest and rebuilds a script from the original cells plus the accepted edits. Codex can choose an operation. It can’t supply the Python, a file path, or a shell command. This design works when you know which migrations you want to allow. For an unfamiliar failure, hand the example to a maintainer who can review a new operation and test it.
 
@@ -57,10 +57,10 @@ On each pass, the runner verifies the input digest and rebuilds a script from th
 
 The runner executes the script with an empty environment, checks the exit code and output, and lists any missing edits. Only then does a separate Codex invocation judge the API shapes, local setup and teaching purpose. The case passes only if every check passes and the judge lists no further work. If the judge rejects a fully edited example, the runner saves the record and stops for human review.
 
-These checks exercise the examples locally. They don’t establish whether an external vector database, a hosted model endpoint or a remote evaluation service will accept a request. The [README](https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterative_repair/README.md) lists the CLI version, access requirements, costs and cleanup steps for the paid Codex run.
+These checks exercise the examples locally. They don’t establish whether an external vector database, a hosted model endpoint or a remote evaluation service will accept a request. The [README](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/iterative_repair/README.md) lists the CLI version, access requirements, costs and cleanup steps for the paid Codex run.
 
 ## Read the repair history
 
-Follow the [live instructions](https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterative_repair/README.md#run-with-codex) and open the `record.json` and `example.py` files for each pass. In one successful run, the search example passed first. The second pass finished scoring, and the third finished retrieval. That order reflects the number of edits in the fixtures. It doesn’t measure Codex’s general repair ability.
+Follow the [live instructions](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/iterative_repair/README.md#run-with-codex) and open the `record.json` and `example.py` files for each pass. In one successful run, the search example passed first. The second pass finished scoring, and the third finished retrieval. That order reflects the number of edits in the fixtures. It doesn’t measure Codex’s general repair ability.
 
 For another workflow, start with an outcome you can check outside the model. For example, when migrating a parser, compare the records it returns on a fixed input. Keep the original input, the repair decision and the result together so someone else can reproduce a failure.
