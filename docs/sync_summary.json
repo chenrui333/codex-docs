@@ -2,8 +2,8 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-28T16:26:50+00:00",
-  "manifest_sha256": "86a58a12e19371e982855c9bb74d9dcca9eea4d2918b2df57b2653b76b6b5301",
+  "generated_at": "2026-12-29T01:59:20+00:00",
+  "manifest_sha256": "b64ccd4b17c006bcdabd04dfb6f4b8098911ef9a634125adc83483aa69a3b221",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -21,7 +21,6 @@
     "developers.openai.com/cookbook/examples/codex/code_modernization/index.md",
     "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md",
     "developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex/index.md",
-    "developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/index.md",
     "developers.openai.com/cookbook/examples/codex/using_goals_in_codex/index.md",
     "developers.openai.com/cookbook/topic/codex/index.md"
   ]

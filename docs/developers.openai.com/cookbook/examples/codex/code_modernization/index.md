@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/code_modernization'
-source_last_modified: '2026-12-28T11:02:13Z'
-source_etag: 'W/"51c7c93193e18a08b95f4cff9c4275b9"'
+source_last_modified: '2026-12-28T22:44:32Z'
+source_etag: 'W/"e34f8392006ee30a50492832324908be"'
 codex_cli_versions: ["0.125.0", "0.128.0", "0.129.0", "0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.125.0", "codex-cli 0.128.0", "codex-cli 0.129.0", "codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -22,7 +22,7 @@ A parity check feeds the same input to two implementations and compares the obse
 
 ### Reproduce the failure
 
-From a Cookbook checkout, run the [Python example](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/reporting_parity/report.py) with Python 3.14. It uses the standard library.
+From a Cookbook checkout, run the [Python example](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/reporting_parity/report.py) with Python 3.14. It uses the standard library.
 
 ```
 cd examples/codex/reporting_parity
@@ -57,7 +57,7 @@ Use Bash and a current, signed-in [Codex CLI](https://developers.openai.com/code
 )
 ```
 
-[`codex exec`](https://developers.openai.com/codex/non-interactive-mode) runs in an empty temporary directory with a read-only sandbox. It reads the prompt from standard input and sends the answer to the checker. If the tested model is unavailable, choose one you can access. See the [README](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/reporting_parity/README.md) for setup and tests.
+[`codex exec`](https://developers.openai.com/codex/non-interactive-mode) runs in an empty temporary directory with a read-only sandbox. It reads the prompt from standard input and sends the answer to the checker. If the tested model is unavailable, choose one you can access. See the [README](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/reporting_parity/README.md) for setup and tests.
 
 ### Verify the result independently
 
@@ -69,7 +69,7 @@ You can verify this locally without Codex.
 printf 'account away\n' | python3 report.py --check
 ```
 
-Expect `All 4 accounts match with rule: account away`. Try `row away` as a control. It fixes both ties but leaves account `0003` wrong. The [tests](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/reporting_parity/test_report.py) check all four combinations, missing and extra accounts, and changes in formatting.
+Expect `All 4 accounts match with rule: account away`. Try `row away` as a control. It fixes both ties but leaves account `0003` wrong. The [tests](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/reporting_parity/test_report.py) check all four combinations, missing and extra accounts, and changes in formatting.
 
 This rule matches the synthetic reference. A real migration needs evidence from the original program for the actual input ranges, precision, encodings and error behavior.
 
@@ -172,4 +172,4 @@ need a new reference before another team can reuse them.
 
 ![A possible project layout for the plan, reporting documents, implementation and parity tests.](/cookbook/assets/images/pilot-folder-structure.png)
 
-The [original walkthrough](https://github.com/openai/openai-cookbook/blob/3e4ad91342e3c558d0156b7102ef1695cc6bfc82/examples/codex/code_modernization.md) includes more prompts for design documents, API specifications and handoff. For the executable example, return to the [reporting README](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/reporting_parity/README.md).
+The [original walkthrough](https://github.com/openai/openai-cookbook/blob/3e4ad91342e3c558d0156b7102ef1695cc6bfc82/examples/codex/code_modernization.md) includes more prompts for design documents, API specifications and handoff. For the executable example, return to the [reporting README](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/reporting_parity/README.md).

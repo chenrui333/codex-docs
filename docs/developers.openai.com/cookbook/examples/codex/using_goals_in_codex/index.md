@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex'
-source_last_modified: '2026-12-28T10:57:44Z'
-source_etag: 'W/"ef0c0ac5915aa5fefcc6adfdd0ce43ac"'
+source_last_modified: '2026-12-28T22:06:53Z'
+source_etag: 'W/"21a74235f58b34cbed8af38dc0bbf535"'
 codex_cli_versions: ["0.130.0", "0.131.0", "0.132.0", "0.133.0", "0.134.0", "0.135.0", "0.136.0", "0.137.0", "0.138.0", "0.139.0", "0.140.0", "0.141.0", "0.142.0", "0.142.1", "0.142.2", "0.142.3", "0.142.4", "0.142.5", "0.143.0", "0.144.0", "0.144.1", "0.144.3", "0.144.4", "0.144.5", "0.144.6", "0.145.0", "0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.130.0", "codex-cli 0.131.0", "codex-cli 0.132.0", "codex-cli 0.133.0", "codex-cli 0.134.0", "codex-cli 0.135.0", "codex-cli 0.136.0", "codex-cli 0.137.0", "codex-cli 0.138.0", "codex-cli 0.139.0", "codex-cli 0.140.0", "codex-cli 0.141.0", "codex-cli 0.142.0", "codex-cli 0.142.1", "codex-cli 0.142.2", "codex-cli 0.142.3", "codex-cli 0.142.4", "codex-cli 0.142.5", "codex-cli 0.143.0", "codex-cli 0.144.0", "codex-cli 0.144.1", "codex-cli 0.144.3", "codex-cli 0.144.4", "codex-cli 0.144.5", "codex-cli 0.144.6", "codex-cli 0.145.0", "codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -32,11 +32,11 @@ If the benchmark is unavailable, ask Codex to name the missing input and say whi
 
 ## Run a goal you can verify
 
-The [exercise](https://github.com/openai/openai-cookbook/tree/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/goals) uses fixed, synthetic results for four checkout configurations. Your task is to find the **smallest worker count** with p95 latency strictly below 120 ms and no failed correctness tests. The script supplies the measurements. You don’t need to run a service or share a real customer workload.
+The [exercise](https://github.com/openai/openai-cookbook/tree/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/goals) uses fixed, synthetic results for four checkout configurations. Your task is to find the **smallest worker count** with p95 latency strictly below 120 ms and no failed correctness tests. The script supplies the measurements. You don’t need to run a service or share a real customer workload.
 
 ### Generate the goal
 
-In a Cookbook checkout, use Python 3.14 to run [checkout.py](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/goals/checkout.py). It uses only the standard library and prints the goal for you to inspect.
+In a Cookbook checkout, use Python 3.14 to run [checkout.py](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/goals/checkout.py). It uses only the standard library and prints the goal for you to inspect.
 
 ```
 cd examples/codex/goals
@@ -100,4 +100,4 @@ A research task can end with a useful result even when some evidence is missing.
 
 For example, if you can rebuild a hedge and compare prices but lack the original seeds and checkpoints, report the price comparison and mark exact training replay as blocked. That gives the next researcher a concrete starting point.
 
-The [original notebook](https://github.com/openai/openai-cookbook/blob/3e4ad91342e3c558d0156b7102ef1695cc6bfc82/examples/codex/using_goals_in_codex.ipynb) preserves the full case study and diagrams. For setup, tests, and a second way to run the checkout exercise using the app server, see the [example README](https://github.com/openai/openai-cookbook/blob/f7ac1f8b53b7740319f0b0134d5394a1cdca5e3c/examples/codex/goals/README.md).
+The [original notebook](https://github.com/openai/openai-cookbook/blob/3e4ad91342e3c558d0156b7102ef1695cc6bfc82/examples/codex/using_goals_in_codex.ipynb) preserves the full case study and diagrams. For setup, tests, and a second way to run the checkout exercise using the app server, see the [example README](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/goals/README.md).
