@@ -1,16 +1,14 @@
 ---
 source_type: 'developers'
 source_area: 'cookbook'
-source_url: 'https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex'
-source_last_modified: '2026-12-28T22:08:10Z'
-source_etag: 'W/"491cf6f322879770b77c642d849c613a"'
-codex_cli_versions: ["0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
-codex_cli_versions_raw: ["codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
+source_url: 'https://developers.openai.com/cookbook/examples/codex/workflow_review/readme'
+source_last_modified: '2026-12-29T12:18:27Z'
+source_etag: 'W/"bf469b54d90da84e58668a701c0c8a0c"'
 ---
 
 # Iterating Development Workflows with Codex
 
-Source: https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex
+Source: https://developers.openai.com/cookbook/examples/codex/workflow_review/readme
 
 You’re planning a to-do list app. Codex proposes a file for every phase, from setting up the repository to verifying the demo. It misses the plan and the build log. It also proposes a record of a phase that hasn’t started.
 
@@ -18,22 +16,30 @@ You could correct the list once. In this walkthrough, you’ll turn that correct
 
 ## Check a proposal before writing files
 
-The [Python example](https://github.com/openai/openai-cookbook/tree/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/workflow_review) uses a small, fixed project. The team has agreed on four phases and two shared files. `PLANS.md` describes the order of work. `harness/build-log.md` records what actually happened. Each phase gets a plan under `harness/build/`. Phase-specific context waits until work starts.
+The [Python example](https://github.com/openai/openai-cookbook/tree/789c7263473bf231b30382c397448c77072c52cc/examples/codex/workflow_review) uses a small, fixed project. The team has agreed on four phases and two shared files. `PLANS.md` describes the order of work. `harness/build-log.md` records what actually happened. Each phase gets a plan under `harness/build/`. Phase-specific context waits until work starts.
 
-### Reproduce the mistake
+### Start offline
 
-In a Cookbook checkout, run the following commands with Python 3.14. The [checker](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/workflow_review/review_plan.py) uses the standard library. No Codex account is needed for this step.
+The fixture models a four-phase to-do list app. Running the checker doesn’t build the app or install a skill.
+
+#### Reproduce the mistake
+
+In a Cookbook checkout, run the following commands with Python 3.14. The [checker](https://github.com/openai/openai-cookbook/blob/789c7263473bf231b30382c397448c77072c52cc/examples/codex/workflow_review/review_plan.py) uses the standard library. No Codex account is needed for this step.
 
 ```
 cd examples/codex/workflow_review
 python3 review_plan.py --check < proposal.txt
 ```
 
-This first check should exit with status 1. Compare the output with [the proposal](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/workflow_review/proposal.txt). It lacks `PLANS.md` and `harness/build-log.md`. The extra file is a context record for phase 00. Adding the missing files alone would still leave the proposal outside the agreed scope.
+This first check should exit with status 1. Compare the output with [the proposal](https://github.com/openai/openai-cookbook/blob/789c7263473bf231b30382c397448c77072c52cc/examples/codex/workflow_review/proposal.txt). It lacks `PLANS.md` and `harness/build-log.md`. The extra file is a context record for phase 00. Adding the missing files alone would still leave the proposal outside the agreed scope.
+
+You can also check a corrected proposal offline. Run `python3 review_plan.py --check`, paste the [six expected paths](#verify-changes), and send EOF. Keep the expected paths in the checker independent of the model’s answer.
 
 ### Ask Codex to revise the list
 
 Run `python3 review_plan.py` to inspect the prompt. It includes the proposal and the team’s rules. It asks for paths only, so you can pass the answer directly to the checker.
+
+#### Run the live correction
 
 Use Bash and a current, signed-in [Codex CLI](https://developers.openai.com/codex/cli). This step uses your allowance or incurs API charges. Run it from the same example directory. [Non-interactive mode](https://developers.openai.com/codex/non-interactive-mode) sends the final answer to the checker and shows progress separately.
 
@@ -49,7 +55,9 @@ Use Bash and a current, signed-in [Codex CLI](https://developers.openai.com/code
 )
 ```
 
-The command runs Codex in an empty temporary directory with a read-only sandbox. The Git check is skipped because that directory is outside the repository. If your account lacks access to `gpt-6.3-astra`, select an available Codex model. See the [README](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/workflow_review/README.md) for setup and troubleshooting.
+The command runs Codex in an empty temporary directory with a read-only sandbox. The Git check is skipped because that directory is outside the repository. If your account lacks access to `gpt-6.3-astra`, select an available Codex model. The example uses the default provider and ignores user configuration. If you need a custom provider or model, check your [CLI configuration](https://learn.chatgpt.com/docs/non-interactive-mode). The shell removes the temporary directory on exit if it’s still empty.
+
+### Verify changes
 
 The checker should print six paths. Their order can vary.
 
@@ -63,6 +71,16 @@ harness/build/phase-03-demo-verification.md
 ```
 
 The checker compares exact names and rejects duplicates or extra prose. It never executes a proposed path. Passing tells you the names match. You still need to review each phase’s purpose, acceptance criteria, and dependencies before approving any writes.
+
+If the check fails, look for a CLI error on standard error. Otherwise, compare the proposed paths with the six above. Run the offline tests and lint checks from `examples/codex/workflow_review`.
+
+```
+python3 -m unittest discover -s . -p test_review_plan.py -v
+uv run --no-env-file --project ../../../ci --locked ruff check --select E4,E7,E9,F,I,B,UP --target-version py314 .
+uv run --no-env-file --project ../../../ci --locked ruff format --check .
+```
+
+CI runs the offline tests and Ruff on relevant pull requests and weekly. The lint commands require [uv](https://docs.astral.sh/uv/). Repeat the live run when the CLI, model, prompt or planning rules change. This Python candidate still needs a maintainer and review date.
 
 ## Adapt the workflow to your repository
 
@@ -889,7 +907,7 @@ Finish by reporting:
 
 ### Test the skill on the original failure
 
-Give the skill the same [incomplete proposal](https://github.com/openai/openai-cookbook/blob/734cbd73bdef658cfbaae403aaa4232244d5beab/examples/codex/workflow_review/proposal.txt). Ask it to propose a correction without creating any files.
+Give the skill the same [incomplete proposal](https://github.com/openai/openai-cookbook/blob/789c7263473bf231b30382c397448c77072c52cc/examples/codex/workflow_review/proposal.txt). Ask it to propose a correction without creating any files.
 
 ```
 Review this planning proposal before writing anything. Include PLANS.md,

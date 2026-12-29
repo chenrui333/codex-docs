@@ -1,10 +1,24 @@
 {
-  "added": [],
+  "added": [
+    "developers.openai.com/cookbook/examples/codex/goals/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md"
+  ],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-29T01:59:20+00:00",
-  "manifest_sha256": "b64ccd4b17c006bcdabd04dfb6f4b8098911ef9a634125adc83483aa69a3b221",
-  "removed": [],
+  "generated_at": "2026-12-29T14:47:20+00:00",
+  "manifest_sha256": "deae50eba6ea8b6f59932a20789b845cad3d7318f237d8d452fc6c441249de4c",
+  "removed": [
+    "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
+    "developers.openai.com/cookbook/examples/codex/code_modernization/index.md",
+    "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md",
+    "developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex/index.md",
+    "developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/index.md",
+    "developers.openai.com/cookbook/examples/codex/using_goals_in_codex/index.md"
+  ],
   "source_metadata": {
     "codex_cli_command": "codex --version",
     "codex_cli_release_ref": "rust-v0.180.0",
@@ -17,11 +31,9 @@
   },
   "total_files": 318,
   "updated": [
-    "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
-    "developers.openai.com/cookbook/examples/codex/code_modernization/index.md",
-    "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md",
-    "developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex/index.md",
-    "developers.openai.com/cookbook/examples/codex/using_goals_in_codex/index.md",
-    "developers.openai.com/cookbook/topic/codex/index.md"
+    "codex_capabilities.json",
+    "developers.openai.com/api/docs/guides/tools-computer-use/index.md",
+    "developers.openai.com/cookbook/topic/codex/index.md",
+    "platform.openai.com/docs/guides/tools-web-search/index.md"
   ]
 }

@@ -162163,7 +162163,7 @@
       "codex_cli_versions_raw": [
         "codex-cli 0.180.0"
       ],
-      "first_seen_path": "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md",
+      "first_seen_path": "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md",
       "id": "tool_guide:apply_patch",
       "lifecycle": {
         "first_seen_version": "0.180.0",
@@ -162180,7 +162180,7 @@
         }
       ],
       "referenced_from": [
-        "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md"
+        "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md"
       ],
       "source_area": "tool_guide_apply_patch",
       "source_etag": "W/\"1c6932c3e308597ec59716e031263e10\"",
@@ -162296,8 +162296,8 @@
         "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md"
       ],
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"dedaa521c6799f4eb3dfa6db45f5bef2\"",
-      "source_last_modified": "2026-12-12T05:28:25Z",
+      "source_etag": "W/\"e653012e227c00360b00a6e59ccd2a4e\"",
+      "source_last_modified": "2026-12-29T14:47:12Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use",
       "title": "Computer use"
@@ -162433,8 +162433,8 @@
         "learn.chatgpt.com/docs/agent-approvals-security/index.md"
       ],
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"cb09f1535242078a77c7331e30caff56\"",
-      "source_last_modified": "2026-12-23T05:28:00Z",
+      "source_etag": "W/\"b5d2a98a82bf23e3c7cfa0d422c34ba2\"",
+      "source_last_modified": "2026-12-29T14:47:12Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search",
       "title": "Web search"

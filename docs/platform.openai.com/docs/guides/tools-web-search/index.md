@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_web_search'
 source_url: 'https://platform.openai.com/docs/guides/tools-web-search'
-source_last_modified: '2026-12-23T05:28:00Z'
-source_etag: 'W/"cb09f1535242078a77c7331e30caff56"'
+source_last_modified: '2026-12-29T14:47:12Z'
+source_etag: 'W/"b5d2a98a82bf23e3c7cfa0d422c34ba2"'
 codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
@@ -347,6 +347,7 @@ const dispatcher = new Agent({
 const client = new OpenAI({
   timeout,
   maxRetries: 0,
+  fetch: fetch as unknown as typeof globalThis.fetch,
   fetchOptions: { dispatcher },
 });
 

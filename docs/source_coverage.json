@@ -141,12 +141,12 @@
       "https://developers.openai.com/community/codex-ambassadors",
       "https://developers.openai.com/community/codex-ambassadors/directory",
       "https://developers.openai.com/community/codex-for-oss",
-      "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex",
-      "https://developers.openai.com/cookbook/examples/codex/code_modernization",
-      "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide",
-      "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex",
-      "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab",
-      "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
+      "https://developers.openai.com/cookbook/examples/codex/goals/readme",
+      "https://developers.openai.com/cookbook/examples/codex/iterative_repair/readme",
+      "https://developers.openai.com/cookbook/examples/codex/prompting/readme",
+      "https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme",
+      "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/readme",
+      "https://developers.openai.com/cookbook/examples/codex/workflow_review/readme",
       "https://developers.openai.com/cookbook/topic/codex",
       "https://developers.openai.com/learn/codex",
       "https://developers.openai.com/learn/developers-codex-plugin",
@@ -182,12 +182,12 @@
       "https://developers.openai.com/blog/production-monitoring-with-codex",
       "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
       "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp",
-      "https://developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex",
-      "https://developers.openai.com/cookbook/examples/codex/code_modernization",
-      "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide",
-      "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex",
-      "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab",
-      "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
+      "https://developers.openai.com/cookbook/examples/codex/goals/readme",
+      "https://developers.openai.com/cookbook/examples/codex/iterative_repair/readme",
+      "https://developers.openai.com/cookbook/examples/codex/prompting/readme",
+      "https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme",
+      "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/readme",
+      "https://developers.openai.com/cookbook/examples/codex/workflow_review/readme",
       "https://developers.openai.com/cookbook/topic/codex",
       "https://developers.openai.com/resources/codex"
     ],
@@ -285,7 +285,7 @@
     ],
     "unconfirmed_removed_urls_due_to_partial_sitemap": []
   },
-  "generated_at": "2026-12-25T22:57:39+00:00",
+  "generated_at": "2026-12-29T14:47:20+00:00",
   "github": {
     "counts": {
       "mirrored_paths_count": 24,
@@ -1671,7 +1671,7 @@
     ],
     "references_by_url": {
       "https://developers.openai.com/api/docs/guides/tools-apply-patch": [
-        "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md"
+        "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md"
       ],
       "https://developers.openai.com/api/docs/guides/tools-computer-use": [
         "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md"
@@ -1819,7 +1819,7 @@
     "source_kind": "installed_codex_cli"
   },
   "web_snapshot": {
-    "last_successful_full_sync_at": "2026-12-25T22:57:39+00:00",
+    "last_successful_full_sync_at": "2026-12-29T14:47:20+00:00",
     "status": "complete"
   }
 }
