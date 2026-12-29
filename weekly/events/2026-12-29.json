@@ -181,6 +181,92 @@
       "id": "1129e2764650f7a793907b48bc2e8a3b81400254a5e1e58af52e8a19c855c46e",
       "observed_at": "2026-12-29T14:47:20+00:00",
       "previous_id": "08bb01d0a49c92be6a773a186303987f56a0427d0573fa8af341b56f9c1d08f7"
+    },
+    {
+      "changes": {
+        "added": [
+          "developers.openai.com/blog/topic/audio-codex/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "codex_capabilities.json": {
+            "after": "a90c60dc503b618488c5022f7d6bddd981d7f2e7da364cd171584f7d611b52f0",
+            "before": "9bb92a1e8874dc1cac7a90554f1d1e7031f4b82c58c2f925537f61a774f9b0fc"
+          },
+          "developers.openai.com/api/docs/guides/tools-apply-patch/index.md": {
+            "after": "4bd731fa44014e54406c5e1cab76fb4447bf9d5bf67e55b912b939ed8a62dab5",
+            "before": "80f40d99f2c4249dafdbb589132440354dabefca795f8a4f69335b4507987734"
+          },
+          "developers.openai.com/api/docs/guides/tools-computer-use/index.md": {
+            "after": "a5061b57fd6e27421dfa6b59df75f16f86299cf4a867ca1b3018b887e7ed1101",
+            "before": "d8c056817dff0ae2d6ad8117ab363b1f1b936f5ab73d6d1669a09ca4b845eeee"
+          },
+          "developers.openai.com/blog/topic/audio-codex/index.md": {
+            "after": "5359263d9c344f37e5c025bb06f8f4d6b655fa6ad47d21cb7fa17c7b326e8904",
+            "before": null
+          },
+          "developers.openai.com/cookbook/examples/codex/goals/readme/index.md": {
+            "after": "430147a3db201574e27c74a76eea3832b98d8ee2ec2020644f46a8d903c679a4",
+            "before": "5f455f51710c2ee911a8946928a6e5dc3d9fa8fa778e1b0eb7cf480753844dad"
+          },
+          "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md": {
+            "after": "0eed2f9951fe77038707293c209498a0893e732c7613d0a9305139fca9fcf4a7",
+            "before": "74b45b259cbe872b65cf8d0e6a3c4fb3fc35d03c99627b11915eccb0ccc5abdf"
+          },
+          "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md": {
+            "after": "c6cce64790a2cc8bf57029407804af8408e3bbedf76d0585773b4bcfabd32351",
+            "before": "1a2d255a6cba2866e86b82ca8790f73278004b2daec755bbb5b4c93580f42c94"
+          },
+          "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md": {
+            "after": "8c11aaf8c34769d6382f64a0149ef8410ebb571cb880f0ec0bc412d04362abad",
+            "before": "b8ce68dbc1d011fd32f129643a1bec0f03efdcfefdeeb20298a076da0fc2d455"
+          },
+          "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md": {
+            "after": "8b993e0dae81ff3de146066183dacec8bd6d3333fd772eb6c7d7345226de2eb8",
+            "before": "d2f2bf9e4bd22e12211f072aa9e9669c9a92d94b68974e39b0efc2472204877b"
+          },
+          "platform.openai.com/docs/guides/tools-web-search/index.md": {
+            "after": "1d78596c3b40c630a209d6852a7f15bb4bd3015f3de3b600a50049bea793c422",
+            "before": "1203bfcbf871b2d161e94340a409ea5f7e71bd15d0803562ad9a92543de4490c"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "codex_capabilities.json",
+          "developers.openai.com/api/docs/guides/tools-apply-patch/index.md",
+          "developers.openai.com/api/docs/guides/tools-computer-use/index.md",
+          "developers.openai.com/cookbook/examples/codex/goals/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md",
+          "platform.openai.com/docs/guides/tools-web-search/index.md"
+        ]
+      },
+      "id": "8a5270efc71a06f131d434b4f3a3097e947f290568c2a8b4207e268cadccdfd0",
+      "observed_at": "2026-12-29T23:31:41+00:00",
+      "previous_id": "1129e2764650f7a793907b48bc2e8a3b81400254a5e1e58af52e8a19c855c46e"
     }
   ],
   "schema_version": 1

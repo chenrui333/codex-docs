@@ -162183,8 +162183,8 @@
         "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md"
       ],
       "source_area": "tool_guide_apply_patch",
-      "source_etag": "W/\"1c6932c3e308597ec59716e031263e10\"",
-      "source_last_modified": "2026-12-24T02:11:53Z",
+      "source_etag": "W/\"7c7d7f19087b305c4c6adbac3c51cf73\"",
+      "source_last_modified": "2026-12-29T23:03:37Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-apply-patch",
       "title": "Apply Patch"
@@ -162296,8 +162296,8 @@
         "dot_codex/skills/dot_system/openai-docs/references/upgrading-to-gpt-6-astra.md"
       ],
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"e653012e227c00360b00a6e59ccd2a4e\"",
-      "source_last_modified": "2026-12-29T14:47:12Z",
+      "source_etag": "W/\"5b5311595d66cabf836dcbc95b8dd356\"",
+      "source_last_modified": "2026-12-29T23:01:57Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use",
       "title": "Computer use"
@@ -162433,8 +162433,8 @@
         "learn.chatgpt.com/docs/agent-approvals-security/index.md"
       ],
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"b5d2a98a82bf23e3c7cfa0d422c34ba2\"",
-      "source_last_modified": "2026-12-29T14:47:12Z",
+      "source_etag": "W/\"b53e3884f652ba3e144601d1e1cec063\"",
+      "source_last_modified": "2026-12-29T23:00:07Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search",
       "title": "Web search"

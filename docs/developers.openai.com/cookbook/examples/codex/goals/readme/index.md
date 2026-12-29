@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/goals/readme'
-source_last_modified: '2026-12-29T12:18:47Z'
-source_etag: 'W/"1d7485df607c0306ca80da124b11b5c4"'
+source_last_modified: '2026-12-29T23:04:01Z'
+source_etag: 'W/"69cc45f8b96926000addfd35b70b0976"'
 ---
 
 # Using Goals in Codex
@@ -30,7 +30,7 @@ If the benchmark is unavailable, ask Codex to name the missing input and say whi
 
 ## Run a goal you can verify
 
-The [exercise](https://github.com/openai/openai-cookbook/tree/789c7263473bf231b30382c397448c77072c52cc/examples/codex/goals) uses fixed, synthetic results for four checkout configurations. Your task is to find the **smallest worker count** with p95 latency strictly below 120 ms and no failed correctness tests. The script supplies the measurements. You don’t need to run a service or share a real customer workload.
+The [exercise](https://github.com/openai/openai-cookbook/tree/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/goals) uses fixed, synthetic results for four checkout configurations. Your task is to find the **smallest worker count** with p95 latency strictly below 120 ms and no failed correctness tests. The script supplies the measurements. You don’t need to run a service or share a real customer workload.
 
 ### Prepare the exercise offline
 
@@ -38,7 +38,7 @@ You need a Cookbook checkout and Python 3.14. The script and tests use only the 
 
 #### Generate the goal
 
-From the repository root, run [checkout.py](https://github.com/openai/openai-cookbook/blob/789c7263473bf231b30382c397448c77072c52cc/examples/codex/goals/checkout.py). It prints a single `/goal` command with 80 synthetic request times and each configuration’s failed test count. It doesn’t start Codex.
+From the repository root, run [checkout.py](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/goals/checkout.py). It prints a single `/goal` command with 80 synthetic request times and each configuration’s failed test count. It doesn’t start Codex.
 
 ```
 cd examples/codex/goals

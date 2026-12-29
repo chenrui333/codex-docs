@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme'
-source_last_modified: '2026-12-29T12:21:53Z'
-source_etag: 'W/"1c7ee4877d46c7fa0e3ed3f1eb39699c"'
+source_last_modified: '2026-12-29T23:04:01Z'
+source_etag: 'W/"869b986c2d33056ccc62641ab355f80e"'
 ---
 
 # Modernizing your Codebase with Codex
@@ -24,7 +24,7 @@ This example compares five synthetic rows with a fixed reference for four accoun
 
 #### Reproduce the failure
 
-From a Cookbook checkout, run the [Python example](https://github.com/openai/openai-cookbook/blob/789c7263473bf231b30382c397448c77072c52cc/examples/codex/reporting_parity/report.py) with Python 3.14. It uses the standard library.
+From a Cookbook checkout, run the [Python example](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/reporting_parity/report.py) with Python 3.14. It uses the standard library.
 
 ```
 cd examples/codex/reporting_parity
@@ -75,7 +75,7 @@ You can verify this locally without Codex.
 printf 'account away\n' | python3 report.py --check
 ```
 
-Expect `All 4 accounts match with rule: account away`. Try `row away` as a control. It fixes both ties but leaves account `0003` wrong. The [tests](https://github.com/openai/openai-cookbook/blob/789c7263473bf231b30382c397448c77072c52cc/examples/codex/reporting_parity/test_report.py) check all four combinations, missing and extra accounts, and changes in formatting.
+Expect `All 4 accounts match with rule: account away`. Try `row away` as a control. It fixes both ties but leaves account `0003` wrong. The [tests](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/reporting_parity/test_report.py) check all four combinations, missing and extra accounts, and changes in formatting.
 
 The script compares identifiers and formatted decimal strings. `row` rounds each amount before adding it. `account` adds first. Both policies round to the nearest hundredth. `even` breaks ties toward the even digit and `away` breaks ties away from zero. This exercise assumes small, valid decimal inputs and one result per account. It doesn’t reproduce the external COBOL program.
 

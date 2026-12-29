@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_computer_use'
 source_url: 'https://developers.openai.com/api/docs/guides/tools-computer-use'
-source_last_modified: '2026-12-29T14:47:12Z'
-source_etag: 'W/"e653012e227c00360b00a6e59ccd2a4e"'
+source_last_modified: '2026-12-29T23:01:57Z'
+source_etag: 'W/"5b5311595d66cabf836dcbc95b8dd356"'
 ---
 
 # Computer use
@@ -180,17 +180,17 @@ String sessionId = UUID.randomUUID().toString();
 for (int step = 0; step < 20; step++) {
   var response =
       client.responses().create(params.toBuilder().inputOfResponse(conversation).build());
-  response.output().stream()
+  response.outputOrThrow().stream()
       .map(item -> JsonValue.from(item).convert(ResponseInputItem.class))
       .forEach(conversation::add);
   boolean calledTool = false;
-  for (var item : response.output()) {
+  for (var item : response.outputOrThrow()) {
     if (item.functionCall().isPresent()) {
       var call = item.functionCall().orElseThrow();
-      JsonNode arguments = json.readTree(call.arguments());
-      var output = ResponseInputItem.FunctionCallOutput.builder().callId(call.callId());
+      JsonNode arguments = json.readTree(call.argumentsOrThrow());
+      var output = ResponseInputItem.FunctionCallOutput.builder().callId(call.callIdOrThrow());
 
-      if (call.name().equals("exec_py")) {
+      if (call.nameOrThrow().equals("exec_py")) {
         String code = arguments.path("code").asText();
         System.out.println(code);
         System.out.print("Send this generated Python to the isolated runtime? Type yes: ");
@@ -217,21 +217,21 @@ for (int step = 0; step < 20; step++) {
         }
         output.outputOfResponseFunctionCallOutputItemList(execution);
         execution.forEach(System.out::println);
-      } else if (call.name().equals("ask_user")) {
+      } else if (call.nameOrThrow().equals("ask_user")) {
         String question = arguments.path("question").asText();
         System.out.println("MODEL QUESTION: " + question);
         output.output(terminal.hasNextLine() ? terminal.nextLine() : "");
       } else {
-        throw new IllegalArgumentException("Unsupported function: " + call.name());
+        throw new IllegalArgumentException("Unsupported function: " + call.nameOrThrow());
       }
 
       conversation.add(ResponseInputItem.ofFunctionCallOutput(output.build()));
       calledTool = true;
     } else if (item.message().isPresent()) {
       var message = item.message().orElseThrow();
-      message.content().stream()
+      message.contentOrThrow().stream()
           .flatMap(content -> content.outputText().stream())
-          .forEach(text -> System.out.println(text.text()));
+          .forEach(text -> System.out.println(text.textOrThrow()));
     }
   }
   if (!calledTool) break;

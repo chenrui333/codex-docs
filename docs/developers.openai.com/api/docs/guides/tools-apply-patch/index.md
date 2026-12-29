@@ -2,8 +2,8 @@
 source_type: 'platform_tool_guide'
 source_area: 'tool_guide_apply_patch'
 source_url: 'https://developers.openai.com/api/docs/guides/tools-apply-patch'
-source_last_modified: '2026-12-24T02:11:53Z'
-source_etag: 'W/"1c6932c3e308597ec59716e031263e10"'
+source_last_modified: '2026-12-29T23:03:37Z'
+source_etag: 'W/"7c7d7f19087b305c4c6adbac3c51cf73"'
 ---
 
 # Apply Patch
@@ -177,7 +177,7 @@ ResponseCreateParams params =
         .addTool(ApplyPatchTool.builder().build())
         .build();
 
-client.responses().create(params).output().stream()
+client.responses().create(params).outputOrThrow().stream()
     .flatMap(item -> item.applyPatchCall().stream())
     .forEach(System.out::println);
 ```
@@ -398,11 +398,11 @@ ResponseCreateParams params =
         .addTool(ApplyPatchTool.builder().build())
         .build();
 
-client.responses().create(params).output().stream()
+client.responses().create(params).outputOrThrow().stream()
     .flatMap(item -> item.message().stream())
-    .flatMap(message -> message.content().stream())
+    .flatMap(message -> message.contentOrThrow().stream())
     .flatMap(content -> content.outputText().stream())
-    .forEach(text -> System.out.println(text.text()));
+    .forEach(text -> System.out.println(text.textOrThrow()));
 ```
 
 ```csharp

@@ -192,7 +192,7 @@
         "codex-cli 0.180.0"
       ],
       "codex_prompt_snapshot_command": "codex debug prompt-input",
-      "sha256": "9bb92a1e8874dc1cac7a90554f1d1e7031f4b82c58c2f925537f61a774f9b0fc",
+      "sha256": "a90c60dc503b618488c5022f7d6bddd981d7f2e7da364cd171584f7d611b52f0",
       "source_area": "capability_inventory",
       "source_kind": "generated_capability_inventory",
       "source_type": "capability_inventory",
@@ -225,18 +225,18 @@
       "source_url": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/models-manager/models.json"
     },
     "developers.openai.com/api/docs/guides/tools-apply-patch/index.md": {
-      "sha256": "80f40d99f2c4249dafdbb589132440354dabefca795f8a4f69335b4507987734",
+      "sha256": "4bd731fa44014e54406c5e1cab76fb4447bf9d5bf67e55b912b939ed8a62dab5",
       "source_area": "tool_guide_apply_patch",
-      "source_etag": "W/\"1c6932c3e308597ec59716e031263e10\"",
-      "source_last_modified": "2026-12-24T02:11:53Z",
+      "source_etag": "W/\"7c7d7f19087b305c4c6adbac3c51cf73\"",
+      "source_last_modified": "2026-12-29T23:03:37Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-apply-patch"
     },
     "developers.openai.com/api/docs/guides/tools-computer-use/index.md": {
-      "sha256": "d8c056817dff0ae2d6ad8117ab363b1f1b936f5ab73d6d1669a09ca4b845eeee",
+      "sha256": "a5061b57fd6e27421dfa6b59df75f16f86299cf4a867ca1b3018b887e7ed1101",
       "source_area": "tool_guide_computer_use",
-      "source_etag": "W/\"e653012e227c00360b00a6e59ccd2a4e\"",
-      "source_last_modified": "2026-12-29T14:47:12Z",
+      "source_etag": "W/\"5b5311595d66cabf836dcbc95b8dd356\"",
+      "source_last_modified": "2026-12-29T23:01:57Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://developers.openai.com/api/docs/guides/tools-computer-use"
     },
@@ -454,35 +454,43 @@
       "source_type": "developers",
       "source_url": "https://developers.openai.com/blog/skyscanner-codex-jetbrains-mcp"
     },
+    "developers.openai.com/blog/topic/audio-codex/index.md": {
+      "sha256": "5359263d9c344f37e5c025bb06f8f4d6b655fa6ad47d21cb7fa17c7b326e8904",
+      "source_area": "codex_blog",
+      "source_etag": "W/\"3d65ebec40826a23ce073fd1a3406adf\"",
+      "source_last_modified": "2026-12-29T23:00:26Z",
+      "source_type": "developers",
+      "source_url": "https://developers.openai.com/blog/topic/audio-codex"
+    },
     "developers.openai.com/cookbook/examples/codex/goals/readme/index.md": {
-      "sha256": "5f455f51710c2ee911a8946928a6e5dc3d9fa8fa778e1b0eb7cf480753844dad",
+      "sha256": "430147a3db201574e27c74a76eea3832b98d8ee2ec2020644f46a8d903c679a4",
       "source_area": "cookbook",
-      "source_etag": "W/\"1d7485df607c0306ca80da124b11b5c4\"",
-      "source_last_modified": "2026-12-29T12:18:47Z",
+      "source_etag": "W/\"69cc45f8b96926000addfd35b70b0976\"",
+      "source_last_modified": "2026-12-29T23:04:01Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/goals/readme"
     },
     "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md": {
-      "sha256": "74b45b259cbe872b65cf8d0e6a3c4fb3fc35d03c99627b11915eccb0ccc5abdf",
+      "sha256": "0eed2f9951fe77038707293c209498a0893e732c7613d0a9305139fca9fcf4a7",
       "source_area": "cookbook",
-      "source_etag": "W/\"4cec99936cb9728e717d05ad83af9e39\"",
-      "source_last_modified": "2026-12-29T12:33:49Z",
+      "source_etag": "W/\"1b3f3e4bd1ba2904553cb7fecbc5a75f\"",
+      "source_last_modified": "2026-12-29T23:24:32Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/iterative_repair/readme"
     },
     "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md": {
-      "sha256": "1a2d255a6cba2866e86b82ca8790f73278004b2daec755bbb5b4c93580f42c94",
+      "sha256": "c6cce64790a2cc8bf57029407804af8408e3bbedf76d0585773b4bcfabd32351",
       "source_area": "cookbook",
-      "source_etag": "W/\"2e5de6c04607f4bc3ddb6b993960751b\"",
-      "source_last_modified": "2026-12-29T12:18:42Z",
+      "source_etag": "W/\"e19b1a79dba83894a352e9c938f2330f\"",
+      "source_last_modified": "2026-12-29T22:59:40Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/prompting/readme"
     },
     "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md": {
-      "sha256": "b8ce68dbc1d011fd32f129643a1bec0f03efdcfefdeeb20298a076da0fc2d455",
+      "sha256": "8c11aaf8c34769d6382f64a0149ef8410ebb571cb880f0ec0bc412d04362abad",
       "source_area": "cookbook",
-      "source_etag": "W/\"1c7ee4877d46c7fa0e3ed3f1eb39699c\"",
-      "source_last_modified": "2026-12-29T12:21:53Z",
+      "source_etag": "W/\"869b986c2d33056ccc62641ab355f80e\"",
+      "source_last_modified": "2026-12-29T23:04:01Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme"
     },
@@ -495,10 +503,10 @@
       "source_url": "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/readme"
     },
     "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md": {
-      "sha256": "d2f2bf9e4bd22e12211f072aa9e9669c9a92d94b68974e39b0efc2472204877b",
+      "sha256": "8b993e0dae81ff3de146066183dacec8bd6d3333fd772eb6c7d7345226de2eb8",
       "source_area": "cookbook",
-      "source_etag": "W/\"bf469b54d90da84e58668a701c0c8a0c\"",
-      "source_last_modified": "2026-12-29T12:18:27Z",
+      "source_etag": "W/\"14147494f39f750e0f6c1f362eea7e03\"",
+      "source_last_modified": "2026-12-29T23:01:06Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/workflow_review/readme"
     },
@@ -13033,10 +13041,10 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "1203bfcbf871b2d161e94340a409ea5f7e71bd15d0803562ad9a92543de4490c",
+      "sha256": "1d78596c3b40c630a209d6852a7f15bb4bd3015f3de3b600a50049bea793c422",
       "source_area": "tool_guide_web_search",
-      "source_etag": "W/\"b5d2a98a82bf23e3c7cfa0d422c34ba2\"",
-      "source_last_modified": "2026-12-29T14:47:12Z",
+      "source_etag": "W/\"b53e3884f652ba3e144601d1e1cec063\"",
+      "source_last_modified": "2026-12-29T23:00:07Z",
       "source_type": "platform_tool_guide",
       "source_url": "https://platform.openai.com/docs/guides/tools-web-search"
     },
