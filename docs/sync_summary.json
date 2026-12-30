@@ -1,11 +1,9 @@
 {
-  "added": [
-    "developers.openai.com/blog/topic/audio-codex/index.md"
-  ],
+  "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-29T23:31:41+00:00",
-  "manifest_sha256": "84b3f99f4e99a7d639f9f1eeac6306a5adffbb3574a32a172516222d01a3cb04",
+  "generated_at": "2026-12-30T23:45:15+00:00",
+  "manifest_sha256": "d711df8a14fd5d37c680eb5afe41d901d226279b511e0f770b25cafd807f183a",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
@@ -19,14 +17,10 @@
   },
   "total_files": 319,
   "updated": [
-    "codex_capabilities.json",
-    "developers.openai.com/api/docs/guides/tools-apply-patch/index.md",
-    "developers.openai.com/api/docs/guides/tools-computer-use/index.md",
     "developers.openai.com/cookbook/examples/codex/goals/readme/index.md",
     "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md",
     "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md",
     "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md",
-    "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md",
-    "platform.openai.com/docs/guides/tools-web-search/index.md"
+    "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md"
   ]
 }

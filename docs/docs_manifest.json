@@ -463,34 +463,34 @@
       "source_url": "https://developers.openai.com/blog/topic/audio-codex"
     },
     "developers.openai.com/cookbook/examples/codex/goals/readme/index.md": {
-      "sha256": "430147a3db201574e27c74a76eea3832b98d8ee2ec2020644f46a8d903c679a4",
+      "sha256": "87cfaa6e964b546d691b2868ba674499ef626b497acccdbc245d46e85e5d68ca",
       "source_area": "cookbook",
-      "source_etag": "W/\"69cc45f8b96926000addfd35b70b0976\"",
-      "source_last_modified": "2026-12-29T23:04:01Z",
+      "source_etag": "W/\"4127774d1656c71166dadb57cdbe63f2\"",
+      "source_last_modified": "2026-12-30T23:44:47Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/goals/readme"
     },
     "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md": {
-      "sha256": "0eed2f9951fe77038707293c209498a0893e732c7613d0a9305139fca9fcf4a7",
+      "sha256": "0436b7adb52aecaeb54564537db5c63c48672ecd3b7384d830a1acb8ac8f875f",
       "source_area": "cookbook",
-      "source_etag": "W/\"1b3f3e4bd1ba2904553cb7fecbc5a75f\"",
-      "source_last_modified": "2026-12-29T23:24:32Z",
+      "source_etag": "W/\"ddddba7f39f2a05fa9693c5c743f978a\"",
+      "source_last_modified": "2026-12-30T23:44:48Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/iterative_repair/readme"
     },
     "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md": {
-      "sha256": "c6cce64790a2cc8bf57029407804af8408e3bbedf76d0585773b4bcfabd32351",
+      "sha256": "ee7cba0848cf71dd192595c9887c62c50700f68d33e061389f1acbcd4fd414bd",
       "source_area": "cookbook",
-      "source_etag": "W/\"e19b1a79dba83894a352e9c938f2330f\"",
-      "source_last_modified": "2026-12-29T22:59:40Z",
+      "source_etag": "W/\"9ec48b5bbff47435dd954f41f91c4626\"",
+      "source_last_modified": "2026-12-30T23:39:13Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/prompting/readme"
     },
     "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md": {
-      "sha256": "8c11aaf8c34769d6382f64a0149ef8410ebb571cb880f0ec0bc412d04362abad",
+      "sha256": "26bb8cc1009495545d9eaf4045e34619b7eec6d36f73e0f3058363c4dc757d51",
       "source_area": "cookbook",
-      "source_etag": "W/\"869b986c2d33056ccc62641ab355f80e\"",
-      "source_last_modified": "2026-12-29T23:04:01Z",
+      "source_etag": "W/\"6850086c6ee00307228f60b52fdc329c\"",
+      "source_last_modified": "2026-12-30T23:44:48Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme"
     },
@@ -503,10 +503,10 @@
       "source_url": "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/readme"
     },
     "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md": {
-      "sha256": "8b993e0dae81ff3de146066183dacec8bd6d3333fd772eb6c7d7345226de2eb8",
+      "sha256": "e6acf4571d2fc2dacd2ff59c50101fcfb1edf8e3dbe4df23294c2f85155e92c1",
       "source_area": "cookbook",
-      "source_etag": "W/\"14147494f39f750e0f6c1f362eea7e03\"",
-      "source_last_modified": "2026-12-29T23:01:06Z",
+      "source_etag": "W/\"426f5dbde2dcabd8912927c9bec6e5c6\"",
+      "source_last_modified": "2026-12-30T23:44:48Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/workflow_review/readme"
     },

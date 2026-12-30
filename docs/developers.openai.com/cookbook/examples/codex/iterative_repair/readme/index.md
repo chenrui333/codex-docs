@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/iterative_repair/readme'
-source_last_modified: '2026-12-29T23:24:32Z'
-source_etag: 'W/"1b3f3e4bd1ba2904553cb7fecbc5a75f"'
+source_last_modified: '2026-12-30T23:44:48Z'
+source_etag: 'W/"ddddba7f39f2a05fa9693c5c743f978a"'
 ---
 
 # Build iterative repair loops with Codex
@@ -18,17 +18,15 @@ Build a loop that makes that second repair possible. Codex reviews a Python exam
 
 ## Try the checks first
 
-Leave the three input files in place. The runner checks each file against its recorded hash before applying any edits.
+Leave the three input files in place. The [repair example](https://github.com/openai/openai-cookbook/tree/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/iterative_repair) checks each file against its recorded hash before applying any edits.
 
-### Test offline
-
-With Python 3.14, run the [offline tests](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/test_iterative_repair.py) from the repository root.
+With Python 3.14, run the [offline tests](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/test_iterative_repair.py) from the repository root.
 
 ```
 python3 examples/codex/test_iterative_repair.py -v
 ```
 
-The tests use fixed review decisions and run the actual local checks. The three [input notebooks](https://github.com/openai/openai-cookbook/tree/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/data/docs) preserve intentionally outdated examples. The runner reads their code cells as data. You don’t need a Jupyter kernel, the Codex CLI, API access, or extra Python packages. A successful run ends in `OK`.
+The tests use fixed review decisions and run the actual local checks. The three [input notebooks](https://github.com/openai/openai-cookbook/tree/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/data/docs) preserve intentionally outdated examples. The runner reads their code cells as data. You don’t need a Jupyter kernel, the Codex CLI, API access, or extra Python packages. A successful run ends in `OK`.
 
 | Input | What needs repair | How to check the result |
 | --- | --- | --- |
@@ -38,7 +36,7 @@ The tests use fixed review decisions and run the actual local checks. The three 
 
 ## Review one issue at a time
 
-The [runner](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/iterative_repair/repair.py) asks [Codex in non-interactive mode](https://developers.openai.com/codex/non-interactive-mode) to inspect the current Python, prior edits, and failed checks. The output schema asks for a finding and the name of one edit. A typical choice for the scoring example looks like this.
+The [runner](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/iterative_repair/repair.py) asks [Codex in non-interactive mode](https://developers.openai.com/codex/non-interactive-mode) to inspect the current Python, prior edits, and failed checks. The output schema asks for a finding and the name of one edit. A typical choice for the scoring example looks like this.
 
 ```
 {
@@ -51,7 +49,7 @@ A schema constrains the answer’s shape. It can’t tell you whether an edit ap
 
 ## Build a copy from reviewed operations
 
-[The edit menu](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/iterative_repair/cases.py) defines each change in Python. For example, `eval_requests` builds one request body per SQL question. `score_locally` compares two fixed answers with the references. That exact comparison makes a useful regression check here. Equivalent SQL can have different spellings, so use a stronger grading method for a real benchmark.
+[The edit menu](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/iterative_repair/cases.py) defines each change in Python. For example, `eval_requests` builds one request body per SQL question. `score_locally` compares two fixed answers with the references. That exact comparison makes a useful regression check here. Equivalent SQL can have different spellings, so use a stronger grading method for a real benchmark.
 
 The `score_locally` edit adds the scoring code below. The first SQL string matches its reference. The second, `SELECT 0`, gives the example a known failure.
 
@@ -69,7 +67,7 @@ On each pass, the runner verifies the input digest and rebuilds a script from th
 
 The runner executes the script with an empty environment, checks the exit code and output, and lists any missing edits. Only then does a separate Codex invocation judge the API shapes, local setup and teaching purpose. The case passes only if every check passes and the judge lists no further work. If the judge rejects a fully edited example, the runner saves the record and stops for human review.
 
-Replay both passes without calling Codex. From the repository root, run `cd examples/codex/iterative_repair` and start `python3`. The [offline test](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/test_iterative_repair.py) supplies a passing judgment. The runner still has to execute the repaired example before it can ask for that judgment.
+Replay both passes without calling Codex. From the repository root, run `cd examples/codex/iterative_repair` and start `python3`. The [offline test](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/test_iterative_repair.py) supplies a passing judgment. The runner still has to execute the repaired example before it can ask for that judgment.
 
 ```
 from unittest.mock import Mock
@@ -142,9 +140,9 @@ For another workflow, start with an outcome you can check outside the model. For
 ## Investigate an unfinished case
 
 - For a missing answer, check the CLI version, model access and key. Use a fresh output directory after fixing the problem.
-- If the runner reports a changed fixture, compare the file with the committed version. Review every cell before changing a digest in [cases.py](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/iterative_repair/cases.py).
-- If the final judge requests another repair or three passes run out, inspect the last saved record and edit the reviewed operations. [repair.py](https://github.com/openai/openai-cookbook/blob/c6dd79e761bb205199be524ae3247336d445f2f8/examples/codex/iterative_repair/repair.py) exits unsuccessfully so the caller can distinguish a handoff from a pass.
+- If the runner reports a changed fixture, compare the file with the committed version. Review every cell before changing a digest in [cases.py](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/iterative_repair/cases.py).
+- If the final judge requests another repair or three passes run out, inspect the last saved record and edit the reviewed operations. [repair.py](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/iterative_repair/repair.py) exits unsuccessfully so the caller can distinguish a handoff from a pass.
 
 The runner sends only named edits to its local patching code. It checks fixture hashes and runs the resulting Python with an empty environment. Python’s isolated mode still allows file and network access. Use only the bundled inputs and trusted operations. For arbitrary code, use a separate sandbox with resource and network limits.
 
-The sample awaits a maintainer and a review date. Repeat the offline and paid checks when the CLI, model, edit menu or input fixtures change.
+Repeat the offline and paid checks when the CLI, model, edit menu or input fixtures change.
