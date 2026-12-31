@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/prompting/readme'
-source_last_modified: '2026-12-30T23:39:13Z'
-source_etag: 'W/"9ec48b5bbff47435dd954f41f91c4626"'
+source_last_modified: '2026-12-31T07:05:40Z'
+source_etag: 'W/"ddeeee418dc38bfdd4ae149f469505b6"'
 ---
 
 # Codex Prompting Guide
@@ -18,7 +18,7 @@ Suppose you ask an agent to “add a cancel button.” Should it navigate back, 
 
 This guide is for developers who build coding agents with the Responses API. If you use Codex directly, see [Prompting](https://developers.openai.com/codex/prompting) for examples you can try in a session.
 
-The [runnable Python example](https://github.com/openai/openai-cookbook/tree/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/prompting) gives `gpt-6.3-astra` the same small task twice. In one request the model proposes a patch. In the other it supplies a single line to a custom tool. Both start from the same file. You can inspect the prompt without an API key.
+The [runnable Python example](https://github.com/openai/openai-cookbook/tree/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/prompting) gives `gpt-6.3-astra` the same small task twice. In one request the model proposes a patch. In the other it supplies a single line to a custom tool. Both start from the same file. You can inspect the prompt without an API key.
 
 ## Prompting
 
@@ -35,7 +35,7 @@ Run the relevant checks and inspect the final diff.
 Report what changed, the checks you ran, and anything you couldn't verify.
 ```
 
-For the button example, the application already has the complete file and handles verification. The model needs just the task, the file, and one tool. Here’s the task from [prompting.py](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/prompting/prompting.py).
+For the button example, the application already has the complete file and handles verification. The model needs just the task, the file, and one tool. Here’s the task from [prompting.py](https://github.com/openai/openai-cookbook/blob/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/prompting/prompting.py).
 
 ```
 In app/page.tsx, insert a Cancel button immediately after Click me.
@@ -85,7 +85,7 @@ The [custom tool](https://developers.openai.com/api/docs/guides/function-calling
 
 Follow the [setup and run instructions](#preview-and-test) for Python 3.14 and uv. Preview the input and run the offline tests first. The optional `--live` command requires `OPENAI_API_KEY` and makes two paid requests. Success means both results match the expected file exactly. The example never runs the generated code. It checks the text of the handler, so it doesn’t test a browser click.
 
-Start `uv run --no-env-file --python 3.14 --locked python` in `examples/codex/prompting`. Use the [test helpers](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/prompting/test_prompting.py) to simulate two proposals. Keep the Cancel label and change just the event the handler logs.
+Start `uv run --no-env-file --python 3.14 --locked python` in `examples/codex/prompting`. Use the [test helpers](https://github.com/openai/openai-cookbook/blob/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/prompting/test_prompting.py) to simulate two proposals. Keep the Cancel label and change just the event the handler logs.
 
 ```
 from prompting import INSERT, checked_page
@@ -184,7 +184,7 @@ apply_patch: verified one Cancel button and no other changes.
 insert_button: verified one Cancel button and no other changes.
 ```
 
-[The script](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/prompting/prompting.py) compares each resulting file with the expected
+[The script](https://github.com/openai/openai-cookbook/blob/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/prompting/prompting.py) compares each resulting file with the expected
 component, including whitespace. A semantically equivalent edit with different
 quotes fails this exercise. If validation fails, check the failing tool’s
 instructions against the expected line and run the offline tests before retrying.

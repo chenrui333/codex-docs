@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'cookbook'
 source_url: 'https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme'
-source_last_modified: '2026-12-30T23:44:48Z'
-source_etag: 'W/"6850086c6ee00307228f60b52fdc329c"'
+source_last_modified: '2026-12-31T07:05:45Z'
+source_etag: 'W/"b8067a9cab055d01b3a10f048ae2977d"'
 ---
 
 # Modernizing your Codebase with Codex
@@ -20,7 +20,7 @@ A parity check feeds the same input to two implementations and compares the obse
 
 ### Reproduce the failure
 
-The [Python example](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/reporting_parity/report.py) compares five synthetic rows with a fixed reference for four accounts. It uses only the standard library and needs no COBOL runtime or external accounts.
+The [Python example](https://github.com/openai/openai-cookbook/blob/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/reporting_parity/report.py) compares five synthetic rows with a fixed reference for four accounts. It uses only the standard library and needs no COBOL runtime or external accounts.
 
 From the root of a Cookbook checkout, run these commands with Python 3.14.
 
@@ -71,7 +71,7 @@ You can verify this locally without Codex.
 printf 'account away\n' | python3 report.py --check
 ```
 
-Expect `All 4 accounts match with rule: account away`. Try `row away` as a control. It fixes both ties but leaves account `0003` wrong. The [tests](https://github.com/openai/openai-cookbook/blob/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/reporting_parity/test_report.py) check all four combinations, missing and extra accounts, and changes in formatting.
+Expect `All 4 accounts match with rule: account away`. Try `row away` as a control. It fixes both ties but leaves account `0003` wrong. The [tests](https://github.com/openai/openai-cookbook/blob/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/reporting_parity/test_report.py) check all four combinations, missing and extra accounts, and changes in formatting.
 
 The script compares identifiers and formatted decimal strings. `row` rounds each amount before adding it. `account` adds first. Both policies round to the nearest hundredth. `even` breaks ties toward the even digit and `away` breaks ties away from zero. This exercise assumes small, valid decimal inputs and one result per account. It doesn’t reproduce the external COBOL program.
 
@@ -182,7 +182,7 @@ The [original walkthrough](https://github.com/openai/openai-cookbook/blob/3e4ad9
 
 ## Run the offline tests and lint checks
 
-Run these commands from [`examples/codex/reporting_parity`](https://github.com/openai/openai-cookbook/tree/4c2deae235de1f70db3f6bab52905deaa9a5dbeb/examples/codex/reporting_parity). The lint checks require [uv](https://docs.astral.sh/uv/).
+Run these commands from [`examples/codex/reporting_parity`](https://github.com/openai/openai-cookbook/tree/8ec11bf2d4377382ce3b6e9ccb51209c19a794cb/examples/codex/reporting_parity). The lint checks require [uv](https://docs.astral.sh/uv/).
 
 ```
 python3 -m unittest discover -s . -p test_report.py -v

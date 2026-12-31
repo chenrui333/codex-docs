@@ -39,6 +39,71 @@
       "id": "6428198099f11f9aef3a7db125df9ff4e62222928385aef1b0c97e0eea2ec6d6",
       "observed_at": "2026-12-31T05:26:50+00:00",
       "previous_id": ""
+    },
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "developers.openai.com/cookbook/examples/codex/goals/readme/index.md": {
+            "after": "aed0628425235af52c5c829b43d2eb9e040278631d44bc1b1a04a7ed536c2ea2",
+            "before": "87cfaa6e964b546d691b2868ba674499ef626b497acccdbc245d46e85e5d68ca"
+          },
+          "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md": {
+            "after": "9da2eea740c94f53e70073284a082a5e0482c765cb799bf2802b314a71f290b4",
+            "before": "0436b7adb52aecaeb54564537db5c63c48672ecd3b7384d830a1acb8ac8f875f"
+          },
+          "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md": {
+            "after": "a5365589e54c3151d202f473a9ba39266de0226388de911b9faac623bbf0354f",
+            "before": "ee7cba0848cf71dd192595c9887c62c50700f68d33e061389f1acbcd4fd414bd"
+          },
+          "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md": {
+            "after": "97e72e7ddb686ca69febe92c4dab252518974b9e40be59858f7a927ef6f7790a",
+            "before": "26bb8cc1009495545d9eaf4045e34619b7eec6d36f73e0f3058363c4dc757d51"
+          },
+          "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md": {
+            "after": "3ec8ffb5740cb030aeeff65cc1dd1d280428c6890b64111d777abe34eeaee5aa",
+            "before": "e6acf4571d2fc2dacd2ff59c50101fcfb1edf8e3dbe4df23294c2f85155e92c1"
+          },
+          "learn.chatgpt.com/docs/changelog/index.md": {
+            "after": "7c459bdef98971d496957d27c11d2c96d649d1997eab70524e76427810985eb6",
+            "before": "f01649b3f88b008a20d367c7462890a8aee8fa1bf591490f11103c5cda4a353e"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "developers.openai.com/cookbook/examples/codex/goals/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md",
+          "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md",
+          "learn.chatgpt.com/docs/changelog/index.md"
+        ]
+      },
+      "id": "706d08eb1849a444d808812197ac528d1ae0f87cbfbdcb24920c27137b3e1b17",
+      "observed_at": "2026-12-31T14:01:20+00:00",
+      "previous_id": "6428198099f11f9aef3a7db125df9ff4e62222928385aef1b0c97e0eea2ec6d6"
     }
   ],
   "schema_version": 1

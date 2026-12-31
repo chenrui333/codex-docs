@@ -463,34 +463,34 @@
       "source_url": "https://developers.openai.com/blog/topic/audio-codex"
     },
     "developers.openai.com/cookbook/examples/codex/goals/readme/index.md": {
-      "sha256": "87cfaa6e964b546d691b2868ba674499ef626b497acccdbc245d46e85e5d68ca",
+      "sha256": "aed0628425235af52c5c829b43d2eb9e040278631d44bc1b1a04a7ed536c2ea2",
       "source_area": "cookbook",
-      "source_etag": "W/\"4127774d1656c71166dadb57cdbe63f2\"",
-      "source_last_modified": "2026-12-30T23:44:47Z",
+      "source_etag": "W/\"b44de1572a51ec6e039df35c8ac986eb\"",
+      "source_last_modified": "2026-12-31T07:08:10Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/goals/readme"
     },
     "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md": {
-      "sha256": "0436b7adb52aecaeb54564537db5c63c48672ecd3b7384d830a1acb8ac8f875f",
+      "sha256": "9da2eea740c94f53e70073284a082a5e0482c765cb799bf2802b314a71f290b4",
       "source_area": "cookbook",
-      "source_etag": "W/\"ddddba7f39f2a05fa9693c5c743f978a\"",
-      "source_last_modified": "2026-12-30T23:44:48Z",
+      "source_etag": "W/\"1fa710f890444f8c04be3fd234967fe9\"",
+      "source_last_modified": "2026-12-31T07:08:10Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/iterative_repair/readme"
     },
     "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md": {
-      "sha256": "ee7cba0848cf71dd192595c9887c62c50700f68d33e061389f1acbcd4fd414bd",
+      "sha256": "a5365589e54c3151d202f473a9ba39266de0226388de911b9faac623bbf0354f",
       "source_area": "cookbook",
-      "source_etag": "W/\"9ec48b5bbff47435dd954f41f91c4626\"",
-      "source_last_modified": "2026-12-30T23:39:13Z",
+      "source_etag": "W/\"ddeeee418dc38bfdd4ae149f469505b6\"",
+      "source_last_modified": "2026-12-31T07:05:40Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/prompting/readme"
     },
     "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md": {
-      "sha256": "26bb8cc1009495545d9eaf4045e34619b7eec6d36f73e0f3058363c4dc757d51",
+      "sha256": "97e72e7ddb686ca69febe92c4dab252518974b9e40be59858f7a927ef6f7790a",
       "source_area": "cookbook",
-      "source_etag": "W/\"6850086c6ee00307228f60b52fdc329c\"",
-      "source_last_modified": "2026-12-30T23:44:48Z",
+      "source_etag": "W/\"b8067a9cab055d01b3a10f048ae2977d\"",
+      "source_last_modified": "2026-12-31T07:05:45Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/reporting_parity/readme"
     },
@@ -503,10 +503,10 @@
       "source_url": "https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/readme"
     },
     "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md": {
-      "sha256": "e6acf4571d2fc2dacd2ff59c50101fcfb1edf8e3dbe4df23294c2f85155e92c1",
+      "sha256": "3ec8ffb5740cb030aeeff65cc1dd1d280428c6890b64111d777abe34eeaee5aa",
       "source_area": "cookbook",
-      "source_etag": "W/\"426f5dbde2dcabd8912927c9bec6e5c6\"",
-      "source_last_modified": "2026-12-30T23:44:48Z",
+      "source_etag": "W/\"2efb51198e2912da53a04eafa7f61e92\"",
+      "source_last_modified": "2026-12-31T07:05:32Z",
       "source_type": "developers",
       "source_url": "https://developers.openai.com/cookbook/examples/codex/workflow_review/readme"
     },
@@ -8818,11 +8818,11 @@
         "codex-cli 0.153.0",
         "codex-cli 0.153.2"
       ],
-      "sha256": "f01649b3f88b008a20d367c7462890a8aee8fa1bf591490f11103c5cda4a353e",
+      "sha256": "7c459bdef98971d496957d27c11d2c96d649d1997eab70524e76427810985eb6",
       "source_area": "learn_changelog",
-      "source_etag": "W/\"65b5942c675eb603ec6a3b9ed724273b\"",
+      "source_etag": "W/\"41f4d5443d8af05d52a988e3ee66d52d\"",
       "source_kind": "learn_html_fallback",
-      "source_last_modified": "2026-12-31T03:16:37Z",
+      "source_last_modified": "2026-12-31T07:05:24Z",
       "source_type": "learn",
       "source_url": "https://learn.chatgpt.com/docs/changelog"
     },
