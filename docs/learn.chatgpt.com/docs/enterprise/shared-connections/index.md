@@ -272,4 +272,4 @@ Before retrying a failed write or send, check the destination. The action may ha
 
 - [Plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors)
 
-- [ChatGPT Work cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security)
+- [ChatGPT cloud security](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security)

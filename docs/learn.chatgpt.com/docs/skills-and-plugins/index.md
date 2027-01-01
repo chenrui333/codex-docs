@@ -24,7 +24,7 @@ same prompt, template, requirements, or process into every chat.
 - A **plugin** is an installable bundle that can include skills and Model Context
   Protocol (MCP) servers. MCP servers expose tools and can optionally include
   custom ChatGPT UI. Plugins can also include [lifecycle hooks](https://learn.chatgpt.com/docs/hooks)
-  for the Codex runtime, including ChatGPT Work and Codex.
+  for the Codex runtime, including ChatGPT and Codex.
 
 ## Use skills for repeatable work
 
@@ -115,4 +115,4 @@ If your plugin needs to connect to a service or expose MCP tools, see
 see [Submit plugins](https://developers.openai.com/plugins/deploy/submission).
 
 For more examples of reusable workflows, see [Using skills in OpenAI
-Academy](https://openai.com/academy/skills/).
+Academy](https://openai.com/academy/skills/?utm_source=learn_website).

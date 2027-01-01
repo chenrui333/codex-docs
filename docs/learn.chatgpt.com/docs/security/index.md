@@ -26,6 +26,7 @@ The **Overview** in Daybreak Defense Factory shows proposed fixes and tracks [op
 | Use                      | When you want to                                                                              | Start here                                          |
 | ------------------------ | --------------------------------------------------------------------------------------------- | --------------------------------------------------- |
 | Daybreak Defense Factory | Scan a GitHub repository, review findings from other tools, and propose fixes with your team. | [Set up Daybreak](https://learn.chatgpt.com/docs/security/setup)            |
+| Daybreak Red Team        | Use Codex to test a running service for security issues.                                      | [Scan a host](https://learn.chatgpt.com/docs/security/daybreak-red-team)    |
 | Codex Security plugin    | Scan a local repository in Codex and work through findings interactively.                     | [Run your first local scan](https://learn.chatgpt.com/docs/security/plugin) |
 | Codex Security CLI       | Run repeatable terminal scans or add checks to CI.                                            | [CLI quickstart](https://learn.chatgpt.com/docs/security/cli)               |
 | Codex Security SDK       | Run scans and handle results in an application or developer tool.                             | [SDK guide](https://learn.chatgpt.com/docs/security/sdk)                    |

@@ -112,9 +112,15 @@ Source: https://learn.chatgpt.com/docs/features
           icon: "computerUse",
         },
         {
-          title: "ChatGPT Voice",
+          title: "Skydive",
           description:
-            "Try voice in Chat, Work, and Codex in the ChatGPT desktop app.",
+            "Control your Mac or Windows PC by voice and steer ChatGPT as it works.",
+          href: "/codex/features/skydive",
+          icon: "computerUse",
+        },
+        {
+          title: "ChatGPT Voice",
+          description: "Talk to ChatGPT or Codex in the desktop app.",
           href: "/codex/features/voice",
           icon: "chat",
         },
@@ -247,6 +253,12 @@ Source: https://learn.chatgpt.com/docs/features
           description: "Contact your dot in ChatGPT and connected channels.",
           href: "/codex/dots/channels",
           icon: "connect",
+        },
+        {
+          title: "Meetings",
+          description: "Take notes and ask your dot questions privately.",
+          href: "/codex/dots/meetings",
+          icon: "chat",
         },
         {
           title: "Tasks and memory",

@@ -204,7 +204,7 @@ npx @openai/codex-security scan . --auth api-key
 ```
 
 To scan with Daybreak Blue, use a key from a project with Blue enabled and add
-`--model gpt-6-sol --cyber-access-program daybreak_blue` to the command.
+`--model gpt-5.6-sol --cyber-access-program daybreak_blue` to the command.
 For other models, see the [model and access program table](https://developers.openai.com/api/docs/guides/daybreak#choose-the-model-and-access-program).
 
 To make stored credentials the automatic default, run

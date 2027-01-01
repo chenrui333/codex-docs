@@ -66,6 +66,9 @@ app, you can configure the task without leaving the chat.
 Choose the named environment when you start another task. Reopen the original
 chat to continue working with that task's files.
 
+To check which plugin tools a running task can use, see
+[Check a plugin in an existing Codex Cloud chat](https://learn.chatgpt.com/docs/plugins#check-a-plugin-in-an-existing-codex-cloud-chat).
+
 ## Create and publish an environment
 
 Create a reusable environment on the web or in the [desktop app](https://learn.chatgpt.com/docs/app)
@@ -235,13 +238,14 @@ Cloud overrides.
 Configure access to the package registries, APIs, and other services your
 workflow needs:
 
-1. In the environment configuration, choose how much public internet access your
-   workflow needs. Turn on **Enable all public internet access** for full public access.
-   This includes the destinations covered by the package-manager and
-   additional-domain controls, so those narrower controls are disabled.
-2. To restrict public internet access, turn off **Enable all public internet access**, then allow
-   package managers or add specific hosts under **Additional allowed domains**.
-   Turning off full public access still permits these allowed destinations.
+1. In the environment configuration, go to **Network access**.
+2. Choose how much public internet access to allow.
+   - For full access, turn on **Allow unrestricted internet access**.
+     This allows all public destinations and disables the domain controls.
+   - For restricted access, turn off **Allow unrestricted internet access**.
+     Turn on **Allow package manager domains** or add hosts under
+     **Additional allowed domains** as needed. You can also
+     [limit GitHub repository access](#limit-github-repository-access).
 3. Save and test the services during setup. Publish or republish, then verify
    access in a new task.
 
@@ -275,10 +279,27 @@ For registered root domains, Codex also allows the corresponding `www` hostname.
 Other subdomains require their own allowed-domain entries. Add any other hosts
 your dependencies require under **Additional allowed domains**.
 
-For services reached over the public internet that filter connections by source IP, use the [agent egress IP feed](https://openai.com/chatgpt-agents.json).
-Allow every published range, check the feed daily, and update the service's
-allowlist when ranges change. These ranges are shared across customers; keep
-the service's authentication and authorization controls in place.
+For help with IP allowlists on services you access over the public internet,
+contact your OpenAI account team. If you don't have an account team, contact [OpenAI Support](https://help.openai.com/en/articles/6614161-how-can-i-contact-support).
+Keep the service's authentication and authorization controls in place.
+
+### Limit GitHub repository access
+
+In the environment configuration, select **Manage** next to **Repositories**
+and choose the GitHub repositories to check out. Under **Network access**,
+turn off **Allow unrestricted internet access**, then turn on **Limit Git
+access to selected repositories** if available.
+
+With the limit on, the GitHub connector is unavailable in chats that use this
+environment, even for selected repositories.
+
+In the cloud terminal, `git` and the GitHub CLI (`gh`) can access only the
+selected GitHub repositories. Your GitHub permissions and the environment's
+network settings still apply.
+
+Use `git clone` with an HTTPS URL instead of `gh repo clone`. You can use
+`gh` to view pull requests and issues in a selected repository, but `gh`
+can't search across repositories.
 
 <a id="connect-to-private-services-with-tailscale"></a>
 

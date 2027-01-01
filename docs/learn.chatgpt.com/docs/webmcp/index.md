@@ -20,7 +20,7 @@ interface people already use. You and the agent can work with the same live
 page and signed-in session.
 
 In the [built-in browser](https://learn.chatgpt.com/docs/browser) in the ChatGPT desktop app, ChatGPT
-Work and Codex can discover and use these tools when they are available.
+and Codex can discover and use these tools when they are available.
 
 Site tools require a supported model and a page that provides tools. Your
   account or your managed workspace's browser policy can grant access. Your
@@ -44,7 +44,7 @@ that works independently of an open page. A website can support both.
 
 ## How it works in the browser
 
-Open a website in the built-in browser and ask ChatGPT Work or Codex to help
+Open a website in the built-in browser and ask ChatGPT or Codex to help
 with a task. If the page offers site tools, the agent can discover and use the
 relevant actions in the website you're viewing. For example, a document
 editor might let the agent find a section or leave a comment for you to review.

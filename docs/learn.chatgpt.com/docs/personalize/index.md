@@ -32,9 +32,11 @@ repositories can also provide their own instructions.
 
 [Learn how `AGENTS.md` instructions work](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
 
-## Match your writing style in Work
+<a id="match-your-writing-style-in-work"></a>
 
-In ChatGPT Work on the web, writing style uses your own writing from connected
+## Match your writing style
+
+In ChatGPT on the web, writing style uses your own writing from connected
 apps to help drafts sound like you.
 
 1. Open [Set up writing style](https://chatgpt.com/?surface=work&writing_style=setup).
@@ -42,7 +44,7 @@ apps to help drafts sound like you.
    to use. Available apps depend on your account and workspace.
 3. Select **Use writing style** to enable it. Connecting an app alone doesn't
    complete setup.
-4. Ask Work to draft an email, message, or document.
+4. Ask ChatGPT to draft an email, message, or document.
 
 To turn it off, open **Settings > Personalization > Writing** on the web and
 disable **Reference my writing style**. You can return to setup from the same

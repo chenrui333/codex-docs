@@ -53,7 +53,7 @@ eligibility and billing details.
 
 ## Related docs
 
-- [ChatGPT Work: usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost)
+- [ChatGPT usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost)
 - [Admin rollout guide](https://learn.chatgpt.com/docs/enterprise/admin-setup)
 - [Governance](https://learn.chatgpt.com/docs/enterprise/governance)
 - [Workspace analytics](https://learn.chatgpt.com/docs/enterprise/workspace-analytics)

@@ -17,7 +17,7 @@ when a security scan ends or its findings change.
 ## Choose events
 
 A workspace webhook receives the events you select across your ChatGPT workspace.
-Download the JSON Schema for each event to see the complete request format,
+Download the JSON Schema for each event to see the complete request body format,
 including required fields and allowed values.
 
 | Event           | When Daybreak sends it                                                                               | JSON Schema                                                      |
@@ -46,10 +46,12 @@ your endpoint can receive.
 
 ## Handle an incoming request
 
-1. **Verify the signature.** Use your signing secret and the `webhook-id`,
-   `webhook-timestamp`, and `webhook-signature` headers. Verification uses
-   HMAC-SHA256 and must use the original request body bytes. Parsing and
-   reformatting the JSON can invalidate the signature. For libraries, see the [Standard Webhooks reference implementations](https://github.com/standard-webhooks/standard-webhooks#reference-implementations). For signing details, see the [signature verification specification](https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md#verifying-signatures).
+1. **Verify the signature.** Remove the `cscwhsec_` prefix from your Daybreak
+   signing secret and pass the remaining base64 string to your Standard Webhooks
+   library. Verify the HMAC-SHA256 signature using the original request body
+   bytes and the `webhook-id`, `webhook-timestamp`, and `webhook-signature`
+   headers. Parsing and reformatting the JSON can invalidate the signature.
+   For libraries, see the [Standard Webhooks reference implementations](https://github.com/standard-webhooks/standard-webhooks#reference-implementations). For signing details, see the [signature verification specification](https://github.com/standard-webhooks/standard-webhooks/blob/main/spec/standard-webhooks.md#verifying-signatures).
 2. **Read the event.** Parse the JSON and use `type` and `schema_version` to
    choose the matching schema. Check `is_test` before making production changes.
 3. **Handle duplicate deliveries.** Use the event’s `id` to recognize an event

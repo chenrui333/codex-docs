@@ -11,9 +11,9 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "analytics_plan_history",
-      "stage": "experimental"
+      "stage": "removed"
     },
     {
       "enabled": true,
@@ -117,6 +117,11 @@
     },
     {
       "enabled": false,
+      "key": "chatgpt_account_switching",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "chronicle",
       "stage": "under development"
     },
@@ -133,6 +138,11 @@
     {
       "enabled": false,
       "key": "code_mode",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "code_mode_all_tools_schema",
       "stage": "under development"
     },
     {
@@ -162,6 +172,11 @@
     },
     {
       "enabled": false,
+      "key": "code_mode_mcp_result_dedup",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "code_mode_only",
       "stage": "under development"
     },
@@ -173,6 +188,11 @@
     {
       "enabled": false,
       "key": "code_mode_prewarm",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "code_mode_schema_composition",
       "stage": "under development"
     },
     {
@@ -201,8 +221,13 @@
       "stage": "removed"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "command_sessions_world_state",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "compact_filesystem_context",
       "stage": "under development"
     },
     {
@@ -211,13 +236,23 @@
       "stage": "stable"
     },
     {
+      "enabled": false,
+      "key": "compress_skill_paths",
+      "stage": "under development"
+    },
+    {
       "enabled": true,
       "key": "computer_use",
       "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "concurrent_reasoning_summaries",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "config_tools",
       "stage": "under development"
     },
     {
@@ -273,6 +308,31 @@
     {
       "enabled": false,
       "key": "default_mode_request_user_input",
+      "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "defer_async_user_messaging",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "defer_current_time_tool",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "defer_environment_context",
+      "stage": "removed"
+    },
+    {
+      "enabled": true,
+      "key": "defer_goal_tools",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "defer_image_generation",
       "stage": "under development"
     },
     {
@@ -336,9 +396,9 @@
       "stage": "removed"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "external_agent_memory_import",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -356,12 +416,12 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "gateway_setup_wizard",
       "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "gcp_setup_wizard",
       "stage": "stable"
     },
@@ -374,6 +434,11 @@
       "enabled": true,
       "key": "guardian_approval",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "guardian_audio_transcription",
+      "stage": "under development"
     },
     {
       "enabled": false,
@@ -399,6 +464,11 @@
       "enabled": true,
       "key": "guardian_include_additional_context",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "guardian_native_action_framing",
+      "stage": "removed"
     },
     {
       "enabled": false,
@@ -456,9 +526,24 @@
       "stage": "under development"
     },
     {
+      "enabled": false,
+      "key": "guardianv3.shadow_enabled",
+      "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "hide_model_catalog_in_context",
+      "stage": "stable"
+    },
+    {
       "enabled": true,
       "key": "hooks",
       "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "host_skills_read",
+      "stage": "under development"
     },
     {
       "enabled": false,
@@ -511,9 +596,9 @@
       "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "incremental_exec_tools",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -523,11 +608,6 @@
     {
       "enabled": true,
       "key": "incremental_tools_legacy",
-      "stage": "stable"
-    },
-    {
-      "enabled": true,
-      "key": "incremental_tools_legacy_gcp",
       "stage": "stable"
     },
     {
@@ -581,6 +661,11 @@
       "stage": "stable"
     },
     {
+      "enabled": false,
+      "key": "mcp_direct_call_mixed_output",
+      "stage": "under development"
+    },
+    {
       "enabled": true,
       "key": "mcp_lazy_stdio_startup",
       "stage": "stable"
@@ -592,8 +677,13 @@
     },
     {
       "enabled": false,
-      "key": "mcp_shared_repl_cwd",
+      "key": "mcp_refresh_reason_telemetry",
       "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "mcp_shared_repl_cwd",
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -611,9 +701,14 @@
       "stage": "stable"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "model_catalog_in_context",
-      "stage": "under development"
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
+      "key": "model_catalog_lookup",
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -666,13 +761,23 @@
       "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "key": "omit_skill_descriptions",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
+      "key": "omit_tool_namespace_descriptions",
       "stage": "under development"
     },
     {
       "enabled": false,
       "key": "output_token_replay",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "pathless_host_skills",
       "stage": "under development"
     },
     {
@@ -684,6 +789,16 @@
       "enabled": false,
       "key": "personality",
       "stage": "removed"
+    },
+    {
+      "enabled": true,
+      "key": "pets",
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
+      "key": "pets_creation",
+      "stage": "stable"
     },
     {
       "enabled": false,
@@ -718,6 +833,11 @@
     {
       "enabled": false,
       "key": "prefer_mxc",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "prefer_search_mcp",
       "stage": "under development"
     },
     {
@@ -817,7 +937,17 @@
     },
     {
       "enabled": false,
+      "key": "reuse_executor_config_for_mcp",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
       "key": "rollout_budget",
+      "stage": "under development"
+    },
+    {
+      "enabled": false,
+      "key": "rollout_image_blobs",
       "stage": "under development"
     },
     {
@@ -896,9 +1026,9 @@
       "stage": "stable"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "key": "skill_search",
-      "stage": "stable"
+      "stage": "removed"
     },
     {
       "enabled": false,
@@ -924,6 +1054,11 @@
       "enabled": false,
       "key": "standalone_web_search",
       "stage": "under development"
+    },
+    {
+      "enabled": true,
+      "key": "statsig_gates",
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -1002,13 +1137,18 @@
     },
     {
       "enabled": false,
-      "key": "tui_extensions_statusline",
-      "stage": "experimental"
+      "key": "tui_dots",
+      "stage": "under development"
     },
     {
-      "enabled": false,
+      "enabled": true,
+      "key": "tui_extensions_statusline",
+      "stage": "stable"
+    },
+    {
+      "enabled": true,
       "key": "tui_multi_backend",
-      "stage": "under development"
+      "stage": "stable"
     },
     {
       "enabled": true,
@@ -1102,6 +1242,11 @@
     },
     {
       "enabled": false,
+      "key": "web_search_indexed_default",
+      "stage": "stable"
+    },
+    {
+      "enabled": false,
       "key": "web_search_request",
       "stage": "deprecated"
     },
@@ -1131,10 +1276,9 @@
       "stage": "stable"
     }
   ],
-  "codex_cli_version": "codex-cli 0.173.0",
+  "codex_cli_version": "codex-cli 0.180.0",
   "coverage": {
     "actionable_missing_in_docs": [
-      "analytics_plan_history",
       "api_key_model_discovery",
       "auth_elicitation",
       "bedrock_setup_wizard",
@@ -1142,41 +1286,53 @@
       "code_mode_host",
       "code_mode_host_output_truncation",
       "code_mode_interrupt",
+      "command_sessions_world_state",
       "compaction_image_budget",
+      "concurrent_reasoning_summaries",
       "content_item_kinds",
       "daemon_auto_start",
       "daemon_updates",
+      "defer_async_user_messaging",
+      "defer_goal_tools",
       "deferred_tool_world_state",
+      "external_agent_memory_import",
       "gcp_setup_wizard",
       "guardian_include_additional_context",
       "guardian_reuse_parent_compaction",
+      "hide_model_catalog_in_context",
       "image_generation",
+      "incremental_exec_tools",
       "incremental_tools",
       "incremental_tools_legacy",
-      "incremental_tools_legacy_gcp",
       "login_shell_package_path",
       "mcp_connection_sharing",
       "mcp_oauth_refresh_coordination",
+      "mcp_shared_repl_cwd",
       "mentions_v2",
+      "model_catalog_in_context",
+      "model_catalog_lookup",
       "multi_agent_v2",
+      "omit_skill_descriptions",
       "prediction_preserve_parent_tools",
       "reasoning_effort_override",
       "recommended_plugins",
       "respect_system_proxy",
       "retain_client_tool_outputs",
       "secret_auth_storage",
-      "skill_search",
       "sleep_tool",
+      "statsig_gates",
       "suppress_model_change_announcements",
       "system_proxy_fallback",
       "tool_call_mcp_elicitation",
       "tool_suggest",
       "tui_extensions_statusline",
+      "tui_multi_backend",
       "tui_workspace",
       "unbounded_connection_retries",
       "unified_exec_tty",
       "unified_image_budget",
       "untrusted_as_tool_output",
+      "web_search_indexed_default",
       "write_stdin_approval"
     ],
     "actionable_stages": [
@@ -1208,26 +1364,33 @@
       "background_paginated_rollout_migration",
       "bedrock_setup_wizard",
       "catalog_apps_instructions",
+      "chatgpt_account_switching",
       "chronicle",
       "cli_daybreak",
       "cli_resume_account_check",
       "code_mode",
+      "code_mode_all_tools_schema",
       "code_mode_buffered_exec",
       "code_mode_host",
       "code_mode_host_grpc",
       "code_mode_host_output_truncation",
       "code_mode_interrupt",
+      "code_mode_mcp_result_dedup",
       "code_mode_only",
       "code_mode_only_strict_3p_tools",
       "code_mode_prewarm",
+      "code_mode_schema_composition",
       "code_mode_tool_description_first",
       "code_mode_tool_search",
       "codex_apps_mcp_2026_07_28",
       "codex_git_commit",
       "collaboration_modes",
       "command_sessions_world_state",
+      "compact_filesystem_context",
       "compaction_image_budget",
+      "compress_skill_paths",
       "concurrent_reasoning_summaries",
+      "config_tools",
       "connector_tool_result_passthrough",
       "content_item_kinds",
       "context_management",
@@ -1239,6 +1402,11 @@
       "daemon_updates",
       "daybreak_program_propagation",
       "default_mode_request_user_input",
+      "defer_async_user_messaging",
+      "defer_current_time_tool",
+      "defer_environment_context",
+      "defer_goal_tools",
+      "defer_image_generation",
       "defer_mailbox_preemption",
       "deferred_executor",
       "deferred_tool_world_state",
@@ -1254,11 +1422,13 @@
       "external_migration",
       "file_backed_tool_audio",
       "gcp_setup_wizard",
+      "guardian_audio_transcription",
       "guardian_conversation_history_tools",
       "guardian_denial_reconsideration",
       "guardian_enhanced_node_repl_transcripts",
       "guardian_ext",
       "guardian_include_additional_context",
+      "guardian_native_action_framing",
       "guardian_native_multi_agent_history",
       "guardian_nested_approval_context",
       "guardian_node_repl_transcript_images",
@@ -1270,6 +1440,9 @@
       "guardianv2.thread_context",
       "guardianv2_decisions_comparison",
       "guardianv3",
+      "guardianv3.shadow_enabled",
+      "hide_model_catalog_in_context",
+      "host_skills_read",
       "image_detail_original",
       "image_generation",
       "image_generation_animation",
@@ -1277,7 +1450,6 @@
       "incremental_exec_tools",
       "incremental_tools",
       "incremental_tools_legacy",
-      "incremental_tools_legacy_gcp",
       "instant_interrupt",
       "interrupt_on_cancel",
       "item_ids",
@@ -1288,11 +1460,14 @@
       "login_shell_package_path",
       "mcp_2026_07_28",
       "mcp_connection_sharing",
+      "mcp_direct_call_mixed_output",
       "mcp_oauth_refresh_coordination",
+      "mcp_refresh_reason_telemetry",
       "mcp_shared_repl_cwd",
       "mcp_tool_list_changed",
       "mentions_v2",
       "model_catalog_in_context",
+      "model_catalog_lookup",
       "multi_agent_mode",
       "multi_agent_v2",
       "multi_agent_v2_dynamic_tools",
@@ -1302,12 +1477,15 @@
       "nonfatal_clock_read_errors",
       "omit_app_server_notification_media",
       "omit_skill_descriptions",
+      "omit_tool_namespace_descriptions",
       "output_token_replay",
+      "pathless_host_skills",
       "per_environment_context",
       "plugin_discovery_prefetch",
       "plugin_hooks",
       "powershell_shell_version",
       "prediction_preserve_parent_tools",
+      "prefer_search_mcp",
       "psp",
       "realtime_frames_local",
       "reasoning_effort_override",
@@ -1324,7 +1502,9 @@
       "restored_history_prewarm",
       "retain_client_developer_messages",
       "retain_client_tool_outputs",
+      "reuse_executor_config_for_mcp",
       "rollout_budget",
+      "rollout_image_blobs",
       "runtime_agent_instances",
       "runtime_metrics",
       "safe_image_decoder",
@@ -1342,6 +1522,7 @@
       "sleep_tool",
       "sqlite",
       "stable_environment_tools",
+      "statsig_gates",
       "steer",
       "step_model_switching",
       "subagent_default_context_limits",
@@ -1357,6 +1538,7 @@
       "tool_suggest",
       "transcript_v2",
       "tui_app_server",
+      "tui_dots",
       "tui_extensions_statusline",
       "tui_multi_backend",
       "tui_workspace",
@@ -1373,6 +1555,7 @@
       "use_xaa",
       "utc_environment_date",
       "wake_on_agent_messages",
+      "web_search_indexed_default",
       "windows_sandbox_service",
       "workspace_owner_usage_nudge",
       "worktrees",
@@ -1383,12 +1566,11 @@
         "use_legacy_landlock"
       ],
       "experimental": [
-        "analytics_plan_history",
         "login_shell_package_path",
-        "respect_system_proxy",
-        "tui_extensions_statusline"
+        "respect_system_proxy"
       ],
       "removed": [
+        "analytics_plan_history",
         "apply_patch_freeform",
         "apply_patch_preserve_line_endings",
         "apps_mcp_path_override",
@@ -1397,11 +1579,13 @@
         "code_mode_tool_description_first",
         "codex_git_commit",
         "collaboration_modes",
+        "defer_environment_context",
         "elevated_windows_sandbox",
         "enable_fanout",
         "experimental_windows_sandbox",
         "external_migration",
         "guardian_ext",
+        "guardian_native_action_framing",
         "guardianv2.thread_context",
         "image_detail_original",
         "item_ids",
@@ -1422,6 +1606,7 @@
         "send_async_message",
         "shell_zsh_fork",
         "skill_env_var_dependency_prompt",
+        "skill_search",
         "sqlite",
         "stable_environment_tools",
         "steer",
@@ -1445,38 +1630,51 @@
         "code_mode_host",
         "code_mode_host_output_truncation",
         "code_mode_interrupt",
+        "command_sessions_world_state",
         "compaction_image_budget",
+        "concurrent_reasoning_summaries",
         "content_item_kinds",
         "daemon_auto_start",
         "daemon_updates",
+        "defer_async_user_messaging",
+        "defer_goal_tools",
         "deferred_tool_world_state",
+        "external_agent_memory_import",
         "gcp_setup_wizard",
         "guardian_include_additional_context",
         "guardian_reuse_parent_compaction",
+        "hide_model_catalog_in_context",
         "image_generation",
+        "incremental_exec_tools",
         "incremental_tools",
         "incremental_tools_legacy",
-        "incremental_tools_legacy_gcp",
         "mcp_connection_sharing",
         "mcp_oauth_refresh_coordination",
+        "mcp_shared_repl_cwd",
         "mentions_v2",
+        "model_catalog_in_context",
+        "model_catalog_lookup",
         "multi_agent_v2",
+        "omit_skill_descriptions",
         "prediction_preserve_parent_tools",
         "reasoning_effort_override",
         "recommended_plugins",
         "retain_client_tool_outputs",
         "secret_auth_storage",
-        "skill_search",
         "sleep_tool",
+        "statsig_gates",
         "suppress_model_change_announcements",
         "system_proxy_fallback",
         "tool_call_mcp_elicitation",
         "tool_suggest",
+        "tui_extensions_statusline",
+        "tui_multi_backend",
         "tui_workspace",
         "unbounded_connection_retries",
         "unified_exec_tty",
         "unified_image_budget",
         "untrusted_as_tool_output",
+        "web_search_indexed_default",
         "write_stdin_approval"
       ],
       "under development": [
@@ -1490,16 +1688,21 @@
         "async_compaction_root_only",
         "background_paginated_rollout_migration",
         "catalog_apps_instructions",
+        "chatgpt_account_switching",
         "chronicle",
         "cli_resume_account_check",
         "code_mode",
+        "code_mode_all_tools_schema",
+        "code_mode_mcp_result_dedup",
         "code_mode_only",
         "code_mode_only_strict_3p_tools",
         "code_mode_prewarm",
+        "code_mode_schema_composition",
         "code_mode_tool_search",
         "codex_apps_mcp_2026_07_28",
-        "command_sessions_world_state",
-        "concurrent_reasoning_summaries",
+        "compact_filesystem_context",
+        "compress_skill_paths",
+        "config_tools",
         "connector_tool_result_passthrough",
         "context_management",
         "credential_masking",
@@ -1508,6 +1711,8 @@
         "cwd_relative_turn_diffs",
         "daybreak_program_propagation",
         "default_mode_request_user_input",
+        "defer_current_time_tool",
+        "defer_image_generation",
         "defer_mailbox_preemption",
         "deferred_executor",
         "enable_mcp_apps",
@@ -1515,8 +1720,8 @@
         "executed_tool_call_metadata",
         "executor_capability_discovery",
         "executor_capability_discovery_v2",
-        "external_agent_memory_import",
         "file_backed_tool_audio",
+        "guardian_audio_transcription",
         "guardian_conversation_history_tools",
         "guardian_denial_reconsideration",
         "guardian_enhanced_node_repl_transcripts",
@@ -1529,32 +1734,37 @@
         "guardianv2",
         "guardianv2_decisions_comparison",
         "guardianv3",
+        "guardianv3.shadow_enabled",
+        "host_skills_read",
         "image_generation_animation",
         "image_resize_notice",
-        "incremental_exec_tools",
         "instant_interrupt",
         "interrupt_on_cancel",
         "local_thread_store_compression",
         "mcp_2026_07_28",
-        "mcp_shared_repl_cwd",
+        "mcp_direct_call_mixed_output",
+        "mcp_refresh_reason_telemetry",
         "mcp_tool_list_changed",
-        "model_catalog_in_context",
         "multi_agent_v2_dynamic_tools",
         "multi_env_copy_file",
         "multi_environment_mcp",
         "non_prefixed_mcp_tool_names",
         "nonfatal_clock_read_errors",
         "omit_app_server_notification_media",
-        "omit_skill_descriptions",
+        "omit_tool_namespace_descriptions",
         "output_token_replay",
+        "pathless_host_skills",
         "per_environment_context",
         "powershell_shell_version",
+        "prefer_search_mcp",
         "psp",
         "realtime_frames_local",
         "request_permissions_tool",
         "restored_history_prewarm",
         "retain_client_developer_messages",
+        "reuse_executor_config_for_mcp",
         "rollout_budget",
+        "rollout_image_blobs",
         "runtime_agent_instances",
         "runtime_metrics",
         "safe_image_decoder",
@@ -1568,7 +1778,7 @@
         "subagent_thread_environments",
         "terminal_visualization_instructions",
         "token_budget",
-        "tui_multi_backend",
+        "tui_dots",
         "use_agent_identity",
         "use_xaa",
         "utc_environment_date",
@@ -1605,6 +1815,8 @@
     "multi_agent",
     "network_proxy",
     "personality",
+    "pets",
+    "pets_creation",
     "plugin_sharing",
     "plugins",
     "prefer_mxc",
@@ -1630,9 +1842,9 @@
       "sha256": "ef66bf6ba4924aa96f3076c44dc989ffacbf4183688d0025058730bb34df2d1d"
     },
     "config_reference": {
-      "parsed_feature_key_count": 41,
+      "parsed_feature_key_count": 43,
       "path": "docs/learn.chatgpt.com/docs/config-file/config-reference/index.md",
-      "sha256": "1bc17e9905259a0addcb8bf451f3280474c9e413ce5221433956b4b47f238651"
+      "sha256": "01a6eb0c3e90a47e0fc32285fb7e3a774cc9f04640fc4e8f3758d0ca8899996b"
     }
   },
   "observation_environment": {
@@ -1640,7 +1852,7 @@
     "os": "linux"
   },
   "schema_version": 3,
-  "source_commit": "fcff6f6317b59220fa4a928b10c8f75cc706960d",
+  "source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
   "source_defaults": {
     "agent_message_board": {
       "compatibility_flag": false,
@@ -1659,12 +1871,13 @@
       "stage_from_source": "under development"
     },
     "analytics_plan_history": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "experimental"
+      "behavior_evidence": "Removed compatibility flag. Consumer plan history is always available in Analytics.",
+      "compatibility_flag": true,
+      "configurable": false,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
     },
     "api_key_cyber_access_programs": {
       "compatibility_flag": false,
@@ -1829,6 +2042,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "chatgpt_account_switching": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "chronicle": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1854,6 +2075,14 @@
       "stage_from_source": "under development"
     },
     "code_mode": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "code_mode_all_tools_schema": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -1903,6 +2132,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "code_mode_mcp_result_dedup": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "code_mode_only": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1920,6 +2157,14 @@
       "stage_from_source": "under development"
     },
     "code_mode_prewarm": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "code_mode_schema_composition": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -1973,6 +2218,14 @@
     "command_sessions_world_state": {
       "compatibility_flag": false,
       "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "compact_filesystem_context": {
+      "compatibility_flag": false,
+      "configurable": true,
       "default_enabled": false,
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
@@ -1986,6 +2239,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "compress_skill_paths": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "computer_use": {
       "compatibility_flag": false,
       "configurable": true,
@@ -1995,6 +2256,14 @@
       "stage_from_source": "stable"
     },
     "concurrent_reasoning_summaries": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "config_tools": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2083,6 +2352,47 @@
       "stage_from_source": "under development"
     },
     "default_mode_request_user_input": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "defer_async_user_messaging": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "defer_current_time_tool": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "defer_environment_context": {
+      "behavior_evidence": "Removed compatibility flag. Environment context deferral is controlled by the model catalog.",
+      "compatibility_flag": true,
+      "configurable": false,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
+    },
+    "defer_goal_tools": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "defer_image_generation": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2192,10 +2502,10 @@
     "external_agent_memory_import": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "external_migration": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op.",
@@ -2225,16 +2535,16 @@
     "gateway_setup_wizard": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
     "gcp_setup_wizard": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
@@ -2253,6 +2563,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "guardian_audio_transcription": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "guardian_conversation_history_tools": {
       "compatibility_flag": false,
@@ -2294,6 +2612,15 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "guardian_native_action_framing": {
+      "behavior_evidence": "Removed compatibility flag. Native MAv2 reviews frame the pending call automatically.",
+      "compatibility_flag": true,
+      "configurable": false,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
     },
     "guardian_native_multi_agent_history": {
       "compatibility_flag": false,
@@ -2384,6 +2711,22 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
+    "guardianv3.shadow_enabled": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "hide_model_catalog_in_context": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
     "hooks": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2391,6 +2734,14 @@
       "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
+    },
+    "host_skills_read": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
     },
     "image_detail_original": {
       "behavior_evidence": "Removed compatibility flag retained as a no-op so old wrappers can still pass `--enable image_detail_original`.",
@@ -2476,10 +2827,10 @@
     "incremental_exec_tools": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
     },
     "incremental_tools": {
       "compatibility_flag": false,
@@ -2490,14 +2841,6 @@
       "stage_from_source": "stable"
     },
     "incremental_tools_legacy": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": true,
-      "default_enabled_expr": "true",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "stable"
-    },
-    "incremental_tools_legacy_gcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": true,
@@ -2589,6 +2932,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "mcp_direct_call_mixed_output": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "mcp_lazy_stdio_startup": {
       "compatibility_flag": false,
       "configurable": true,
@@ -2605,13 +2956,21 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
-    "mcp_shared_repl_cwd": {
+    "mcp_refresh_reason_telemetry": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
+    },
+    "mcp_shared_repl_cwd": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "mcp_tool_list_changed": {
       "compatibility_flag": false,
@@ -2640,10 +2999,18 @@
     "model_catalog_in_context": {
       "compatibility_flag": false,
       "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
+      "default_enabled": true,
+      "default_enabled_expr": "true",
       "effective_behavior": "feature_gated",
-      "stage_from_source": "under development"
+      "stage_from_source": "stable"
+    },
+    "model_catalog_lookup": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "multi_agent": {
       "compatibility_flag": false,
@@ -2729,12 +3096,28 @@
     "omit_skill_descriptions": {
       "compatibility_flag": false,
       "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "omit_tool_namespace_descriptions": {
+      "compatibility_flag": false,
+      "configurable": true,
       "default_enabled": false,
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
     },
     "output_token_replay": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "pathless_host_skills": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2758,6 +3141,22 @@
       "default_enabled_expr": "false",
       "effective_behavior": "no_op",
       "stage_from_source": "removed"
+    },
+    "pets": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "pets_creation": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "plugin_discovery_prefetch": {
       "behavior_evidence": "Removed compatibility flag for plugin discovery prefetch.",
@@ -2810,6 +3209,14 @@
       "stage_from_source": "stable"
     },
     "prefer_mxc": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "prefer_search_mcp": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -2977,7 +3384,23 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "stable"
     },
+    "reuse_executor_config_for_mcp": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
     "rollout_budget": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "under development"
+    },
+    "rollout_image_blobs": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
@@ -3110,12 +3533,13 @@
       "stage_from_source": "stable"
     },
     "skill_search": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": true,
-      "default_enabled_expr": "true",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "stable"
+      "behavior_evidence": "Removed compatibility flag for shadow skill ranking.",
+      "compatibility_flag": true,
+      "configurable": false,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "unknown",
+      "stage_from_source": "removed"
     },
     "skip_host_skill_discovery": {
       "compatibility_flag": false,
@@ -3158,6 +3582,14 @@
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
+    },
+    "statsig_gates": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": null,
+      "default_enabled_expr": "match option_env!(\"CODEX_BUNDLED_STATSIG_CLIENT_KEY\") {",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "steer": {
       "behavior_evidence": "Steer feature flag - when enabled, Enter submits immediately instead of queuing. Kept for config backward compatibility; behavior is always steer-enabled.",
@@ -3285,21 +3717,29 @@
       "effective_behavior": "always_on",
       "stage_from_source": "removed"
     },
-    "tui_extensions_statusline": {
-      "compatibility_flag": false,
-      "configurable": true,
-      "default_enabled": false,
-      "default_enabled_expr": "false",
-      "effective_behavior": "feature_gated",
-      "stage_from_source": "experimental"
-    },
-    "tui_multi_backend": {
+    "tui_dots": {
       "compatibility_flag": false,
       "configurable": true,
       "default_enabled": false,
       "default_enabled_expr": "false",
       "effective_behavior": "feature_gated",
       "stage_from_source": "under development"
+    },
+    "tui_extensions_statusline": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
+    "tui_multi_backend": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": true,
+      "default_enabled_expr": "true",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
     },
     "tui_workspace": {
       "compatibility_flag": false,
@@ -3449,6 +3889,14 @@
       "effective_behavior": "feature_gated",
       "stage_from_source": "deprecated"
     },
+    "web_search_indexed_default": {
+      "compatibility_flag": false,
+      "configurable": true,
+      "default_enabled": false,
+      "default_enabled_expr": "false",
+      "effective_behavior": "feature_gated",
+      "stage_from_source": "stable"
+    },
     "web_search_request": {
       "compatibility_flag": false,
       "configurable": true,
@@ -3501,13 +3949,13 @@
     }
   },
   "source_fingerprints": {
-    "client_rs_sha256": "2d1888b4b1bf80856f1d93d5c7ee59c1a61fb5ea7fe8a334d13575780b174aef",
-    "features_rs_sha256": "83ae1489c3dbf604eb2e0d137174a3ff18062d92bbb98bf484283e2c5389133b"
+    "client_rs_sha256": "c4216a540839542c013c4045b3f2a8ea07867d5c534cb6eb2621ff753e8e208b",
+    "features_rs_sha256": "8871d1afecf3793215ad5e9e906411e63226bc31f271b575039ae0611b1e894f"
   },
-  "source_ref": "rust-v0.173.0",
+  "source_ref": "rust-v0.180.0",
   "source_urls": {
-    "client_rs": "https://raw.githubusercontent.com/openai/codex/fcff6f6317b59220fa4a928b10c8f75cc706960d/codex-rs/core/src/client.rs",
-    "features_rs": "https://raw.githubusercontent.com/openai/codex/fcff6f6317b59220fa4a928b10c8f75cc706960d/codex-rs/features/src/lib.rs"
+    "client_rs": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/core/src/client.rs",
+    "features_rs": "https://raw.githubusercontent.com/openai/codex/cc8ab2ea5654c15673ca3095fee461c88429a0c3/codex-rs/features/src/lib.rs"
   },
   "websocket_precedence": {
     "detected": false,

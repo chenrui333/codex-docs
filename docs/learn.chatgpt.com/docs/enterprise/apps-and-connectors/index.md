@@ -59,8 +59,15 @@ In the weekly update example, the skill supplies the reporting instructions and
 template. The app retrieves project documents the connected account can access.
 
 You can read a plugin's skills in its preview to check whether they suit the task.
-The preview doesn't let you edit the instructions or select individual skills
-from the plugin. See [Skill controls](https://learn.chatgpt.com/docs/enterprise/skills) for more guidance.
+To update a personal or workspace plugin you have edit access to, use the
+[plugin editor](https://learn.chatgpt.com/docs/build-plugins#edit-an-existing-plugin). The visual editor
+lets you change the plugin's name and description, add or remove bundled skills,
+and edit their instructions and files. Saving makes the changes current
+immediately for everyone with access, so review them before saving.
+
+Reading a skill in the preview doesn't give you edit access or let you select it
+separately from the plugin. See [Skill controls](https://learn.chatgpt.com/docs/enterprise/skills) for more
+guidance.
 
 <a id="choose-a-starting-set-of-apps"></a>
 <a id="choose-a-focused-initial-set"></a>
@@ -85,6 +92,7 @@ account settings control access to connected information and actions.
 | Who can use, upload, share, or publish plugins.                              | [Member permissions](#choose-what-members-can-do-with-plugins).      |
 | Who can install a plugin and who gets it by default.                         | [Installation settings](#choose-installation-settings).              |
 | Who can use an app and which actions it allows.                              | [App access and actions](#manage-app-access-and-actions).            |
+| Who signs in automatically with their own work account.                      | [Managed authorization](#managed-authorization-for-plugins).         |
 | When ChatGPT asks before using an app.                                       | The app's **Permissions** settings.                                  |
 | Which files and records an account can access and which actions it can take. | Permissions in the connected service, such as Google Drive or Slack. |
 | Additional limits on content ChatGPT can access.                             | [Content restrictions](#review-content-access), where supported.     |
@@ -107,7 +115,7 @@ Depending on your workspace, the controls include:
 | Upload plugins with custom MCP servers | Upload or update plugins that include custom connections to tools. Members still need permission to create or edit the plugin. |
 | Share plugins                          | Share plugins they own with people or groups, or anyone in the workspace with a link.                                          |
 | Publish plugins to workspace           | Add plugins they own to the workspace's plugin directory.                                                                      |
-| Create plugins with MCPs               | Use developer mode to create custom app connections.                                                                           |
+| Create plugins with MCPs               | Create plugins that connect to custom MCP servers.                                                                             |
 
 Where role-based access control (RBAC) is supported, a role holds a set of
 permissions. Workspace owners can assign a role to a group so its members receive
@@ -190,6 +198,124 @@ Plugins in Sites use each visitor's connected accounts and have a separate
   Sites permission. See [Plugin access in
   Sites](https://learn.chatgpt.com/docs/enterprise/sites#enable-plugin-use-in-sites) for defaults and
   setup.
+
+<a id="managed-authentication-beta"></a>
+<a id="managed-authorization-for-plugins-beta"></a>
+
+<HeadingWithAnchor
+  level={3}
+  id="managed-authorization-for-plugins"
+  slug="managed-authorization-for-plugins"
+  text="Managed authorization for plugins (beta)"
+/>
+
+With managed authorization for plugins, you set up each supported plugin once
+so employees can use their work tools in ChatGPT without signing in separately.
+You control who connects automatically, and employees keep their existing
+permissions.
+
+Managed authorization is rolling out in beta to all ChatGPT Business and
+Enterprise plans. It's off by default. Workspace owners and admins can turn it
+on for each supported plugin. The beta excludes custom plugins your workspace owns.
+
+You can also install the plugin by default.
+With both settings on, new and existing employees can open ChatGPT and ask for
+what they need without installing the plugin or signing in to the tool first.
+
+> Illustration: Without managed authorization, employees may need to install the plugin and sign in to the work tool separately. With managed authorization, OpenAI or a supported identity provider verifies the employee’s identity so ChatGPT can connect automatically. In both cases, the plugin uses the employee’s own work account and existing permissions.
+
+Employees need an active work account with the connected service and access
+to the plugin and its app in ChatGPT. Your [app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
+determine when ChatGPT asks employees to approve an action.
+
+For a team task that uses one company-managed account, consider a
+[workspace connection](https://learn.chatgpt.com/docs/enterprise/shared-connections).
+
+On ChatGPT Business, automatic sign-in applies to everyone with access to
+the plugin. On ChatGPT Enterprise, you can also limit automatic sign-in to
+specific roles.
+
+Available identity sources depend on the plugin.
+
+- **OpenAI-issued identity** lets you turn on automatic sign-in without an
+  external identity provider or single sign-on (SSO) for ChatGPT.
+- **Okta-issued identity** uses your existing Okta SAML SSO configuration for
+  ChatGPT through Okta Cross App Access.
+
+Microsoft Entra Agent ID support is coming soon. Organizations that use
+Microsoft Entra Agent ID will be able to centrally authorize supported
+ChatGPT plugins, so employees connect with the work account they already
+use and stay within their existing permissions in each app. [Join the waitlist](https://openai.com/form/microsoft-entra-waitlist/).
+
+Start with a plugin your team already uses. Go to **Workspace settings → Plugins**,
+open a supported plugin, and select **Set up** under **Managed authorization**.
+Follow the prompts to configure your identity source, test the connection, and
+choose who connects automatically. You can also choose to
+[install the plugin by default](#choose-installation-settings).
+
+> Illustration: Illustrative walkthrough of managed authorization for Notion in ChatGPT Enterprise. An admin chooses an identity source, who signs in automatically, and whether to install the plugin by default. Employees can then ask ChatGPT about a policy in Notion.
+
+For supported plugins, identity sources, and setup instructions,
+see [Setting up automatic sign-in for ChatGPT plugins](https://help.openai.com/articles/20001751) in the Help Center.
+
+#### Does ChatGPT support EMA and ID-JAG?
+
+Yes. ChatGPT supports Enterprise-Managed Authorization (EMA) for plugins
+using the Identity Assertion JWT Authorization Grant (ID-JAG).
+
+### Manage dynamic tools
+
+Dynamic tools are on by default when you create a custom MCP plugin for your
+workspace. Existing plugins keep their current setting until an admin changes
+it. With dynamic tools on, ChatGPT discovers tools on each member's connection.
+Members can use only the tools their account offers and the workspace allows.
+
+#### Turn dynamic tools on or off
+
+For a new plugin, go to **Plugins** → **Add** → **Create MCP plugin** in the
+Admin console. Enter the plugin name and connection details. Below
+**Authentication**, leave **Use dynamic tools** checked to discover tools for
+each member, or clear it to use a shared tool list. Review the risks. If you
+trust the server, select **I understand and want to continue**, then **Create**.
+
+For an existing plugin, open it under **Plugins** and select **App** → **Tools**.
+Turn on **Dynamic tools** below the tool groups. The switch takes effect
+immediately. If you have unsaved tool changes, save or undo them first.
+
+To return to a shared tool list, connect your own account to the plugin in
+ChatGPT, then turn off **Dynamic tools**. ChatGPT uses the tools it finds on
+your connection as the workspace list. If it can't fetch the list, dynamic
+tools stay on. Switching modes preserves your explicit choices to turn
+individual tools on or off.
+
+#### Choose which tools members can use
+
+Under **App** → **New tools**, choose how to handle newly discovered tools.
+
+- **Enable all new tools** allows new read and write tools.
+- **Only enable new read tools** allows tools the server marks as read-only on
+  that member's connection. An admin must enable write tools.
+- **Disable new tools** keeps new tools off until an admin enables them.
+  If you switch from **Only enable new read tools** to **Disable new tools**,
+  tools that relied on automatic read access also need approval. Tools you
+  explicitly enabled stay on.
+
+The **Tools** row shows **Dynamic tools enabled**. Open it to see tools
+discovered across members' connections. At 1,000 distinct tool names, including
+tools that are off, the row shows **Tool limit reached**.
+
+Search by name or expand **Read tools** or **Write tools**. Turn a tool on or
+off and select **Save changes**. Your choice applies to that tool name across
+the workspace. If the same tool can only read on one connection but can write on
+another, it appears under **Write tools**. To finish a review without changing
+any settings, select **Mark all tools as reviewed** if shown.
+
+#### Refresh tools after a server change
+
+In **Tools**, select **Refresh** next to **Search**. Once the request reaches
+a member's connection, ChatGPT fetches the latest tools the next time the
+member uses that connection. New tools follow your **New tools** policy. A tool
+can stay in the admin list even after a member loses access to it.
 
 ### Review content access
 
@@ -331,4 +457,4 @@ For locally configured MCP servers, see [Codex MCP configuration](https://learn.
 - [Install and use plugins](https://learn.chatgpt.com/docs/plugins)
 - [Understand skills and plugins](https://learn.chatgpt.com/docs/skills-and-plugins)
 - [Import and sync plugins from GitHub](https://learn.chatgpt.com/docs/enterprise/plugin-management)
-- Read the [App Security Whitepaper (PDF, June 2026)](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf)
+- Read the [app security whitepaper (PDF, June 2026)](https://cdn.openai.com/business-guides-and-resources/app-security-whitepaper.pdf)

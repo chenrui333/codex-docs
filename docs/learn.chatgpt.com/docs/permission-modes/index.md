@@ -18,14 +18,18 @@ Source: https://learn.chatgpt.com/docs/permission-modes
 Permissions control how ChatGPT (in the desktop app) and Codex (in the CLI or IDE) handle local actions, such as editing files, running commands, and using the internet. The mode you choose sets the boundary
 for what ChatGPT can do on its own and what needs review.
 
-For most work, start with **Ask for approval**. It lets ChatGPT work within the
-current workspace and pauses before reaching beyond that boundary.
+In the ChatGPT desktop app, Codex defaults to **Approve for me** if you haven't
+chosen an approval setting and no workspace approval policy applies to you.
 
 ## Choose a mode
 
-Open the permissions control below the composer and select **Approve for me**
-to send eligible approval requests to automatic review. Check the selected
-mode for the current chat; having a mode available doesn't mean it's selected.
+Open the permissions control below the composer to check or change the mode
+for the current chat.
+
+- Choose **Approve for me** to send eligible requests to
+  [Auto-review](https://learn.chatgpt.com/docs/sandboxing/auto-review). For each request, a separate
+  AI reviewer checks the action against your instructions and workspace policies.
+- Choose **Ask for approval** to review requests yourself.
 
 > Illustration: Interactive permission mode example, initially showing Approve for me selected and Full access enabled.
 
@@ -45,9 +49,9 @@ Two controls work together:
 - **Approvals** determine when ChatGPT pauses before an action or sends the
   request to automatic review.
 
-Changing who reviews a request doesn't expand the sandbox. For example,
-**Approve for me** keeps the same workspace boundary as **Ask for approval**;
-it sends requests to cross that boundary to automatic review.
+With the standard workspace settings, **Approve for me** and **Ask for
+approval** use the same sandbox. If you use a custom permission profile,
+check its file and network rules to see what the agent can access.
 
 Use the permissions control below the composer in the ChatGPT desktop app or
 IDE extension.

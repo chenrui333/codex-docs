@@ -2,8 +2,8 @@
 source_type: 'developers'
 source_area: 'codex_blog'
 source_url: 'https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security'
-source_last_modified: '2026-11-23T20:58:19Z'
-source_etag: 'W/"75f8d78588669e37d2348e16478848e6"'
+source_last_modified: '2026-12-04T02:14:09Z'
+source_etag: 'W/"5624864e62bc4b40cee0405b0b1c101d"'
 ---
 
 # Building security review into your SDLC with Codex Security | OpenAI Developers
@@ -195,7 +195,7 @@ docs/security/
 
 Committing a threat model is a core component of informing how Codex should conduct security reviews. You can initialize a threat model by invoking the threat model skill within Codex and committing it.
 
-Generate a  Threat Model  of this repository that covers entry points and untrusted inputs, sensitive data paths, and privileged actions.
+Generate a Threat Model of this repository that covers entry points and untrusted inputs, sensitive data paths, and privileged actions.
 
 GPT-6.1 SolExtra High
 
@@ -215,7 +215,7 @@ Lastly, don’t forget to revisit the threat model when entry points, trust boun
 
 You can use the `$define-security-policy` skill to generate a seeded security policy within the repository.
 
-Define Security Policy  for the Northstar Bank API. Here are key policies that should be included:
+Define Security Policy for the Northstar Bank API. Here are key policies that should be included:
 Authentication and Authorization:
 - Every non-public endpoint must authenticate the caller.
 - Sessions and tokens must be validated for issuer, audience, signature, expiry, revocation, and intended authentication context.
@@ -342,7 +342,7 @@ For a more interactive experience reviewing PRs or uncommitted changes, you can 
 
 Alternatively, you can prompt Codex within the repository project of Codex by invoking the skill.
 
-Please run a  Security Diff Scan  on the changes in the current branch.
+Please run a Security Diff Scan on the changes in the current branch.
 
 GPT-6.1 SolExtra High
 
@@ -531,7 +531,7 @@ This is extremely useful in preventing vulnerable packages from presenting suppl
 
 Codex Security provides a skill for validating existing third-party vulnerabilities, including Dependabot, for reachability and exploitability. You can invoke the skill directly in the UI or through the CLI.
 
-Use  Triage Finding  to import and triage Dependabot vulnerabilities against this repository.
+Use Triage Finding to import and triage Dependabot vulnerabilities against this repository.
 
 GPT-6.1 SolExtra High
 

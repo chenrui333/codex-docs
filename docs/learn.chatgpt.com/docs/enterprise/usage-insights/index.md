@@ -5,13 +5,13 @@ source_url: 'https://learn.chatgpt.com/docs/enterprise/usage-insights'
 source_kind: 'learn_markdown'
 ---
 
-# Usage Insights for ChatGPT Work in Codex
+# Usage insights for ChatGPT and Codex
 
 Source: https://learn.chatgpt.com/docs/enterprise/usage-insights
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Insights in the Admin Console helps you understand what teams use ChatGPT Work and Codex for and where credits are spent. Open a category in the workspace overview to see its tasks and usage. Check the scope shown in each view before comparing results.
+Insights in the Admin Console helps you understand what teams use ChatGPT and Codex for and where credits are spent. Open a category in the workspace overview to see its tasks and usage. Check the scope shown in each view before comparing results.
 
 Use these views to identify workflows to assess with the people responsible for them. Pair usage and spend with team records to understand whether the work takes less effort, meets quality standards, or produces better results.
 
@@ -19,7 +19,7 @@ Use these views to identify workflows to assess with the people responsible for 
 
 ## Analytics views
 
-The [Admin Console](https://admin.openai.com) includes analytics for ChatGPT Work and Codex. Usage shows activity and consumption. Insights groups usage into categories and tasks. For engineering work, Code review shows review activity and findings.
+The [Admin Console](https://admin.openai.com) includes analytics for ChatGPT and Codex. Usage shows activity and consumption. Insights groups usage into categories and tasks. For engineering work, Code review shows review activity and findings.
 
 ![Insights Use cases table with category metrics](<https://developers.openai.com/images/codex/work-codex-analytics/use-case-table.webp>)
 
@@ -65,9 +65,9 @@ Open a category's details to see its tasks and usage breakdowns in a drawer on t
 
 Review the tasks in the category and the credits used by each one. The model, reasoning, and speed breakdowns show each option's share of credits within the selected category or task. If consumption changes, ask the team whether the work or these settings changed.
 
-Where available, review plugin and skill invocations for the category or task. These counts include activity across ChatGPT Work and Codex within the selected dates and filters. Invocations aren't the same as messages or completed tasks.
+Where available, review plugin and skill invocations for the category or task. These counts include activity across ChatGPT and Codex within the selected dates and filters. Invocations aren't the same as messages or completed tasks.
 
-Keep estimates labeled as estimates when you share a finding. Plugin and skill credit allocations can overlap, so don't add those views together to calculate total investment. For more on interpreting credits and billing impact, see [ChatGPT Work usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost).
+Keep estimates labeled as estimates when you share a finding. Plugin and skill credit allocations can overlap, so don't add those views together to calculate total investment. For more on interpreting credits and billing impact, see [ChatGPT usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost).
 
 ## Code review
 
@@ -83,7 +83,7 @@ A zero count can reflect no activity or a gap in reporting. Check the date range
 
 ## Assessing value
 
-Choose a workflow your team uses in ChatGPT Work or Codex. Agree with the business owner on the result to improve and how you'll measure it. Review Insights alongside team records, such as account briefs, inventory plans, or pull requests. Include the people doing the work in the assessment.
+Choose a workflow your team uses in ChatGPT or Codex. Agree with the business owner on the result to improve and how you'll measure it. Review Insights alongside team records, such as account briefs, inventory plans, or pull requests. Include the people doing the work in the assessment.
 
 Use a consistent reporting period and check any sampling notice. Categories can include several workflows, and activity counts don't measure completed work. The examples below show how to investigate value using both usage data and evidence from the workflow.
 
@@ -130,7 +130,7 @@ Choose one bounded change, such as replacing a deprecated API across a package. 
 
 ### Account research
 
-Is ChatGPT Work helping sellers prepare accurate account briefs with less effort?
+Is ChatGPT helping sellers prepare accurate account briefs with less effort?
 
 Choose a sales team that prepares briefs regularly. Agree what each brief should include, such as account history, current priorities, and questions for the customer.
 
@@ -143,7 +143,7 @@ Choose a sales team that prepares briefs regularly. Agree what each brief should
 
 ### Inventory planning
 
-Is ChatGPT Work helping the team prepare reliable inventory plans with less manual work?
+Is ChatGPT helping the team prepare reliable inventory plans with less manual work?
 
 Choose a recurring planning cycle, such as stock for an event. Agree which products and locations are in scope and which sales and stock records the team will use.
 
@@ -158,6 +158,6 @@ Choose a recurring planning cycle, such as stock for an event. Agree which produ
 
 To assess ROI, compare the value of the improvement with the costs of AI, setup, training, and ongoing support. Include time spent reviewing and correcting the work. Time saved isn't automatically a cash saving; check how the team uses that capacity.
 
-Before raising usage limits, review current limits, consumption, and the work that needs more capacity. Credits consumed aren't automatically an additional invoice charge. See [ChatGPT Work usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost).
+Before raising usage limits, review current limits, consumption, and the work that needs more capacity. Credits consumed aren't automatically an additional invoice charge. See [ChatGPT usage and cost](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost).
 
-Usage insights are one part of understanding the return on your investment in ChatGPT Work and Codex. They show usage and credit consumption within the selected scope. The teams doing the work can explain what changed, whether results improved, and what that improvement is worth. Use both to decide which workflows to expand and where the team needs more support.
+Usage insights are one part of understanding the return on your investment in ChatGPT and Codex. They show usage and credit consumption within the selected scope. The teams doing the work can explain what changed, whether results improved, and what that improvement is worth. Use both to decide which workflows to expand and where the team needs more support.

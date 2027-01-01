@@ -25,6 +25,8 @@ In the ChatGPT desktop app on macOS and Windows, a pet can float above other
 app windows. Use the controls below it to start a chat by typing or speaking,
 and follow activity while you work in other apps.
 
+Your organization can [disable desktop pets or just custom pet creation](https://learn.chatgpt.com/docs/enterprise/managed-configuration#disable-codex-feature-surfaces).
+
 ### Choose and wake a pet
 
 1. Open the profile menu at the bottom of the app and select **Pets**. You can
@@ -138,7 +140,7 @@ If Pets are available for your account and workspace, open **Settings >
 Personalization > Pet > Select pet**. Choose a built-in pet, or choose
 **Default** to use ChatGPT without a pet.
 
-A web pet appears inside supported ChatGPT Work chats. It doesn't provide the
+A web pet appears in supported ChatGPT conversations. It doesn't provide the
 desktop app's floating overlay, activity tray, or `/pet` command.
 
 ### Upload a custom pet

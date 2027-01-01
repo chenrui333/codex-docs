@@ -7,13 +7,13 @@ codex_cli_versions: ["0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# ChatGPT Work cloud security
+# ChatGPT cloud security
 
 Source: https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-ChatGPT Work is part of your existing ChatGPT workspace and follows its
+Cloud tasks in ChatGPT follow your workspace’s
 applicable privacy, security, and data-handling policies. For Business,
 Enterprise, and Edu workspaces, existing protections include encryption in
 transit and at rest, and OpenAI doesn't use business data to train its models by
@@ -28,7 +28,7 @@ organization enables.
 
 Capabilities and controls depend on the workspace plan, rollout, configuration,
 and connected integration. For the broader execution model, see the
-[ChatGPT Work Overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview).
+[ChatGPT task overview](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview).
 
 ## Security at a glance
 
@@ -49,7 +49,7 @@ and connected integration. For the broader execution model, see the
 With local computer access enabled, Work Cloud can call approved tools on an
 online, connected computer. If a new turn uses a cloud container while the
 computer is offline, the container uses its own execution requirements and
-cannot reach the computer's files or tools. See [Continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices).
+cannot reach the computer's files or tools. See [Continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices).
 
 The user's device sits within the organization's own IT-managed trust boundary, outside OpenAI-operated systems. Cloud execution remains in the OpenAI-managed environment. A synced task can separately use approved local tools through a connected computer, subject to its permissions.
 
@@ -161,13 +161,13 @@ For a Work task to use the cloud browser in an Enterprise workspace,
 the user needs both Work access and cloud browser access. See
 [Using cloud browser in ChatGPT](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt).
 
-Also review **Allow computer use** under **Admin Console** > **Permissions** > **Workspace default** > **Workspace capabilities** > **Let agents use cloud computers**. This control also applies to ChatGPT Work. **Use password manager** is a separate permission directly under **Workspace capabilities**, outside the **Let agents use cloud computers** group. It governs password-manager access in the local in-app browser and cloud browser.
+Also review **Allow computer use** under **Admin Console** > **Permissions** > **Workspace default** > **Workspace capabilities** > **Let agents use cloud computers**. This control also applies to ChatGPT. **Use password manager** is a separate permission directly under **Workspace capabilities**, outside the **Let agents use cloud computers** group. It governs password-manager access in the local in-app browser and cloud browser.
 
 ### Code and shell networking
 
 Public internet access for code or shell execution follows its own network
 policy. When public internet access is off, network destinations required for
-ChatGPT Work can remain reachable through a managed destination allowlist.
+ChatGPT can remain reachable through a managed destination allowlist.
 
 The allowlist governs network destinations, not shell commands. Disabling
 public internet access for code or shell execution doesn't, by itself, disable
@@ -207,7 +207,7 @@ Eligible Enterprise and Edu workspaces can use Enterprise Key Management for sup
 
 For current regional availability, supported content, and processing coverage, consult the Help Center’s [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). Review connected services separately before rollout.
 
-OpenAI API [Zero Data Retention](https://developers.openai.com/api/docs/guides/your-data#zero-data-retention) is an API-specific control and doesn't define retention for ChatGPT Work.
+OpenAI API [Zero Data Retention](https://developers.openai.com/api/docs/guides/your-data#zero-data-retention) is an API-specific control and doesn't define retention for ChatGPT.
 
 ## Administrator access controls
 
@@ -223,7 +223,7 @@ Review each control in the context where it applies:
 
 - **Cloud execution policy.** Work Cloud manages its own execution environment under existing Work Cloud policies. The local environment's managed execution policy does not carry over. Desktop browser site rules do not become cloud-browser restrictions.
 
-Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. See the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the field list and execution scope.
+Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. See the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the field list and execution scope.
 
 Review the controls that apply to each part of a cloud task:
 
@@ -251,6 +251,9 @@ Supported compliance endpoints can provide access to eligible Library files.
 Coverage depends on the event and the system where it occurs. Don't assume
 every shell command, browser interaction, app invocation, file operation, or
 approval appears in a customer-visible compliance export.
+
+For supported cloud-agent executions, [verify your first agent trace](https://learn.chatgpt.com/docs/enterprise/compliance-api#verify-your-first-agent-trace)
+and compare the exported spans with the actions performed.
 
 Endpoint monitoring can observe the ChatGPT client or network traffic on managed
 devices, but can't inspect actions inside the hosted execution environment. Use

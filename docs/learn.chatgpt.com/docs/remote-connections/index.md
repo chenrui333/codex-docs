@@ -26,7 +26,7 @@ permissions, plugins, Computer Use, browser setup, and local tools.
 ## Local computer access with Work Cloud and Remote connections
 
 To continue a Work conversation on desktop, mobile, or web, follow
-[Continue Work across devices](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices). Work Cloud can use approved local
+[Continue a chat across devices](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices). Work Cloud can use approved local
 resources through a connected computer. The instructions below cover connecting
 to a desktop host from Codex or opening a project on an SSH host.
 
@@ -208,6 +208,9 @@ remote access and control another device at the same time.
 In the ChatGPT desktop app, add remote projects from an SSH host and run chats
 against the remote filesystem and shell. Remote project chats run commands,
 read files, and write changes on the remote host.
+
+For an AWS setup with no public IP address or inbound SSH rule, follow
+[Set up a dev box](https://learn.chatgpt.com/docs/environments/dev-box).
 
 Keep the remote host configured with the same security expectations you use for
 normal SSH access: trusted keys, least-privilege accounts, and no

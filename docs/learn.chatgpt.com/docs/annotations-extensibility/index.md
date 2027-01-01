@@ -19,7 +19,7 @@ In ChatGPT Enterprise and Edu workspaces, an admin must allow **Site
   annotation customizations** through workspace policy.
 
 [Browser annotations](https://learn.chatgpt.com/docs/browser?surface=app#app-comment-on-the-page) work on your site without any code changes.
-People can select part of a page, add a comment, and send it in Context to Codex or ChatGPT Work.
+People can select part of a page, add a comment, and send it in Context to Codex or ChatGPT.
 
 As a developer, you can use the Browser Annotation API to provide context or controls specific to your application. For
 example, you can attach previews for component variants in a design system preview for developers to know how to update the components on a website.

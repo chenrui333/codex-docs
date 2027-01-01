@@ -23,6 +23,54 @@ To call your dot, open its conversation and select the phone button. In the desk
 
 > Illustration: An example voice call with a dot alongside chat messages preparing a product launch review and identifying open decisions.
 
+## Use your dot on Apple Watch
+
+Use watchOS 26 or later and the latest ChatGPT app on your paired iPhone. Only your dot is available on Apple Watch.
+
+You need Plus, Pro, or Business and must be 18 or older in a [supported region](https://learn.chatgpt.com/docs/dots#access). Advanced Account Security and workspaces requiring single sign-on aren’t supported.
+
+### Set up your watch
+
+1. Sign in to ChatGPT on your iPhone and set up your dot.
+2. In the iPhone **Watch** app, go to **My Watch** > **Available Apps**. Tap **Install** next to ChatGPT if needed.
+3. In ChatGPT on your watch, tap **Sign in with iPhone**. Approve the request in ChatGPT on your iPhone, then choose a workspace on your watch if prompted.
+
+If your watch asks for extra verification, complete it on your iPhone and sign in again on your watch.
+
+Tap the chat button to read messages. Tap the microphone and speak. Tap Send to send your message or Cancel to discard it. To call, tap the phone button if available.
+
+### Add your dot to your watch face
+
+Add one or more shortcuts (complications) to a supported watch face.
+
+> Illustration: Infograph shows Alfred, Call, and Message in three corners. X-Large shows Alfred below the time.
+
+1. Touch and hold the watch face, tap **Edit**, then swipe left to **Complications**.
+2. Tap a slot and turn the Digital Crown to find **ChatGPT**. Choose **Open Chat**, **Start Dictation**, or **Call Dot**.
+3. Press the Digital Crown to save, then tap the watch face.
+
+On faces with labels, **Start Dictation** appears as **Message**. Dictation works even when calls are unavailable.
+
+### Notifications
+
+Your watch works over Wi-Fi or cellular. For alerts, keep your iPhone online. Notifications usually go to your unlocked watch when your iPhone is locked or asleep. Manage alerts in **Watch** > **My Watch** > **Notifications**.
+
+## Email your dot
+
+If email is available, forward a thread to your dot and ask, “Can you get rolling on a draft proposal based on what we agreed to here?” You don’t need to connect Gmail or Outlook. Giving your dot an address doesn’t give it access to the rest of your inbox.
+
+1. In a desktop browser or the ChatGPT desktop app, open your dot’s profile and select **Email**. If you don’t see it, check **Customize** > **Contact info**.
+2. Choose a handle or review the address your workspace assigns. Check the full address (`@dotmail.com` or a workspace subdomain such as `@acme.dotmail.com`) before you select **Connect email**. You can’t change it later.
+3. From the address you use for ChatGPT, send your dot a request or reply to its welcome email. Only you can give your dot tasks by email.
+
+On eligible ChatGPT Plus, Pro, and Business accounts, your dot can receive emails and replies from other people. This capability rolls out separately from address setup, so you may not have it yet. For example, ask your dot to get an updated quote from a vendor and summarize the reply. Your dot needs your permission to contact the vendor.
+
+With the updated Enterprise email experience, only your messages reach your dot, and it sends email only to you from its own address, even if you include other people in **To** or **Cc**. Forward other people’s replies to your dot and tell it what to do.
+
+On Plus, Pro, and Business, if your dot can email other people, it may reply to you and a teammate you include in **To** or **Cc**. Workspace settings can limit who your dot can email. If your dot can’t receive email from others yet, forward their replies yourself.
+
+To keep the whole exchange private, forward the thread to your dot alone. Other recipients you include still receive your original message, even if your dot replies only to you.
+
 <a id="slack"></a>
 
 ## Slack
@@ -36,6 +84,24 @@ Tell your dot where you want different updates. For example, keep routine progre
 For monitoring, specify which channels to check, what to watch for, and when to notify you. Ask your dot to confirm the recurring task. Adding it to a channel doesn't establish a monitoring schedule.
 
 > Illustration: An example Slack direct message and reply thread: Alex forwards a launch plan. The next morning, the dot flags a schedule risk, and Alex reviews a draft follow-up in a thread.
+
+## Use your dot from the Mac menu bar
+
+On macOS 26 or later, you can message your primary dot without switching apps.
+
+1. In the ChatGPT desktop app, select your primary dot’s avatar, then choose **Customize** > **Menu bar**.
+2. Turn on **Show in menu bar**.
+3. In the menu bar, select the icon shaped like your dot and type a message. To call instead, select the phone button if it’s available.
+
+> Illustration: In the Mac menu bar, Alfred’s triangular icon changes to an upward chevron when selected. The compact panel opens below it with a “Send a message” field and a phone button when calling is available.
+
+Closing the panel doesn’t end the call. Reopen it from the menu bar, then select **End call**.
+
+If the menu bar is full and you can’t see your dot’s icon, switch to another app and press <kbd>Command</kbd>+<kbd>&nbsp;.&nbsp;</kbd> to open the panel at the top center of your screen.
+
+If the shortcut doesn’t work, check **Open your dot** under **Settings** > **Keyboard shortcuts** > **Dots**. The shortcut for sharing a window with your dot is separate. Change it under **Settings** > **Appshots**.
+
+If your dot disappears from the menu bar after you open Mini, turn **Show in menu bar** back on in your dot’s settings.
 
 ## Reply and share on iOS
 

@@ -41,7 +41,9 @@ Configure [Models settings](https://help.openai.com/en/articles/8411955) for you
 workspace before granting access. Workspace owners and admins can
 configure separate starting defaults for Chat and for Work and Codex. Where
 supported, choose a starting model, reasoning level, speed, and new-chat
-behavior for Chat, Work, and local Codex surfaces.
+behavior. Members with the combined ChatGPT picker see the model and effort
+options available to them in the message box. Workspace controls for Work
+still govern access to its tools.
 
 Treat these choices as defaults, not permissions. Available models still depend
 on the member's seat, role, workspace or API identity, enforced workspace
@@ -57,7 +59,7 @@ isn't a starting default and can't override workspace or product availability.
 
 ## Set reasoning and speed limits
 
-For ChatGPT Work and Codex, Enterprise admins can set a maximum reasoning
+For Work and Codex, Enterprise admins can set a maximum reasoning
 level and speed for each supported model. A starting default chooses where a
 member begins. A maximum limits the reasoning levels and speeds the member
 can select without requiring you to disable access to that model.
@@ -66,7 +68,7 @@ Choose limits for the workspace or a custom role based on the work those
 members need to do. For example, you might keep a model available for everyday
 work with lower limits and allow a research role to use higher settings.
 Reasoning level and speed affect consumption. For current availability and
-usage guidance, see [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
+usage guidance, see [usage and availability for ChatGPT and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex).
 
 To configure the limits:
 
@@ -81,16 +83,38 @@ which model, reasoning, and speed options are available. If the result differs
 from the intended configuration, confirm the member's assigned roles and the
 client's support for these controls before making further changes.
 
+## Admin preview for ChatGPT Enterprise models
+
+During admin preview, you can let selected roles try a model before launch.
+**Preview** controls who can use it during the preview. **Launch** controls
+who gets access when the preview ends.
+
+Starting with GPT-6.3 Astra, the preview period and default launch access
+depend on the model family.
+
+| Release                           | Standard preview | Who gets access at launch if you make no changes             |
+| --------------------------------- | ---------------- | ------------------------------------------------------------ |
+| New version of an existing family | One week         | Only roles with access to any earlier version in that family |
+| First model in a new family       | Two weeks        | All roles                                                    |
+
+For example, a role with access to GPT-6.2 Astra automatically gets GPT-6.3
+Astra when the preview ends. A role with access only to Sol doesn't.
+
 ## Save Preview and Launch access
 
-Where separate Preview and Launch access settings are visible and editable,
-select **Save changes** to save your choices.
+To keep a model off for a role in ChatGPT Enterprise, turn off **Launch**
+for that role before the preview ends, even if you skipped the preview.
 
-If **Sync preview and launch access** is available and editable, turn it on to
-copy your Preview choices to Launch when you save. Sync runs when you save;
-it doesn't continuously update Launch access. Turning optional Sync off and
-saving keeps the latest saved Launch choices unless you also edit them. You
-can edit and save Launch choices separately with Sync off.
+1. Open **Admin Console** > **Workspace settings** > **Models**.
+2. Select the workspace default or the role you want to configure.
+3. Where you can edit both settings, choose **Preview** and **Launch** access
+   for the model. If you want different settings, turn off **Sync preview and
+   launch access** before editing **Launch**.
+4. Select **Save changes**.
+
+When available, **Sync preview and launch access** copies your Preview
+choices to Launch each time you save with sync on. Turning sync off and
+saving keeps your last saved Launch choices unless you edit them.
 
 After a successful save, reopen the access settings to verify the saved choices.
 If the page reports that it couldn't save all changes, some changes may
@@ -101,7 +125,7 @@ remaining changes.
 
 Both models are off by default at launch. To give members access, enable the
 models in your [workspace model settings](https://help.openai.com/en/articles/8411955).
-Members also need access to ChatGPT Work or Codex to select a model there.
+Members also need the corresponding Work or Codex permissions.
 Eligible workspaces can separately enable
 [Ultrafast](https://learn.chatgpt.com/docs/agent-configuration/speed#gpt-62-speed-options).
 
@@ -115,10 +139,10 @@ doesn't override workspace controls.
 
 ## GPT-6.1 Sol in Enterprise
 
-GPT-6.1 Sol has its own planned rollout. The plan keeps it off by default in
-Enterprise and Edu until an administrator enables it.
+GPT-6.1 Sol is off by default in Enterprise and Edu until an administrator
+enables it.
 Check your [workspace model settings](https://help.openai.com/en/articles/8411955)
-and the [Codex model rollout](https://learn.chatgpt.com/docs/models#gpt-61-sol) before changing a
+and [model availability](https://learn.chatgpt.com/docs/pricing#feature-availability) before changing a
 workspace default. Choosing a model in local configuration doesn't grant access.
 
 ## GPT-6 Astra in Enterprise
@@ -127,8 +151,7 @@ Astra is off by default at launch in eligible ChatGPT Enterprise and Edu
 workspaces. A workspace owner must enable access through workspace model
 settings. Access does not automatically turn on after two weeks.
 Existing Early Model Access settings do not grant access to Astra.
-Workspace owners can enable Astra for the workspace or specific roles across
-Chat, Work, and Codex. Existing product eligibility still applies. Review your
+Workspace owners can enable Astra for the workspace or for specific roles. Existing product eligibility still applies. Review your
 [workspace model settings](https://help.openai.com/en/articles/8411955) and
 confirm availability on each client your users rely on.
 
@@ -146,13 +169,12 @@ model or changing local configuration doesn't grant access by itself.
 
 ## Prepare for the GPT-5.5 retirement
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). The OpenAI API and Codex sessions authenticated with an API
 key aren't affected.
 
-Review Codex workspace defaults and choose an available replacement. Choose
-`gpt-6.1-sol` (GPT-6.1 Sol) once an administrator has enabled it for the
-affected users. Replace `gpt-5.5` in workspace defaults,
+For Codex workspace defaults, choose GPT-6.2 Sol (`gpt-6.2-sol`) if an
+administrator has enabled it for the affected users. Replace `gpt-5.5` in workspace defaults,
 saved model settings, managed configurations, custom agents, and scheduled
 tasks. Check scripts and commands that explicitly select `gpt-5.5` too.
 

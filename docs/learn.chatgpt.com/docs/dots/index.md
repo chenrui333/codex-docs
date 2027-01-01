@@ -131,41 +131,15 @@ and their signed-in browser sessions.
 
 ### Signing in to websites
 
-Your dot uses the same private browser sign-in flow as ChatGPT Work. When a website needs a login, it can send you a sign-in request. Open the request to enter your credentials and any requested verification in a private form. Your credentials go to the browser outside the conversation. You can also select **Take over to sign in** to complete the steps on the website yourself, then select **Done** when you’ve finished.
-
-<DotWebsiteSignIn
-  client:load
-  copy={{
-    label:
-      "Two illustrative views of website sign-in: Alfred requests access to a saved venue proposal, then a private sign-in form offers optional saving and browser takeover.",
-    requestStep: "1. Open the sign-in request",
-    formStep: "2. Sign in privately",
-    name: "Alfred",
-    request:
-      "Sign in to your venue account so I can review the saved proposal.",
-    domain: "venues.example.com",
-    title: "Sign in to venues.example.com",
-    description: "Enter your login details to continue.",
-    help: "Learn more",
-    fields: [{ label: "Email address" }, { label: "Password", password: true }],
-    saveLabel: "Save to Passwords",
-    takeoverLabel: "Take over to sign in",
-    skipLabel: "Not now",
-    submitLabel: "Sign in",
-  }}
-/>
-
-The cloud browser has its own sessions, separate from the browser on your computer. Once you sign in, your dot can use that session for later work until you sign out or the website requires another login. When available, **Save to Passwords** lets you optionally save the login. Using a saved login for a new sign-in requires your confirmation. See [website sign-in](https://learn.chatgpt.com/docs/dots/computers-and-apps#sign-in-to-a-website).
-
-Some websites block cloud browsers or require extra verification. You can ask your dot to try a connected computer instead. This may create a separate task on that computer; it doesn’t transfer the cloud browser’s session.
+When your dot needs to sign in to a website, it sends you a request. You can [sign in with 1Password or enter your credentials securely](https://learn.chatgpt.com/docs/browser?surface=web#web-sign-in-to-a-website).
 
 ### Tasks and conversations
 
-Your dot can use background agents, start new cloud threads, and create Work or Codex tasks on a connected computer. It can also continue existing local Codex tasks. For cloud coding work that needs your repository and setup, it can use a Codex cloud environment you’ve created.
+Your dot can use background agents, start new cloud threads, and create ChatGPT or Codex tasks on a connected computer. It can also continue existing local Codex tasks. For cloud coding work that needs your repository and setup, it can use a Codex cloud environment you’ve created.
 
 Cloud threads appear as separate conversations in the desktop, web, and mobile apps, where you can review results and give further instructions. Local Codex tasks appear on the connected computer. You can keep talking to your dot while these tasks run.
 
-In the desktop app, open your dot’s profile and select **Activity**, then open a task to inspect its progress, results, or requests for input. Your dot can check results and send follow-up instructions to tasks it created. See [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory#assigned-work) for where tasks run and how to continue them.
+[Activity](https://learn.chatgpt.com/docs/dots/controls#review-work) shows recent progress and requests for input across your dot’s work. Open the original task to review its files and results. Your dot can check results and send follow-up instructions to tasks it created. See [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory#assigned-work) for where tasks run and how to continue them.
 
 Connecting your computer lets your dot work with its tasks and files. It doesn't give your dot access to every conversation in every app.
 
@@ -175,16 +149,15 @@ Built-in safeguards, your existing ChatGPT app permissions, and automatic approv
 
 You can add instructions for how you want your dot to work, such as asking it to show you drafts before sending them. Custom rules are optional controls for more specific ongoing boundaries. Neither instructions nor custom rules override built-in safety requirements. See [Control your dot](https://learn.chatgpt.com/docs/dots/controls).
 
-## How dots compare with ChatGPT Work and Codex
+<a id="how-dots-compare-with-chatgpt-work-and-codex"></a>
 
-Here's how dots compare with ChatGPT Work and Codex, and how they can work together.
+## When to use ChatGPT, Codex, or a dot
 
-| Experience   | When to use it                                                                                                                                                                                                                           |
-| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Chat         | When you want an answer, an explanation, ideas, or help drafting something in conversation.                                                                                                                                              |
-| ChatGPT Work | When you have a task to delegate, such as research, analysis, or creating a file, either now or on a schedule.                                                                                                                           |
-| Codex        | When you want to build, debug, test, or review software and work directly with code and developer tools.                                                                                                                                 |
-| Your dot     | When you want an agent to keep track of an ongoing responsibility, figure out next steps as things change, and follow up between conversations. It can keep you updated in ChatGPT or Slack and delegate tasks to ChatGPT Work or Codex. |
+| Experience | When to use it                                                                                                                                                                                                                      |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ChatGPT    | Use **Instant** for a quick answer. Choose a higher thinking effort for research, analysis, or creating a file.                                                                                                                     |
+| Codex      | When you want to build, debug, test, or review software and work directly with code and developer tools.                                                                                                                            |
+| Your dot   | When you want an agent to keep track of an ongoing responsibility, figure out next steps as things change, and follow up between conversations. It can keep you updated in ChatGPT or Slack and delegate tasks to ChatGPT or Codex. |
 
 <a id="what-could-you-do-with-yours"></a>
 
@@ -229,9 +202,9 @@ Tell your dot what to keep current and which changes deserve your attention. It 
 
 When priorities change, tell your dot what to change in the work already underway.
 
-Ask your dot what it's working on and what needs your input. In the desktop app, open its profile and use **Activity** to review delegated tasks. Ask it to list recurring work and confirm what's scheduled.
+Open [Activity](https://learn.chatgpt.com/docs/dots/controls#review-work) to catch up on your dot’s one-off tasks and ongoing work. You can also ask your dot what it’s working on, what needs your input, and what’s scheduled.
 
-Use **Pause** to stop your dot’s current main task. Stop delegated tasks in **Activity** and cancel recurring tasks in **Scheduled** separately. Ending a voice call doesn’t necessarily stop assigned work. See [Stop work](https://learn.chatgpt.com/docs/dots/controls#stop-work).
+Use **Pause** to stop your dot’s current main task. Stop delegated work in the original task and cancel recurring tasks in **Scheduled** separately. Ending a voice call doesn’t necessarily stop assigned work. See [Stop work](https://learn.chatgpt.com/docs/dots/controls#stop-work).
 
 Review important results and their sources. Your dot can make mistakes, and stopping a task doesn't undo actions it has already completed.
 
@@ -249,17 +222,21 @@ Give your dot access to the relevant sources and tell it what to keep track of. 
 
 **For workspace admins:** See [Set up dots for work](https://learn.chatgpt.com/docs/enterprise/dots-admin-guide) for workspace setup, permissions, and security and governance guidance.
 
-Access depends on your plan, region, and workspace settings. Dots are rolling out gradually to select Plus users and Business Premium accounts.
+Access depends on your plan, region, and workspace settings.
 
-- **Pro 100, Pro 200, and Pro 500:** Available to users aged 18 and older outside the European Economic Area, United Kingdom, and Switzerland.
-- **Plus:** Rolling out to select users aged 18 and older outside the European Economic Area, United Kingdom, and Switzerland.
+- **Pro 100, Pro 200, and Pro 500:** Available to users aged 18 and older in supported ChatGPT regions, including the European Economic Area, United Kingdom, and Switzerland.
+- **Plus:** Rolling out gradually to users aged 18 and older in supported ChatGPT regions, including the European Economic Area, United Kingdom, and Switzerland. Eligible accounts may not have access yet.
 - **Business Premium:** Available in supported ChatGPT regions, subject to workspace eligibility.
 - **Business Standard:** Dots are available to eligible ChatGPT Business Standard members in supported regions. Each member can create one personal dot in their Business workspace. Usage limits apply.
 - **Enterprise, Edu, and Healthcare:** Generally available in eligible workspaces. For current workspace eligibility and regional availability, see [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) and [Data residency and inference residency for ChatGPT](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt). During the admin preview, your admin can enable access for your role. Starting November 18, 2026, access is on by default unless your workspace opts out.
 
-For Pro and Business Premium, conversations with your dot don’t count toward your ChatGPT usage limits. Tasks your dot starts or manages in Work or Codex count toward those products’ usage limits as usual. Your plan includes an allowance for deeper work. For Enterprise pricing and delegated task charges, see [Enterprise preview and billing](https://learn.chatgpt.com/docs/enterprise/dots-admin-guide#enterprise-preview-and-billing).
+For Pro and Business Premium, conversations with your dot don’t count toward your ChatGPT usage limits. Tasks your dot starts or manages in ChatGPT or Codex count toward those products’ usage limits as usual. Your plan includes an allowance for deeper work. For Enterprise pricing and delegated task charges, see [Enterprise preview and billing](https://learn.chatgpt.com/docs/enterprise/dots-admin-guide#enterprise-preview-and-billing).
 
 You can create your dot in the ChatGPT mobile app, desktop app, or a desktop browser. Use the latest version of the mobile app for mobile setup. Mobile web is not supported.
+
+<a id="take-meeting-notes-with-your-dot"></a>
+<a id="try-it-in-your-next-meeting"></a>
+<a id="whats-next"></a>
 
 ## Reference
 
@@ -267,6 +244,7 @@ You can create your dot in the ChatGPT mobile app, desktop app, or a desktop bro
 | ---------------------------------------------------- | ---------------------------------------------------------------- |
 | [Getting started](https://learn.chatgpt.com/docs/dots/getting-started)       | Setup, your first conversation, and assigning work.              |
 | [Messaging](https://learn.chatgpt.com/docs/dots/channels)                    | ChatGPT, calls, texting, and Slack.                              |
+| [Meetings](https://learn.chatgpt.com/docs/dots/meetings)                     | Take notes, ask questions privately, and follow up.              |
 | [Tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory)     | Assigned work, recurring tasks, context, and proactive research. |
 | [Computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps) | Cloud work, local access, plugins, and website sign-in.          |
 | [Controls](https://learn.chatgpt.com/docs/dots/controls)                     | Review activity, manage permissions, and stop work.              |

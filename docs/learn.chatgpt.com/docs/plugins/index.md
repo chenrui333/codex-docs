@@ -22,11 +22,9 @@ surfaces.
 
 [Watch: Plugins in ChatGPT](https://www.youtube.com/watch?v=pKwRNdDtai0)
 
-Plugins work in Chat and Work across ChatGPT on the web, desktop, and mobile,
+Plugins are available in ChatGPT on the web, desktop, and mobile,
 and in Codex in the ChatGPT desktop app. Codex CLI also has a plugin browser
 for Codex environments. The IDE extension doesn't support plugins.
-
-On mobile, you can use plugins available to your account in Chat or Work.
 
 **For workspace admins:** See [Workspace connections](https://learn.chatgpt.com/docs/enterprise/shared-connections) to configure company-managed app accounts and control who can use them. The authentication method determines which external identity and permissions a request uses.
 
@@ -41,7 +39,7 @@ available on mobile.
 <ContentModeSwitch group="codex-surface" id="app">
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
-can use plugins in Chat or Work in ChatGPT, or in Codex. Installed plugins can
+can use plugins in ChatGPT or Codex. Installed plugins can
 add skills and MCP tools to new chats.
 
 </ContentModeSwitch>
@@ -49,7 +47,7 @@ add skills and MCP tools to new chats.
 <ContentModeSwitch group="codex-surface" id="web">
 
 Open the **Plugins** tab to browse and install plugins. After installation, you
-can use plugins in Chat or Work. A plugin can prompt you to connect an external
+can use them in your chats. A plugin can prompt you to connect an external
 service before its tools become available.
 
 </ContentModeSwitch>
@@ -81,6 +79,7 @@ Extend what ChatGPT and Codex can do, for example:
 - Install the Google Drive plugin to work across Drive, Docs, Sheets, and
   Slides.
 - Install the Slack plugin to summarize channels or draft replies.
+- Use Capture in the desktop app to [get a visual demo of your code](https://learn.chatgpt.com/docs/code-review?surface=app#app-show-a-visual-change-with-capture).
 - Use the SVG & 3D Design plugin to [create editable SVG graphics and 3D scenes](https://learn.chatgpt.com/guides/svg-3d-design).
 
 A plugin can contain one or more of these parts:
@@ -95,7 +94,7 @@ A plugin can contain one or more of these parts:
 - **Browser extensions:** browser capabilities that a plugin needs for its
   workflow.
 - **Hooks:** commands that run at configured lifecycle points in the Codex
-  runtime. Plugin hooks are not supported in cloud-orchestrated ChatGPT Work.
+  runtime. Plugin hooks are not supported in ChatGPT tasks coordinated in the cloud.
   Synced Work supports only admin-defined MCP hooks configured in Agent Security;
   see [Work thread sync compatibility](https://learn.chatgpt.com/docs/enterprise/cloud-local-access#check-compatibility-and-data-requirements).
   Hook scripts must be available in the execution environment; installing a
@@ -112,6 +111,39 @@ If you are building an integration, start with
 [Build an MCP server](https://developers.openai.com/plugins/build/mcp-server).
 If the plugin needs custom UI, use the
 [optional UI guide](https://developers.openai.com/plugins/build/chatgpt-ui).
+
+## Check a plugin in an existing Codex Cloud chat
+
+Ask Codex in the current chat, “Which plugin tools are available here?”
+You can also ask about a specific task, such as “Can you search Google Drive
+in this chat? Don't run a search.”
+
+Local and Cloud chats share the public plugin catalog. Codex Cloud can use
+supported plugins installed and enabled for your account in the current workspace.
+
+If Codex doesn't list a tool you need, look for the plugin that provides it.
+
+1. On the web or in the ChatGPT desktop app, open the **Plugins** tab in the
+   same workspace, even if the chat doesn't show **Sources**. Check
+   **Installed** or browse the tab labeled with your workspace's name.
+2. If you need to install the plugin, open its details and select the plus
+   button. Connect the service when prompted.
+3. Repeat your question in the same chat. If the new tools or skills are still missing,
+   try a new Cloud chat. Return to the original chat to continue working
+   with its files.
+
+**Desktop only** means you need the ChatGPT desktop app. Opening a Cloud chat
+there doesn't give the cloud environment access to plugins installed only on
+your computer or to your local files, credentials, or desktop tools.
+
+If a plugin is missing or a tool can't complete the task, review these settings.
+
+- If the plugin appears under **Installed**, check that it's enabled.
+- If your workspace blocks the plugin
+  or action, ask your admin to review [plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors).
+- Even if Codex lists the tool, check that the connected account has permission
+  to perform the task.
+- For tools that run in the cloud, check the [cloud environment's permissions](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#review-permissions-for-the-computer-or-cloud-environment).
 
 ## Use and install plugins
 
@@ -206,10 +238,9 @@ access requirements.
 ### Use Apple Messages from Codex
 
 The Apple Messages plugin is available on all plans in the ChatGPT desktop app
-for macOS. In Codex and ChatGPT Work, it can read and search iMessage, SMS, and
+for macOS. It can read and search iMessage, SMS, and
 RCS chats on your Mac and send messages on your behalf through the Messages app.
-It doesn't let you interact with ChatGPT remotely through Messages, and it
-doesn't work in regular ChatGPT chats.
+Use it from a chat with access to your Mac. The plugin does not provide remote access to ChatGPT through Messages.
 
 For this release, the Messages plugin is included only in the Apple Silicon
 (arm64) build of the ChatGPT desktop app.
@@ -217,8 +248,7 @@ For this release, the Messages plugin is included only in the Apple Silicon
 <WorkflowSteps>
 
 1. Open **Plugins**, find the Apple Messages plugin, and install it.
-2. Start a new Codex or ChatGPT Work chat and ask it to find, summarize, draft,
-   or send a message.
+2. Start a new chat in ChatGPT or Codex. Ask it to find, summarize, draft, or send a message.
 3. Grant the requested macOS permissions before ChatGPT reads Messages.
 4. Review the message and its recipients before allowing a send.
 
@@ -289,8 +319,7 @@ on the [Platform Usage page](https://platform.openai.com/usage).
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT on the web, Chat and Work use the workspace permissions and tools
-available to that chat. MCP servers still require authorization and access to
+On the web, plugins use the permissions and tools available in your ChatGPT workspace. MCP servers still require authorization and access to
 the connected service. A personal connection uses your own account. A supported
 experience can reuse an authorized shared-account connection without requiring
 you to enter that account's credentials each time. Some methods also require

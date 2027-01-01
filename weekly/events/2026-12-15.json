@@ -1,0 +1,477 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [
+          "learn.chatgpt.com/docs/features/skydive/index.md",
+          "learn.chatgpt.com/docs/get-started-with-chatgpt/index.md",
+          "learn.chatgpt.com/docs/use-chatgpt-for-work/index.md",
+          "learn.chatgpt.com/docs/whats-new/chat-and-work/index.md"
+        ],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "feature-flags/lifecycle.json": {
+            "after": "1d4d7b69e2ac0546bb347db2e88d4094c06ad5e82fae941de39d6c6de937fce4",
+            "before": "32f39f754b65d83f9bf55524c7858de41882a685cc7aebdd3085598ebba3d831"
+          },
+          "feature-flags/lifecycle.md": {
+            "after": "17302103353d49af51b17a546fab65432378cd321eacc2ebeb2e6441d92f07e5",
+            "before": "05845c4e51d75012b0271280724e61ef8ac7c3edd9c9b3fe9aa493a1115355b2"
+          },
+          "learn.chatgpt.com/docs/administration/index.md": {
+            "after": "e2aa2d7fb8b9e33bcf7b100a3b405d0f51a8698888e8c8093d4b7587a288893b",
+            "before": "be8347738b19a01fbc26e07d1a4b68ff26152c201e1ec4871bfb761ab1378eb9"
+          },
+          "learn.chatgpt.com/docs/agent-approvals-security/index.md": {
+            "after": "3799fe1063ca676bcf5d0d23236797ebfa016f9211f6d3bbc0e5b045a514dc83",
+            "before": "d742a121ba4c72dc53d98132c6f16e70c3fba7d50671d3e1b69c31c20d79934e"
+          },
+          "learn.chatgpt.com/docs/agent-configuration/speed/index.md": {
+            "after": "43bce3f66ced07860583a5695b207ccc4fde8a23be9a47388c30119270391f45",
+            "before": "62939dac03c6bdfaa5f797d54501f6cc5eb0214344eaa3c2b51037e48a8f9ae6"
+          },
+          "learn.chatgpt.com/docs/agent-configuration/subagents/index.md": {
+            "after": "7a805354ac2e16f9848edd9dd4a0981e38437006f4c4e90cf4bd19d363f894d7",
+            "before": "2df44ee93263dba3676e258b4ad954bad9b4ad8219cd984ebf86fe2016c36394"
+          },
+          "learn.chatgpt.com/docs/amazon-bedrock/index.md": {
+            "after": "e58537a3ac830d87a8a963a19018dcdfbb4ade90992e661c885afbe45131ed07",
+            "before": "62e59253f02e4eadb6ca347201bc9745876f26a80a9b674c8ecc872d1db08e02"
+          },
+          "learn.chatgpt.com/docs/annotations-extensibility/index.md": {
+            "after": "7371b59973e66a80dd45d95a7b5fbdfa0e5b09cc4be34e65cdb3065cabb4b140",
+            "before": "c45539ee2ce1a9ccb09bb717b5434db85baff68332828c6a648963f0e808b038"
+          },
+          "learn.chatgpt.com/docs/app/index.md": {
+            "after": "5190aa79e4bba17c21988154eb15137a382dde1d3c3c2b488033a235f58bba4a",
+            "before": "6d0429836a58d4cfdcccf357d48aea2fb4bd83760e64a4211862ac42e06295d1"
+          },
+          "learn.chatgpt.com/docs/appshots/index.md": {
+            "after": "9888306d0f2feacd41c7832e97116c6b8249c70d3c8587cbc7e225a2ac1fc084",
+            "before": "acff57c7ad46389aeadc1707e59d010159f58a1d289dcea0b867784d39fc9a9a"
+          },
+          "learn.chatgpt.com/docs/artifacts-viewer/index.md": {
+            "after": "9e7bd9133f338fec0ba5eb8134313091045e6ee98c884746d53f8d060c41ae23",
+            "before": "133f53147a16e32746e787bc8e871b469eea78472810b71049705d3e32446a93"
+          },
+          "learn.chatgpt.com/docs/automations/index.md": {
+            "after": "b51a074242223f8d11e9fc57552153c53795cda77e36476c9a9cff2a5d75fa69",
+            "before": "5393571d2681a5513eb723bc8cec5ace2f720d9cc5352345d87a9a5b4bf850f3"
+          },
+          "learn.chatgpt.com/docs/browser/index.md": {
+            "after": "d6b91aa4c87576aac82c1f88acb64394e2b1d81016255a532cdb8ef4349d7981",
+            "before": "5768be2ce8c0f0c676101d0bf0564956e72b50c5b01751c97f6244d611d6942a"
+          },
+          "learn.chatgpt.com/docs/build-plugins/index.md": {
+            "after": "98b4fd18df707903749bb541a3092d927e4518de40b4de8d8bf02d335882e42c",
+            "before": "54fb3181970900b4ed61be06717954b3c70cff33c2416a686d316681f043b8f4"
+          },
+          "learn.chatgpt.com/docs/build-skills/index.md": {
+            "after": "1caa8c9140c367a5365d766b6ea587b3a6a12c388bebb7c588d7c4e1dbf09979",
+            "before": "fb4be5eef01b677c707b7c36a139c00612ce9f9c571b5a824dee335551781c54"
+          },
+          "learn.chatgpt.com/docs/chrome-extension/index.md": {
+            "after": "df74573abf1df7ae2ec172475df96e8a1c7afdfa0f4dafcbd3a4c28968c25d70",
+            "before": "187f7a1868b474641ff2a82e45ceed4c47735cc7fe59d5da0c17c63aafeb8bcc"
+          },
+          "learn.chatgpt.com/docs/code-review/index.md": {
+            "after": "809e3cca4ad63e3b626f1946b294e402d5ba552c848a50a4d7cec9a5ce7197c4",
+            "before": "7f277ae24033b646d1edcc32af2215c584d48ef5fe08c06a63c8ff7f1fc4e82d"
+          },
+          "learn.chatgpt.com/docs/computer-use/index.md": {
+            "after": "ba4c10e9d06011ae12606ba9f8353b888be18555bca3acee67e472f8a0c2ff66",
+            "before": "3977ada124b7fef31850b90080aa4349d12e97381729b926b6fbcf3fd03f86f0"
+          },
+          "learn.chatgpt.com/docs/config-file/config-advanced/index.md": {
+            "after": "865c93238e134d1c2af591dcb3aed8756feffd4deed99e6fce24141a6f42d78c",
+            "before": "d9d52ee015c980244afec59fd0b735488ddad3fd8795eb9c1313d41d34821e3f"
+          },
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md": {
+            "after": "9fb0664cf3b0e2b48b5128df510a6f405cf1606a80fa022a1dda7973b86e6a6c",
+            "before": "4e6e667cf5791b02f2bb88c9f9e92e61c3a6e278cf565114a533b0d847ce975a"
+          },
+          "learn.chatgpt.com/docs/customization/memories/index.md": {
+            "after": "96e3c16bd0672848aa83d647784888d73d57174a20be49aeb08ba283abdad41e",
+            "before": "5016983fa6cd9210da73bc5d42c6d734c25c75a4d1b71621a9c85289b7bd37fb"
+          },
+          "learn.chatgpt.com/docs/developer-settings/index.md": {
+            "after": "d2fdbe750077bce2e034b0ba5963074ecff1c6d085379357920605b46604882c",
+            "before": "f98ffcdfca4f970c82031997b4ea034565dbe67b7ba93c26699e75516e63d21c"
+          },
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md": {
+            "after": "0d11360b917c8d729fc1a570ec73fcf7d36b0d0e0976ca023517573e96a84a8c",
+            "before": "fd3d6e9d4eb70a21427ebff0169d1bac1b5548a9e89e0a735dee884ffac5bc9a"
+          },
+          "learn.chatgpt.com/docs/dots/getting-started/index.md": {
+            "after": "fa507b1f5176a0b9630f12b4fe484ef8d7e3c2d3e95866e969dfbbab246e55fc",
+            "before": "3b13f8e702d5c70c2b76bf4cc8da69f54e264cb27ca496014671a74c04c932d8"
+          },
+          "learn.chatgpt.com/docs/dots/index.md": {
+            "after": "403a4756d1fdadfbe030080fc349b724da6c2fa2115b8bfe12bbee3d851f56a5",
+            "before": "97d8365600c7cc23ca21378e9bbc351576e983c5f5a7e62198903a18de551a09"
+          },
+          "learn.chatgpt.com/docs/dots/tasks-and-memory/index.md": {
+            "after": "ba24b1a77ff86348b572f07eb829f48760af07fcf27f9f1ef74f0edb39915293",
+            "before": "4b56c99c660637fbe14140715700feb508e38b6b348c11d9f7e2bedf23c30c76"
+          },
+          "learn.chatgpt.com/docs/enterprise/admin-plugin/index.md": {
+            "after": "5d79351ac5075b4c956a98d5435432302a51ed6a952ee42f0ca7cd6c5427140c",
+            "before": "03a9466598238ec584e07246da45010f8b30b07d2d363699a2595db77f315231"
+          },
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md": {
+            "after": "e7b1dcc04fa307dd05131676fa59c22ab4610f0d9473cf36e8b65ff8ac2e20aa",
+            "before": "b52710f963691da0dfa63d0077bf14c65eacba7a4438f02d72814abeda32f569"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security/index.md": {
+            "after": "d626aaa8cdeda4eaa1782140493d28eb78d4fa47cfe37bab6dfdd8e0b1c2192e",
+            "before": "04e5b8185b60bf218676c85b479664f8e20e6b3f94672553640a06527f0b5802"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security/index.md": {
+            "after": "58323a51b2c0235c4cab4dd344e2b282e1af3d32a0b492817c6843586a800e00",
+            "before": "55806501e541b0bb5aaeb4aecdf23c2907df15973ad402e94ea130428059d73b"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-overview/index.md": {
+            "after": "3853485933633683fd0f14191c5f8da0a7fce4730a94c1be6b79a5c3ed1a8e63",
+            "before": "71f5c2a99c4155e0064c9ce56f26b748928900a31c3077bf55fd9af3de7d5867"
+          },
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost/index.md": {
+            "after": "983a08c0a82b785dfa36e143fb77a82120f556f43685ead5358ade35d2d2a2f2",
+            "before": "958f6d54a1e7194478fec34600061286ab22ed52bd461d5fa489c06991ef3176"
+          },
+          "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md": {
+            "after": "aea6a5baa0a82233510f04d42f940b9fde09e79dfdd707c06e6234b43a743cd6",
+            "before": "ad4de70be2f39bf18d443111f5a29defc3f81adbde197622c885401bc25f7dae"
+          },
+          "learn.chatgpt.com/docs/enterprise/compliance-api/index.md": {
+            "after": "9d54c5281c9d6cdcb9427e9076a3bc39f60797e6575369e95606c9781fad440f",
+            "before": "843d879df80979b4a20c651421c48999ec1730a0b94091f931252897cc16969f"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md": {
+            "after": "84932f172a936eb2d51ef108e6d1f1e41da2e127b9d3e39831ce083805213e5f",
+            "before": "2b2d996ef81365439ed5d079d1d7c939a879db0beb21aebdd2c48ea24a62d853"
+          },
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md": {
+            "after": "e4ee8fd84e62f7b629ccdbd9d9b7be1183585c610d84aa4bae1b4968ceea5b4f",
+            "before": "2727475fe3b8e0388ed9233663ef5c5e9392c48424df462e90a560c222466acd"
+          },
+          "learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions/index.md": {
+            "after": "278578e9463c5b021136bf636e3bcda71e2b310917504680cd61ff1239d8c110",
+            "before": "209415c29faf3a26956e21b13cd2aa5dc51dc57681278d5a2fb0edde934e8e80"
+          },
+          "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md": {
+            "after": "a92db8d4d6ef6b3e315c091dc4814bfd337c3edcb0bc289d6ef371c0b8531fb8",
+            "before": "a43718ed0ddb2cd669b52c3618b174b52b3634ac3d210912102d9baf8be63b47"
+          },
+          "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md": {
+            "after": "47f1ff7b36e5ed298ff558c04a53339b0746168ae1c79f0d8429a049b5c7e634",
+            "before": "1386b6f5b2b3d054ab0eacecdb3dfd4b1c4a999982d85b190a299892b19007bd"
+          },
+          "learn.chatgpt.com/docs/enterprise/shared-connections/index.md": {
+            "after": "a22a273da05047b12f55471814c229b9bbb8dd2a28c4f0f7c403d9897ddd4fe1",
+            "before": "e9a9b6efd2ed13e9fd4196d28a5dfc13c6c41535c773212924bbe129161637bc"
+          },
+          "learn.chatgpt.com/docs/enterprise/skills/index.md": {
+            "after": "d3cbf8c92d279a474370be3023369c54d666634cc752b66350169430f85f6b56",
+            "before": "7d9966c7938b51ab3f1be7b059e456db78ebb037da5500ab438a2a7f69b59e4d"
+          },
+          "learn.chatgpt.com/docs/enterprise/usage-insights/index.md": {
+            "after": "61d34af2a6b2ce7742fbed8a3a51aed7b1713c9f7e7211d82413c40c300bc0f2",
+            "before": "0b7e48de9569d9bb3f49b7e17a4b87926d00140a4283def705d1f7672dbeb3b9"
+          },
+          "learn.chatgpt.com/docs/enterprise/usage-limits/index.md": {
+            "after": "eee785b97461aac46a4ec076b593d719f4c6f2cfd12fcec05763f76d32ce47c6",
+            "before": "95f65ab228b39a317dc1460ea04a64317ec12c6678c258cc5703ae6c97ff9e0a"
+          },
+          "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md": {
+            "after": "787605db89e7109d2b7dc352bac7817534a3da3086e16fc3b44c7e96500a7297",
+            "before": "580870ab2917d95ba0eba14fcae087efffbb8bfcc57ad964d408acb0090cd61a"
+          },
+          "learn.chatgpt.com/docs/enterprise/workspace-model-availability/index.md": {
+            "after": "923dcec923c68ca2a90d89f9a8033b077d26647d21c7698eb56a3bd7a2766e27",
+            "before": "ed5754ecf83181318dad42c5f22940003a037e27fae72e7eeb7b80c2787ed8e7"
+          },
+          "learn.chatgpt.com/docs/extend/mcp/index.md": {
+            "after": "502ab53aae2f4e9447dc7128fd0702701fa86ffcfefa00eb6d8dcf1d7b202915",
+            "before": "6eab6a2a52c10e130dfbc6a861d410fb9a2ae748242dbbccde14cfdc1db45b45"
+          },
+          "learn.chatgpt.com/docs/extend/record-and-replay/index.md": {
+            "after": "a5dee90caea01ed224204b2f8f67d0505a8ac97f85e455dc5f5d9e4bc32539cc",
+            "before": "6f9b7cecb7ee5345b7673d7693c3e7e05afe708a38f3a1d1d11ef3c55b683a41"
+          },
+          "learn.chatgpt.com/docs/features/index.md": {
+            "after": "2f2524ba9e4addd0e5881e7ad490d780e1c8b265d515bbae77ede25e084ae0a4",
+            "before": "8c122cfe10d51c1d24a41347bc2604b15fbd6331b2c349eded24b757402605ad"
+          },
+          "learn.chatgpt.com/docs/features/skydive/index.md": {
+            "after": "ad55a47523af934fe95cbf7a82c6dd27267580e9561750dba5e7cb8871bc8236",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/features/voice/index.md": {
+            "after": "79648871dfdc6a79807a876a8f9e58dce362e76c316bf016b1e2bd2dc64c31fb",
+            "before": "240dc5c2d369e9a4126ca359ca9bdc5bafa9b01ba1100cc89c82df77c6f972c6"
+          },
+          "learn.chatgpt.com/docs/get-started-with-chatgpt/index.md": {
+            "after": "f3f2e234065254f292e5e06a2e08b15d6528a42a58bd1bc7857047b6bbaaabcb",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/get-started-with-work/index.md": {
+            "after": null,
+            "before": "3e922e86ac9f1d2350d99f729ea3cd450ba0698d2362201c7ab8db18360a2a01"
+          },
+          "learn.chatgpt.com/docs/glossary/index.md": {
+            "after": "cc4f117a52ff2afbccb8687f35cd3f529aff17f21eabc4434f1a4c04377c84af",
+            "before": "4c5e3769951334bcaf13d8ab09d94f2762634b3e7d88b21685d99b92d3723f8c"
+          },
+          "learn.chatgpt.com/docs/hooks/index.md": {
+            "after": "e2d4fe1283a5ad99b2881541655dccdba77164448e3b728ebb27d88b444a85a3",
+            "before": "7d5ac8bae33d3a26aafb49cff823aafa84f5e5fadf6bc1a39e4266c1315171c2"
+          },
+          "learn.chatgpt.com/docs/import/index.md": {
+            "after": "f20937591511e6566ff938e6eb3f93f1f88f3153a4cf6f5c309e010fbdf199fe",
+            "before": "598218014c984fdda52beb4482a817470d1b7ab456f55b07a3e28041e677a4c4"
+          },
+          "learn.chatgpt.com/docs/index.md": {
+            "after": "7d6c1c9cca583b7b456ce2a7bbece798a08fc67c2fa994c8e2cf171e03381630",
+            "before": "02cde750296c6e193ae04939fecce4a91051f879164cc4725c7dc9d7c22fb431"
+          },
+          "learn.chatgpt.com/docs/long-running-work/index.md": {
+            "after": "bc0e3731307f2624648e0ed168a182bebe6479c237c16d4fa782df7e4a601cea",
+            "before": "ceb0c789d0c0753371b1b0d6279ce52e68ff537d2bdc49f48823471daaa96092"
+          },
+          "learn.chatgpt.com/docs/migrate-custom-gpts/index.md": {
+            "after": "5cfb488c0646470b1685d5b36b870efd1fa5f2621cb8564d33b8065842065066",
+            "before": "9a1020c5e7c63154317aa2ca2bf02539cda525203134b4b1ea6ca3d1c0597b94"
+          },
+          "learn.chatgpt.com/docs/mobile/index.md": {
+            "after": "2bf094fd61e68b0fb2399104c7376dfaacef40693fac32f5e753d2560088b517",
+            "before": "46025cf4bbafd8b9ad1016aacc023a1abe37953027af8c7a2893f0eb0409d9c4"
+          },
+          "learn.chatgpt.com/docs/model-selection/index.md": {
+            "after": "f58e7d10a7d078406318ec4ce2e980d8d73743cfa4f5b59b2cf2c153fbbb7e53",
+            "before": "9c2a169b1b42c44fde7d432aa56056f927bf40dce2297cf23da12d6bf8b71f8b"
+          },
+          "learn.chatgpt.com/docs/models/index.md": {
+            "after": "9c915c6ab7427b0dde3a5e166747c3e3221a9ba0bec84fb5b9c5c5d01979fb7d",
+            "before": "5d17aa5410cc609bb96bd8299762324e272727fdba38d21f9eb75625f62c2a25"
+          },
+          "learn.chatgpt.com/docs/personalize/index.md": {
+            "after": "d6e1b20d3e1c9aa0f11163f8b76960e823f7421c77f6ade3b0b175998969db1f",
+            "before": "b33ab56e6eced2f49023a3e34dc57764e65b4dee53f6bf138bfe9ee393dc4fcc"
+          },
+          "learn.chatgpt.com/docs/pets/index.md": {
+            "after": "2adc908c2b6e461e9ca19800ca08383ac891f6cfd20b99c147dcc40e0e127ab7",
+            "before": "c14f14076543a356fe750e00b9e0bcdaa2dd53c34595ff6d65dac87b231de38a"
+          },
+          "learn.chatgpt.com/docs/plugins/index.md": {
+            "after": "4a860a735d7ecd6719724e289a9a41a00c7d76ccd7094ac8d66b5795d777c620",
+            "before": "8263c024feb0621064debe0c13dda40b53ef98b8f1043d01ae0ed797c20b738b"
+          },
+          "learn.chatgpt.com/docs/pricing/index.md": {
+            "after": "506883bd9920fcda84711779f363dba705006fc24d33e5102fe8c9b33a0812d1",
+            "before": "41a6ca5fe09b0633dc6aa748258576c06170a68b8b6dff3c5728114345f31682"
+          },
+          "learn.chatgpt.com/docs/projects/index.md": {
+            "after": "11e12aaf31e9fc84a78d3f6e7f649f929a0ffdf69d6f43e5e587a9c739d31d5d",
+            "before": "0fbdd2332c1a2bb65ad56612d0d8ed67c96c530e53ad2cb2454f37375d390d12"
+          },
+          "learn.chatgpt.com/docs/prompting/index.md": {
+            "after": "d8564a5a067e357dfd81b5da561399894c32742458f31d28ebaa6fbbcd939eb4",
+            "before": "c629c100e611a937e737b49daa33f4ef44ef20beac51ed7cd997a6028bbe46a5"
+          },
+          "learn.chatgpt.com/docs/quickstart/index.md": {
+            "after": "3ec57b1753564d751d4aa078bced1be28dcf8f8e1225e5995dc4d522271ac6d0",
+            "before": "cd6c340228c86b71c455b74585b965fd06f348f221ee22cefcd80bcc96a6a7f3"
+          },
+          "learn.chatgpt.com/docs/reference/troubleshooting/index.md": {
+            "after": "520f8fb25cf380b47c3c917250f562387eae11b92588d1ea5c799d9b0f7f8f60",
+            "before": "6b148533fbc293cbf1efd1cf8d6c2fc60eb840c64d5b5c23a2b686860eb69b59"
+          },
+          "learn.chatgpt.com/docs/remote-connections/index.md": {
+            "after": "e60ce741236d88af62d4245e2df4b38db5cc5cdc96c44ef83b08c2593898486d",
+            "before": "1f0793c3ebbdecd4b42501efc61b427b5b3fe4774e07ce098f0291627bb63eaf"
+          },
+          "learn.chatgpt.com/docs/sandboxing/index.md": {
+            "after": "28a1bebb419e0438d5bb657ec5456ebd9bdb1893d2a781a42968b04d1afca762",
+            "before": "a4a9e94342e75aa5ddd09d17b0ef95173b56e2a2c7f35af705c07a702a280f0e"
+          },
+          "learn.chatgpt.com/docs/sign-in-with-chatgpt/index.md": {
+            "after": "6835c52d4d8d9f71b2f37af794c83c4013a3ff8e11ca6868ba74eaa4a9e554a1",
+            "before": "00533d9da4328efe57586f184bddbf86c535f622b5196497f68161de698701ec"
+          },
+          "learn.chatgpt.com/docs/sites/data-and-connections/index.md": {
+            "after": "ff2acae018d33341f07af336f02e0c25f0b16884115b3b5fbe9538ff85959d56",
+            "before": "4ef5abe1beba4b7945b8e90b4599624314e74c6f64042bc5960d2392e6fe7160"
+          },
+          "learn.chatgpt.com/docs/sites/managing-a-site/index.md": {
+            "after": "01542031a72046b815f0f9d90c9d3ca2878c3ad211763b9d5963f61ab21872e4",
+            "before": "8691de1b02d96222447ae2ee2a75ea39b34c1bf23f0d20c6f7092e78847f160a"
+          },
+          "learn.chatgpt.com/docs/skills-and-plugins/index.md": {
+            "after": "be3a9fc87347b0360579f471ff4221d823af4e9f0835c4943a6d595931ea422f",
+            "before": "dad11ed2f6ecf261edb9b8e3efd44900d3717d388e7113b7974f299602eff742"
+          },
+          "learn.chatgpt.com/docs/use-chatgpt-for-work/index.md": {
+            "after": "d8717aba60dc405dfe70471c663b3ee0b994f88c968760cefad9b86662370654",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/use-chatgpt/index.md": {
+            "after": null,
+            "before": "cce6def8c6c26f21695850ad40af2c54594cdea99b0adb1ac677c0fe17ccb6c4"
+          },
+          "learn.chatgpt.com/docs/visualizations/index.md": {
+            "after": "21396c59b442700bd61cdb920b6b8c255b72bfb7edc16be6c57d8154b9ce77dc",
+            "before": "4e702830f50030166c064e45253d0cf7e30a68b56e69fecfc739304317454d52"
+          },
+          "learn.chatgpt.com/docs/web-search/index.md": {
+            "after": "04388b1abf04a4476dfeef426843ef446b404bb85b8cb91b8b733b1c1649856e",
+            "before": "7dc785d164bc84e04a3573a6d2b0ad3375b8028b8e61fb99f6e4efab2c4fcc45"
+          },
+          "learn.chatgpt.com/docs/web/index.md": {
+            "after": "1c91b8ddb0ccda750523e7f2f0ecedea24c030318b06c61aa069a3e90352f051",
+            "before": "fc159a6f1747b6e7054964cd461902a75a03da04d80a6ae5c8b330083269f437"
+          },
+          "learn.chatgpt.com/docs/webmcp/index.md": {
+            "after": "bbc7bcc5e920b426e5ec0b2791d8073afdbcb61b46dec9125b178a3ab9aa4e38",
+            "before": "61259b274bdc9115519a5b79924ccaa2e701e62d54403ba71f14ad7bd8d99a6a"
+          },
+          "learn.chatgpt.com/docs/whats-new/chat-and-work/index.md": {
+            "after": "bdcfa7ad0c03b997f858d0153bfbd8219ade5c07515bf7125eff65b9de142f0b",
+            "before": null
+          },
+          "learn.chatgpt.com/docs/whats-new/devday-2026/index.md": {
+            "after": "4c6f0a79ee78bddbfd272195e973773d9922fef99483426f093444a66d249a72",
+            "before": "f80903205b17087e708f9b27a0fa5583693b8e5ad34deef8b4b4a1305c0f0985"
+          },
+          "learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol/index.md": {
+            "after": "e918626676c268b1d97d5b176011364c5fb7129966f8c72f8485dbd7d0ff5d53",
+            "before": "a5f6a30fadbacf6e3cad39b992ee76b0bda5fd29cb1c92f86922b50572a4cbd7"
+          },
+          "learn.chatgpt.com/docs/whats-new/index.md": {
+            "after": "b72e6d480d4c8f20a4c9fa3384e052b71f13fcea4231ba06550f09811b3b5e54",
+            "before": "89d9ef99dd97cc36547c9e3ed5b84954a6e0535a9eda8ae6817fe98c39f8ab26"
+          },
+          "learn.chatgpt.com/docs/whats-new/september-28-october-2-2026/index.md": {
+            "after": "776a569006d63374a6eff1c3e36074c680d7f923ffe10b8891b56a145f6745c4",
+            "before": "e765d608232d29f26f3feb03df19b5936fe86ffbe8c1c630544c4e8bae40f3fd"
+          },
+          "learn.chatgpt.com/docs/working-with-agents/index.md": {
+            "after": "c5d947b6269ec4d4d9cf0359dd9a5622a35d104a653d2f91e012227fc37faf2d",
+            "before": "8b4e57ee04c86199d7a81004725012480bfbff7f86e7d9c73a70e67ca7494001"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [
+          "learn.chatgpt.com/docs/get-started-with-work/index.md",
+          "learn.chatgpt.com/docs/use-chatgpt/index.md"
+        ],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.177.4",
+          "codex_cli_source_commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
+          "codex_cli_version": "0.177.4",
+          "codex_cli_version_raw": "codex-cli 0.177.4",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "feature-flags/lifecycle.json",
+          "feature-flags/lifecycle.md",
+          "learn.chatgpt.com/docs/administration/index.md",
+          "learn.chatgpt.com/docs/agent-approvals-security/index.md",
+          "learn.chatgpt.com/docs/agent-configuration/speed/index.md",
+          "learn.chatgpt.com/docs/agent-configuration/subagents/index.md",
+          "learn.chatgpt.com/docs/amazon-bedrock/index.md",
+          "learn.chatgpt.com/docs/annotations-extensibility/index.md",
+          "learn.chatgpt.com/docs/app/index.md",
+          "learn.chatgpt.com/docs/appshots/index.md",
+          "learn.chatgpt.com/docs/artifacts-viewer/index.md",
+          "learn.chatgpt.com/docs/automations/index.md",
+          "learn.chatgpt.com/docs/browser/index.md",
+          "learn.chatgpt.com/docs/build-plugins/index.md",
+          "learn.chatgpt.com/docs/build-skills/index.md",
+          "learn.chatgpt.com/docs/chrome-extension/index.md",
+          "learn.chatgpt.com/docs/code-review/index.md",
+          "learn.chatgpt.com/docs/computer-use/index.md",
+          "learn.chatgpt.com/docs/config-file/config-advanced/index.md",
+          "learn.chatgpt.com/docs/config-file/config-reference/index.md",
+          "learn.chatgpt.com/docs/customization/memories/index.md",
+          "learn.chatgpt.com/docs/developer-settings/index.md",
+          "learn.chatgpt.com/docs/dots/computers-and-apps/index.md",
+          "learn.chatgpt.com/docs/dots/getting-started/index.md",
+          "learn.chatgpt.com/docs/dots/index.md",
+          "learn.chatgpt.com/docs/dots/tasks-and-memory/index.md",
+          "learn.chatgpt.com/docs/enterprise/admin-plugin/index.md",
+          "learn.chatgpt.com/docs/enterprise/admin-setup/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-overview/index.md",
+          "learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost/index.md",
+          "learn.chatgpt.com/docs/enterprise/cloud-local-access/index.md",
+          "learn.chatgpt.com/docs/enterprise/compliance-api/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-admin-guide/index.md",
+          "learn.chatgpt.com/docs/enterprise/dots-security/index.md",
+          "learn.chatgpt.com/docs/enterprise/higher-education-roles-and-permissions/index.md",
+          "learn.chatgpt.com/docs/enterprise/managed-configuration/index.md",
+          "learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions/index.md",
+          "learn.chatgpt.com/docs/enterprise/shared-connections/index.md",
+          "learn.chatgpt.com/docs/enterprise/skills/index.md",
+          "learn.chatgpt.com/docs/enterprise/usage-insights/index.md",
+          "learn.chatgpt.com/docs/enterprise/usage-limits/index.md",
+          "learn.chatgpt.com/docs/enterprise/work-admin-faq/index.md",
+          "learn.chatgpt.com/docs/enterprise/workspace-model-availability/index.md",
+          "learn.chatgpt.com/docs/extend/mcp/index.md",
+          "learn.chatgpt.com/docs/extend/record-and-replay/index.md",
+          "learn.chatgpt.com/docs/features/index.md",
+          "learn.chatgpt.com/docs/features/voice/index.md",
+          "learn.chatgpt.com/docs/glossary/index.md",
+          "learn.chatgpt.com/docs/hooks/index.md",
+          "learn.chatgpt.com/docs/import/index.md",
+          "learn.chatgpt.com/docs/index.md",
+          "learn.chatgpt.com/docs/long-running-work/index.md",
+          "learn.chatgpt.com/docs/migrate-custom-gpts/index.md",
+          "learn.chatgpt.com/docs/mobile/index.md",
+          "learn.chatgpt.com/docs/model-selection/index.md",
+          "learn.chatgpt.com/docs/models/index.md",
+          "learn.chatgpt.com/docs/personalize/index.md",
+          "learn.chatgpt.com/docs/pets/index.md",
+          "learn.chatgpt.com/docs/plugins/index.md",
+          "learn.chatgpt.com/docs/pricing/index.md",
+          "learn.chatgpt.com/docs/projects/index.md",
+          "learn.chatgpt.com/docs/prompting/index.md",
+          "learn.chatgpt.com/docs/quickstart/index.md",
+          "learn.chatgpt.com/docs/reference/troubleshooting/index.md",
+          "learn.chatgpt.com/docs/remote-connections/index.md",
+          "learn.chatgpt.com/docs/sandboxing/index.md",
+          "learn.chatgpt.com/docs/sign-in-with-chatgpt/index.md",
+          "learn.chatgpt.com/docs/sites/data-and-connections/index.md",
+          "learn.chatgpt.com/docs/sites/managing-a-site/index.md",
+          "learn.chatgpt.com/docs/skills-and-plugins/index.md",
+          "learn.chatgpt.com/docs/visualizations/index.md",
+          "learn.chatgpt.com/docs/web-search/index.md",
+          "learn.chatgpt.com/docs/web/index.md",
+          "learn.chatgpt.com/docs/webmcp/index.md",
+          "learn.chatgpt.com/docs/whats-new/devday-2026/index.md",
+          "learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol/index.md",
+          "learn.chatgpt.com/docs/whats-new/index.md",
+          "learn.chatgpt.com/docs/whats-new/september-28-october-2-2026/index.md",
+          "learn.chatgpt.com/docs/working-with-agents/index.md"
+        ]
+      },
+      "id": "dbc640585d3e26a8c9408ba603a8b7dd2fb7441eee0ec22d4d3fe8434897bbfd",
+      "observed_at": "2026-12-15T09:40:15+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}

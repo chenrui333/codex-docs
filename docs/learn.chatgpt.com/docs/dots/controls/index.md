@@ -11,21 +11,42 @@ Source: https://learn.chatgpt.com/docs/dots/controls
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Built-in safeguards, existing app permissions, and automatic approval checks
-apply from the start. You can review ongoing work, add instructions, or set
-optional custom rules.
+You can check what your dot is doing, give it new instructions, and set rules
+for when it should ask for your approval. Built-in safeguards and your existing
+app permissions apply automatically.
 
 ## Review work
 
-In the desktop app, open your dot's profile and select **Activity**. Select a
-task to review its progress, files, and results, including work happening in the
-background. If it's waiting for a decision, app connection, sign-in, or approval,
-open the request and respond to continue. You can change direction as work
-continues.
+Use **Activity** to catch up on your dot's one-off tasks and ongoing work.
 
-Open **Scheduled** to review your dot's scheduled tasks. Check the task's
-instructions, timing, and destination. See
-[tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory) for recurring work.
+To open Activity from your dot's conversation:
+
+- **Web and desktop app:** Select your dot's avatar at the top.
+- **iOS and Android:** Select your dot's name or avatar.
+
+Select an activity to see a summary and a dated **Progress** timeline. You can
+see what your dot has done and whether it needs approval, sign-in, or other
+input. Respond to requests or give corrections in your conversation.
+
+<figure class="not-prose my-6">
+
+![Activity list showing a confirmed cabinet delivery, sales follow-ups, and a campsite watch.](<https://developers.openai.com/images/codex/dots/activity-list.webp>)
+
+![Cabinet delivery timeline showing a later delay and revised installation schedule.](<https://developers.openai.com/images/codex/dots/activity-progress.webp>)
+
+  <figcaption class="mt-4 text-center text-sm leading-5 text-secondary">
+    The dot first confirmed the delivery, then flagged a delay and revised the
+    installation schedule.
+  </figcaption>
+</figure>
+
+Activity can show updates from scheduled tasks. Open **Scheduled** to review or
+change a schedule and its completion notifications. See
+[recurring tasks](https://learn.chatgpt.com/docs/dots/tasks-and-memory#recurring-tasks).
+
+Look for completed results and files in the original task where your dot created
+them. Local tasks appear in the sidebar on the connected computer. See
+[assigned work](https://learn.chatgpt.com/docs/dots/tasks-and-memory#assigned-work).
 
 ## How action review works
 
@@ -133,7 +154,8 @@ different effects:
 
 - **Pause** stops your dot's current main task. It doesn't stop every delegated
   task or cancel future scheduled runs.
-- Open a delegated task in **Activity** to inspect and stop that task.
+- Open the original delegated task to inspect and stop its work. See
+  [assigned work](https://learn.chatgpt.com/docs/dots/tasks-and-memory#assigned-work).
 - Open **Scheduled** to disable or delete the recurring task you want to end.
 
 Use **Resume** to continue a paused dot. Stopping work doesn't undo completed

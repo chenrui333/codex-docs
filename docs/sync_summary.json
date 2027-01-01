@@ -2,21 +2,26 @@
   "added": [],
   "failure_count": 0,
   "failures": [],
-  "generated_at": "2026-12-02T01:31:04+00:00",
-  "manifest_sha256": "74204568d2b4750a0910b061c8defc8a6d8a93018a0e55ce1ec4209b8fe25ee4",
+  "generated_at": "2026-12-31T14:01:21+00:00",
+  "manifest_sha256": "e5c27d720c1678141ab7778571f2e529d186a5e6f303daa6c8cb1a5b15b7e2cf",
   "removed": [],
   "source_metadata": {
     "codex_cli_command": "codex --version",
-    "codex_cli_release_ref": "rust-v0.172.0",
-    "codex_cli_source_commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
-    "codex_cli_version": "0.172.0",
-    "codex_cli_version_raw": "codex-cli 0.172.0",
+    "codex_cli_release_ref": "rust-v0.180.0",
+    "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+    "codex_cli_version": "0.180.0",
+    "codex_cli_version_raw": "codex-cli 0.180.0",
     "codex_prompt_snapshot_command": "codex debug prompt-input",
     "source_kind": "installed_codex_cli",
     "sync_scope": "full"
   },
-  "total_files": 312,
+  "total_files": 319,
   "updated": [
-    "learn.chatgpt.com/docs/security/notifications/index.md"
+    "developers.openai.com/cookbook/examples/codex/goals/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/iterative_repair/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/prompting/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/reporting_parity/readme/index.md",
+    "developers.openai.com/cookbook/examples/codex/workflow_review/readme/index.md",
+    "learn.chatgpt.com/docs/changelog/index.md"
   ]
 }

@@ -7,13 +7,13 @@ codex_cli_versions: ["0.146.0", "0.146.1", "0.147.0", "0.148.0", "0.149.0", "0.1
 codex_cli_versions_raw: ["codex-cli 0.146.0", "codex-cli 0.146.1", "codex-cli 0.147.0", "codex-cli 0.148.0", "codex-cli 0.149.0", "codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# Use ChatGPT Work and Codex with Amazon Bedrock
+# Use ChatGPT and Codex with Amazon Bedrock
 
 Source: https://learn.chatgpt.com/docs/amazon-bedrock
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Configure local ChatGPT Work and Codex surfaces to use OpenAI models available
+Configure local tasks in ChatGPT and Codex to use OpenAI models available
 through Amazon Bedrock. In this setup, the local client sends model requests to
 Bedrock using AWS-managed authentication and access controls.
 
@@ -32,7 +32,7 @@ ChatGPT Enterprise purchased through AWS Marketplace is a separate offering
 
 ## How it works
 
-When you configure a local ChatGPT Work or Codex surface with Amazon Bedrock as
+When you configure a local ChatGPT or Codex client with Amazon Bedrock as
 the model provider, the OpenAI-hosted Responses API isn't in the request path.
 The local client sends model requests to Amazon Bedrock, and Bedrock provides an
 OpenAI-compatible Responses API implementation for supported OpenAI models.
@@ -107,9 +107,9 @@ model_provider = "amazon-bedrock-runtime"
 web_search = "disabled"
 ```
 
-Hosted web search isn't available on Bedrock Runtime. If you need it, use
-  [Bedrock Mantle](#use-mantle-for-hosted-web-search). The `amazon-bedrock`
-  provider selects Mantle; `amazon-bedrock-runtime` selects Runtime.
+For hosted web search in Codex, use [Bedrock
+  Mantle](#use-mantle-for-hosted-web-search) (`amazon-bedrock`). The Codex
+  Runtime provider (`amazon-bedrock-runtime`) doesn't support hosted web search.
 
 <a id="authentication-options"></a>
 
@@ -117,7 +117,7 @@ Hosted web search isn't available on Bedrock Runtime. If you need it, use
 
 #### Configure AWS credentials
 
-Local ChatGPT Work and Codex surfaces support two Bedrock authentication paths.
+Local tasks in ChatGPT and Codex support two Bedrock authentication paths.
 They check them in this order:
 
 1. Bedrock API key.
@@ -224,8 +224,7 @@ Model availability varies by AWS Region. Refer to AWS [Regional availability by 
 - In Codex CLI, open `/status` and confirm the model provider matches your
   endpoint: `amazon-bedrock` for Mantle in-Region inference, or
   `amazon-bedrock-runtime` for Runtime Global or Geo cross-Region inference.
-- In the ChatGPT desktop app, select Work or Codex and start a new task after
-  restarting the app.
+- Restart the ChatGPT desktop app and start a new local task in ChatGPT or Codex.
 - In the IDE extension, start a new session after restarting the extension.
 - Confirm the selected model is available in the configured AWS Region and that
   the AWS identity has permission to access it.
@@ -336,11 +335,10 @@ For approved Daybreak Red access to GPT-5.6 Cyber, replace the model ID with
 
 ## Feature availability
 
-This configuration supports local ChatGPT Work and Codex workflows. Hosted
-ChatGPT Work on the web, Codex cloud, and features that depend on OpenAI-hosted
+This configuration supports local ChatGPT and Codex workflows. Hosted
+ChatGPT on the web, Codex cloud, and features that depend on OpenAI-hosted
 cloud services or cloud-managed discovery aren't currently
-available. Hosted web search is unavailable on Runtime; use
-[Mantle](#use-mantle-for-hosted-web-search) if you need it.
+available. For hosted web search in Codex, [use Mantle](#use-mantle-for-hosted-web-search).
 
 Codex Security CLI uses its own provider configuration. Follow its
 [Amazon Bedrock setup](https://learn.chatgpt.com/docs/security/cli/reference) rather than the native
@@ -366,8 +364,8 @@ Fast Mode isn't available with Amazon Bedrock. Fast Mode uses priority
           title: "Access and surfaces",
           features: [
             {
-              name: "ChatGPT Work on the web",
-              href: "/codex/get-started-with-work",
+              name: "ChatGPT on the web",
+              href: "/codex/use-chatgpt-for-work",
               availability: {
                 bedrock: "unavailable",
               },
@@ -380,7 +378,7 @@ Fast Mode isn't available with Amazon Bedrock. Fast Mode uses priority
               },
             },
             {
-              name: "ChatGPT Work or Codex in the ChatGPT desktop app",
+              name: "ChatGPT or Codex in the ChatGPT desktop app",
               shortName: "ChatGPT desktop app",
               href: "/codex/app",
               availability: {
@@ -451,7 +449,7 @@ Fast Mode isn't available with Amazon Bedrock. Fast Mode uses priority
               },
             },
             {
-              name: "Hosted web search on Runtime",
+              name: "Hosted web search with the Codex Runtime provider",
               href: "/codex/web-search?surface=app",
               availability: {
                 bedrock: "unavailable",
@@ -805,7 +803,9 @@ Fast Mode isn't available with Amazon Bedrock. Fast Mode uses priority
 
 ### Use Mantle for hosted web search
 
-For the Bedrock Mantle endpoint:
+The [Bedrock Runtime API](https://docs.aws.amazon.com/bedrock/latest/userguide/web-search.html) supports web search with US and Global cross-Region inference profiles in select AWS Regions. Codex uses Mantle for hosted web search.
+
+In `~/.codex/config.toml`, set:
 
 ```toml
 model_provider = "amazon-bedrock"
@@ -834,7 +834,7 @@ different authentication path.
 
 ## Support boundaries
 
-OpenAI Support can help with ChatGPT Work and Codex client setup,
+OpenAI Support can help with ChatGPT and Codex client setup,
 configuration, local CLI behavior, desktop app behavior, IDE extension behavior,
 and the local product experience.
 

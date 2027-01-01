@@ -95,7 +95,7 @@ in the main list.
 2. Select **Install** beside the browser to open its extension store page.
    Install the ChatGPT extension and review the browser's permission prompts.
 3. Return to **Computer Use** and confirm that the browser shows **Manage**.
-4. Start a ChatGPT Work or Codex chat and select your browser with an
+4. Start a chat with access to your computer in ChatGPT or Codex and select your browser with an
    `@`-mention. Use the browser profile where you installed the extension.
 
 The browser's toggle in **Computer Use** controls whether it appears in the
@@ -107,7 +107,7 @@ The browser's toggle in **Computer Use** controls whether it appears in the
 
 ## Start a browser task from ChatGPT
 
-After setup, start a new ChatGPT Work or Codex chat. Select **Chrome**, **Edge**,
+After setup, start a new ChatGPT or Codex chat with access to your computer. Select **Chrome**, **Edge**,
 **Brave Browser**, **Opera**, or **Vivaldi** from the `@`-mention menu to choose
 which browser ChatGPT uses. For example:
 
@@ -216,7 +216,7 @@ through these checks:
 4. Make sure you are using the browser profile where the extension is
    installed. If you use more than one profile, install and enable the
    extension in the active profile.
-5. Start a new ChatGPT Work or Codex chat and try the browser task again. This can
+5. Start a new chat with access to your computer and try the browser task again. This can
    clear chat-specific connection state.
 6. Restart the ChatGPT desktop app, then try again. If the extension still
    doesn't connect, reinstall it through **Settings > Computer Use**.

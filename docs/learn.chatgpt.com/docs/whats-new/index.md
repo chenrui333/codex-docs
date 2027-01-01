@@ -15,6 +15,58 @@ Source: https://learn.chatgpt.com/docs/whats-new
 
 For every versioned update, bug fix, and minor improvement, see the [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) and [API changelog](https://developers.openai.com/api/docs/changelog).
 
+## December 14–18, 2026
+
+### Use your dot on Apple Watch
+
+[Read messages, dictate replies, or call your dot](https://learn.chatgpt.com/docs/dots/channels#use-your-dot-on-apple-watch) without taking out your iPhone. Add shortcuts to your watch face to reach your dot with a tap.
+
+Rolling out to eligible Plus, Pro, and Business users with watchOS 26 or later.
+
+### Give your dot its own email address
+
+Email your dot a task, forward it a message, or CC it on a thread and tell it how to help.
+
+Your dot can also email other people from its own address and read their replies. For example, ask it to get a revised quote from a vendor and compare it with the original. Only you can give your dot instructions.
+
+To [set up email](https://learn.chatgpt.com/docs/dots/channels#email-your-dot), open your dot’s profile and go to **Customize** > **Contact info**. Select **Set up** next to **Email**.
+
+Available on Pro and Business, and rolling out on Plus.
+
+### Open your dot from the Mac menu bar
+
+[Message your dot from the menu bar](https://learn.chatgpt.com/docs/dots/channels#use-your-dot-from-the-mac-menu-bar) without switching apps. For example, while you’re writing a proposal, ask your dot to check a deadline on your connected calendar. If you see the phone button, you can also start a call.
+
+On macOS 26 or later, open your primary dot’s profile in the ChatGPT desktop app and turn on **Show in menu bar** under **Customize** > **Menu bar**.
+
+### Use your iPhone apps with your dot
+
+Ask your dot to look up a contact, turn off the lights, or set an alarm. You can also say, “Add ‘Call Jordan’ to Apple Reminders for tomorrow at 9 AM.”
+
+To [connect an app](https://learn.chatgpt.com/docs/dots/computers-and-apps#use-contacts-reminders-apple-home-and-alarms-on-iphone), open your dot’s profile in ChatGPT on your iPhone. Go to **Customize** > **Plugins** and search for **Apple Contacts**, **Apple Reminders**, **Apple Home**, or **Alarms**. Select **Install plugin** if prompted and review the permissions.
+
+Available on Plus and Pro. Alarms require iOS 26 or later.
+
+## December 14, 2026
+
+### Control your Mac by voice with Skydive
+
+[Skydive](https://learn.chatgpt.com/docs/features/skydive) can start clicking, typing, and scrolling while you’re still talking. Keep speaking to steer it as it works.
+
+### [Chat and Work are now in one place](https://learn.chatgpt.com/docs/whats-new/chat-and-work)
+
+You no longer have to switch between Chat and Work tabs in ChatGPT. From a quick question to your most ambitious project, you can now do it all in one conversation.
+
+[Read the full update →](https://learn.chatgpt.com/docs/whats-new/chat-and-work)
+
+## [December 11, 2026](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
+
+### [GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
+
+Astra is better at writing code and designing interfaces. It can now analyze audio and video directly, including details you’d miss in a transcript or a still image.
+
+[Read the full update →](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)
+
 ## [November 17, 2026](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
 
 ### [GPT-6.2](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
@@ -96,7 +148,7 @@ Give your dot ongoing responsibility. Dots keep making progress between conversa
 
 Start a synced Work task on desktop and continue on web or mobile.
 
-[Get started with Work](https://learn.chatgpt.com/docs/get-started-with-work#continue-work-across-devices)
+[Use ChatGPT for work](https://learn.chatgpt.com/docs/use-chatgpt-for-work#continue-work-across-devices)
 [Set up sync](https://learn.chatgpt.com/docs/enterprise/cloud-local-access)
 
 ### ChatGPT Space
@@ -398,7 +450,7 @@ notes](https://learn.chatgpt.com/docs/changelog#codex-2026-08-25-event-triggers)
 
 - **Computer History in Europe:** Use [Computer History](https://learn.chatgpt.com/docs/customization/computer-history) in the EEA, Switzerland, and the United Kingdom. It remains off by default for ChatGPT Pro, Business, and Enterprise users on macOS. Business and Enterprise administrators must enable access first.
 
-- **Shared thread snapshots:** [Share a read-only snapshot of a local Codex thread](https://learn.chatgpt.com/docs/use-chatgpt#share-a-read-only-snapshot-of-a-codex-thread) from the ChatGPT desktop app for macOS. Personal-account links are viewable by anyone with the link; workspace-account links are limited to the originating workspace. Codex redacts known secret patterns, but review the snapshot before sharing because sensitive content may remain.
+- **Shared thread snapshots:** [Share a read-only snapshot of a local Codex thread](https://learn.chatgpt.com/docs/get-started-with-chatgpt#share-a-read-only-snapshot-of-a-codex-thread) from the ChatGPT desktop app for macOS. Personal-account links are viewable by anyone with the link; workspace-account links are limited to the originating workspace. Codex redacts known secret patterns, but review the snapshot before sharing because sensitive content may remain.
 
 - **Unified pinned threads:** Keep your [pinned chats](https://learn.chatgpt.com/docs/projects?surface=app#app-organize-projects-and-chats) in sync between desktop and iOS.
 
@@ -843,7 +895,7 @@ in the desktop app. Codex keeps its dedicated view and separate history for
 developer workflows.
 
 [Compare ChatGPT Work and Codex on
-desktop](https://learn.chatgpt.com/docs/use-chatgpt#compare-chatgpt-work-and-codex-on-desktop) to choose the
+desktop](https://learn.chatgpt.com/docs/get-started-with-chatgpt#compare-chatgpt-work-and-codex-on-desktop) to choose the
 view that fits your task.
 
 **Prompt:**
@@ -884,7 +936,7 @@ links to newly created tasks. Read the
 
 ### Take on ambitious work in ChatGPT
 
-[ChatGPT Work](https://learn.chatgpt.com/docs/get-started-with-work) in ChatGPT can gather context from
+[ChatGPT Work](https://learn.chatgpt.com/docs/use-chatgpt-for-work) in ChatGPT can gather context from
 your files and [plugins](https://learn.chatgpt.com/docs/plugins),
 take action across workflows, and create reviewable documents, presentations,
 spreadsheets, Sites, and other finished work. Powered by

@@ -7,20 +7,21 @@ codex_cli_versions: ["0.151.0", "0.152.0", "0.152.1", "0.153.0", "0.153.2"]
 codex_cli_versions_raw: ["codex-cli 0.151.0", "codex-cli 0.152.0", "codex-cli 0.152.1", "codex-cli 0.153.0", "codex-cli 0.153.2"]
 ---
 
-# ChatGPT Work: usage and cost
+# ChatGPT usage and cost
 
 Source: https://learn.chatgpt.com/docs/enterprise/chatgpt-work-usage-and-cost
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-ChatGPT Work helps employees complete multi-step tasks, such as researching a
+ChatGPT helps employees complete multi-step tasks, such as researching a
 topic, analyzing information, or creating a finished document or presentation.
 Completing these tasks can require additional reasoning, tools, and processing,
 which may consume credits. Whether that usage affects your invoice depends on
 your remaining credits, contracted rates, and workspace overage settings.
 
-Use this guide to understand how Work affects usage, plan employee adoption,
-and apply the spending controls available to your organization.
+Your billing reports and settings may still label these tasks **Work**.
+Use this guide to estimate task usage and apply the spending controls
+available under your organization’s agreement.
 
 ## Usage and cost at a glance
 
@@ -28,8 +29,7 @@ and apply the spending controls available to your organization.
   of workspace credits.
 - Consuming committed credits differs from incurring new invoiced
   charges.
-- Employees can use both Chat and Work; evaluate their combined eligible usage
-  when estimating adoption.
+- Include both ordinary chats and delegated tasks when estimating eligible usage.
 - Role-based estimates support planning but aren't fixed per-user prices or
   guaranteed billing amounts.
 - User usage limits and workspace overage limits are separate controls. Alerts
@@ -52,8 +52,7 @@ Consumption varies with:
   from approved apps and systems the employee is authorized to access.
 - How frequently employees run tasks.
 
-Employees don't need to stop using Chat when they start using Work. To
-understand the change in total consumption, compare the same employees'
+To understand the change in total consumption, compare the same employees'
 earlier Chat usage with their combined Chat and Work usage over a comparable
 period.
 
@@ -69,6 +68,25 @@ eligible usage from the shared workspace allocation. See
 [token rates](https://learn.chatgpt.com/docs/pricing#token-rates) for credit pricing.
 
 If your Enterprise agreement instead specifies usage-based billing in USD, use the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-enterprise-token-based-pricing) and your agreement. Don't apply the credit calculation to a USD-billed workspace or treat consumed credits as an additional invoice charge.
+
+### Explain usage in the combined composer
+
+In the combined Chat and Work experience, two requests in the same chat
+can have different rates. For example, a member with Work Cloud access
+asks ChatGPT to summarize an agenda with Instant, then turns the summary
+into slides using Medium reasoning.
+
+- **Credit-based plans.** The Instant text summary uses no workspace credits.
+  The slide task uses credits based on the Work model's token rates.
+  See the [Enterprise credit rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-for-enterprise-and-edu-credit-based-pricing).
+- **Plans billed in USD.** You pay for both requests at the token rates
+  of the model that handles each request.
+  See the [Enterprise USD rate card](https://help.openai.com/en/articles/20001415-chatgpt-rate-card-for-enterprise-usd-pricing).
+
+With Work access, Medium and higher reasoning levels use Work token rates
+even for text replies. If ChatGPT switches from Instant to higher reasoning,
+check which model handled each step. For custom or legacy pricing, check
+your agreement or ask your account team.
 
 ## When usage affects your bill
 
@@ -234,6 +252,6 @@ Before expanding access:
    rollout.
 
 For broader access, data, governance, and rollout guidance, see the
-[ChatGPT Work admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq). For
+[ChatGPT admin FAQ](https://learn.chatgpt.com/docs/enterprise/work-admin-faq). For
 contract-specific pricing, credit availability, and invoicing questions,
 contact your account team.

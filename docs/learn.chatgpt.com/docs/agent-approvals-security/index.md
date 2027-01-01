@@ -19,7 +19,7 @@ This page covers how to operate Codex safely, including sandboxing, approvals,
   and network access. If you are looking for Codex Security, the product for
   scanning connected GitHub repositories, see [Codex Security](https://learn.chatgpt.com/docs/security).
 
-By default, the agent runs with network access turned off. Locally, Codex uses an OS-enforced sandbox that limits what it can touch (typically to the current workspace), plus an approval policy that controls when it must stop and ask you before acting.
+By default, the agent runs with network access turned off. Locally, Codex uses an OS-enforced sandbox that limits access to files and network resources. Your approval settings determine when Codex needs permission and who reviews the request.
 
 For a high-level explanation of how sandboxing works across the ChatGPT desktop app,
 Codex CLI, and IDE extension, see [sandboxing](https://learn.chatgpt.com/docs/sandboxing).
@@ -27,7 +27,7 @@ For a broader enterprise security overview, see the [Codex security white paper]
 
 ## Migrate from the retired `untrusted` approval policy
 
-Codex and ChatGPT Work no longer support `approval_policy = "untrusted"`.
+Codex and ChatGPT no longer support `approval_policy = "untrusted"`.
 The retired setting can prevent either client from starting. Remove it from
 user or project configuration, profile files, startup scripts, and managed
 defaults. For interactive, read-only use:
@@ -63,14 +63,14 @@ Local computer access with Work Cloud has separate local and cloud execution pol
 - **Cloud execution:** Work cloud containers use existing Work Cloud policies.
 - **Local execution:** Local execution requirements govern the connected computer. MDM and legacy managed-device requirements take precedence over Agent Security, which takes precedence over the device's system requirements file.
 
-For Work with local access and dots, supported Global policy applies to the shared cloud orchestrator when managed policy is enabled. Work cloud containers and dots cloud computers use their own execution configuration and requirements. Test local and cloud controls separately. Keep orchestrator controls, including approvals and web search, in Global. Use the dedicated Allowed approval policies and Allowed web search modes controls where available, and TOML for other supported fields. Check the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the field list and execution scope before applying a Codex example to Local computer access with Work Cloud.
+For Work with local access and dots, supported Global policy applies to the shared cloud orchestrator when managed policy is enabled. Work cloud containers and dots cloud computers use their own execution configuration and requirements. Test local and cloud controls separately. Keep orchestrator controls, including approvals and web search, in Global. Use the controls for approval policies, approval reviewers, and web search modes where available. Use TOML for other supported fields. Check the [Configuration Reference](https://learn.chatgpt.com/docs/config-file/config-reference) for the field list and execution scope before applying a Codex example to Local computer access with Work Cloud.
 
 Moving between desktop, web, and mobile does not grant access to another computer. Before enabling sync or expanding access, review the Agent Security baseline and test an allowed and a blocked action in each execution environment. See [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration).
 
 Codex security controls come from two layers that work together:
 
 - **Sandbox mode**: What Codex can do technically (for example, where it can write and whether it can reach the network) when it executes model-generated commands.
-- **Approval policy**: When Codex must ask you before it executes an action (for example, leaving the sandbox, using the network, or running commands outside a trusted set).
+- **Approval policy**: When Codex needs approval to run a command, access the network, or act outside the sandbox. You can review requests yourself or use [Auto-review](#automatic-approval-reviews) for eligible requests.
 
 Codex uses different sandbox modes depending on where you run it:
 
@@ -86,7 +86,7 @@ Codex can also elicit approval for app (connector) tool calls that advertise sid
 
 ## Safety monitoring and paused tasks
 
-GPT-6 Astra includes safety monitoring in Codex and ChatGPT Work. Monitoring
+GPT-6 Astra includes safety monitoring in Codex and ChatGPT. Monitoring
 runs asynchronously and can pause a task if it detects potentially unsafe model
 behavior. A pause can arrive after the activity that triggered it; monitoring
 doesn't replace sandboxing, permissions, or review of the result.
@@ -96,11 +96,11 @@ only after checking that the task can safely continue. If the notice says the
 task has ended or doesn't offer an option to resume, you can't resume from that
 surface.
 
-| GPT-6 Astra surface and data controls                                                                   | Findings and resume                                       |
-| ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| Codex and ChatGPT Work clients with the findings and resume flow, without the data controls listed here | Review the findings before resuming.                      |
-| Codex CLI and mobile                                                                                    | Full findings and resume aren't available. The task ends. |
-| Zero data retention, Modified Abuse Monitoring, or non-US data storage residency                        | Full findings and resume aren't available. The task ends. |
+| GPT-6 Astra surface and data controls                                                              | Findings and resume                                       |
+| -------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Codex and ChatGPT clients with the findings and resume flow, without the data controls listed here | Review the findings before resuming.                      |
+| Codex CLI and mobile                                                                               | Full findings and resume aren't available. The task ends. |
+| Zero data retention, Modified Abuse Monitoring, or non-US data storage residency                   | Full findings and resume aren't available. The task ends. |
 
 Safety monitoring evaluates model behavior during a task.
 [Automatic approval review](https://learn.chatgpt.com/docs/sandboxing/auto-review) evaluates individual actions that
@@ -120,7 +120,7 @@ network_access = true
 
 ### Network isolation
 
-On supported managed Codex Cloud execution paths, Agent Security requirements constrain command networking. Codex Cloud environment internet settings apply separately. An allowed domain in Agent Security does not override a restriction in the Cloud environment's internet settings. These command-network controls do not, by themselves, disable hosted web search, apps, or MCP. ChatGPT Work Cloud has separate capability permissions and does not inherit these Agent Security requirements.
+On supported managed Codex Cloud execution paths, Agent Security requirements constrain command networking. Codex Cloud environment internet settings apply separately. An allowed domain in Agent Security does not override a restriction in the Cloud environment's internet settings. These command-network controls do not, by themselves, disable hosted web search, apps, or MCP. ChatGPT Cloud has separate capability permissions and does not inherit these Agent Security requirements.
 
 A managed command allowlist applies to commands using the managed proxy. Where policy permits full sandbox escalation and it is approved, that execution can bypass the command proxy. A narrow network grant is different from full sandbox escalation. Configure enforced approval and sandbox requirements for the intended boundary, and test both ordinary and escalated commands. See [Managed configuration](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-network-access-requirements).
 
@@ -320,7 +320,12 @@ For a middle ground, `approval_policy = { granular = { ... } }` lets you keep sp
 
 ### Automatic approval reviews
 
-By default, approval requests route to you:
+In the ChatGPT desktop app, **Approve for me** sends eligible requests to a
+separate AI reviewer. See [Permissions](https://learn.chatgpt.com/docs/permission-modes) for the
+desktop default.
+
+To review requests yourself, select **Ask for approval** beneath the composer
+or set the reviewer in `config.toml`.
 
 ```toml
 approvals_reviewer = "user"
@@ -340,28 +345,26 @@ For the full reviewer lifecycle, trigger conditions, configuration precedence,
 and failure behavior, see
 [Auto-review](https://learn.chatgpt.com/docs/sandboxing/auto-review).
 
-The reviewer evaluates only actions that already need approval, such as sandbox
-escalations, network requests that require approval, `request_permissions`
-prompts, or app and MCP tool calls that need approval. A command rule can
-also require review inside the sandbox.
+The reviewer can check requests to run commands outside the sandbox, access
+the network, or use app and MCP tools. It can also review `request_permissions`
+prompts. A command rule can require review inside the sandbox.
 
 The reviewer policy checks for data exfiltration, credential probing, persistent
 security weakening, and destructive actions. Low-risk and medium-risk actions
 can proceed when policy allows them. The policy denies critical-risk actions.
 High-risk actions require enough user authorization and no matching deny rule.
-Prompt-build, review-session, and parse failures fail closed. Timeouts are
-surfaced separately, but the action still does not run.
+If Codex can't complete a review or interpret the result, the action doesn't
+run. Codex reports timeouts separately.
 
 To replace the policy locally or across an organization, see
 [Auto-review configuration](https://learn.chatgpt.com/docs/sandboxing/auto-review#configuration).
 
-In the ChatGPT desktop app, these reviews appear as Auto-review items with a status
-such as Reviewing, Approved, Denied, Aborted, or Timed out. They can also
-include a risk level and user-authorization assessment for the reviewed
-request.
+In the ChatGPT desktop app, check the action in the chat for the review
+decision. For example, you might see **Auto-review approved**, **Auto-review
+denied**, or **Auto-review timed out**.
 
-Auto-review uses extra model calls, so it can add to Codex usage. Admins
-can constrain it with `allowed_approvals_reviewers`.
+Admins can [set a default reviewer or require manual or automatic
+review](https://learn.chatgpt.com/docs/enterprise/managed-configuration#configure-auto-review-policy).
 
 ### Common sandbox and approval combinations
 

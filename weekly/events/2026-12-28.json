@@ -1,0 +1,75 @@
+{
+  "events": [
+    {
+      "changes": {
+        "added": [],
+        "capability_changes": {
+          "added": [],
+          "added_by_category": {},
+          "lifecycle_transitions": [],
+          "removed": [],
+          "removed_by_category": {}
+        },
+        "file_changes": {
+          "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md": {
+            "after": "78682b67aabbb4668486a174638234d884bcb577fdfd43b4dd0fcbdc9d2d8bc2",
+            "before": "c782ac44966fd08063b348e079229d5adb914ba7bc4a50bb3546f07ccf28a3e8"
+          },
+          "developers.openai.com/cookbook/examples/codex/code_modernization/index.md": {
+            "after": "823e1982bc17407ccfe46dc44429ba90897d0c15a8381792e3603801d6c0a33f",
+            "before": "c901519f1a10670852b61acfacf312cf3d39fbd384f0f98d771904c50d063a4b"
+          },
+          "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md": {
+            "after": "0270d5b5f1960ba4e377b65c5ae66392047f2b63280b35e8be65893db74d9fab",
+            "before": "358554416d04826f50d6762a69e8e498e6e5184c7f30ea9267ab80b046c611e0"
+          },
+          "developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex/index.md": {
+            "after": "300091e0c0660a208c67bbfcccf7661fccbd141d27195ef50bc09255ed57abff",
+            "before": "87c866a6d1dbb8e15eb1f566bc0514bf32782b45f87390d8293b7fde1cfd3b4f"
+          },
+          "developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/index.md": {
+            "after": "618ecefc68e632619ba3387b739a6a6f285de3ed3c59c2b36acd92571d1d193d",
+            "before": "6148020bcd1c6ceec5c5177eebebce6056b7e6de42f3f7ffd7620e00866cb2a6"
+          },
+          "developers.openai.com/cookbook/examples/codex/using_goals_in_codex/index.md": {
+            "after": "a97e8d85e12cb27dc9b930356ce2db206621d8b5aae13f63a13b4f731bf41da5",
+            "before": "c44bc5c6097d4c15558ca5c30ad2663989a394c4299b9a66dc292d0ff2888465"
+          },
+          "developers.openai.com/cookbook/topic/codex/index.md": {
+            "after": "7972cf8757918ebb1769874f8eb87061c421c5315b62c439202d1b9a160accbe",
+            "before": "13679d114901ee5fd4bce739ca03315593e1fb0f2c957081868282f03417bc53"
+          }
+        },
+        "model_changes": {
+          "added": [],
+          "changed": [],
+          "removed": []
+        },
+        "removed": [],
+        "source_metadata": {
+          "codex_cli_command": "codex --version",
+          "codex_cli_release_ref": "rust-v0.180.0",
+          "codex_cli_source_commit": "cc8ab2ea5654c15673ca3095fee461c88429a0c3",
+          "codex_cli_version": "0.180.0",
+          "codex_cli_version_raw": "codex-cli 0.180.0",
+          "codex_prompt_snapshot_command": "codex debug prompt-input",
+          "source_kind": "installed_codex_cli",
+          "sync_scope": "full"
+        },
+        "updated": [
+          "developers.openai.com/cookbook/examples/codex/build_iterative_repair_loops_with_codex/index.md",
+          "developers.openai.com/cookbook/examples/codex/code_modernization/index.md",
+          "developers.openai.com/cookbook/examples/codex/codex_prompting_guide/index.md",
+          "developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex/index.md",
+          "developers.openai.com/cookbook/examples/codex/secure_quality_gitlab/index.md",
+          "developers.openai.com/cookbook/examples/codex/using_goals_in_codex/index.md",
+          "developers.openai.com/cookbook/topic/codex/index.md"
+        ]
+      },
+      "id": "96a64ed8343b5d0631009b4c6a880c1b32a1095ba538971add6e737eae1d43ea",
+      "observed_at": "2026-12-28T16:26:50+00:00",
+      "previous_id": ""
+    }
+  ],
+  "schema_version": 1
+}

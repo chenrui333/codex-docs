@@ -15,7 +15,7 @@ Source: https://learn.chatgpt.com/docs/mobile
 
 Follow progress, approve actions, and send instructions from your phone. Codex runs tasks in the cloud or on a connected computer.
 
-Use the ChatGPT mobile app with Cloud or a connected Mac or Windows PC. Availability depends on rollout and your workspace settings.
+Use the ChatGPT mobile app with Cloud or a connected Mac or Windows PC. Availability depends on rollout and your workspace settings. [Use ChatGPT for tasks in a regular mobile chat.](https://learn.chatgpt.com/docs/quickstart?setup=mobile#setup-mobile-sign-in)
 
 > Illustration: Interactive Codex experience in the ChatGPT mobile app showing Cloud, connected computers, tasks, conversations, approvals, and changed files
 

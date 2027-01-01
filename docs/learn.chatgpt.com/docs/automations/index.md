@@ -22,9 +22,9 @@ scheduled tasks with [skills](https://learn.chatgpt.com/docs/build-skills) for m
 
 <ContentModeSwitch group="codex-surface" ids="app,web">
 
-GPT-5.5 retires from Codex with ChatGPT sign-in on October 14, 2026, at noon
+GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026, at noon
 PDT (19:00 UTC). Review scheduled tasks that use GPT-5.5 in Codex and choose
-`gpt-6.1-sol` (GPT-6.1 Sol) if your plan and workspace provide access.
+`gpt-6.2-sol` (GPT-6.2 Sol) if your plan and workspace provide access.
 The OpenAI API and Codex sessions authenticated with an API key aren't
 affected. See [GPT-5.5 retirement](https://learn.chatgpt.com/docs/models#gpt-55-retirement) for
 plan-specific replacements.
@@ -44,7 +44,7 @@ the app running when a scheduled task needs local files.
 <ContentModeSwitch group="codex-surface" id="web">
 
 When scheduled tasks are enabled for your workspace, create them from Chat or
-ChatGPT Work on the web and manage their runs from **Scheduled**. Web tasks
+ChatGPT on the web and manage their runs from **Scheduled**. Web tasks
 can use uploaded context and connected tools, but they can't work directly in
 a folder on your computer.
 
@@ -195,7 +195,7 @@ directory. You can have the same scheduled task run on more than one project.
 
 <ContentModeSwitch group="codex-surface" ids="app,web">
 
-Scheduled tasks created with ChatGPT Work on the web, or with ChatGPT Work or
+Scheduled tasks created with ChatGPT on the web, or with ChatGPT or
 Codex in the desktop app, can use plugins. Scheduled tasks can also use skills.
 To keep scheduled tasks maintainable and shareable across teams, use
 [skills](https://learn.chatgpt.com/docs/build-skills) to define the action and provide tools and context.

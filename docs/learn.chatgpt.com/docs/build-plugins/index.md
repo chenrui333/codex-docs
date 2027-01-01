@@ -40,26 +40,26 @@ You can create a plugin by describing what you need in ChatGPT. The steps in thi
 
 ## Before you start
 
-These steps cover ChatGPT on the web when plugin creation and editing are enabled in your workspace. You can create and edit through a conversation in Chat or Work.
+If your workspace allows plugin creation and editing, you can create or edit a plugin in a ChatGPT conversation on the web. If you have access to the visual editor, you can also edit the plugin’s details, skills, and bundled files directly.
 
 Have a specific task in mind, an example of a good result, and any reference files the plugin should use. If it needs an app, check that the app is allowed in your workspace and complete any required connection setup. A plugin does not give you additional access to that app's files, data, or actions.
 
 **Permissions you need**
 
-You need **Use plugins** permission, and Plugin Creator must be available in your workspace. To edit an existing plugin, you also need edit access. A workspace plugin’s creator and workspace owners or admins can edit it.
+You need **Use plugins** permission. For conversational creation or editing, Plugin Creator must be available in your workspace. To edit an existing plugin, you also need edit access.
 
 ## Using a plugin
 
-Use an installed plugin in Chat or Work when you want ChatGPT to follow its workflow or use its apps. Select it with an **@ mention** to choose the plugin for your task.
+Use an installed plugin when you want ChatGPT to follow its workflow or use its apps. Select it with an **@ mention** to choose the plugin for your task.
 
 1. Start a new conversation in ChatGPT.
 2. Type **@** in the message box, then begin typing the plugin’s name.
 3. Select the plugin under **Plugins** in the menu.
 4. Describe what you need, add any relevant files, and send your message.
 
-> Illustration: ChatGPT Work’s @ menu showing FAQ Practice Coach under Plugins and a separate Skills section after entering @faq.
+> Illustration: The ChatGPT @ menu showing FAQ Practice Coach under Plugins and a separate Skills section after entering @faq.
 
-_The @ menu in ChatGPT Work shows matching plugins and skills. Select a plugin under Plugins._
+_The @ menu in ChatGPT shows matching plugins and skills. Select a plugin under Plugins._
 
 If the plugin needs an app connection, follow the prompts to connect it. To find and install a plugin, see [Plugins](https://learn.chatgpt.com/docs/plugins).
 
@@ -73,7 +73,7 @@ This recording shows an initial plugin request and Plugin Creator’s first resp
 
 ### Step 1: Mention Plugin Creator
 
-Start a conversation in Chat or ChatGPT Work. Type **@**, search for **Plugin Creator**, and select it from the menu.
+Start a conversation in ChatGPT. Type **@**, search for **Plugin Creator**, and select it from the menu.
 
 ### Step 2: Describe the workflow
 
@@ -150,7 +150,7 @@ Install the plugin if prompted, then start a new conversation. Select it with an
 
 Check that the result follows your format, uses the right reference material, and identifies missing information. Then try a document with missing or unclear details and check that the summary identifies those gaps.
 
-If the plugin uses an app, check that it can access the information or actions the task requires. If you plan to use it in both Chat and Work, test it in each. Available tools and apps can differ.
+If the plugin uses an app, check that it can access the information or actions the task requires. Test it with the tools and workspace permissions your teammates will use.
 
 Keep a few example prompts to reuse after making changes.
 
@@ -160,11 +160,32 @@ _Test before sharing, and repeat your checks after an update._
 
 ## Edit an existing plugin
 
-### Step 1: Open the plugin for editing
+You can edit personal and workspace plugins that you have edit access to, including plugins migrated from custom GPTs. Choose the visual editor to make a specific change directly, or use conversational editing to describe the update you want.
 
-Open **Plugins**, select the plugin you want to change, and choose **Edit Plugin**. This opens a conversation for updating it.
+### Use the visual editor
 
-### Step 2: Describe what should change
+The visual editor lets you:
+
+- Update the plugin's name and description.
+- Add or remove bundled skills.
+- Edit a bundled skill's instructions and files.
+
+> Illustration: The plugin visual editor’s Details tab with name, summary, description, app, and skill sections and a Save and publish control.
+
+1. Open **Plugins** and select the plugin you want to change.
+2. Click the three dots at the top of the plugin, then select **Edit**.
+3. Update the plugin details, or open a bundled skill to change its instructions and files.
+4. Review your changes, then save the plugin.
+
+Saving makes the updated plugin current immediately for everyone with access. Review changes to a shared plugin before saving. Cancel discards unsaved edits.
+
+After saving, reopen the plugin and check that the requested changes are present and that the instructions and files you intended to keep remain intact. Then [test the updated workflow](#test-again).
+
+### Edit through a conversation
+
+Conversational editing remains available alongside the visual editor. Open the editor's menu and choose the option to edit in chat, or mention **Plugin Creator** in a conversation and identify the plugin you want to update.
+
+#### Describe what should change
 
 A good editing prompt names the behavior or reference file to update, describes the desired change, and identifies what to preserve. If a result missed the mark, include that result and explain what you expected. Ask for a sample using familiar inputs so you can compare before and after.
 
@@ -186,11 +207,11 @@ To replace reference material:
 Replace the existing summary template with the attached revised template. Keep the other reference files and instructions unchanged. Tell me what you changed, then help me test it with this document.
 ```
 
-### Step 3: Review the update
+#### Review the update
 
 Review the revised instructions and files, then follow the prompts to complete the update. Check that the requested changes are present and that information you still need remains intact.
 
-### Step 4: Test again
+### Test again
 
 Open a new conversation and repeat your saved test prompts. Check the updated behavior and the parts of the workflow you intended to preserve. If other people use the plugin, ask a teammate to try a representative task before the wider team relies on the change.
 

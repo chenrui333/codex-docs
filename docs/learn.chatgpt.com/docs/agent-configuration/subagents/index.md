@@ -13,7 +13,7 @@ Source: https://learn.chatgpt.com/docs/agent-configuration/subagents
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-ChatGPT Work and Codex can run subagent workflows by spawning specialized
+ChatGPT and Codex can run subagent workflows by spawning specialized
 agents in parallel and then collecting their results in one response. This can
 be particularly helpful for complex tasks that are highly parallel, such as
 codebase exploration or implementing a multi-step feature plan.
@@ -25,7 +25,7 @@ configurations and instructions for different tasks.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-ChatGPT Work exposes subagent workflows and activity to eligible accounts.
+ChatGPT exposes subagent workflows and activity to eligible accounts.
 
 </ContentModeSwitch>
 
@@ -43,7 +43,7 @@ consume more tokens than comparable single-agent runs.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT Work, ask ChatGPT to delegate independent work to subagents. The
+Ask ChatGPT to delegate independent work to subagents. The
 agents run in ChatGPT's hosted environment, and the chat shows their
 activity and results. At most intelligence levels, ask for delegation
 explicitly. With Ultra, ChatGPT can proactively delegate work when parallel
@@ -152,7 +152,7 @@ Different agents need different model and reasoning settings.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-In ChatGPT Work, choose a model and an intelligence level from the composer.
+In ChatGPT, choose a supported model and reasoning level in the message box.
 Available intelligence levels can include **Light**, **Medium**, **High**,
 **Extra High**, and **Max**, depending on the selected model. **Ultra** is
 available only to eligible accounts and supported models. It uses maximum
@@ -181,15 +181,16 @@ Start with Sol for everyday tasks when your [plan and
 
 ### Model choice
 
+- **`gpt-6.3-astra`**: Use Astra for complex investigations that span several services.
 - **`gpt-6.2-sol`**: Use Sol for everyday agents that plan, use tools, and check their work.
 - **`gpt-6-luna`**: Use for fast, narrowly scoped agents handling clear, repeatable, or high-volume work.
 
 ### Reasoning effort (`model_reasoning_effort`)
 
-When the parent agent uses GPT-6.2 Astra or GPT-6.2 Sol, start with the same
+When the parent agent uses GPT-6.3 Astra or GPT-6.2 Sol, start with the same
 model and reasoning effort for its subagents. Raise the effort for a subtask
 that needs deeper investigation, or lower it for a quick scan. If you select
-GPT-6 Luna explicitly, start with `high`. For GPT-6 Astra, start with `low`.
+GPT-6 Luna explicitly, start with `high`.
 
 - **`ultra`**: Use for the deepest reasoning when the selected model supports
   it.
@@ -288,7 +289,7 @@ Subagents inherit your current sandbox policy.
 
 <ContentModeSwitch group="codex-surface" id="web">
 
-ChatGPT Work runs subagents in its hosted environment and doesn't expose a
+For cloud tasks, ChatGPT runs subagents in its hosted environment and doesn't expose a
 local Codex sandbox or approval-mode control. Subagents use the tools available
 to the parent chat. Website and connector permissions remain
 tool-specific.
@@ -424,7 +425,7 @@ drifting into adjacent work.
 
 The reviewer and browser debugger examples use Sol in the app or CLI. For a
 custom agent you also run in the IDE extension, choose a `model` available in
-each client, such as `gpt-6.1-sol`.
+each client.
 
 #### Example 1: PR review
 

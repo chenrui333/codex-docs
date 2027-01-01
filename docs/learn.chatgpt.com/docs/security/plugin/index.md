@@ -212,6 +212,36 @@ The directory also contains `scan-manifest.json`, `findings.json`, and
 `coverage.json` for tools and automation. Keep it together when sharing or
 archiving results so the report's links continue to work.
 
+## Try a smaller container image
+
+If your Codex Security plugin includes **Optimize Container Image**, select
+it in a trusted application checkout. This experimental skill requires Node.js
+22 or later, a Codex Security CLI with the `optimize-container` command, and
+a disposable Linux Docker environment with resource limits. Confirm the Docker
+socket before approving any builds.
+
+```text
+Use $codex-security:optimize-container to shrink this Dockerfile.
+Keep tracing and monthly PDF exports working. Verify both after replacing
+the production and dev containers. Keep a shell in dev.
+```
+
+To try the workflow without application code, ask the skill to run the bundled
+orders demo. It uses synthetic data and includes a build that loses an order
+after replacement. The demo checks the dev shell. For a migration, verify
+the full workload on both images in the selected pair.
+
+For each required operation, check a successful result on the original and
+both targets. For example, check the text in an exported PDF. If you need
+to upgrade existing data, also test the new image on a disposable volume
+populated by the original. Verify an existing record, then write and read
+a new one. Replacing a container with the same image can't verify that upgrade.
+
+Review the Dockerfile diff, image sizes, runtime users, failed checks, and
+untested features. Keep dependencies for required features you couldn't test.
+The skill doesn't scan for vulnerabilities, publish images, or deploy to
+production.
+
 ## Choose your next workflow
 
 - [Configure scope and security context](https://learn.chatgpt.com/docs/security/plugin/scans) for the

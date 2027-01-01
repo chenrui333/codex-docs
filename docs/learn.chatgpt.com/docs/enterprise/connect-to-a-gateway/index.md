@@ -11,7 +11,7 @@ Source: https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway
 
 > For the complete documentation index, see [llms.txt](https://learn.chatgpt.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to the page URL.
 
-Connect Codex to your organization's model gateway using the provider settings and authentication method your gateway team supplies. The gateway routes model requests to your backend, such as Amazon Bedrock.
+Connect Codex to your organization's model gateway using the provider settings and authentication method your gateway team supplies. Your gateway can use provider credentials to send requests to services such as Amazon Bedrock. If it sends model requests to `https://chatgpt.com/backend-api/codex` for first-party OpenAI inference, [use ChatGPT sign-in through your gateway](#sign-in-with-chatgpt-through-a-gateway) to apply your workspace's policies.
 
 For an organization-wide rollout, see [Roll out a
   gateway](https://learn.chatgpt.com/docs/enterprise/roll-out-a-gateway). For the required API behavior,
@@ -34,7 +34,7 @@ If the expected gateway provider and model are already active, complete any sign
 
 ## Get your gateway connection details
 
-For manual setup, confirm whether you need ChatGPT workspace sign-in, gateway authentication, or both.
+For manual setup, confirm your gateway authentication method and which service handles inference.
 
 To configure Codex yourself, get these values from your gateway team:
 
@@ -146,9 +146,10 @@ If your administrator supplies a catalog URL, add it to the existing
 model_catalog_url = "https://gateway.example.com/codex/models.json"
 ```
 
-If gateway OAuth is your only credential, the catalog URL must use the same
-scheme, host, and port as `base_url`. Sign in to the gateway first. Codex uses
-your existing gateway session to fetch the catalog.
+If you send the gateway token in `Authorization` or use a gateway credential
+export command, the catalog URL must use the same scheme, host, and port as
+`base_url`. For native gateway OAuth, sign in first so Codex can use your
+gateway session to fetch the catalog.
 
 Remove any effective `model_catalog_json` setting; it takes precedence over the
 URL. Administrators can find endpoint requirements in
@@ -222,8 +223,8 @@ delivery = { kind = "cookie", name = "auth-openid" }
 delivery = { kind = "header", name = "X-Gateway-Token", scheme = "Bearer" }
 ```
 
-If your deployment also requires ChatGPT sign-in, use the cookie or a separate
-gateway header shown above. See [Enable ChatGPT sign-in](#enable-chatgpt-sign-in-recommended).
+If you also sign in with ChatGPT, [configure how credentials are sent to the
+gateway](#configure-how-credentials-are-sent-to-the-gateway).
 
 A gateway that accepts only a static API key must add support for the OAuth token
 and its delivery method before you can use this flow. The gateway continues to
@@ -286,7 +287,7 @@ the named environment variable; keep the credential out of the configuration fil
 See the [configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference) for
 `model_providers.<id>.env_http_headers`.
 
-With ChatGPT sign-in, use the custom header for the gateway key so Codex can send the user's OpenAI credential in `Authorization`.
+With ChatGPT sign-in, use the custom header for the gateway key so Codex can send the user's ChatGPT credential in `Authorization`.
 
 If the custom header is your only authentication mechanism, use
 `model_catalog_json`; remote catalog discovery won't run.
@@ -343,17 +344,54 @@ Use resolved absolute paths for helper executables and catalog files.
 <a id="why-you-would-want-this"></a>
 <a id="how-to-set-it-up"></a>
 
-<a id="sign-in-with-chatgpt-through-a-gateway"></a>
+<a id="enable-chatgpt-sign-in-recommended"></a>
 <a id="enable-chatgpt-sign-in-optional"></a>
 
-## Enable ChatGPT sign-in (recommended)
+## Sign in with ChatGPT through a gateway
 
-If your organization uses a ChatGPT workspace, signing in gives users access to eligible features such as first-party plugins. Your workspace controls apply, and your gateway still handles model requests. [Compare feature availability](https://learn.chatgpt.com/docs/pricing#feature-availability).
+With ChatGPT sign-in, workspace controls apply and developers can use features available to their workspace, such as first-party plugins. [Compare feature availability](https://learn.chatgpt.com/docs/pricing#feature-availability).
+
+**ChatGPT sign-in is supported only for first-party OpenAI inference.** Your gateway
+  must send model requests to `https://chatgpt.com/backend-api/codex` and
+  [forward the developer's ChatGPT credential](#handle-credentials-at-the-gateway).
+
+ChatGPT sign-in isn't supported with third-party providers or OpenAI project
+API keys. For these setups, configure your gateway to use the provider's API
+credentials.
+
+### Configure how credentials are sent to the gateway
+
+When you sign in with ChatGPT and use [native gateway OAuth](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=oauth#use-native-gateway-oauth) or a [gateway credential export command](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=helper#use-an-organization-credential-helper), Codex sends both your gateway access token and your ChatGPT access token to the gateway with each model request.
+
+To keep the gateway token in `Authorization`, use `openai_delivery` to send the ChatGPT token in a separate header.
 
 For manual setup, update the existing `[model_providers.enterprise-gateway]` table before signing in:
 
-1. Set `requires_openai_auth = true` and keep `base_url` pointing to your gateway. Remove any `env_key`, `experimental_bearer_token`, and provider `auth` settings so Codex uses your OpenAI credential for primary authentication.
-2. Send the gateway credential separately. For [native gateway OAuth](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=oauth#use-native-gateway-oauth) or a [gateway credential export command](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=helper#use-an-organization-credential-helper), configure `gateway_oauth.delivery` to use the cookie or custom header your gateway accepts. For a static API key, use a [custom authentication header](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=api-key#use-a-custom-authentication-header). Reserve `Authorization` for the OpenAI credential.
+1. Set `requires_openai_auth = true` and keep `base_url` pointing to your gateway. Remove any `env_key`, `experimental_bearer_token`, and provider `auth` settings so Codex uses your ChatGPT credential for primary authentication.
+2. Use either `openai_delivery` or `delivery` in `[model_providers.enterprise-gateway.gateway_oauth]` to specify which token goes in `Authorization`. If you already use `delivery` for a cookie or custom header, replace that line with `openai_delivery` when you switch.
+
+**Send the gateway token in `Authorization`** (Codex CLI 0.178.0 or later)
+
+```toml
+# Authorization: Bearer <gateway token>
+# X-Inference-Authorization: Bearer <ChatGPT token>
+openai_delivery = { kind = "header", name = "X-Inference-Authorization" }
+```
+
+Choose a header your gateway accepts. Codex reserves names starting with `X-OpenAI-`, `X-Codex-`, or `Sec-WebSocket-`.
+
+**Send the gateway token in a custom header or cookie instead**
+
+```toml
+# Authorization: Bearer <ChatGPT token>
+# X-Gateway-Token: Bearer <gateway token>
+delivery = { kind = "header", name = "X-Gateway-Token" }
+
+# To send the gateway token in a cookie, replace the line above.
+# delivery = { kind = "cookie", name = "auth-openid" }
+```
+
+For a static gateway API key, use a [custom authentication header](https://learn.chatgpt.com/docs/enterprise/connect-to-a-gateway?gateway-auth=api-key#use-a-custom-authentication-header). Reserve `Authorization` for the ChatGPT credential.
 
 Sign in to the ChatGPT workspace your administrator named. Complete the gateway sign-in if prompted, then [verify your connection](#verify-the-connection).
 
@@ -363,7 +401,22 @@ Administrators can [distribute managed provider settings](https://learn.chatgpt.
 
 ### Handle credentials at the gateway
 
-The gateway receives two credentials on each model request. For example, when Codex sends the gateway OAuth token in a cookie:
+With the `openai_delivery` example above, the gateway receives these headers from Codex.
+
+```http
+Authorization: Bearer <gateway token>
+X-Inference-Authorization: Bearer <ChatGPT token>
+ChatGPT-Account-ID: <workspace ID, when available>
+```
+
+Validate the gateway token, replace `Authorization` with the full value of `X-Inference-Authorization`, then remove `X-Inference-Authorization`. The gateway forwards these headers to OpenAI.
+
+```http
+Authorization: Bearer <ChatGPT token>
+ChatGPT-Account-ID: <workspace ID, when available>
+```
+
+If you use `delivery` instead, Codex sends the ChatGPT token in `Authorization`. For example, the gateway might receive its own token in a cookie.
 
 ```http
 POST /backend-api/codex/responses
@@ -372,12 +425,13 @@ ChatGPT-Account-ID: <workspace ID, when available>
 Cookie: auth-openid=<gateway token>
 ```
 
-Validate the gateway credential and strip its cookie or custom header. Redact credentials and sensitive request data from logs. Choose which credential to use upstream:
+If the gateway token arrives in a cookie or custom header, validate it and remove the cookie or header. Leave `Authorization` unchanged.
 
-- **Forward the user's credential for direct OpenAI inference (recommended).** This lets OpenAI attribute usage and apply inference settings for that user. For this route, the gateway must proxy `/models` and `/responses` to `https://chatgpt.com/backend-api/codex` and forward `Authorization` and any `ChatGPT-Account-ID` header unchanged.
-- **Let the gateway authenticate to the inference provider.** Use the credentials configured on the gateway for that provider. Leave the user's OpenAI token and any `ChatGPT-Account-ID` header out of the upstream request.
+Redact credentials and sensitive request data from logs.
 
-These diagrams show the recommended route for OpenAI inference.
+Proxy `/models` and `/responses` to `https://chatgpt.com/backend-api/codex`. Forward the user's ChatGPT credential in `Authorization` and any `ChatGPT-Account-ID` header unchanged. This lets OpenAI attribute usage and apply inference settings for that user.
+
+These diagrams show how the gateway handles the two credentials.
 
 <details>
 <summary>How a gateway key works with ChatGPT sign-in</summary>
@@ -448,7 +502,7 @@ authorize access to your tools or connected systems.
 
 ## Verify the connection
 
-Use the provider ID and model alias in your administrator's handoff. The provider identifies the configured connection; the model alias identifies a model routed through that connection. ChatGPT sign-in and gateway authentication control access and may both be required.
+Use the provider ID and model alias in your administrator's handoff. The provider identifies the configured connection; the model alias identifies a model routed through that connection. For a ChatGPT sign-in deployment, verify both workspace sign-in and gateway authentication.
 
 In the CLI, use `/status` to inspect the active model and provider. In the desktop app,
 check the selected model and configuration.
